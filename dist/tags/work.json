@@ -1,0 +1,484 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "職場與專業",
+  "slug": "work",
+  "count": 16,
+  "quotes": [
+    {
+      "id": "ti-rancho-excellence",
+      "type": "movie",
+      "work": "三個傻瓜",
+      "workSlug": "3-idiots",
+      "series": null,
+      "year": 2009,
+      "speaker": "藍丘",
+      "speakerRole": "character",
+      "adaptedQuote": "不要一味追逐成功；先專注於讓自己變得卓越，成功自然會隨之而來。",
+      "originalQuote": "Pursue excellence, and success will follow, pants down.",
+      "originalLang": "hi",
+      "theme": "卓越與成功",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《三個傻瓜》",
+      "scene": "藍丘對他的好朋友們分享他對教育與人生的看法，認為真正的學習是出於熱情而非死記硬背，並鼓勵朋友追求真正的夢想。",
+      "reflection": "成功只是卓越的副產品。當你把事情做到極致、真正解決問題時，名利和回報不過是順理成章的結果。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-cap-odyssey",
+      "type": "movie",
+      "work": "復仇者聯盟：終局之戰",
+      "workSlug": "avengers-endgame",
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "speaker": "美國隊長",
+      "speakerRole": "character",
+      "adaptedQuote": "只要還有一個人在戰場上，這條底線就絕對不能向對手妥協。",
+      "originalQuote": "I can do this all day.",
+      "originalLang": "en",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work"
+      ],
+      "source": "《復仇者聯盟：終局之戰》",
+      "scene": "面對薩諾斯排山倒海的大軍壓境，美國隊長盾牌碎裂、滿身是傷，依然掙扎著站起來，獨自一人拉緊了盾牌的皮帶，直面敵軍。",
+      "reflection": "很多時候我們想放棄只是因為孤立無援。但往往正是那個『再撐一秒』的堅持，才會等來轉機與隊友的支援。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-team",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "夢境團隊",
+      "speakerRole": "character",
+      "adaptedQuote": "再強的人，也需要相信別人的專業，才能完成一件不可能的事。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "合作",
+      "tags": [
+        "友情與信任",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "work"
+      ],
+      "source": "《全面啟動》",
+      "scene": "團隊合作完成多層夢境任務。",
+      "reflection": "真正偉大的成果，很少來自一個人，而是來自不同能力的結合。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-joker-free",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "小丑",
+      "speakerRole": "character",
+      "adaptedQuote": "如果有一件事你做得比誰都好，那就永遠不要免費替人作嫁。",
+      "originalQuote": "If you're good at something, never do it for free.",
+      "originalLang": "en",
+      "theme": "專業與價值",
+      "tags": [
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "work"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "小丑隻身闖入黑幫老大們的秘密會議，嘲笑他們被蝙蝠俠逼入絕境，並提出除掉蝙蝠俠的計畫，黑幫老大問他為什麼不現在就做，小丑給出了這個經典回答。",
+      "reflection": "專業是有價的。尊重自己的專業產出與時間，別人才會真正開始敬畏你的價值。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "hg-haymitch-survive",
+      "type": "movie",
+      "work": "飢餓遊戲",
+      "workSlug": "the-hunger-games",
+      "series": "飢餓遊戲系列",
+      "year": 2012,
+      "speaker": "黑密契・阿勃納西",
+      "speakerRole": "character",
+      "adaptedQuote": "實力是底牌，但學會如何建立人緣、讓他人願意支持你，才是生存的關鍵技術。",
+      "originalQuote": "You really wanna know how to stay alive? You get people to like you.",
+      "originalLang": "en",
+      "theme": "生存與社交",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《飢餓遊戲》",
+      "scene": "黑密契作為導師，告誡毫無社交技巧、脾氣倔強的凱妮絲，要在殘酷的飢餓遊戲中生存，就必須學會爭取贊助商的喜愛。",
+      "reflection": "職場不只是把工作做好，人緣與信任關係往往決定了在關鍵時刻誰會拉你一把。懂得展現親和力也是一種實力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-sacrifice",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "阿爾弗雷德・波登",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的專業，不只是天賦，而是願意承受別人看不到的犧牲。",
+      "originalQuote": "The secret impresses no one. The trick you use it for is everything.",
+      "originalLang": "en",
+      "theme": "專業與犧牲",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "波登為完成自己的魔術付出巨大代價。",
+      "reflection": "很多人的成功，看起來像天賦，其實背後藏著長時間的投入。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-competition",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "安吉爾與波登",
+      "speakerRole": "character",
+      "adaptedQuote": "競爭可以讓人成長，也可能讓人忘記最初為何開始。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "競爭",
+      "tags": [
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "work"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "兩位魔術師從合作走向互相毀滅的競爭。",
+      "reflection": "追求卓越沒有錯，但如果只剩下擊敗別人，最後可能輸給自己的執念。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-secret",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "魔術師",
+      "speakerRole": "character",
+      "adaptedQuote": "真正令人驚嘆的結果，往往建立在沒有人看見的準備之上。",
+      "originalQuote": "Now you're looking for the secret, but you won't find it, because of course you're not really looking. You don't really want to know. You want to be fooled.",
+      "originalLang": "en",
+      "theme": "努力與準備",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "電影揭露魔術背後的秘密與代價。",
+      "reflection": "別人看到的是成果，但只有自己知道過程付出了多少。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-greatness",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "安吉爾",
+      "speakerRole": "character",
+      "adaptedQuote": "偉大與瘋狂之間，有時只隔著一條自己看不見的線。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "成功與瘋狂",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "兩人為追求完美魔術逐漸失去理智。",
+      "reflection": "極致追求可以創造偉大，也可能讓人失去平衡。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-axe-negotiation",
+      "type": "drama",
+      "work": "金融戰爭 Billions",
+      "workSlug": "billions",
+      "series": null,
+      "year": 2016,
+      "speaker": "Bobby Axelrod",
+      "speakerRole": "character",
+      "adaptedQuote": "一場真正成功的談判，絕對不會有人笑著離開談判桌。",
+      "originalQuote": "A good compromise is when both parties are dissatisfied.",
+      "originalLang": "en",
+      "theme": "談判與妥協",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《金融戰爭 Billions》",
+      "scene": "避險基金大亨艾克斯在處理棘手的商業談判時，冷酷地道出商業世界的本質：利益交換永遠伴隨著雙方的退讓與痛楚。",
+      "reflection": "談判不是為了皆大歡喜，而是為了達成彼此都能勉強接受的底線。如果你覺得自己大獲全勝，往往意味著隱患正在埋下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-axe-nature",
+      "type": "drama",
+      "work": "金融戰爭 Billions",
+      "workSlug": "billions",
+      "series": null,
+      "year": 2016,
+      "speaker": "Bobby Axelrod",
+      "speakerRole": "character",
+      "adaptedQuote": "現實社會從來不是溫情脈脈的。你必須學會主動駕馭自己的野心，否則就會被別人的野心撕碎。",
+      "originalQuote": "What's the point of having 'f-you' money if you never say 'f-you'?",
+      "originalLang": "en",
+      "theme": "競爭與野心",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《金融戰爭 Billions》",
+      "scene": "艾克斯對著一群抱著天真幻想的年輕人發表演說，毫不留情地揭露真實世界殘酷的叢林法則。",
+      "reflection": "與其抱怨職場或市場競爭過於殘酷，不如坦然接受並磨練自己的爪牙。真正的強者不排斥慾望，而是懂得如何控制它。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-misaeng-incomplete",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "吳相植",
+      "speakerRole": "character",
+      "adaptedQuote": "不管怎麼說，我們都還是『未生』，要努力走到『完生』啊。",
+      "originalQuote": "우리는 아직 다 미생이야.",
+      "originalLang": "ko",
+      "theme": "職場與成長",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《未生》",
+      "scene": "吳科長對剛進入職場、屢屢受挫的張克萊說出這番話，勉勵他在職場殘酷的棋局中，哪怕現在只是微不足道的棋子，也要拚盡全力活下去。",
+      "reflection": "職涯與理財都是一場漫長的馬拉松。現在的挫折與資源匱乏只是「未生」的狀態，只要持續累積與撐住，總有機會迎來「完生」的那一天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-rebornrich-time",
+      "type": "drama",
+      "work": "財閥家的小兒子",
+      "workSlug": "reborn-rich",
+      "series": null,
+      "year": 2022,
+      "speaker": "陳養喆",
+      "speakerRole": "character",
+      "adaptedQuote": "你知道為什麼窮人會更窮，富人會更富嗎？因為窮人總是把時間花在省錢上，而富人則把錢花在節省時間上。",
+      "originalQuote": "가난한 사람들은 돈을 아끼려고 시간을 쓰고, 부자들은 시간을 아끼려고 돈을 쓴다.",
+      "originalLang": "ko",
+      "theme": "金錢與時間觀",
+      "tags": [
+        "職場與專業",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "work",
+        "present"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "順洋集團會長展現出冷酷且精明的財閥思維，道破了不同階級對於「時間」與「金錢」截然不同的價值排序。",
+      "reflection": "在財務規劃上，時間往往是最貴的成本。與其為了省一點小錢而消耗大量心力，不如投資自己、提升效率，創造更大的價值。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-startup-voyage",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "徐達美",
+      "speakerRole": "character",
+      "adaptedQuote": "不曾航行過的海域，雖然充滿危險，但也藏著未知的寶藏。比起失敗，我更害怕什麼都不做的後悔。",
+      "originalQuote": "지도 없는 항해를 떠나는 건 두렵지만, 아무것도 안 하는 게 더 두렵습니다.",
+      "originalLang": "ko",
+      "theme": "創業與決策",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "達美在決定創業、放棄穩定工作時，面對未知的風險與周遭的質疑，毅然決然選擇勇敢出航。",
+      "reflection": "投資理財與職涯轉換都伴隨著風險。把錢放在銀行看似最安全，但也等同放棄了財富增值的可能。計算好能承擔的風險後，大膽嘗試吧。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-theglory-patience",
+      "type": "drama",
+      "work": "黑暗榮耀",
+      "workSlug": "the-glory",
+      "series": null,
+      "year": 2022,
+      "speaker": "文同珢",
+      "speakerRole": "character",
+      "adaptedQuote": "比起撕裂的傷口，不知何時會爆發的恐懼更折磨人。",
+      "originalQuote": "상처보다 더 무서운 건, 그 상처가 언제 다시 벌어질지 모른다는 공포야.",
+      "originalLang": "ko",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "同珢花了十幾年精心策劃復仇，她不急著給對手痛快，而是緩慢收網，讓對手在無盡的恐懼與猜忌中自我毀滅。",
+      "reflection": "在解決龐大的債務或財務漏洞時，最可怕的往往是逃避帶來的未知恐懼。勇敢攤開帳本，制定長期的還款或投資計畫，恐懼就會轉化為力量。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-vincenzo-bottomline",
+      "type": "drama",
+      "work": "黑道律師文森佐",
+      "workSlug": "vincenzo",
+      "series": null,
+      "year": 2021,
+      "speaker": "文森佐・卡薩諾",
+      "speakerRole": "character",
+      "adaptedQuote": "面對毫無底線的對手，過度的善良只會讓你成為犧牲品。惡，有時必須以惡來懲治。",
+      "originalQuote": "악은 악으로 처단한다.",
+      "originalLang": "ko",
+      "theme": "底線與手腕",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《黑道律師文森佐》",
+      "scene": "黑手黨顧問文森佐面對草菅人命的巴別集團，放棄了溫和的法律途徑，選擇用對手最害怕的殘酷手段進行精準打擊。",
+      "reflection": "職場上總會遇到不講理、惡意搶功或推卸責任的人。這時收起你的老好人面具，設立明確邊界並展現手腕，才是生存之道。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

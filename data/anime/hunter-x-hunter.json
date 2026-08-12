@@ -1,0 +1,240 @@
+{
+  "work": {
+    "slug": "hunter-x-hunter",
+    "title": "獵人 HUNTER×HUNTER",
+    "aliases": [
+      "HUNTER×HUNTER",
+      "Hunter x Hunter",
+      "ハンター×ハンター"
+    ],
+    "type": "anime",
+    "year": 2011,
+    "originalLang": "ja"
+  },
+  "quotes": [
+    {
+      "id": "hxh-gon-simple-reason",
+      "speaker": "小傑",
+      "speakerRole": "character",
+      "adaptedQuote": "去做喜歡的事，不需要先想好意義是什麼；有時候動機單純只是因為喜歡，就已經足夠。",
+      "originalQuote": "",
+      "theme": "忠於自己的喜好",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "獵人考試篇",
+      "scene": "小傑決定成為獵人的理由很單純，只是想見到自己失蹤已久、卻聽起來很有趣的爸爸。",
+      "reflection": "我們常常被要求先講出一個「夠好」的理由才能去做一件事，但單純的喜歡，本身就是很正當的理由。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-killua-own-path",
+      "speaker": "奇犽",
+      "speakerRole": "character",
+      "adaptedQuote": "陪伴一個人到底，有時候反而需要先分開一段路，各自去確認自己真正想要的是什麼。",
+      "originalQuote": "オレ…本当は何がやりたいんだろう…",
+      "theme": "各自的道路",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "奇犽家族篇",
+      "scene": "奇犽在面對家族與小傑之間的拉扯時，必須自己決定要走哪一條路，而不是被任何一方安排。",
+      "reflection": "珍惜一段關係，不代表永遠都要待在對方身邊；有時候先想清楚自己是誰，才能真正並肩同行。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-killua-shadow",
+      "speaker": "奇犽",
+      "speakerRole": "character",
+      "adaptedQuote": "過去被教導成什麼樣子，不代表未來只能繼續扮演那個角色。",
+      "originalQuote": "オレは…オレのやりたいようにやる",
+      "theme": "克服陰影",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "source": "奇犽家族篇",
+      "scene": "奇犽必須面對自己身為刺客世家一員的訓練與陰影，才能真正保護重要的朋友。",
+      "reflection": "想保護別人之前，常常要先願意面對自己內心那些還沒整理好的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-kurapika-chain",
+      "speaker": "庫拉皮卡",
+      "speakerRole": "character",
+      "adaptedQuote": "給自己設下規則，不是不相信自己，而是承認有些情緒一旦失控，連自己都會後悔。",
+      "originalQuote": "私は…誇りを持たない者を相手にする時ほど、己の業の深さを思い知ることはない。",
+      "theme": "理智與復仇",
+      "tags": [
+        "放下與告別",
+        "人性與現實"
+      ],
+      "source": "第一部",
+      "scene": "庫拉皮卡為了在復仇路上不失去自我，對自己的能力設下重重限制與代價。",
+      "reflection": "真正的自制不是壓抑情緒，而是清楚知道自己在什麼情況下容易失控，並提前做好準備。",
+      "spoiler": "第一部",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-leorio-warmth",
+      "speaker": "雷歐力",
+      "speakerRole": "character",
+      "adaptedQuote": "嘴上說著現實的人，常常反而是最放不下別人死活的那一個。",
+      "originalQuote": "金だよ！！金さえあれば何でも手に入る！！",
+      "theme": "溫暖與陪伴",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "source": "獵人考試篇",
+      "scene": "雷歐力表面上把賺錢掛在嘴邊，實際上卻是隊伍裡最在乎同伴安危、也最直接表達情感的人。",
+      "reflection": "一個人表達關心的方式可能很笨拙或迂迴，不代表那份在乎不是真的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-gon-respect-elders",
+      "speaker": "小傑",
+      "speakerRole": "character",
+      "adaptedQuote": "尊敬一個人，不需要等到自己也變得跟對方一樣強大之後才開口。",
+      "originalQuote": "",
+      "theme": "敬重與傳承",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "source": "獵人考試篇",
+      "scene": "小傑對會長或前輩們的態度，始終保持著真誠的敬意，即使自己實力還有很大差距。",
+      "reflection": "表達感謝與敬意，從來不需要先證明自己配得上，現在就可以說。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-leorio-outburst",
+      "speaker": "雷歐力",
+      "speakerRole": "character",
+      "adaptedQuote": "情緒最激動的時候，反而最誠實地說出一個人心裡最在乎的事。",
+      "originalQuote": "医者になりたいんだ！！俺の友達は…病気で死んだんだ！！",
+      "theme": "憤怒背後的溫柔",
+      "tags": [
+        "愛與陪伴",
+        "人性與現實"
+      ],
+      "source": "獵人考試篇",
+      "scene": "雷歐力在考試中因為同伴的一句話而情緒失控，那一刻反而讓大家看清他想成為獵人背後，是為了成為能救人的醫生。",
+      "reflection": "下次自己或別人突然情緒失控時，不妨想想，那股情緒底下，是不是藏著一件他真正很在乎的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-biscuit-appearance",
+      "speaker": "比斯基",
+      "speakerRole": "character",
+      "adaptedQuote": "評斷一個人的份量，不能只看外表，尤其當那個人選擇的樣子，只是為了更方便去做重要的事。",
+      "originalQuote": "この姿は力を抑えるためなのよ。",
+      "theme": "外表與本質",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "貪婪之島篇",
+      "scene": "比斯基以孩童外型出現，卻是嚴格又真心為兩人著想的訓練教官，教導小傑與奇犽扎實的基本功。",
+      "reflection": "認真對待一個人之前，先放下對外表或第一印象的既定判斷，才看得到對方真正的用心。",
+      "spoiler": "貪婪之島篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-netero-all-out",
+      "speaker": "尼特羅",
+      "speakerRole": "character",
+      "adaptedQuote": "年紀大不是保留實力的理由，遇到值得拼命的對手，才是這輩子沒有白活的證明。",
+      "originalQuote": "感謝するぜ。お前と出会えたこれまでの全てに。",
+      "theme": "全力以赴的資格",
+      "tags": [
+        "努力與成長"
+      ],
+      "source": "蟻王篇",
+      "scene": "年邁的會長尼特羅在人生最後一戰面對蟻王的挑釁，選擇拿出畢生武學全力應戰，甚至豁出性命。",
+      "reflection": "很多人以為全力以赴是年輕人的事，但真正決定要不要拼盡全力的，從來不是年紀，是有沒有遇到值得的那一刻。",
+      "spoiler": "蟻王篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/624470f2fd897800013e1039",
+        "https://www.thenewslens.com/article/164923"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-meruem-komugi",
+      "speaker": "蟻王",
+      "speakerRole": "character",
+      "adaptedQuote": "決定一個人值不值得認真對待的，從來不是他多強，而是他有沒有一件事情做得比誰都認真。",
+      "originalQuote": "コムギ、いるか？",
+      "theme": "看見對方的價值",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "source": "蟻王篇",
+      "scene": "天生為支配而生的蟻王，在與盲眼少女孟徒徒對弈五子棋的過程中，第一次認真看待一個比自己弱小得多的人。",
+      "reflection": "我們很容易用強弱去分配自己的在乎，但真正打動人的，常常是那份『認真』本身，而不是能力的高低。",
+      "spoiler": "蟻王篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/624470f2fd897800013e1039",
+        "https://home.gamer.com.tw/creationDetail.php?sn=1497206"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-gon-cost-of-rage",
+      "speaker": "小傑",
+      "speakerRole": "character",
+      "adaptedQuote": "有些代價，付出去的當下感覺不到，但要花上後半輩子，才會真正明白自己失去了什麼。",
+      "originalQuote": "もう、これで終わってもいい。だから、ありったけを…！",
+      "theme": "憤怒的代價",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "source": "蟻王篇",
+      "scene": "得知救命恩人凱特已無法挽回地死去後，小傑放棄自己的念能力與未來，強行讓自己爆發成年人的姿態去復仇。",
+      "reflection": "憤怒當下最容易做出的決定，往往是最不考慮明天的決定；真正愛你的人，不會希望你為了他們，賠上自己的以後。",
+      "spoiler": "蟻王篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/62e0f8bbfd8978000179a5f1",
+        "https://forum.gamer.com.tw/C.php?bsn=1272&snA=10821"
+      ],
+      "addedAt": "2026-07-23"
+    }
+  ]
+}

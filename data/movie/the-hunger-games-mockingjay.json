@@ -1,0 +1,31 @@
+{
+  "work": {
+    "slug": "the-hunger-games-mockingjay",
+    "title": "飢餓遊戲：自由幻夢",
+    "type": "movie",
+    "year": 2014,
+    "originalLang": "en",
+    "series": "飢餓遊戲系列"
+  },
+  "quotes": [
+    {
+      "id": "hg-katniss-burn",
+      "speaker": "凱妮絲・艾佛丁",
+      "speakerRole": "character",
+      "adaptedQuote": "如果我們要一起承受代價，那我絕不允許你若無其事地全身而退。",
+      "originalQuote": "If we burn, you burn with us!",
+      "theme": "反抗與承擔",
+      "tags": [
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "scene": "凱妮絲在目睹都城炸毀醫院後，憤怒地對著攝影機向史諾總統宣告：『如果我們毀滅，你也要與我們同歸於盡！』",
+      "reflection": "當退讓已經無法換取和平時，勇敢展現你的底線，才能逼迫對方認真看待你的訴求。",
+      "spoiler": "系列第三部情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

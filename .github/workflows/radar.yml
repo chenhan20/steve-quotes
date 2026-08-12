@@ -1,0 +1,41 @@
+name: 每週新片雷達
+
+on:
+  schedule:
+    - cron: "0 1 * * 1" # 每週一 09:00 (UTC+8)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 掃描近期熱門作品
+        id: scan
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/radar.mjs
+
+      # 固定用同一個 issue，每週更新內容，不會洗版
+      - name: 更新雷達 issue
+        if: steps.scan.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="📡 新片雷達：還沒收錄的作品"
+          NUM=$(gh issue list --state open --search "$TITLE in:title" --json number --jq '.[0].number')
+          if [[ -n "$NUM" ]]; then
+            gh issue edit "$NUM" --body-file radar-report.md
+            echo "已更新 issue #$NUM"
+          else
+            gh issue create --title "$TITLE" --body-file radar-report.md
+          fi

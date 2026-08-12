@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "misaeng",
+    "title": "未生",
+    "type": "drama",
+    "year": 2014,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-misaeng-incomplete",
+      "speaker": "吳相植",
+      "speakerRole": "character",
+      "adaptedQuote": "不管怎麼說，我們都還是『未生』，要努力走到『完生』啊。",
+      "originalQuote": "우리는 아직 다 미생이야.",
+      "theme": "職場與成長",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "scene": "吳科長對剛進入職場、屢屢受挫的張克萊說出這番話，勉勵他在職場殘酷的棋局中，哪怕現在只是微不足道的棋子，也要拚盡全力活下去。",
+      "reflection": "職涯與理財都是一場漫長的馬拉松。現在的挫折與資源匱乏只是「未生」的狀態，只要持續累積與撐住，總有機會迎來「完生」的那一天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

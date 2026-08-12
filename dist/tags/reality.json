@@ -1,0 +1,866 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "人性與現實",
+  "slug": "reality",
+  "count": 29,
+  "quotes": [
+    {
+      "id": "aot-marley-perspective",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "賈碧",
+      "speakerRole": "character",
+      "adaptedQuote": "從對方的角度看一次自己一直深信不疑的事，不代表要放棄立場，而是讓恨多一點分寸。",
+      "originalQuote": "私達は…何も知らなかったんだ…",
+      "originalLang": "ja",
+      "theme": "立場的理解",
+      "tags": [
+        "友情與信任",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "reality"
+      ],
+      "source": "第四季",
+      "scene": "故事後期讓觀眾從馬萊士兵的視角重新認識牆內外的衝突，發現雙方都有各自珍惜的家人。",
+      "reflection": "立場對立時，提醒自己對方也是活生生的人，而不是抽象的敵人，能讓判斷更清楚，而不是更軟弱。",
+      "spoiler": "第四季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-hange-curiosity-over-fear",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "漢吉",
+      "speakerRole": "character",
+      "adaptedQuote": "面對巨大又恐怖的未知，選擇好奇而不是只有恐懼，是另一種面對世界的方式。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "求知與真相",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "第二季",
+      "scene": "漢吉即使身處險境，仍然對巨人抱持研究者的好奇心，想理解而不只是消滅。",
+      "reflection": "遇到讓人害怕的事情時，試著多理解一點，有時候比單純迴避更能真正解決問題。",
+      "spoiler": "第二季",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-mikasa-cruel-and-beautiful",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "三笠",
+      "speakerRole": "character",
+      "adaptedQuote": "殘酷跟美好可以同時是真的，不需要為了說服自己撐下去，硬選一種說法。",
+      "originalQuote": "この世界は残酷だ…そして…とても美しい。",
+      "originalLang": "ja",
+      "theme": "兩種真實並存",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "第一季",
+      "scene": "面對隨時可能失去性命與所愛之人的殘酷世界，三笠仍然由衷覺得，這個世界值得去愛。",
+      "reflection": "很多低潮的時候，我們急著替現況下一個總結，其實不用非黑即白；承認很難，同時也承認還有值得留戀的部分，兩者不衝突。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-hant/%E9%80%B2%E6%93%8A%E7%9A%84%E5%B7%A8%E4%BA%BA"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-kurapika-chain",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "庫拉皮卡",
+      "speakerRole": "character",
+      "adaptedQuote": "給自己設下規則，不是不相信自己，而是承認有些情緒一旦失控，連自己都會後悔。",
+      "originalQuote": "私は…誇りを持たない者を相手にする時ほど、己の業の深さを思い知ることはない。",
+      "originalLang": "ja",
+      "theme": "理智與復仇",
+      "tags": [
+        "放下與告別",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "reality"
+      ],
+      "source": "第一部",
+      "scene": "庫拉皮卡為了在復仇路上不失去自我，對自己的能力設下重重限制與代價。",
+      "reflection": "真正的自制不是壓抑情緒，而是清楚知道自己在什麼情況下容易失控，並提前做好準備。",
+      "spoiler": "第一部",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-leorio-outburst",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "雷歐力",
+      "speakerRole": "character",
+      "adaptedQuote": "情緒最激動的時候，反而最誠實地說出一個人心裡最在乎的事。",
+      "originalQuote": "医者になりたいんだ！！俺の友達は…病気で死んだんだ！！",
+      "originalLang": "ja",
+      "theme": "憤怒背後的溫柔",
+      "tags": [
+        "愛與陪伴",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "love",
+        "reality"
+      ],
+      "source": "獵人考試篇",
+      "scene": "雷歐力在考試中因為同伴的一句話而情緒失控，那一刻反而讓大家看清他想成為獵人背後，是為了成為能救人的醫生。",
+      "reflection": "下次自己或別人突然情緒失控時，不妨想想，那股情緒底下，是不是藏著一件他真正很在乎的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-biscuit-appearance",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "比斯基",
+      "speakerRole": "character",
+      "adaptedQuote": "評斷一個人的份量，不能只看外表，尤其當那個人選擇的樣子，只是為了更方便去做重要的事。",
+      "originalQuote": "この姿は力を抑えるためなのよ。",
+      "originalLang": "ja",
+      "theme": "外表與本質",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "貪婪之島篇",
+      "scene": "比斯基以孩童外型出現，卻是嚴格又真心為兩人著想的訓練教官，教導小傑與奇犽扎實的基本功。",
+      "reflection": "認真對待一個人之前，先放下對外表或第一印象的既定判斷，才看得到對方真正的用心。",
+      "spoiler": "貪婪之島篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-gon-cost-of-rage",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "小傑",
+      "speakerRole": "character",
+      "adaptedQuote": "有些代價，付出去的當下感覺不到，但要花上後半輩子，才會真正明白自己失去了什麼。",
+      "originalQuote": "もう、これで終わってもいい。だから、ありったけを…！",
+      "originalLang": "ja",
+      "theme": "憤怒的代價",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "蟻王篇",
+      "scene": "得知救命恩人凱特已無法挽回地死去後，小傑放棄自己的念能力與未來，強行讓自己爆發成年人的姿態去復仇。",
+      "reflection": "憤怒當下最容易做出的決定，往往是最不考慮明天的決定；真正愛你的人，不會希望你為了他們，賠上自己的以後。",
+      "spoiler": "蟻王篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/62e0f8bbfd8978000179a5f1",
+        "https://forum.gamer.com.tw/C.php?bsn=1272&snA=10821"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-obito-mask",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "宇智波帶土",
+      "speakerRole": "character",
+      "adaptedQuote": "換一個身分、換一張面具，或許能暫時避開最痛的那部分，但被藏起來的自己，遲早要找一天重新被面對。",
+      "originalQuote": "俺は誰でもない…誰でもいたくないのさ",
+      "originalLang": "ja",
+      "theme": "逃避與正視現實",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage"
+      ],
+      "source": "疾風傳前期",
+      "scene": "帶土目睹心愛的琳為了守護木葉而死去後，選擇戴上面具切割過去的自己，用另一個身分逃避無法承受的現實。",
+      "reflection": "逃避不是錯，是很多人撐過最痛時刻的方式；但長期把真正的自己關在面具後面，代價是連想回頭的路都會找不到。",
+      "spoiler": "疾風傳前期重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.qq.com/rain/a/20231213A07RP200",
+        "https://www.sohu.com/a/639697200_120612278"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-robin-want-to-live",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "妮可・羅賓",
+      "speakerRole": "character",
+      "adaptedQuote": "敢說出『我想活下去』，是需要練習的，尤其是對一個一直被教導自己不該存在的人。",
+      "originalQuote": "生きたいっ！！！！…私も一緒に 海へ連れてって！！！",
+      "originalLang": "ja",
+      "theme": "理解與立場",
+      "tags": [
+        "友情與信任",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "reality"
+      ],
+      "source": "司法島篇",
+      "scene": "妮可・羅賓在同伴們面前，終於喊出自己一直不敢說出口的求生渴望。",
+      "reflection": "有些人不是不想被拯救，而是花了太久時間說服自己不值得被拯救；願意伸手，永遠不嫌晚。",
+      "spoiler": "司法島篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "dn-chani-freedom",
+      "type": "movie",
+      "work": "沙丘：第二部",
+      "workSlug": "dune-part-two",
+      "series": "沙丘系列",
+      "year": 2024,
+      "speaker": "契妮",
+      "speakerRole": "character",
+      "adaptedQuote": "當神話被當作統治的工具時，保持清醒的質疑，才是對自由最起碼的堅持。",
+      "originalQuote": "This prophecy is how they enslave us!",
+      "originalLang": "en",
+      "theme": "保持清醒",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《沙丘：第二部》",
+      "scene": "契妮看著弗瑞曼人的南部狂熱信徒將保羅奉為預言中的救世主「利桑阿爾蓋布」時，她對周遭的盲從感到擔憂，並對保羅表達了自己的立場。",
+      "reflection": "不論是在職場風向還是社會浪潮中，大眾都在吹捧某個絕對正確的標籤時，多留一分理智與冷靜，才不會淪為別人的棋子。",
+      "spoiler": "《沙丘》第二部重大核心主題",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ic-cobb-regret",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "不要等到滿懷遺憾、即將走到生命盡頭時，才後悔自己沒能及早醒來。",
+      "originalQuote": "Do you want to take a leap of faith? Or become an old man, filled with regret, waiting to die alone?",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏在潛意識深層對瀕死且衰老的齊藤說話，試圖喚醒他，一起回到現實世界。",
+      "reflection": "活在過去的成就或痛苦中就像一場大夢，再美再痛都是假的，只有當下的現實值得你出力衝刺。",
+      "spoiler": "電影核心高潮情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-dream-reality",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "最危險的夢，不是假的夢境，而是你開始不願意醒來的現實。",
+      "originalQuote": "Dreams feel real while we're in them. It's only when we wake up that we realize something was actually strange.",
+      "originalLang": "en",
+      "theme": "現實與幻象",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏向團隊解釋夢境與現實之間的界線。",
+      "reflection": "人有時不是被困在環境裡，而是被困在自己相信的世界裡。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-trinity-test",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "有些時刻改變歷史，而親手創造那個時刻的人，也會被歷史改變。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "歷史與個人",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《奧本海默》",
+      "scene": "三位一體核試驗成功。",
+      "reflection": "我們以為自己正在塑造時代，但時代也同時塑造了我們。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-knowledge",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "知識本身沒有善惡，真正重要的是人如何使用它。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "知識與倫理",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "《奧本海默》",
+      "scene": "科學家們討論核武器帶來的影響。",
+      "reflection": "技術的進步永遠需要價值觀跟上，否則能力會超越智慧。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-politics",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "劉易斯・史特勞斯",
+      "speakerRole": "character",
+      "adaptedQuote": "能力可以帶你走向成功，但人際與選擇決定你能走多遠。",
+      "originalQuote": "Amateurs seek the sun. Get eaten. Power stays in the shadows.",
+      "originalLang": "en",
+      "theme": "權力與政治",
+      "tags": [
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "reality",
+        "leadership"
+      ],
+      "source": "《奧本海默》",
+      "scene": "奧本海默面對政治鬥爭與安全審查。",
+      "reflection": "世界不只由能力決定，也由關係、信任與選擇共同形成。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-politics-truth",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "真相不一定能立即改變結果，但它決定一個人如何面對自己。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "真相",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《奧本海默》",
+      "scene": "奧本海默面對政治審查。",
+      "reflection": "有些勝負不是外界看見的，而是自己內心是否坦然。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-question",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "科學家",
+      "speakerRole": "character",
+      "adaptedQuote": "世界最大的問題，往往不是不知道答案，而是不知道該問什麼問題。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "思考",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《奧本海默》",
+      "scene": "科學家探索未知領域。",
+      "reflection": "真正的智慧不是知道所有答案，而是提出正確的問題。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-dent-hero",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "哈維・丹特",
+      "speakerRole": "character",
+      "adaptedQuote": "要在最榮耀時華麗轉身，還是要在權力與執著裡，活成自己討厭的模樣？",
+      "originalQuote": "You either die a hero, or you live long enough to see yourself become the villain.",
+      "originalLang": "en",
+      "theme": "初心與變質",
+      "tags": [
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "dream",
+        "reality"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "哈維在晚宴上與布魯斯探討高譚市的未來，講述古羅馬人在危機時交出權力的歷史。",
+      "reflection": "人最難的不是對抗敵人，而是在漫長的對抗中，如何不讓自己沾染上敵人的惡習。",
+      "spoiler": "本片後段情節發展",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-alfred-burn",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "阿福・潘尼沃斯",
+      "speakerRole": "character",
+      "adaptedQuote": "不要試圖用常理去理解每個人，因為有些人做事的唯一目的，就是看著一切崩塌。",
+      "originalQuote": "Some men aren't looking for anything logical, like money. They can't be bought, bullied, reasoned, or negotiated with. Some men just want to watch the world burn.",
+      "originalLang": "en",
+      "theme": "認知與人性",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "阿福向布魯斯解釋為什麼小丑無法被收買或威脅，並分享了他在緬甸森林裡對抗匪徒的經歷。",
+      "reflection": "在職場或生活中，會遇到不合常理的惡意。及早抽離，不與沒有底線的人糾纏，才是最明智的自我保護。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-joker-chaos",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "小丑",
+      "speakerRole": "character",
+      "adaptedQuote": "混亂不會創造人性，只會讓原本藏起來的選擇浮現。",
+      "originalQuote": "Introduce a little anarchy. Upset the established order, and everything becomes chaos.",
+      "originalLang": "en",
+      "theme": "人性",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "小丑試圖證明人在極端情況下會放棄原則。",
+      "reflection": "真正決定一個人的，不是環境給了什麼，而是在環境中選擇成為誰。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-harvey",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "哈維・丹特",
+      "speakerRole": "character",
+      "adaptedQuote": "失去重要的東西後，人最容易失去的，是原本相信的自己。",
+      "originalQuote": "The night is darkest just before the dawn. And I promise you, the dawn is coming.",
+      "originalLang": "en",
+      "theme": "墮落與救贖",
+      "tags": [
+        "人性與現實",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "reality",
+        "restart"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "哈維因悲劇逐漸被復仇吞噬。",
+      "reflection": "痛苦不是問題，讓痛苦改變你成為另一個人才是最大的危險。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-ferrys",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "高譚市民",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的人性光輝，往往出現在沒有人要求你善良的時候。",
+      "originalQuote": "You thought we could be as decent as men in an indecent time.",
+      "originalLang": "en",
+      "theme": "人性的善",
+      "tags": [
+        "人性與現實",
+        "希望"
+      ],
+      "tagSlugs": [
+        "reality",
+        "hope"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "渡輪上的人們面對小丑設下的道德考驗。",
+      "reflection": "善良不是因為環境允許，而是在環境不允許時仍然選擇善良。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "hg-haymitch-survive",
+      "type": "movie",
+      "work": "飢餓遊戲",
+      "workSlug": "the-hunger-games",
+      "series": "飢餓遊戲系列",
+      "year": 2012,
+      "speaker": "黑密契・阿勃納西",
+      "speakerRole": "character",
+      "adaptedQuote": "實力是底牌，但學會如何建立人緣、讓他人願意支持你，才是生存的關鍵技術。",
+      "originalQuote": "You really wanna know how to stay alive? You get people to like you.",
+      "originalLang": "en",
+      "theme": "生存與社交",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《飢餓遊戲》",
+      "scene": "黑密契作為導師，告誡毫無社交技巧、脾氣倔強的凱妮絲，要在殘酷的飢餓遊戲中生存，就必須學會爭取贊助商的喜愛。",
+      "reflection": "職場不只是把工作做好，人緣與信任關係往往決定了在關鍵時刻誰會拉你一把。懂得展現親和力也是一種實力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-axe-negotiation",
+      "type": "drama",
+      "work": "金融戰爭 Billions",
+      "workSlug": "billions",
+      "series": null,
+      "year": 2016,
+      "speaker": "Bobby Axelrod",
+      "speakerRole": "character",
+      "adaptedQuote": "一場真正成功的談判，絕對不會有人笑著離開談判桌。",
+      "originalQuote": "A good compromise is when both parties are dissatisfied.",
+      "originalLang": "en",
+      "theme": "談判與妥協",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《金融戰爭 Billions》",
+      "scene": "避險基金大亨艾克斯在處理棘手的商業談判時，冷酷地道出商業世界的本質：利益交換永遠伴隨著雙方的退讓與痛楚。",
+      "reflection": "談判不是為了皆大歡喜，而是為了達成彼此都能勉強接受的底線。如果你覺得自己大獲全勝，往往意味著隱患正在埋下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-public",
+      "type": "drama",
+      "work": "王牌大律師",
+      "workSlug": "legal-high",
+      "series": null,
+      "year": 2012,
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的惡魔往往不是單一的壞人，而是無限膨脹且自認絕對正義的群體共識。",
+      "originalQuote": "本当の悪魔とは、巨大に膨れ上がったときの民意だよ。",
+      "originalLang": "ja",
+      "theme": "獨立思考與群眾",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality"
+      ],
+      "source": "《王牌大律師》",
+      "scene": "古美門在法庭上面對強大的社會輿論壓力，嚴厲指責那些只會盲目跟風、自以為代表正義的群眾。",
+      "reflection": "在職場或社會中，當所有人都站在道德制高點批判同一件事時，保持清醒的懷疑，是避免淪為平庸之惡的底線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-reality",
+      "type": "drama",
+      "work": "王牌大律師",
+      "workSlug": "legal-high",
+      "series": null,
+      "year": 2012,
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "想守護自己重視的生活方式，就必須咬牙面對最不堪的現實，並做好遍體鱗傷的覺悟。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "面對現實與覺悟",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage"
+      ],
+      "source": "《王牌大律師》",
+      "scene": "古美門痛斥那些只會抱怨環境卻不願付諸行動的村民，逼迫他們重新找回抗爭的骨氣。",
+      "reflection": "權利與尊嚴從來不會憑空掉下來。不敢直面衝突、只想躲在舒適圈裡抱怨的人，注定只能把主導權拱手讓人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-law",
+      "type": "drama",
+      "work": "王牌大律師",
+      "workSlug": "legal-high",
+      "series": null,
+      "year": 2012,
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "正因為人類愚蠢、感性且容易犯錯，我們才需要建立冷酷卻客觀的規則來保護彼此。",
+      "originalQuote": "我々は神ではない、ただの弁護士だ。",
+      "originalLang": "ja",
+      "theme": "規則與人性",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《王牌大律師》",
+      "scene": "古美門對著過於理想主義的黛真知子，解釋為什麼法律的冷酷本質，其實是人類歷史淬鍊出的最高智慧。",
+      "reflection": "不要過度依賴人性的善意來管理團隊或專案。建立一套清晰、客觀且不受情緒干擾的制度，才是最長遠的保障。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-2521-effort",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "羅希度",
+      "speakerRole": "character",
+      "adaptedQuote": "時代或許能輕易剝奪你的夢想與財富，但它永遠無法剝奪你的努力。",
+      "originalQuote": "시대는 내 꿈을 뺏을 수 있어도 내 노력은 뺏지 못한다.",
+      "originalLang": "ko",
+      "theme": "時代與韌性",
+      "tags": [
+        "面對挫折",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "reality"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "面對 1998 年亞洲金融風暴（IMF危機），許多人的夢想與家產瞬間化為烏有。希度在絕境中依然不願向時代低頭，拼命練劍尋找機會。",
+      "reflection": "經濟週期、市場崩盤或大環境的變化往往是我們無法控制的。與其埋怨生不逢時，不如把專注力放回自己身上，持續累積實力，等待下一個風口。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-vincenzo-bottomline",
+      "type": "drama",
+      "work": "黑道律師文森佐",
+      "workSlug": "vincenzo",
+      "series": null,
+      "year": 2021,
+      "speaker": "文森佐・卡薩諾",
+      "speakerRole": "character",
+      "adaptedQuote": "面對毫無底線的對手，過度的善良只會讓你成為犧牲品。惡，有時必須以惡來懲治。",
+      "originalQuote": "악은 악으로 처단한다.",
+      "originalLang": "ko",
+      "theme": "底線與手腕",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《黑道律師文森佐》",
+      "scene": "黑手黨顧問文森佐面對草菅人命的巴別集團，放棄了溫和的法律途徑，選擇用對手最害怕的殘酷手段進行精準打擊。",
+      "reflection": "職場上總會遇到不講理、惡意搶功或推卸責任的人。這時收起你的老好人面具，設立明確邊界並展現手腕，才是生存之道。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

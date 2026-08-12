@@ -1,0 +1,731 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "領導與責任",
+  "slug": "leadership",
+  "count": 24,
+  "quotes": [
+    {
+      "id": "aot-mikasa-devotion",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "三笠",
+      "speakerRole": "character",
+      "adaptedQuote": "把一個人放在世界中心來愛，會讓保護欲變得很重，也讓失去的風險變得很大。",
+      "originalQuote": "私は…強い…あなた達より強い…すごく強い！",
+      "originalLang": "ja",
+      "theme": "守護的重量",
+      "tags": [
+        "領導與責任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "love"
+      ],
+      "source": "第一季",
+      "scene": "三笠將艾連視為自己活下去最重要的理由，願意為了保護他傾盡全力。",
+      "reflection": "深愛一個人是珍貴的，但也要記得留一部分自己，為自己而活，而不只是為了守護誰而存在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-levi-no-regret",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "里維",
+      "speakerRole": "character",
+      "adaptedQuote": "不後悔的方法不是每次都選對，而是在做決定的當下，已經想到自己能想到的極限。",
+      "originalQuote": "俺にはわからない。ずっとそうだ…自分の力を信じても…信頼に足る仲間の選択を信じても…結果は誰にもわからなかった。",
+      "originalLang": "ja",
+      "theme": "決斷的哲學",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "第二季",
+      "scene": "里維在戰況混亂、必須立刻做出攸關生死的決定時，說明自己判斷的原則。",
+      "reflection": "事後諸葛總是輕鬆，但真正的成熟，是接受自己在有限資訊下已經盡力思考過。",
+      "spoiler": "第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-erwin-sacrifice",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "艾爾文",
+      "speakerRole": "character",
+      "adaptedQuote": "當領導者，有時候要做的不是保護每一個人，而是誠實面對自己也可能是被犧牲的那一個。",
+      "originalQuote": "夢を諦めて死んでくれ。新兵達を地獄へ導け。",
+      "originalLang": "ja",
+      "theme": "犧牲與領導",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "第三季",
+      "scene": "艾爾文團長在關鍵戰役前，必須決定是否讓部下冒著生命危險前進，同時清楚自己也可能無法倖存。",
+      "reflection": "承擔責任的人，往往要先接受自己也可能承受最壞的結果，而不是把風險都推給別人。",
+      "spoiler": "第三季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-gon-respect-elders",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "小傑",
+      "speakerRole": "character",
+      "adaptedQuote": "尊敬一個人，不需要等到自己也變得跟對方一樣強大之後才開口。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "敬重與傳承",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "friendship"
+      ],
+      "source": "獵人考試篇",
+      "scene": "小傑對會長或前輩們的態度，始終保持著真誠的敬意，即使自己實力還有很大差距。",
+      "reflection": "表達感謝與敬意，從來不需要先證明自己配得上，現在就可以說。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e12-right-mission",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "真正該做的未必是變得更強，而是把答應帶回家的人平安帶回去。",
+      "originalQuote": "本当にすべきことは、強くなることじゃなく、約束した人を無事に連れ帰ることだ。",
+      "originalLang": "ja",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "動畫第 1 季第 12 話〈擁有魔眼的女人〉",
+      "scene": "得到新力量後，他重新把注意力拉回護送艾莉絲返鄉的核心目標。",
+      "reflection": "成長不只是增加能力，也是在很多想做的事裡守住最重要的一件。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e18-can-go",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "我不是沒有能力前往，只是在害怕代價；既然家人需要我，我就做出選擇。",
+      "originalQuote": "行けないんじゃない、代償が怖いだけだ。家族が僕を必要としているなら、僕は選ぶ。",
+      "originalLang": "ja",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "動畫第 2 季第 18 話〈轉折點 3〉",
+      "scene": "在妻子即將生產與父母需要救援之間掙扎後，魯迪決定前往貝卡利特大陸。",
+      "reflection": "艱難的選擇沒有毫無代價的版本，只能誠實承認自己要守住什麼。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e22-answer-trust",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "那是父親的覺悟，也是他交給我的信任；我能做的，就是好好回應。",
+      "originalQuote": "それは父の覚悟であり、僕への信頼だ。僕にできるのは、それにしっかり応えることだ。",
+      "originalLang": "ja",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "動畫第 2 季第 22 話〈父母〉",
+      "scene": "決戰前理解保羅的安排不只是命令，而是把最重要的責任交給兒子。",
+      "reflection": "被信任不是被要求完美，而是在關鍵時刻知道自己該站在哪裡。",
+      "spoiler": "動畫第二季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-jiraiya-belief",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "自來也",
+      "speakerRole": "character",
+      "adaptedQuote": "相信一個人會變成什麼樣子，有時候比對方相信自己還要早。",
+      "originalQuote": "お前は…いつかこの世の憎しみをどうにかしてくれるんじゃねーかと…ワシはそう信じとる",
+      "originalLang": "ja",
+      "theme": "傳承與期待",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "疾風傳前期",
+      "scene": "自來也長年觀察鳴人，選擇相信他將來會成為足以影響世界的人，即使當下還看不出來。",
+      "reflection": "被別人搶先相信，是一種很沉重的禮物；它要求你將來要對得起那份提早給出的信任。",
+      "spoiler": "疾風傳前期",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-shikamaru-legacy",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "奈良鹿丸",
+      "speakerRole": "character",
+      "adaptedQuote": "一個人開始真正長大，往往不是自己想通了什麼道理，而是有人把重要的東西交給他，而他決定不辜負。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "接下未竟的責任",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "疾風傳中期",
+      "scene": "老師阿斯瑪戰死後，原本得過且過的鹿丸開始扛起保護同伴、串連下一代忍者的責任，把老師的信念活成自己的樣子。",
+      "reflection": "被交付責任常常是措手不及的，但正是這份『不能辜負』的重量，讓人從得過且過變成願意扛起來的大人。",
+      "spoiler": "疾風傳中期重大情節",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://news.qq.com/rain/a/20240416A08GCI00",
+        "https://m.sohu.com/a/879688815_121814834/"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-ace-grateful",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "艾斯",
+      "speakerRole": "character",
+      "adaptedQuote": "能在最後一刻，由衷感謝自己曾經活過、曾經被愛過，是很多人一輩子都不敢奢求的溫柔。",
+      "originalQuote": "今日までこんなどうしようもねェおれを、鬼の血を引くこのおれを……愛してくれて……ありがとう！！！",
+      "originalLang": "ja",
+      "theme": "犧牲與傳承",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "頂上戰爭篇",
+      "scene": "艾斯在最終戰役前，對弟弟表達自己這一生無悔、慶幸自己出生並遇見重要的人。",
+      "reflection": "與其擔心自己來不及被認可，不如趁還有機會的時候，好好把感謝說出口。",
+      "spoiler": "頂上戰爭篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "im-tony-ironman",
+      "type": "movie",
+      "work": "復仇者聯盟：終局之戰",
+      "workSlug": "avengers-endgame",
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "speaker": "東尼・史塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "即使勝算微乎其微，只要這是我該站的位置，我就會用盡全力扛到最後。",
+      "originalQuote": "And I... am... Iron Man.",
+      "originalLang": "en",
+      "theme": "責任與宿命",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "《復仇者聯盟：終局之戰》",
+      "scene": "東尼從薩諾斯手上奪回無限寶石，說出他最經典的台詞『我就是鋼鐵人』，隨後彈下手指。",
+      "reflection": "從一個自私的軍火商到拯救宇宙的英雄，承擔責任往往意味著要放下個人的安全感。",
+      "spoiler": "電影最終核心高潮劇情",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dn-leto-leader",
+      "type": "movie",
+      "work": "沙丘",
+      "workSlug": "dune",
+      "series": "沙丘系列",
+      "year": 2021,
+      "speaker": "雷托・亞崔迪公爵",
+      "speakerRole": "character",
+      "adaptedQuote": "偉大的領導者不需要刻意去求取權力，而是當局勢需要時，他願意站出來承擔。",
+      "originalQuote": "A great man doesn't seek to lead. He's called to it.",
+      "originalLang": "en",
+      "theme": "領導與責任",
+      "tags": [
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "leadership"
+      ],
+      "source": "《沙丘》",
+      "scene": "在前往厄拉科斯前夕，雷托公爵在先祖墓前對充滿迷茫的保羅開導，告訴他就算將來保羅選擇不做公爵，只要做一個他愛尊重的兒子就足夠了。",
+      "reflection": "真正的威信從來不是靠職稱或頭銜壓人，而是在危機發生時，你能不能第一個站在前面，把責任扛下來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ic-cobb-virus",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "一個微小的想法，只要紮了根，就能徹底改變你整個人生方向。",
+      "originalQuote": "What is the most resilient parasite? Bacteria? A virus? An intestinal worm? An idea.",
+      "originalLang": "en",
+      "theme": "信念與影響",
+      "tags": [
+        "夢想與初心",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "dream",
+        "leadership"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏向齊藤解釋為什麼『植入想法』是可能的，因為概念就像病毒，具備極強的韌性與傳染力。",
+      "reflection": "每天對自己說的話、灌輸的觀念，都在悄悄塑造未來的自己。務必小心你餵養大腦什麼想法。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-humanity",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "真正偉大的事情，不是拯救自己，而是讓下一代擁有選擇未來的機會。",
+      "originalQuote": "We must reach far beyond our own lifespans. We must think not as individuals but as a species.",
+      "originalLang": "en",
+      "theme": "責任與未來",
+      "tags": [
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "leadership"
+      ],
+      "source": "《星際效應》",
+      "scene": "人類為了延續文明尋找新的生存可能。",
+      "reflection": "我們現在做的選擇，往往會影響自己看不到的未來。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-brand-sacrifice",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "艾米莉亞・布蘭德",
+      "speakerRole": "character",
+      "adaptedQuote": "有些選擇看起來孤單，但它可能是在為更多人的未來努力。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "犧牲與使命",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "《星際效應》",
+      "scene": "布蘭德博士面對任務與個人感情的衝突。",
+      "reflection": "很多偉大的事情，都需要有人願意承擔沒有人看見的重量。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-cooper-future",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "我們不只是為今天而活，也是在替還沒出生的人創造可能。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "未來與責任",
+      "tags": [
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "leadership"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏參與拯救人類延續計畫。",
+      "reflection": "真正成熟的決定，不只考慮現在的自己，也考慮未來的人。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-creator",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "J. Robert Oppenheimer",
+      "speakerRole": "character",
+      "adaptedQuote": "創造一個改變世界的力量，也意味著必須承擔改變世界的重量。",
+      "originalQuote": "Now I am become Death, the destroyer of worlds.",
+      "originalLang": "en",
+      "theme": "創造與責任",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "《奧本海默》",
+      "scene": "奧本海默領導曼哈頓計畫，開發原子彈。",
+      "reflection": "能力越強，責任越大。真正困難的不是做到，而是面對做到之後的結果。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-politics",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "劉易斯・史特勞斯",
+      "speakerRole": "character",
+      "adaptedQuote": "能力可以帶你走向成功，但人際與選擇決定你能走多遠。",
+      "originalQuote": "Amateurs seek the sun. Get eaten. Power stays in the shadows.",
+      "originalLang": "en",
+      "theme": "權力與政治",
+      "tags": [
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "reality",
+        "leadership"
+      ],
+      "source": "《奧本海默》",
+      "scene": "奧本海默面對政治鬥爭與安全審查。",
+      "reflection": "世界不只由能力決定，也由關係、信任與選擇共同形成。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-scientist",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "科學家群體",
+      "speakerRole": "character",
+      "adaptedQuote": "探索未知需要勇氣，但面對探索結果需要更大的勇氣。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "探索與責任",
+      "tags": [
+        "領導與責任",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "dream"
+      ],
+      "source": "《奧本海默》",
+      "scene": "科學家完成歷史性研究後面對新世界。",
+      "reflection": "真正的挑戰不是打開未知的大門，而是承擔打開後看到的世界。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-legacy",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "蝙蝠俠",
+      "speakerRole": "character",
+      "adaptedQuote": "一個人的價值，不在於留下名字，而在於留下改變。",
+      "originalQuote": "A hero can be anyone. Even a man doing something as simple and reassuring as putting a coat around a young boy's shoulders to let him know the world hadn't ended.",
+      "originalLang": "en",
+      "theme": "傳承",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "蝙蝠俠思考自己存在的意義。",
+      "reflection": "真正長久的影響，不是別人記住你，而是因為你世界變得更好。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-robin",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "約翰・布雷克",
+      "speakerRole": "character",
+      "adaptedQuote": "英雄的意義，不是永遠存在，而是讓下一個人相信自己也能做到。",
+      "originalQuote": "I'm still a believer in the Batman.",
+      "originalLang": "en",
+      "theme": "傳承",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "布雷克接觸到蝙蝠俠留下的精神。",
+      "reflection": "真正偉大的影響，不是留下名字，而是讓別人繼續走下去。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "hg-katniss-burn",
+      "type": "movie",
+      "work": "飢餓遊戲：自由幻夢",
+      "workSlug": "the-hunger-games-mockingjay",
+      "series": "飢餓遊戲系列",
+      "year": 2014,
+      "speaker": "凱妮絲・艾佛丁",
+      "speakerRole": "character",
+      "adaptedQuote": "如果我們要一起承受代價，那我絕不允許你若無其事地全身而退。",
+      "originalQuote": "If we burn, you burn with us!",
+      "originalLang": "en",
+      "theme": "反抗與承擔",
+      "tags": [
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "courage",
+        "leadership"
+      ],
+      "source": "《飢餓遊戲：自由幻夢》",
+      "scene": "凱妮絲在目睹都城炸毀醫院後，憤怒地對著攝影機向史諾總統宣告：『如果我們毀滅，你也要與我們同歸於盡！』",
+      "reflection": "當退讓已經無法換取和平時，勇敢展現你的底線，才能逼迫對方認真看待你的訴求。",
+      "spoiler": "系列第三部情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-engine",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "尼古拉・特斯拉",
+      "speakerRole": "character",
+      "adaptedQuote": "創新的力量很迷人，但使用它的人必須承擔後果。",
+      "originalQuote": "Have you considered the cost?",
+      "originalLang": "en",
+      "theme": "創造與責任",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "特斯拉協助開發改變魔術世界的技術。",
+      "reflection": "能力越強，越需要思考它會帶來什麼影響。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-woody-change",
+      "type": "movie",
+      "work": "玩具總動員3",
+      "workSlug": "toy-story-3",
+      "series": "玩具總動員系列",
+      "year": 2010,
+      "speaker": "胡迪",
+      "speakerRole": "character",
+      "adaptedQuote": "有些轉變雖然讓人害怕，但只要我們還在一起，那就沒什麼好擔心的。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "團隊凝聚",
+      "tags": [
+        "友情與信任",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "leadership"
+      ],
+      "source": "《玩具總動員3》",
+      "scene": "當安迪長大、玩具們面臨被丟棄在閣樓還是送去幼兒園的危機時，胡迪在開會時安撫大家焦慮的情緒，試圖維持團隊的向心力。",
+      "reflection": "面對組織架構調整或環境變遷，穩住核心團隊的信任，往往比立刻找到新出路更重要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "work": {
+    "slug": "dr-romantic",
+    "title": "浪漫醫生金師傅",
+    "type": "drama",
+    "year": 2016,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-romantic-purpose",
+      "speaker": "金師傅",
+      "speakerRole": "character",
+      "adaptedQuote": "我們為什麼而活，又是為了什麼而活著？一旦放棄對這問題的思考，我們的浪漫也就結束了。",
+      "originalQuote": "우리가 왜 사는지, 무엇 때문에 사는지에 대한 질문을 포기하지 마라. 그 질문을 포기하는 순간, 우리의 낭만도 끝이 나는 거다.",
+      "theme": "初心與價值",
+      "tags": [
+        "夢想與初心"
+      ],
+      "scene": "金師傅教導年輕醫生，不能只成為醫術高超卻沒有靈魂的技術機器，必須隨時反問自己行醫的初衷與價值。",
+      "reflection": "追求財富與事業升遷時，如果忘記了最初的目的是為了更好的生活，最終只會迷失在金錢遊戲中。保持思考，就是保持人生的浪漫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

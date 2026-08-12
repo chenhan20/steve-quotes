@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "3-idiots",
+    "title": "三個傻瓜",
+    "type": "movie",
+    "year": 2009,
+    "originalLang": "hi"
+  },
+  "quotes": [
+    {
+      "id": "ti-rancho-excellence",
+      "speaker": "藍丘",
+      "speakerRole": "character",
+      "adaptedQuote": "不要一味追逐成功；先專注於讓自己變得卓越，成功自然會隨之而來。",
+      "originalQuote": "Pursue excellence, and success will follow, pants down.",
+      "theme": "卓越與成功",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "scene": "藍丘對他的好朋友們分享他對教育與人生的看法，認為真正的學習是出於熱情而非死記硬背，並鼓勵朋友追求真正的夢想。",
+      "reflection": "成功只是卓越的副產品。當你把事情做到極致、真正解決問題時，名利和回報不過是順理成章的結果。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

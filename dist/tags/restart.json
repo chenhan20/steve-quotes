@@ -1,0 +1,159 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "重新開始",
+  "slug": "restart",
+  "count": 5,
+  "quotes": [
+    {
+      "id": "aot-reiner-carry-the-guilt",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "萊納",
+      "speakerRole": "character",
+      "adaptedQuote": "犯過的錯不會因為後悔而消失，但一直用懲罰自己的方式活著，也不會讓任何人真正得到補償。",
+      "originalQuote": "俺は…まだ生きてていいのか…？",
+      "originalLang": "ja",
+      "theme": "帶著罪咎繼續前進",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "第四季",
+      "scene": "萊納作為親手摧毀他人家園的加害者，長年被罪惡感壓垮，卻仍必須決定要不要繼續活下去、繼續面對自己造成的傷害。",
+      "reflection": "有些愧疚背得太久，會忘記『活下去、試著去彌補』其實才是對受傷的人更負責任的做法，而不是讓自己也垮掉。",
+      "spoiler": "第四季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://forum.gamer.com.tw/C.php?bsn=43473&snA=11524",
+        "https://forum.gamer.com.tw/C.php?bsn=43473&snA=12190"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e1-live-seriously",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "這一次，不求活得漂亮；只求跌倒之後，仍願意站起來面對人生。",
+      "originalQuote": "今度こそ、本気で生きていく。",
+      "originalLang": "ja",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "restart"
+      ],
+      "source": "動畫第 1 季第 1 話〈無職轉生〉",
+      "scene": "帶著前世的後悔重生後，第一次相信自己或許還能重新學著生活。",
+      "reflection": "重新開始不是洗掉過去，而是不再讓過去決定下一步。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "inception-reality-choice",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "人生不是找到完美世界，而是在不完美世界裡找到前進的理由。",
+      "originalQuote": "No creeping doubts? Not feeling persecuted, Dom?",
+      "originalLang": "en",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "restart"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏最終接受過去並選擇回到現實。",
+      "reflection": "成熟不是讓人生變完美，而是接受不完美後仍然努力生活。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-pain",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "布魯斯・韋恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的力量，不是從未失敗，而是在失敗後仍找到前進的方法。",
+      "originalQuote": "Peace has cost you your strength! Victory has defeated you!",
+      "originalLang": "en",
+      "theme": "重生",
+      "tags": [
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "restart"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "布魯斯從低谷重新找回自己。",
+      "reflection": "人生最困難的階段，往往也是重新認識自己的開始。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-harvey",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "哈維・丹特",
+      "speakerRole": "character",
+      "adaptedQuote": "失去重要的東西後，人最容易失去的，是原本相信的自己。",
+      "originalQuote": "The night is darkest just before the dawn. And I promise you, the dawn is coming.",
+      "originalLang": "en",
+      "theme": "墮落與救贖",
+      "tags": [
+        "人性與現實",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "reality",
+        "restart"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "哈維因悲劇逐漸被復仇吞噬。",
+      "reflection": "痛苦不是問題，讓痛苦改變你成為另一個人才是最大的危險。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

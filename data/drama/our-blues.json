@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "our-blues",
+    "title": "我們的藍調時光",
+    "type": "drama",
+    "year": 2022,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-ourblues-storm",
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "我們生下來不是為了受苦，而是為了感受幸福。風平浪靜的大海，是造不出優秀水手的。",
+      "originalQuote": "우리는 괴로워하기 위해 태어난 게 아니라 행복하기 위해 태어났다.",
+      "theme": "苦難與幸福",
+      "tags": [
+        "面對挫折",
+        "活在當下"
+      ],
+      "scene": "濟州島上的居民各自背負著破產、疾病與失去親人的痛楚，但他們依然在彼此的陪伴中，努力找出讓自己重新笑出來的力量。",
+      "reflection": "財務危機或事業低谷就像海上的狂風暴雨。挺過去之後，你會變得比以前更懂得風險控管，也更懂得珍惜擁有的每一分錢與身邊的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

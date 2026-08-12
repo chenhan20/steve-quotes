@@ -1,0 +1,73 @@
+name: 產生語錄草稿
+
+on:
+  workflow_dispatch:
+    inputs:
+      work:
+        description: "作品名稱（例：進擊的鼓手）"
+        required: true
+      type:
+        description: "類型"
+        required: true
+        type: choice
+        options: [movie, anime, drama, person]
+      slug:
+        description: "檔名 slug（小寫英數與連字號，例：whiplash）"
+        required: true
+      year:
+        description: "年份（選填）"
+        required: false
+      count:
+        description: "要產幾則"
+        required: false
+        default: "8"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - run: npm install --no-audit --no-fund
+
+      - name: 產生草稿
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          node scripts/draft.mjs \
+            --type "${{ inputs.type }}" \
+            --slug "${{ inputs.slug }}" \
+            --work "${{ inputs.work }}" \
+            ${{ inputs.year && format('--year "{0}"', inputs.year) || '' }} \
+            --count "${{ inputs.count }}"
+
+      # 先驗證，schema 不合就直接失敗，不用浪費一個 PR
+      - name: 驗證草稿
+        run: node scripts/build.mjs --check
+
+      - name: 開 PR
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: draft/${{ inputs.type }}-${{ inputs.slug }}
+          title: "草稿：《${{ inputs.work }}》"
+          commit-message: "draft: 《${{ inputs.work }}》語錄草稿"
+          add-paths: data/**
+          delete-branch: true
+          body: |
+            由 Claude 產生的 **${{ inputs.count }} 則草稿**，作品《${{ inputs.work }}》。
+
+            > ⚠️ 這些是草稿，merge 前請自己過一遍：
+            >
+            > - `adaptedQuote` 和 `reflection` 是這包資料庫的價值所在，用你自己的語氣重寫一遍。
+            > - `verified: false` 的表示原文台詞沒查證，補上原文後把它改成 `true`；查不到就維持 `false`。
+            > - 覺得哪則不夠好就直接從檔案裡刪掉。
+
+            merge 之後 `驗證與建置` workflow 會自動重建 `dist/` 和 `CATALOG.md`。

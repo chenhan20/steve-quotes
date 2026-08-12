@@ -1,0 +1,52 @@
+{
+  "work": {
+    "slug": "dune",
+    "title": "沙丘",
+    "aliases": [
+      "Dune",
+      "沙丘瀚戰"
+    ],
+    "type": "movie",
+    "year": 2021,
+    "originalLang": "en",
+    "series": "沙丘系列"
+  },
+  "quotes": [
+    {
+      "id": "dn-paul-fear",
+      "speaker": "保羅・亞崔迪",
+      "speakerRole": "character",
+      "adaptedQuote": "恐懼會扼殺心智，唯有選擇迎面凝視它，讓它如風穿過，留下來的才會是真實的自己。",
+      "originalQuote": "I must not fear. Fear is the mind-killer. Fear is the little-death that brings total obliteration.",
+      "theme": "面對恐懼",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "scene": "保羅接受聖母的戈姆刺考驗，將手放入痛苦難耐的黑盒子中，在極致的痛苦與恐懼下，他在心中默唸家族的『抗懼真言』。",
+      "reflection": "感到焦慮或害怕時，越想逃避，恐懼就越巨大。試著坐在原地，看清楚你到底在怕什麼，恐懼反而會逐漸縮小。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dn-leto-leader",
+      "speaker": "雷托・亞崔迪公爵",
+      "speakerRole": "character",
+      "adaptedQuote": "偉大的領導者不需要刻意去求取權力，而是當局勢需要時，他願意站出來承擔。",
+      "originalQuote": "A great man doesn't seek to lead. He's called to it.",
+      "theme": "領導與責任",
+      "tags": [
+        "領導與責任"
+      ],
+      "scene": "在前往厄拉科斯前夕，雷托公爵在先祖墓前對充滿迷茫的保羅開導，告訴他就算將來保羅選擇不做公爵，只要做一個他愛尊重的兒子就足夠了。",
+      "reflection": "真正的威信從來不是靠職稱或頭銜壓人，而是在危機發生時，你能不能第一個站在前面，把責任扛下來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

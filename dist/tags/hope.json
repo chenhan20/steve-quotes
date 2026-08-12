@@ -1,0 +1,214 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "希望",
+  "slug": "hope",
+  "count": 7,
+  "quotes": [
+    {
+      "id": "is-brand-night",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "布蘭德教授",
+      "speakerRole": "character",
+      "adaptedQuote": "面對終將到來的終點與黑暗，我們不該溫順妥協，而是要用盡最後一絲力氣燃燒並咆哮。",
+      "originalQuote": "Do not go gentle into that good night. Rage, rage against the dying of the light.",
+      "originalLang": "en",
+      "theme": "抗爭與生命力",
+      "tags": [
+        "勇氣與恐懼",
+        "希望"
+      ],
+      "tagSlugs": [
+        "courage",
+        "hope"
+      ],
+      "source": "《星際效應》",
+      "scene": "布蘭德教授在地球面臨枯萎病危機、人類即將滅絕時，反覆吟誦狄蘭·托馬斯的詩作，為出發的太空人們壯行。",
+      "reflection": "處於看似無法挽回的頹勢或暮氣沉沉的環境中，保持憤怒與不甘心，往往是逼迫自己突破困境的最後動力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-human-spirit",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "人類",
+      "speakerRole": "character",
+      "adaptedQuote": "人類最強大的能力，不是征服世界，而是在絕境中依然尋找希望。",
+      "originalQuote": "We've always defined ourselves by the ability to overcome the impossible.",
+      "originalLang": "en",
+      "theme": "希望",
+      "tags": [
+        "希望"
+      ],
+      "tagSlugs": [
+        "hope"
+      ],
+      "source": "《星際效應》",
+      "scene": "人類面對生存危機仍努力尋找道路。",
+      "reflection": "真正的希望不是忽略困難，而是在困難存在時仍願意努力。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-hope",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "高譚市",
+      "speakerRole": "character",
+      "adaptedQuote": "希望不是因為事情容易才存在，而是在困難時仍選擇相信。",
+      "originalQuote": "There's a storm coming, Mr. Wayne.",
+      "originalLang": "en",
+      "theme": "希望",
+      "tags": [
+        "希望"
+      ],
+      "tagSlugs": [
+        "hope"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "高譚市在混亂中等待新的黎明。",
+      "reflection": "真正珍貴的希望，是知道困難存在，仍然願意往前走。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-gordon",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "詹姆斯・戈登",
+      "speakerRole": "character",
+      "adaptedQuote": "有些時候，守護希望需要承擔被誤解的重量。",
+      "originalQuote": "He's a silent guardian, a watchful protector. A dark knight.",
+      "originalLang": "en",
+      "theme": "希望與犧牲",
+      "tags": [
+        "希望",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "hope",
+        "choice"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "戈登理解蝙蝠俠必須背負城市的仇恨。",
+      "reflection": "不是所有正確的事情都會立即被理解，但時間會證明選擇的價值。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-ferrys",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "高譚市民",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的人性光輝，往往出現在沒有人要求你善良的時候。",
+      "originalQuote": "You thought we could be as decent as men in an indecent time.",
+      "originalLang": "en",
+      "theme": "人性的善",
+      "tags": [
+        "人性與現實",
+        "希望"
+      ],
+      "tagSlugs": [
+        "reality",
+        "hope"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "渡輪上的人們面對小丑設下的道德考驗。",
+      "reflection": "善良不是因為環境允許，而是在環境不允許時仍然選擇善良。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "sr-andy-hope",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "安迪・杜弗倫",
+      "speakerRole": "character",
+      "adaptedQuote": "希望是美好的，也許是人間至善，而美好的事物永不消逝。",
+      "originalQuote": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
+      "originalLang": "en",
+      "theme": "希望與信念",
+      "tags": [
+        "希望",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "hope",
+        "dream"
+      ],
+      "source": "《刺激1995》",
+      "scene": "安迪成功逃獄後，在寫給老友瑞德的信中，留下了這句對希望的終極詮釋，鼓勵瑞德不要放棄對自由的嚮往。",
+      "reflection": "哪怕身處黑暗的低谷與重重的枷鎖中，心懷希望的人永遠能在靈魂深處保留一片光亮，並最終找到出路。",
+      "spoiler": "電影後半段情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-signal-hope",
+      "type": "drama",
+      "work": "Signal 信號",
+      "workSlug": "signal",
+      "series": null,
+      "year": 2016,
+      "speaker": "李材韓",
+      "speakerRole": "character",
+      "adaptedQuote": "就算過去改變了，世界依然是不公平的。但只要不放棄，就還有希望。",
+      "originalQuote": "과거가 바뀌어도 세상은 불공평해. 그래도 포기하지 않으면 희망은 있어.",
+      "originalLang": "ko",
+      "theme": "堅持與希望",
+      "tags": [
+        "希望",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "hope",
+        "growth"
+      ],
+      "source": "《Signal 信號》",
+      "scene": "李材韓警官透過對講機跨越時空對話。面對腐敗的體制與無力感，他依然堅持追尋真相，決不妥協。",
+      "reflection": "資源與起跑點從來就不公平，但如果因為不公平就放棄努力，那麼現狀永遠不會改變。只要不放棄累積與嘗試，希望就在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+name: 驗證與建置
+
+on:
+  push:
+    paths: ["data/**", "meta/**", "scripts/build.mjs", ".github/workflows/build.yml"]
+  pull_request:
+    paths: ["data/**", "meta/**", "scripts/build.mjs"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      # PR 只驗證，不寫檔（fork 的 PR 沒有寫入權限）
+      - name: 驗證資料
+        if: github.event_name == 'pull_request'
+        run: node scripts/build.mjs --check
+
+      - name: 建置 dist/
+        if: github.event_name != 'pull_request'
+        run: node scripts/build.mjs
+
+      - name: 有變更就 commit
+        if: github.event_name != 'pull_request'
+        run: |
+          if [[ -z "$(git status --porcelain dist CATALOG.md)" ]]; then
+            echo "產出無變化，跳過 commit"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist CATALOG.md
+          git commit -m "build: 重新產生 dist 與 CATALOG"
+          git push

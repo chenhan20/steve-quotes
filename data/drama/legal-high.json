@@ -1,0 +1,67 @@
+{
+  "work": {
+    "slug": "legal-high",
+    "title": "王牌大律師",
+    "type": "drama",
+    "year": 2012,
+    "originalLang": "ja"
+  },
+  "quotes": [
+    {
+      "id": "lh-komikado-public",
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的惡魔往往不是單一的壞人，而是無限膨脹且自認絕對正義的群體共識。",
+      "originalQuote": "本当の悪魔とは、巨大に膨れ上がったときの民意だよ。",
+      "theme": "獨立思考與群眾",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "scene": "古美門在法庭上面對強大的社會輿論壓力，嚴厲指責那些只會盲目跟風、自以為代表正義的群眾。",
+      "reflection": "在職場或社會中，當所有人都站在道德制高點批判同一件事時，保持清醒的懷疑，是避免淪為平庸之惡的底線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-reality",
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "想守護自己重視的生活方式，就必須咬牙面對最不堪的現實，並做好遍體鱗傷的覺悟。",
+      "originalQuote": "",
+      "theme": "面對現實與覺悟",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "scene": "古美門痛斥那些只會抱怨環境卻不願付諸行動的村民，逼迫他們重新找回抗爭的骨氣。",
+      "reflection": "權利與尊嚴從來不會憑空掉下來。不敢直面衝突、只想躲在舒適圈裡抱怨的人，注定只能把主導權拱手讓人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-law",
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "正因為人類愚蠢、感性且容易犯錯，我們才需要建立冷酷卻客觀的規則來保護彼此。",
+      "originalQuote": "我々は神ではない、ただの弁護士だ。",
+      "theme": "規則與人性",
+      "tags": [
+        "人性與現實"
+      ],
+      "scene": "古美門對著過於理想主義的黛真知子，解釋為什麼法律的冷酷本質，其實是人類歷史淬鍊出的最高智慧。",
+      "reflection": "不要過度依賴人性的善意來管理團隊或專案。建立一套清晰、客觀且不受情緒干擾的制度，才是最長遠的保障。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

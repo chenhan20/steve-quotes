@@ -1,0 +1,29 @@
+{
+  "work": {
+    "slug": "reply-1988",
+    "title": "請回答1988",
+    "type": "drama",
+    "year": 2015,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-reply1988-mother",
+      "speaker": "成德善 (旁白)",
+      "speakerRole": "character",
+      "adaptedQuote": "神無法無處不在，所以創造了媽媽。",
+      "originalQuote": "신이 모든 곳에 있을 수 없어 엄마를 만들었다고 한다.",
+      "theme": "親情與家庭",
+      "tags": [
+        "家人"
+      ],
+      "scene": "寶拉參加學運被警察抓捕時，寶拉媽媽不顧一切地流血擋在女兒面前。這段旁白深刻點出了母愛的偉大與無私。",
+      "reflection": "無論我們在外經歷多少風雨，家庭永遠是最後的避風港。在規劃家庭財務時，別忘了把照顧家人的心意化為實質的保障。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

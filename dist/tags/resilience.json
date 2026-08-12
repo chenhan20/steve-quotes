@@ -1,0 +1,498 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "面對挫折",
+  "slug": "resilience",
+  "count": 16,
+  "quotes": [
+    {
+      "id": "aot-reiner-carry-the-guilt",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "萊納",
+      "speakerRole": "character",
+      "adaptedQuote": "犯過的錯不會因為後悔而消失，但一直用懲罰自己的方式活著，也不會讓任何人真正得到補償。",
+      "originalQuote": "俺は…まだ生きてていいのか…？",
+      "originalLang": "ja",
+      "theme": "帶著罪咎繼續前進",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "第四季",
+      "scene": "萊納作為親手摧毀他人家園的加害者，長年被罪惡感壓垮，卻仍必須決定要不要繼續活下去、繼續面對自己造成的傷害。",
+      "reflection": "有些愧疚背得太久，會忘記『活下去、試著去彌補』其實才是對受傷的人更負責任的做法，而不是讓自己也垮掉。",
+      "spoiler": "第四季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://forum.gamer.com.tw/C.php?bsn=43473&snA=11524",
+        "https://forum.gamer.com.tw/C.php?bsn=43473&snA=12190"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-killua-shadow",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "奇犽",
+      "speakerRole": "character",
+      "adaptedQuote": "過去被教導成什麼樣子，不代表未來只能繼續扮演那個角色。",
+      "originalQuote": "オレは…オレのやりたいようにやる",
+      "originalLang": "ja",
+      "theme": "克服陰影",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage"
+      ],
+      "source": "奇犽家族篇",
+      "scene": "奇犽必須面對自己身為刺客世家一員的訓練與陰影，才能真正保護重要的朋友。",
+      "reflection": "想保護別人之前，常常要先願意面對自己內心那些還沒整理好的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e17-closed-door-reason",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有人故意把自己關起來；走不出房門的人，也有他走不出的理由。",
+      "originalQuote": "好きで自分を閉じ込めている奴なんていない。部屋から出られない奴には、出られない理由がある。",
+      "originalLang": "ja",
+      "theme": "低潮與陪伴",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "resilience"
+      ],
+      "source": "動畫第 2 季第 17 話〈哥哥的心情〉",
+      "scene": "諾倫把自己關在房裡，勾起魯迪前世長期繭居的記憶。",
+      "reflection": "理解原因不代表放任，而是先停止用責罵處理一個已經很痛的人。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e17-stay-present",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "我也許還不知道怎麼幫你，但我可以先留下來，不消失，也不逼你立刻好起來。",
+      "originalQuote": "どうやって助ければいいか分からないけど、ここにいることはできる。消えないし、無理に立ち直らせようともしない。",
+      "originalLang": "ja",
+      "theme": "低潮與陪伴",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "resilience"
+      ],
+      "source": "動畫第 2 季第 17 話〈哥哥的心情〉",
+      "scene": "面對諾倫的封閉，魯迪沒有找到漂亮答案，只選擇在門內陪著她。",
+      "reflection": "有時候陪伴的價值，不是把問題解掉，而是讓對方不用獨自承受。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-novel-v14-walk-with-uncertain-cure",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯（與七星）",
+      "speakerRole": "character",
+      "adaptedQuote": "陪一個人走一段不保證有結果的路，本身就是一種答案——它說明了，你選擇不要讓對方一個人面對。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "低潮與陪伴",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "resilience"
+      ],
+      "source": "輕小說第 14 卷",
+      "scene": "同伴七星突然罹患罕見重病，魯迪烏斯不確定治不治得好，還是決定帶著她跨越大陸尋找可能的解方，過程中意外從一個乞丐身上得到關鍵線索。",
+      "reflection": "很多時候猶豫要不要出手幫忙，是因為不確定幫不幫得上；但陪伴的意義，有時候不在結果，而在『沒有讓對方一個人扛』這件事本身。",
+      "spoiler": "小說第 14 卷（動畫尚未演到）",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.kashiwa1969.online/novel-mushokutensei-14-review/",
+        "https://note.com/kashiwa1969/n/n1b785995e443"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-pain-shared-weight",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "長門（佩恩）",
+      "speakerRole": "character",
+      "adaptedQuote": "真正理解他人的痛，不是說一句同情就結束，而是願意背負跟對方一樣重的東西。",
+      "originalQuote": "お前達の平和は俺達への暴力だ。",
+      "originalLang": "ja",
+      "theme": "痛苦與和平",
+      "tags": [
+        "面對挫折",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "letting-go"
+      ],
+      "source": "疾風傳・佩恩篇",
+      "scene": "長門向鳴人闡述自己對痛苦與和平之間關係的看法，以及自己選擇的道路。",
+      "reflection": "說「我懂你的痛苦」很容易，但願意真的花時間陪對方一起扛，才是理解的證明。",
+      "spoiler": "疾風傳中期重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "dk-alfred-fall",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "阿福・潘尼沃斯",
+      "speakerRole": "character",
+      "adaptedQuote": "跌倒的唯一意義，是讓我們學會如何重新站起來。",
+      "originalQuote": "Why do we fall, sir? So that we can learn to pick ourselves up.",
+      "originalLang": "en",
+      "theme": "挫折與成長",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth"
+      ],
+      "source": "《蝙蝠俠：開戰時刻》",
+      "scene": "韋恩大宅被燒毀、布魯斯陷入絕望深淵時，阿福一邊清理廢墟，一邊溫柔地重申布魯斯父親當年的話。",
+      "reflection": "失敗不是終點，而是給自己一個重新校正姿勢、再次出發的練習機會。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dn-paul-desert",
+      "type": "movie",
+      "work": "沙丘：第二部",
+      "workSlug": "dune-part-two",
+      "series": "沙丘系列",
+      "year": 2024,
+      "speaker": "保羅・亞崔迪",
+      "speakerRole": "character",
+      "adaptedQuote": "想駕馭命運的巨獸，先學會順應環境的規律，而不是用蠻力去對抗。",
+      "originalQuote": "Desert power.",
+      "originalLang": "en",
+      "theme": "順應與駕馭",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth"
+      ],
+      "source": "《沙丘：第二部》",
+      "scene": "保羅在弗瑞曼同伴與契妮的注視下，獨自拿著沙鉤在沙漠中等待，成功召喚並第一次騎上巨大的沙蟲，贏得了整個部落的尊敬。",
+      "reflection": "進入一個全新的領域或接手混亂的專案時，別急著大刀闊斧搞破壞，先看懂現有的生態運作，借力使力才能事半功倍。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-guilt",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的懲罰，不一定來自別人，而是來自自己知道自己做過什麼。",
+      "originalQuote": "I feel I have blood on my hands.",
+      "originalLang": "en",
+      "theme": "罪惡感",
+      "tags": [
+        "面對挫折",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "letting-go"
+      ],
+      "source": "《奧本海默》",
+      "scene": "奧本海默開始反思原子彈造成的後果。",
+      "reflection": "外界可以原諒你，但真正困難的是自己如何面對自己。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-bane-darkness",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "班恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的適應力，不是在順境中學習防守，而是在逆境深淵裡長出你的骨肉。",
+      "originalQuote": "You merely adopted the dark; I was born in it, molded by it.",
+      "originalLang": "en",
+      "theme": "逆境適應",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "班恩在黑暗的下水道中與蝙蝠俠正面對決，輕易看穿了蝙蝠俠利用煙霧與黑暗隱蔽的戰術，冷酷地嘲諷他只是將黑暗當作工具，而自己則是誕生於黑暗。",
+      "reflection": "不要害怕從最基層或最混亂的局勢開始，那些在極端環境下磨練出來的生存本能，是誰都拿不走的底牌。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-bane",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "班恩",
+      "speakerRole": "character",
+      "adaptedQuote": "力量不是來自沒有弱點，而是知道弱點後仍選擇前進。",
+      "originalQuote": "I am the League of Shadows, and I'm here to fulfill Ra's al Ghul's destiny!",
+      "originalLang": "en",
+      "theme": "弱點與力量",
+      "tags": [
+        "自我認同",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "resilience"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "班恩利用布魯斯最大的弱點擊敗他。",
+      "reflection": "真正了解自己的人，不會害怕自己的不足，而會學習與它共存。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-joker-belief",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "小丑",
+      "speakerRole": "character",
+      "adaptedQuote": "有些人不是想得到勝利，而是想證明世界沒有值得相信的東西。",
+      "originalQuote": "The only sensible way to live in this world is without rules.",
+      "originalLang": "en",
+      "theme": "信念崩壞",
+      "tags": [
+        "面對挫折",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "dream"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "小丑試圖摧毀高譚市對秩序與希望的信任。",
+      "reflection": "最危險的不是敵人擁有力量，而是他讓人開始懷疑自己原本相信的價值。",
+      "spoiler": "電影中後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-identity",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "波登",
+      "speakerRole": "character",
+      "adaptedQuote": "當一個人為了目標犧牲太多，最後可能忘記自己原本是誰。",
+      "originalQuote": "You were the one who always knew that.",
+      "originalLang": "en",
+      "theme": "自我迷失",
+      "tags": [
+        "自我認同",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "resilience"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "波登長期維持自己的秘密。",
+      "reflection": "追求夢想很重要，但不要讓夢想吞噬真正的自己。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-itaewon-value",
+      "type": "drama",
+      "work": "梨泰院 Class",
+      "workSlug": "itaewon-class",
+      "series": null,
+      "year": 2020,
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "你不要決定我的價值，我的人生才剛開始，我要做所有我想做的事情！",
+      "originalQuote": "내 가치를 네가 정하지 마. 내 인생 이제 시작이고, 난 원하는 거 다 이루면서 살 거야.",
+      "originalLang": "ko",
+      "theme": "信念與反擊",
+      "tags": [
+        "夢想與初心",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "dream",
+        "resilience"
+      ],
+      "source": "《梨泰院 Class》",
+      "scene": "朴世路在獄中面對鄙視他的眼光，堅定地反駁對方，展現出他絕不向權貴低頭、誓言用自己的方式逆襲的決心。",
+      "reflection": "別人給的標籤與現狀的貧乏，都不能定義你的最終價值。設定目標並拒絕妥協，是反轉人生的第一步。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-ourblues-storm",
+      "type": "drama",
+      "work": "我們的藍調時光",
+      "workSlug": "our-blues",
+      "series": null,
+      "year": 2022,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "我們生下來不是為了受苦，而是為了感受幸福。風平浪靜的大海，是造不出優秀水手的。",
+      "originalQuote": "우리는 괴로워하기 위해 태어난 게 아니라 행복하기 위해 태어났다.",
+      "originalLang": "ko",
+      "theme": "苦難與幸福",
+      "tags": [
+        "面對挫折",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "濟州島上的居民各自背負著破產、疾病與失去親人的痛楚，但他們依然在彼此的陪伴中，努力找出讓自己重新笑出來的力量。",
+      "reflection": "財務危機或事業低谷就像海上的狂風暴雨。挺過去之後，你會變得比以前更懂得風險控管，也更懂得珍惜擁有的每一分錢與身邊的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-2521-effort",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "羅希度",
+      "speakerRole": "character",
+      "adaptedQuote": "時代或許能輕易剝奪你的夢想與財富，但它永遠無法剝奪你的努力。",
+      "originalQuote": "시대는 내 꿈을 뺏을 수 있어도 내 노력은 뺏지 못한다.",
+      "originalLang": "ko",
+      "theme": "時代與韌性",
+      "tags": [
+        "面對挫折",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "reality"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "面對 1998 年亞洲金融風暴（IMF危機），許多人的夢想與家產瞬間化為烏有。希度在絕境中依然不願向時代低頭，拼命練劍尋找機會。",
+      "reflection": "經濟週期、市場崩盤或大環境的變化往往是我們無法控制的。與其埋怨生不逢時，不如把專注力放回自己身上，持續累積實力，等待下一個風口。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

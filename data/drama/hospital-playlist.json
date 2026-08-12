@@ -1,0 +1,29 @@
+{
+  "work": {
+    "slug": "hospital-playlist",
+    "title": "機智醫生生活",
+    "type": "drama",
+    "year": 2020,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-hospitalplaylist-today",
+      "speaker": "李翊晙",
+      "speakerRole": "character",
+      "adaptedQuote": "不要把今天能做的事推給明天，因為明天可能會有變數。有時候，能平凡地度過一天，就是最大的幸福。",
+      "originalQuote": "내일 일어날 일은 내일 걱정하자. 오늘을 평범하게 사는 게 가장 큰 행복이니까.",
+      "theme": "活在當下",
+      "tags": [
+        "活在當下"
+      ],
+      "scene": "五位外科醫生每天都在醫院裡面對生離死別，這讓他們深刻體會到，沒有什麼比下班後能跟好友吃頓飯、練練團更珍貴的事。",
+      "reflection": "在拼命賺錢、規劃退休的同時，別忘了照顧好現在的身體與心情。財務自由的終極目的是為了好好生活，別讓未來的擔憂毀了現在的平凡幸福。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

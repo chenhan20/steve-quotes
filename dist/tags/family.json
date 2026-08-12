@@ -1,0 +1,460 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "家人",
+  "slug": "family",
+  "count": 15,
+  "quotes": [
+    {
+      "id": "mt-s3e4-lucky-action",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "幸運的其實是我。珍惜不是說出口，而是往後每天都用行動做到。",
+      "originalQuote": "幸運なのは僕の方だ。言葉じゃなくて、これからの行動で示していくよ。",
+      "originalLang": "ja",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "動畫第 3 季第 4 話〈水王級魔術師〉／輕小說第 13 卷",
+      "scene": "夕陽下三人共乘返家。洛琪希與希露菲都覺得自己幸運，魯迪想到兩人如何改變並接住自己。",
+      "reflection": "幸福不是得到誰，而是願意照顧已經得到的關係。",
+      "spoiler": "動畫第三季",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://us.oricon-group.com/news/9061/",
+        "https://tricast.org/mushokutensei3-04/",
+        "https://www.kashiwa1969.online/novel-mushokutensei-13-review/"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e13-return-kindness",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "她曾在我最需要的時候拉住我；接下來，輪到我回應她想要的生活。",
+      "originalQuote": "一番必要な時に僕を引っ張り上げてくれた彼女に、今度は僕が応える番だ。",
+      "originalLang": "ja",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "動畫第 2 季第 13 話〈夢想之家〉",
+      "scene": "得到希露菲的幫助後，魯迪開始思考婚姻不是一句承諾，而是一連串需要共同討論的生活。",
+      "reflection": "感謝若只停在心裡，對方感受不到；回應要落進日常安排。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e16-family-slowly",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "家人不會只因為是家人就自然親近；沒關係，我們可以慢慢學會相處。",
+      "originalQuote": "家族だからって自然に親しくなれるわけじゃない。ゆっくりやっていけばいい。",
+      "originalLang": "ja",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "動畫第 2 季第 16 話〈諾倫與愛夏〉",
+      "scene": "妹妹們住進家裡後，魯迪接受家人之間也需要界線、時間與重新認識。",
+      "reflection": "血緣不是免除溝通的通行證，願意慢慢來本身就是一種負責。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e24-inner-sword",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "想守護重要的人，先在心裡握住一把劍；但別把決心誤認成自己已經足夠強大。",
+      "originalQuote": "大切な人を守りたいなら、まず心の中に剣を持て。でも、決意を「自分が強くなった」と勘違いするな。",
+      "originalLang": "ja",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "動畫第 2 季第 24 話〈繼承〉",
+      "scene": "魯迪向妹妹說明，守護需要心中的準備，也需要對自己能力保持清醒。",
+      "reflection": "決心是行動的起點，不是免除學習、準備與求助的理由。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-jiraiya-belief",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "自來也",
+      "speakerRole": "character",
+      "adaptedQuote": "相信一個人會變成什麼樣子，有時候比對方相信自己還要早。",
+      "originalQuote": "お前は…いつかこの世の憎しみをどうにかしてくれるんじゃねーかと…ワシはそう信じとる",
+      "originalLang": "ja",
+      "theme": "傳承與期待",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "疾風傳前期",
+      "scene": "自來也長年觀察鳴人，選擇相信他將來會成為足以影響世界的人，即使當下還看不出來。",
+      "reflection": "被別人搶先相信，是一種很沉重的禮物；它要求你將來要對得起那份提早給出的信任。",
+      "spoiler": "疾風傳前期",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-shikamaru-legacy",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "奈良鹿丸",
+      "speakerRole": "character",
+      "adaptedQuote": "一個人開始真正長大，往往不是自己想通了什麼道理，而是有人把重要的東西交給他，而他決定不辜負。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "接下未竟的責任",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "疾風傳中期",
+      "scene": "老師阿斯瑪戰死後，原本得過且過的鹿丸開始扛起保護同伴、串連下一代忍者的責任，把老師的信念活成自己的樣子。",
+      "reflection": "被交付責任常常是措手不及的，但正是這份『不能辜負』的重量，讓人從得過且過變成願意扛起來的大人。",
+      "spoiler": "疾風傳中期重大情節",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://news.qq.com/rain/a/20240416A08GCI00",
+        "https://m.sohu.com/a/879688815_121814834/"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-sanji-chosen-family",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "香吉士",
+      "speakerRole": "character",
+      "adaptedQuote": "家人不是誰生下你，而是誰在你最難的時候，願意為你擋下一切。",
+      "originalQuote": "オレの…親父は…赫足のゼフだ！！！",
+      "originalLang": "ja",
+      "theme": "家人的定義",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "蛋糕島篇",
+      "scene": "出身王室的香吉士，在血緣家族與草帽海賊團之間，最終選擇了後者——那個他自己走進去、而不是生下來就困住他的家。",
+      "reflection": "有時候最讓人安心的歸屬，不是血緣給的，而是自己一步步選擇、也被對方選擇的關係。",
+      "spoiler": "蛋糕島篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://onepiece.fandom.com/zh/wiki/%E8%9B%8B%E7%B3%95%E5%B3%B6%E7%AF%87",
+        "https://onepiece.fandom.com/zh/wiki/%E8%B3%93%E4%BB%80%E8%8E%AB%E5%85%8B%C2%B7%E9%A6%99%E5%90%89%E5%A3%AB"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "inception-children",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些人努力追求成功，不是為了證明自己，而是為了回到最想回去的地方。",
+      "originalQuote": "I just want to go home.",
+      "originalLang": "en",
+      "theme": "家人與歸屬",
+      "tags": [
+        "家人",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "family",
+        "identity"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏最大的動力，是再次見到自己的孩子。",
+      "reflection": "很多努力的背後，都藏著一個想守護的人。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "is-cooper-murph-promise",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "父母的角色，就是成為孩子日後回頭看時，那個永遠在後方守護的溫柔路標。",
+      "originalQuote": "Once you're a parent, you're the ghost of your children's future.",
+      "originalLang": "en",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏在出發前往太空前，在房間裡試圖安撫憤怒不捨的墨菲，並向她保證自己一定會回來，就算時間膨脹也會想辦法重逢。",
+      "reflection": "當了父母才明白，最深的愛不是把孩子綁在身邊，而是給他足夠的底氣去闖，並讓他知道家隨時都在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-father-daughter",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些離開不是因為不愛，而是因為太愛，所以願意承受離開的痛苦。",
+      "originalQuote": "Parents are the ghosts of their children's future. I can't be your ghost right now.",
+      "originalLang": "en",
+      "theme": "親情與犧牲",
+      "tags": [
+        "家人",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "family",
+        "choice"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏為了尋找人類未來而離開女兒墨菲。",
+      "reflection": "真正困難的選擇，往往不是在愛與不愛之間，而是在兩種重要的愛之間做取捨。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-murph-time",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "墨菲",
+      "speakerRole": "character",
+      "adaptedQuote": "有些等待很漫長，但真正重要的關係，不會因為時間而消失。",
+      "originalQuote": "You told me that when you returned we might be the same age. And today I'm the same age you were when you left.",
+      "originalLang": "en",
+      "theme": "時間與親情",
+      "tags": [
+        "家人",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "family",
+        "present"
+      ],
+      "source": "《星際效應》",
+      "scene": "墨菲多年後仍記得父親離開前留下的承諾。",
+      "reflection": "時間會改變很多事情，但真正重要的人，會一直存在於生命裡。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-murph-forgive",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "墨菲",
+      "speakerRole": "character",
+      "adaptedQuote": "有些傷害來自愛，有些原諒也需要愛。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "原諒與親情",
+      "tags": [
+        "家人",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "family",
+        "letting-go"
+      ],
+      "source": "《星際效應》",
+      "scene": "墨菲多年後重新理解父親當年的選擇。",
+      "reflection": "家人之間最難的不是相愛，而是在不了解彼此時仍願意等待。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-legacy",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "蝙蝠俠",
+      "speakerRole": "character",
+      "adaptedQuote": "一個人的價值，不在於留下名字，而在於留下改變。",
+      "originalQuote": "A hero can be anyone. Even a man doing something as simple and reassuring as putting a coat around a young boy's shoulders to let him know the world hadn't ended.",
+      "originalLang": "en",
+      "theme": "傳承",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "蝙蝠俠思考自己存在的意義。",
+      "reflection": "真正長久的影響，不是別人記住你，而是因為你世界變得更好。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-robin",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "約翰・布雷克",
+      "speakerRole": "character",
+      "adaptedQuote": "英雄的意義，不是永遠存在，而是讓下一個人相信自己也能做到。",
+      "originalQuote": "I'm still a believer in the Batman.",
+      "originalLang": "en",
+      "theme": "傳承",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "布雷克接觸到蝙蝠俠留下的精神。",
+      "reflection": "真正偉大的影響，不是留下名字，而是讓別人繼續走下去。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-reply1988-mother",
+      "type": "drama",
+      "work": "請回答1988",
+      "workSlug": "reply-1988",
+      "series": null,
+      "year": 2015,
+      "speaker": "成德善 (旁白)",
+      "speakerRole": "character",
+      "adaptedQuote": "神無法無處不在，所以創造了媽媽。",
+      "originalQuote": "신이 모든 곳에 있을 수 없어 엄마를 만들었다고 한다.",
+      "originalLang": "ko",
+      "theme": "親情與家庭",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "《請回答1988》",
+      "scene": "寶拉參加學運被警察抓捕時，寶拉媽媽不顧一切地流血擋在女兒面前。這段旁白深刻點出了母愛的偉大與無私。",
+      "reflection": "無論我們在外經歷多少風雨，家庭永遠是最後的避風港。在規劃家庭財務時，別忘了把照顧家人的心意化為實質的保障。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

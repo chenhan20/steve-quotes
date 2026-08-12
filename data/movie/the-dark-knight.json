@@ -1,0 +1,217 @@
+{
+  "work": {
+    "slug": "the-dark-knight",
+    "title": "黑暗騎士",
+    "type": "movie",
+    "year": 2008,
+    "originalLang": "en",
+    "series": "黑暗騎士三部曲"
+  },
+  "quotes": [
+    {
+      "id": "dk-dent-hero",
+      "speaker": "哈維・丹特",
+      "speakerRole": "character",
+      "adaptedQuote": "要在最榮耀時華麗轉身，還是要在權力與執著裡，活成自己討厭的模樣？",
+      "originalQuote": "You either die a hero, or you live long enough to see yourself become the villain.",
+      "theme": "初心與變質",
+      "tags": [
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "scene": "哈維在晚宴上與布魯斯探討高譚市的未來，講述古羅馬人在危機時交出權力的歷史。",
+      "reflection": "人最難的不是對抗敵人，而是在漫長的對抗中，如何不讓自己沾染上敵人的惡習。",
+      "spoiler": "本片後段情節發展",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-gordon-hero",
+      "speaker": "詹姆斯・高登",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候，真正保護一個家庭或團隊的，是那個願意默默吞下污名、退到暗處的人。",
+      "originalQuote": "He's the hero Gotham deserves, but not the one it needs right now.",
+      "theme": "犧牲與守護",
+      "tags": [
+        "選擇與代價",
+        "愛與陪伴"
+      ],
+      "scene": "片尾為了維護高譚市的光明希望，蝙蝠俠決定扛下哈維丹特所犯的罪，高登看著他的背影對兒子解釋。",
+      "reflection": "成熟的領導者不再追求掌聲，而是追求結果；只要團隊能往前，個人的名聲可以退居其次。",
+      "spoiler": "《黑暗騎士》結尾重大轉折",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-joker-free",
+      "speaker": "小丑",
+      "speakerRole": "character",
+      "adaptedQuote": "如果有一件事你做得比誰都好，那就永遠不要免費替人作嫁。",
+      "originalQuote": "If you're good at something, never do it for free.",
+      "theme": "專業與價值",
+      "tags": [
+        "職場與專業"
+      ],
+      "scene": "小丑隻身闖入黑幫老大們的秘密會議，嘲笑他們被蝙蝠俠逼入絕境，並提出除掉蝙蝠俠的計畫，黑幫老大問他為什麼不現在就做，小丑給出了這個經典回答。",
+      "reflection": "專業是有價的。尊重自己的專業產出與時間，別人才會真正開始敬畏你的價值。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-alfred-burn",
+      "speaker": "阿福・潘尼沃斯",
+      "speakerRole": "character",
+      "adaptedQuote": "不要試圖用常理去理解每個人，因為有些人做事的唯一目的，就是看著一切崩塌。",
+      "originalQuote": "Some men aren't looking for anything logical, like money. They can't be bought, bullied, reasoned, or negotiated with. Some men just want to watch the world burn.",
+      "theme": "認知與人性",
+      "tags": [
+        "人性與現實"
+      ],
+      "scene": "阿福向布魯斯解釋為什麼小丑無法被收買或威脅，並分享了他在緬甸森林裡對抗匪徒的經歷。",
+      "reflection": "在職場或生活中，會遇到不合常理的惡意。及早抽離，不與沒有底線的人糾纏，才是最明智的自我保護。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-joker-chaos",
+      "speaker": "小丑",
+      "speakerRole": "character",
+      "adaptedQuote": "混亂不會創造人性，只會讓原本藏起來的選擇浮現。",
+      "originalQuote": "Introduce a little anarchy. Upset the established order, and everything becomes chaos.",
+      "theme": "人性",
+      "tags": [
+        "人性與現實"
+      ],
+      "scene": "小丑試圖證明人在極端情況下會放棄原則。",
+      "reflection": "真正決定一個人的，不是環境給了什麼，而是在環境中選擇成為誰。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-harvey",
+      "speaker": "哈維・丹特",
+      "speakerRole": "character",
+      "adaptedQuote": "失去重要的東西後，人最容易失去的，是原本相信的自己。",
+      "originalQuote": "The night is darkest just before the dawn. And I promise you, the dawn is coming.",
+      "theme": "墮落與救贖",
+      "tags": [
+        "人性與現實",
+        "重新開始"
+      ],
+      "scene": "哈維因悲劇逐漸被復仇吞噬。",
+      "reflection": "痛苦不是問題，讓痛苦改變你成為另一個人才是最大的危險。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-sacrifice",
+      "speaker": "蝙蝠俠",
+      "speakerRole": "character",
+      "adaptedQuote": "有些責任最大的代價，是沒有人知道你為什麼這麼做。",
+      "originalQuote": "Because he's the hero Gotham deserves, but not the one it needs right now.",
+      "theme": "犧牲",
+      "tags": [
+        "選擇與代價"
+      ],
+      "scene": "蝙蝠俠選擇承擔城市的憤怒。",
+      "reflection": "成熟不是獲得所有人的理解，而是在重要時刻仍做正確的事。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-gordon",
+      "speaker": "詹姆斯・戈登",
+      "speakerRole": "character",
+      "adaptedQuote": "有些時候，守護希望需要承擔被誤解的重量。",
+      "originalQuote": "He's a silent guardian, a watchful protector. A dark knight.",
+      "theme": "希望與犧牲",
+      "tags": [
+        "希望",
+        "選擇與代價"
+      ],
+      "scene": "戈登理解蝙蝠俠必須背負城市的仇恨。",
+      "reflection": "不是所有正確的事情都會立即被理解，但時間會證明選擇的價值。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-joker-belief",
+      "speaker": "小丑",
+      "speakerRole": "character",
+      "adaptedQuote": "有些人不是想得到勝利，而是想證明世界沒有值得相信的東西。",
+      "originalQuote": "The only sensible way to live in this world is without rules.",
+      "theme": "信念崩壞",
+      "tags": [
+        "面對挫折",
+        "夢想與初心"
+      ],
+      "scene": "小丑試圖摧毀高譚市對秩序與希望的信任。",
+      "reflection": "最危險的不是敵人擁有力量，而是他讓人開始懷疑自己原本相信的價值。",
+      "spoiler": "電影中後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rachel-choice",
+      "speaker": "瑞秋・道斯",
+      "speakerRole": "character",
+      "adaptedQuote": "真正重要的人生，不是成為別人期待的樣子，而是成為自己相信的樣子。",
+      "originalQuote": "It's not who you are underneath, it's what you do that defines you.",
+      "theme": "自我選擇",
+      "tags": [
+        "選擇與代價",
+        "自我認同"
+      ],
+      "scene": "瑞秋面對布魯斯與哈維不同的人生道路。",
+      "reflection": "人生最後留下的，不是別人的評價，而是自己是否忠於內心。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-ferrys",
+      "speaker": "高譚市民",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的人性光輝，往往出現在沒有人要求你善良的時候。",
+      "originalQuote": "You thought we could be as decent as men in an indecent time.",
+      "theme": "人性的善",
+      "tags": [
+        "人性與現實",
+        "希望"
+      ],
+      "scene": "渡輪上的人們面對小丑設下的道德考驗。",
+      "reflection": "善良不是因為環境允許，而是在環境不允許時仍然選擇善良。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

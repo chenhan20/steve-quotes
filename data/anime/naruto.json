@@ -1,0 +1,243 @@
+{
+  "work": {
+    "slug": "naruto",
+    "title": "火影忍者",
+    "aliases": [
+      "NARUTO",
+      "Naruto",
+      "ナルト",
+      "NARUTO -ナルト-"
+    ],
+    "type": "anime",
+    "year": 2002,
+    "originalLang": "ja"
+  },
+  "quotes": [
+    {
+      "id": "nrt-naruto-attention",
+      "speaker": "鳴人",
+      "speakerRole": "character",
+      "adaptedQuote": "在被討厭之前先討好每個人，跟真正被喜歡，是兩件完全不同的事。",
+      "originalQuote": "",
+      "theme": "認同與孤獨",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "第一部前期",
+      "scene": "鳴人在成為忍者前，長期用調皮搗蛋換取村人的注意，即使那種關注帶著敵意。",
+      "reflection": "渴望被看見不是缺陷，但值得練習的是，用真實的自己被看見，而不是用討好或搗亂交換關注。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-kakashi-comrades",
+      "speaker": "卡卡西",
+      "speakerRole": "character",
+      "adaptedQuote": "違反規定或許只是犯錯，但丟下同伴不管，會讓一個人打從心裡看輕自己。",
+      "originalQuote": "忍者の世界でルールや掟を破る奴はクズ呼ばわりされる。…けどな、仲間を大切にしない奴はそれ以上のクズだ。",
+      "theme": "夥伴的定義",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "第一部・小組訓練篇",
+      "scene": "卡卡西在訓練小隊時，提醒鳴人與佐助團隊合作比個人表現更重要。",
+      "reflection": "判斷一個決定值不值得，除了看規則，也可以問問自己：這麼做之後，還能不能面對重視的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-jiraiya-belief",
+      "speaker": "自來也",
+      "speakerRole": "character",
+      "adaptedQuote": "相信一個人會變成什麼樣子，有時候比對方相信自己還要早。",
+      "originalQuote": "お前は…いつかこの世の憎しみをどうにかしてくれるんじゃねーかと…ワシはそう信じとる",
+      "theme": "傳承與期待",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "source": "疾風傳前期",
+      "scene": "自來也長年觀察鳴人，選擇相信他將來會成為足以影響世界的人，即使當下還看不出來。",
+      "reflection": "被別人搶先相信，是一種很沉重的禮物；它要求你將來要對得起那份提早給出的信任。",
+      "spoiler": "疾風傳前期",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-naruto-gaara-lonely",
+      "speaker": "鳴人／我愛羅",
+      "speakerRole": "character",
+      "adaptedQuote": "兩個人的孤獨長得不一樣，卻可以因為都懂得孤獨，而理解彼此。",
+      "originalQuote": "",
+      "theme": "理解對方的孤獨",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "source": "第一部・中忍考試篇",
+      "scene": "鳴人與我愛羅都曾因為體內封印的力量而被村人排斥，兩人在對戰後開始理解對方的處境。",
+      "reflection": "安慰一個人，不一定要有相同的經歷，只需要願意承認「我也懂那種感覺」。",
+      "spoiler": "中忍考試篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-gaara-protector",
+      "speaker": "我愛羅",
+      "speakerRole": "character",
+      "adaptedQuote": "曾經只被當成工具的人，依然可以自己決定，要成為誰的守護者。",
+      "originalQuote": "オレは砂の里の風影だ。",
+      "theme": "守護的選擇",
+      "tags": [
+        "選擇與代價",
+        "愛與陪伴"
+      ],
+      "source": "疾風傳前期",
+      "scene": "我愛羅從村子眼中的殺戮工具，逐漸轉變成願意用生命守護村人的風影。",
+      "reflection": "過去別人怎麼定義你，不代表你之後只能照著那個劇本走下去。",
+      "spoiler": "疾風傳前期",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-pain-shared-weight",
+      "speaker": "長門（佩恩）",
+      "speakerRole": "character",
+      "adaptedQuote": "真正理解他人的痛，不是說一句同情就結束，而是願意背負跟對方一樣重的東西。",
+      "originalQuote": "お前達の平和は俺達への暴力だ。",
+      "theme": "痛苦與和平",
+      "tags": [
+        "面對挫折",
+        "放下與告別"
+      ],
+      "source": "疾風傳・佩恩篇",
+      "scene": "長門向鳴人闡述自己對痛苦與和平之間關係的看法，以及自己選擇的道路。",
+      "reflection": "說「我懂你的痛苦」很容易，但願意真的花時間陪對方一起扛，才是理解的證明。",
+      "spoiler": "疾風傳中期重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-iruka-not-alone",
+      "speaker": "伊魯卡",
+      "speakerRole": "character",
+      "adaptedQuote": "一句『你不是一個人』，對從小被排擠的人來說，分量比想像中重得多。",
+      "originalQuote": "",
+      "theme": "認同與陪伴",
+      "tags": [
+        "自我認同",
+        "愛與陪伴"
+      ],
+      "source": "第一部前期",
+      "scene": "伊魯卡老師不顧其他人的眼光，選擇陪伴並肯定鳴人的存在價值。",
+      "reflection": "有時候我們能給予他人最有力量的，不是解決問題的方法，而是單純讓對方知道自己並不孤單。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-hinata-confession",
+      "speaker": "雛田",
+      "speakerRole": "character",
+      "adaptedQuote": "願意為了重要的人站出來，是在證明自己的心意，也是在證明自己值得被自己尊敬。",
+      "originalQuote": "私は、ナルトくんが大好きだから…",
+      "theme": "告白與自我價值",
+      "tags": [
+        "自我認同",
+        "愛與陪伴"
+      ],
+      "source": "疾風傳・佩恩篇",
+      "scene": "雛田在鳴人陷入危機時，不顧自身安危挺身而出，展現長久以來的心意與成長。",
+      "reflection": "有勇氣說出真心話的那一刻，收穫的不只是對方的回應，也是對自己更有信心的自己。",
+      "spoiler": "疾風傳中期",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-itachi-forehead-poke",
+      "speaker": "宇智波鼬",
+      "speakerRole": "character",
+      "adaptedQuote": "有些愛，寧可讓對方恨自己一輩子，也不說出口去換一句感謝或原諒。",
+      "originalQuote": "許せサスケ……これで最後だ",
+      "theme": "不求被理解的愛",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "source": "疾風傳中期",
+      "scene": "鼬在與佐助的最後對決中，用盡最後力氣做的不是攻擊，而是用兩根手指戳向佐助額頭——他童年最熟悉的動作——並留下一句道歉。",
+      "reflection": "最深的保護，有時候看起來很像傷害，因為說出真相的代價，遠比一個人默默扛下罵名更重。",
+      "spoiler": "疾風傳中期重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zhuanlan.zhihu.com/p/103095864",
+        "https://news.qq.com/rain/a/20200116A0GCNZ00"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-obito-mask",
+      "speaker": "宇智波帶土",
+      "speakerRole": "character",
+      "adaptedQuote": "換一個身分、換一張面具，或許能暫時避開最痛的那部分，但被藏起來的自己，遲早要找一天重新被面對。",
+      "originalQuote": "俺は誰でもない…誰でもいたくないのさ",
+      "theme": "逃避與正視現實",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "source": "疾風傳前期",
+      "scene": "帶土目睹心愛的琳為了守護木葉而死去後，選擇戴上面具切割過去的自己，用另一個身分逃避無法承受的現實。",
+      "reflection": "逃避不是錯，是很多人撐過最痛時刻的方式；但長期把真正的自己關在面具後面，代價是連想回頭的路都會找不到。",
+      "spoiler": "疾風傳前期重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.qq.com/rain/a/20231213A07RP200",
+        "https://www.sohu.com/a/639697200_120612278"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-shikamaru-legacy",
+      "speaker": "奈良鹿丸",
+      "speakerRole": "character",
+      "adaptedQuote": "一個人開始真正長大，往往不是自己想通了什麼道理，而是有人把重要的東西交給他，而他決定不辜負。",
+      "originalQuote": "",
+      "theme": "接下未竟的責任",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "source": "疾風傳中期",
+      "scene": "老師阿斯瑪戰死後，原本得過且過的鹿丸開始扛起保護同伴、串連下一代忍者的責任，把老師的信念活成自己的樣子。",
+      "reflection": "被交付責任常常是措手不及的，但正是這份『不能辜負』的重量，讓人從得過且過變成願意扛起來的大人。",
+      "spoiler": "疾風傳中期重大情節",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://news.qq.com/rain/a/20240416A08GCI00",
+        "https://m.sohu.com/a/879688815_121814834/"
+      ],
+      "addedAt": "2026-07-23"
+    }
+  ]
+}

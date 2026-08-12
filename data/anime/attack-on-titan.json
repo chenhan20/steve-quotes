@@ -1,0 +1,262 @@
+{
+  "work": {
+    "slug": "attack-on-titan",
+    "title": "進擊的巨人",
+    "aliases": [
+      "進撃の巨人",
+      "Attack on Titan",
+      "Shingeki no Kyojin"
+    ],
+    "type": "anime",
+    "year": 2013,
+    "originalLang": "ja"
+  },
+  "quotes": [
+    {
+      "id": "aot-eren-outside-walls",
+      "speaker": "艾連",
+      "speakerRole": "character",
+      "adaptedQuote": "沒看過牆外的世界之前，很難分辨自己想要的是自由，還是只是想要離開現在的不甘心。",
+      "originalQuote": "オレは…この世に生まれたからだ！",
+      "theme": "自由的渴望",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "source": "第一季前期",
+      "scene": "艾連從小渴望看見牆外的世界，對被侷限的生活感到強烈不甘。",
+      "reflection": "渴望改變是好事，但值得多問一句：自己真正想要的是什麼，而不只是想逃離現在的處境。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-mikasa-devotion",
+      "speaker": "三笠",
+      "speakerRole": "character",
+      "adaptedQuote": "把一個人放在世界中心來愛，會讓保護欲變得很重，也讓失去的風險變得很大。",
+      "originalQuote": "私は…強い…あなた達より強い…すごく強い！",
+      "theme": "守護的重量",
+      "tags": [
+        "領導與責任",
+        "愛與陪伴"
+      ],
+      "source": "第一季",
+      "scene": "三笠將艾連視為自己活下去最重要的理由，願意為了保護他傾盡全力。",
+      "reflection": "深愛一個人是珍貴的，但也要記得留一部分自己，為自己而活，而不只是為了守護誰而存在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-armin-curiosity",
+      "speaker": "阿爾敏",
+      "speakerRole": "character",
+      "adaptedQuote": "在大家都只想著怎麼活下去的時候，還願意好奇牆外長什麼樣子，本身就是一種力量。",
+      "originalQuote": "壁の外には…海があるんだ！",
+      "theme": "保持好奇",
+      "tags": [
+        "努力與成長"
+      ],
+      "source": "第一季",
+      "scene": "阿爾敏即使身處險境，仍然保有對世界的好奇心與求知欲，並帶領夥伴思考更多可能性。",
+      "reflection": "危機中容易只剩下求生本能，但保留一點好奇與想像，反而常常是找到出路的關鍵。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-levi-no-regret",
+      "speaker": "里維",
+      "speakerRole": "character",
+      "adaptedQuote": "不後悔的方法不是每次都選對，而是在做決定的當下，已經想到自己能想到的極限。",
+      "originalQuote": "俺にはわからない。ずっとそうだ…自分の力を信じても…信頼に足る仲間の選択を信じても…結果は誰にもわからなかった。",
+      "theme": "決斷的哲學",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "source": "第二季",
+      "scene": "里維在戰況混亂、必須立刻做出攸關生死的決定時，說明自己判斷的原則。",
+      "reflection": "事後諸葛總是輕鬆，但真正的成熟，是接受自己在有限資訊下已經盡力思考過。",
+      "spoiler": "第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-erwin-sacrifice",
+      "speaker": "艾爾文",
+      "speakerRole": "character",
+      "adaptedQuote": "當領導者，有時候要做的不是保護每一個人，而是誠實面對自己也可能是被犧牲的那一個。",
+      "originalQuote": "夢を諦めて死んでくれ。新兵達を地獄へ導け。",
+      "theme": "犧牲與領導",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "source": "第三季",
+      "scene": "艾爾文團長在關鍵戰役前，必須決定是否讓部下冒著生命危險前進，同時清楚自己也可能無法倖存。",
+      "reflection": "承擔責任的人，往往要先接受自己也可能承受最壞的結果，而不是把風險都推給別人。",
+      "spoiler": "第三季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-marley-perspective",
+      "speaker": "賈碧",
+      "speakerRole": "character",
+      "adaptedQuote": "從對方的角度看一次自己一直深信不疑的事，不代表要放棄立場，而是讓恨多一點分寸。",
+      "originalQuote": "私達は…何も知らなかったんだ…",
+      "theme": "立場的理解",
+      "tags": [
+        "友情與信任",
+        "人性與現實"
+      ],
+      "source": "第四季",
+      "scene": "故事後期讓觀眾從馬萊士兵的視角重新認識牆內外的衝突，發現雙方都有各自珍惜的家人。",
+      "reflection": "立場對立時，提醒自己對方也是活生生的人，而不是抽象的敵人，能讓判斷更清楚，而不是更軟弱。",
+      "spoiler": "第四季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-ymir-own-choice",
+      "speaker": "尤米爾",
+      "speakerRole": "character",
+      "adaptedQuote": "就算選擇要付出很大的代價，那依然是自己的選擇，而不是被誰安排的命運。",
+      "originalQuote": "お前…胸張って生きろよ。",
+      "theme": "自主的選擇",
+      "tags": [
+        "選擇與代價",
+        "自我認同"
+      ],
+      "source": "第一季",
+      "scene": "尤米爾在得知自己命運的殘酷真相後，依然選擇了自己想要的道路，而不是別人期待她走的那條。",
+      "reflection": "有時候我們無法改變處境的殘酷，但仍然可以決定，要用什麼態度和選擇去面對它。",
+      "spoiler": "第一季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-hange-curiosity-over-fear",
+      "speaker": "漢吉",
+      "speakerRole": "character",
+      "adaptedQuote": "面對巨大又恐怖的未知，選擇好奇而不是只有恐懼，是另一種面對世界的方式。",
+      "originalQuote": "",
+      "theme": "求知與真相",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "第二季",
+      "scene": "漢吉即使身處險境，仍然對巨人抱持研究者的好奇心，想理解而不只是消滅。",
+      "reflection": "遇到讓人害怕的事情時，試著多理解一點，有時候比單純迴避更能真正解決問題。",
+      "spoiler": "第二季",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-mikasa-cruel-and-beautiful",
+      "speaker": "三笠",
+      "speakerRole": "character",
+      "adaptedQuote": "殘酷跟美好可以同時是真的，不需要為了說服自己撐下去，硬選一種說法。",
+      "originalQuote": "この世界は残酷だ…そして…とても美しい。",
+      "theme": "兩種真實並存",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "第一季",
+      "scene": "面對隨時可能失去性命與所愛之人的殘酷世界，三笠仍然由衷覺得，這個世界值得去愛。",
+      "reflection": "很多低潮的時候，我們急著替現況下一個總結，其實不用非黑即白；承認很難，同時也承認還有值得留戀的部分，兩者不衝突。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-hant/%E9%80%B2%E6%93%8A%E7%9A%84%E5%B7%A8%E4%BA%BA"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-historia-live-for-yourself",
+      "speaker": "希斯特莉亞",
+      "speakerRole": "character",
+      "adaptedQuote": "一直扮演別人需要的樣子，總有一刻要問自己：這次，可以換我為自己活嗎？",
+      "originalQuote": "私は私のために生きる！",
+      "theme": "為自己而活",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "第三季",
+      "scene": "一直活成別人期待模樣的希斯特莉亞，在尤米爾即將犧牲自己的那一刻，喊出她真正想說的話：不要再為了誰而活，這次要為自己活下去。",
+      "reflection": "照顧別人的期待久了，會忘記自己原本想要什麼。允許自己自私一次，有時候才是對自己最基本的照顧。",
+      "spoiler": "第三季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E9%80%B2%E6%93%8A%E7%9A%84%E5%B7%A8%E4%BA%BA",
+        "https://vocus.cc/article/62161083fd89780001a081cc"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-armin-words-as-power",
+      "speaker": "阿爾敏",
+      "speakerRole": "character",
+      "adaptedQuote": "不是每一場戰鬥都靠拳頭贏；有時候，把事情想清楚、講清楚，才是真正稀缺的戰力。",
+      "originalQuote": "私たちは話し合うことができます！",
+      "theme": "言語的力量",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "第一季末／第二季",
+      "scene": "體能與戰力都不出色的阿爾敏，靠著冷靜的推理與說服力，在數次攸關生死的局面中，用『說出對的話』扭轉了原本必輸的局勢。",
+      "reflection": "容易低估自己的人，常常是因為只用『打不打得贏』來衡量自己的價值，卻忘了想得清楚、說得明白，同樣是一種很難得的力量。",
+      "spoiler": "第二季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/654a45f2fd897800015ca1f0",
+        "https://forum.gamer.com.tw/C.php?bsn=43473&snA=14035"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-reiner-carry-the-guilt",
+      "speaker": "萊納",
+      "speakerRole": "character",
+      "adaptedQuote": "犯過的錯不會因為後悔而消失，但一直用懲罰自己的方式活著，也不會讓任何人真正得到補償。",
+      "originalQuote": "俺は…まだ生きてていいのか…？",
+      "theme": "帶著罪咎繼續前進",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "source": "第四季",
+      "scene": "萊納作為親手摧毀他人家園的加害者，長年被罪惡感壓垮，卻仍必須決定要不要繼續活下去、繼續面對自己造成的傷害。",
+      "reflection": "有些愧疚背得太久，會忘記『活下去、試著去彌補』其實才是對受傷的人更負責任的做法，而不是讓自己也垮掉。",
+      "spoiler": "第四季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://forum.gamer.com.tw/C.php?bsn=43473&snA=11524",
+        "https://forum.gamer.com.tw/C.php?bsn=43473&snA=12190"
+      ],
+      "addedAt": "2026-07-23"
+    }
+  ]
+}

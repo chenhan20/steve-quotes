@@ -1,0 +1,16 @@
+{
+  "name": "steve-quotes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "分門別類的個人名言資料庫：動畫、電影、影集、真人",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "radar": "node scripts/radar.mjs",
+    "draft": "node scripts/draft.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.70.0"
+  }
+}

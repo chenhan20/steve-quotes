@@ -1,0 +1,38 @@
+{
+  "updatedAt": "2026-07-24",
+  "count": 1,
+  "quotes": [
+    {
+      "id": "mt-s3e4-lucky-action",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "幸運的其實是我。珍惜不是說出口，而是往後每天都用行動做到。",
+      "originalQuote": "幸運なのは僕の方だ。言葉じゃなくて、これからの行動で示していくよ。",
+      "originalLang": "ja",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "動畫第 3 季第 4 話〈水王級魔術師〉／輕小說第 13 卷",
+      "scene": "夕陽下三人共乘返家。洛琪希與希露菲都覺得自己幸運，魯迪想到兩人如何改變並接住自己。",
+      "reflection": "幸福不是得到誰，而是願意照顧已經得到的關係。",
+      "spoiler": "動畫第三季",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://us.oricon-group.com/news/9061/",
+        "https://tricast.org/mushokutensei3-04/",
+        "https://www.kashiwa1969.online/novel-mushokutensei-13-review/"
+      ],
+      "addedAt": "2026-07-23"
+    }
+  ]
+}

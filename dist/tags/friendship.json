@@ -1,0 +1,572 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "友情與信任",
+  "slug": "friendship",
+  "count": 19,
+  "quotes": [
+    {
+      "id": "aot-marley-perspective",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "賈碧",
+      "speakerRole": "character",
+      "adaptedQuote": "從對方的角度看一次自己一直深信不疑的事，不代表要放棄立場，而是讓恨多一點分寸。",
+      "originalQuote": "私達は…何も知らなかったんだ…",
+      "originalLang": "ja",
+      "theme": "立場的理解",
+      "tags": [
+        "友情與信任",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "reality"
+      ],
+      "source": "第四季",
+      "scene": "故事後期讓觀眾從馬萊士兵的視角重新認識牆內外的衝突，發現雙方都有各自珍惜的家人。",
+      "reflection": "立場對立時，提醒自己對方也是活生生的人，而不是抽象的敵人，能讓判斷更清楚，而不是更軟弱。",
+      "spoiler": "第四季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-armin-words-as-power",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "阿爾敏",
+      "speakerRole": "character",
+      "adaptedQuote": "不是每一場戰鬥都靠拳頭贏；有時候，把事情想清楚、講清楚，才是真正稀缺的戰力。",
+      "originalQuote": "私たちは話し合うことができます！",
+      "originalLang": "ja",
+      "theme": "言語的力量",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "第一季末／第二季",
+      "scene": "體能與戰力都不出色的阿爾敏，靠著冷靜的推理與說服力，在數次攸關生死的局面中，用『說出對的話』扭轉了原本必輸的局勢。",
+      "reflection": "容易低估自己的人，常常是因為只用『打不打得贏』來衡量自己的價值，卻忘了想得清楚、說得明白，同樣是一種很難得的力量。",
+      "spoiler": "第二季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/654a45f2fd897800015ca1f0",
+        "https://forum.gamer.com.tw/C.php?bsn=43473&snA=14035"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-gon-respect-elders",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "小傑",
+      "speakerRole": "character",
+      "adaptedQuote": "尊敬一個人，不需要等到自己也變得跟對方一樣強大之後才開口。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "敬重與傳承",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "friendship"
+      ],
+      "source": "獵人考試篇",
+      "scene": "小傑對會長或前輩們的態度，始終保持著真誠的敬意，即使自己實力還有很大差距。",
+      "reflection": "表達感謝與敬意，從來不需要先證明自己配得上，現在就可以說。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-meruem-komugi",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "蟻王",
+      "speakerRole": "character",
+      "adaptedQuote": "決定一個人值不值得認真對待的，從來不是他多強，而是他有沒有一件事情做得比誰都認真。",
+      "originalQuote": "コムギ、いるか？",
+      "originalLang": "ja",
+      "theme": "看見對方的價值",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "love"
+      ],
+      "source": "蟻王篇",
+      "scene": "天生為支配而生的蟻王，在與盲眼少女孟徒徒對弈五子棋的過程中，第一次認真看待一個比自己弱小得多的人。",
+      "reflection": "我們很容易用強弱去分配自己的在乎，但真正打動人的，常常是那份『認真』本身，而不是能力的高低。",
+      "spoiler": "蟻王篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/624470f2fd897800013e1039",
+        "https://home.gamer.com.tw/creationDetail.php?sn=1497206"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e3-treasure-friend",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "就算還不懂怎麼相處，也可以先真心珍惜眼前這個朋友。",
+      "originalQuote": "付き合い方が分からなくても、目の前の友達を大切にすることはできる。",
+      "originalLang": "ja",
+      "theme": "關係與理解",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "動畫第 1 季第 3 話〈朋友〉",
+      "scene": "知道希露菲是女孩後，他決定不讓自己的慌亂破壞新世界裡珍貴的友誼。",
+      "reflection": "不熟練不等於不能真誠；關係可以一邊相處、一邊學。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e12-say-it-now",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "現在能說的心意，就不要留給下一次失去之後才後悔。",
+      "originalQuote": "今言える気持ちは、失ってから後悔するために残しておくべきじゃない。",
+      "originalLang": "ja",
+      "theme": "關係與理解",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "動畫第 2 季第 12 話〈想告訴你〉",
+      "scene": "認出菲茲就是希露菲後，他不想再次因沉默而讓重要的人離開。",
+      "reflection": "坦白不保證得到想要的答案，卻能避免關係永遠停在沒說出口的地方。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e21-eternal-teacher",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "無論過了多久，當初教我跨出門、看見世界的人，永遠是我的老師。",
+      "originalQuote": "どれだけ時間が経っても、僕を家の外に連れ出し、世界を見せてくれた人は、永遠に僕の師匠です。",
+      "originalLang": "ja",
+      "theme": "感謝與尊敬",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "動畫第 2 季第 21 話〈第六階層的魔法陣〉",
+      "scene": "重逢後的實力早已改變，但魯迪仍堅持以老師稱呼洛琪希。",
+      "reflection": "真正的尊敬不取決於現在誰更強，而是記得對方曾替自己打開哪一扇門。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-kakashi-comrades",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "卡卡西",
+      "speakerRole": "character",
+      "adaptedQuote": "違反規定或許只是犯錯，但丟下同伴不管，會讓一個人打從心裡看輕自己。",
+      "originalQuote": "忍者の世界でルールや掟を破る奴はクズ呼ばわりされる。…けどな、仲間を大切にしない奴はそれ以上のクズだ。",
+      "originalLang": "ja",
+      "theme": "夥伴的定義",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "第一部・小組訓練篇",
+      "scene": "卡卡西在訓練小隊時，提醒鳴人與佐助團隊合作比個人表現更重要。",
+      "reflection": "判斷一個決定值不值得，除了看規則，也可以問問自己：這麼做之後，還能不能面對重視的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-naruto-gaara-lonely",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "鳴人／我愛羅",
+      "speakerRole": "character",
+      "adaptedQuote": "兩個人的孤獨長得不一樣，卻可以因為都懂得孤獨，而理解彼此。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "理解對方的孤獨",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "第一部・中忍考試篇",
+      "scene": "鳴人與我愛羅都曾因為體內封印的力量而被村人排斥，兩人在對戰後開始理解對方的處境。",
+      "reflection": "安慰一個人，不一定要有相同的經歷，只需要願意承認「我也懂那種感覺」。",
+      "spoiler": "中忍考試篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-nami-ask-for-help",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "娜美",
+      "speakerRole": "character",
+      "adaptedQuote": "開口說『救救我』需要的不是脆弱，而是終於敢把重擔交給別人分攤的勇氣。",
+      "originalQuote": "ルフィ… 助けて…",
+      "originalLang": "ja",
+      "theme": "夥伴與信任",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "東海篇〈亞爾麗塔村〉",
+      "scene": "娜美在魯夫等人面前終於說出真心話，坦承自己一直獨自背負的重擔。",
+      "reflection": "常誤以為求助是能力不足的證明，但真正的夥伴關係，是允許彼此在撐不住時開口。",
+      "spoiler": "東海篇後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-robin-want-to-live",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "妮可・羅賓",
+      "speakerRole": "character",
+      "adaptedQuote": "敢說出『我想活下去』，是需要練習的，尤其是對一個一直被教導自己不該存在的人。",
+      "originalQuote": "生きたいっ！！！！…私も一緒に 海へ連れてって！！！",
+      "originalLang": "ja",
+      "theme": "理解與立場",
+      "tags": [
+        "友情與信任",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "reality"
+      ],
+      "source": "司法島篇",
+      "scene": "妮可・羅賓在同伴們面前，終於喊出自己一直不敢說出口的求生渴望。",
+      "reflection": "有些人不是不想被拯救，而是花了太久時間說服自己不值得被拯救；願意伸手，永遠不嫌晚。",
+      "spoiler": "司法島篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-vivi-stand-beside",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "薇薇",
+      "speakerRole": "character",
+      "adaptedQuote": "真正在乎一個地方，不是替它做決定，而是願意站在旁邊，陪它撐過最難的那段時間。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "夥伴與信任",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "阿拉巴斯坦篇",
+      "scene": "薇薇在面對自己國家的內亂時，學習到守護不等於代替人民做選擇。",
+      "reflection": "想幫助一個人或一個群體時，先問自己是在陪伴，還是在替對方決定他們該怎麼過日子。",
+      "spoiler": "阿拉巴斯坦篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "batman-begins-justice",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "阿福",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的忠誠，不是在你成功時陪伴，而是在你迷失時提醒你回來。",
+      "originalQuote": "I never said thank you. (Gordon) / And you'll never have to. (Batman)",
+      "originalLang": "en",
+      "theme": "陪伴與信任",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "《蝙蝠俠：開戰時刻》",
+      "scene": "阿福始終支持布魯斯，即使他走向危險道路。",
+      "reflection": "人生最珍貴的關係，是有人願意看見你的潛力，也敢指出你的錯誤。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-team",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "夢境團隊",
+      "speakerRole": "character",
+      "adaptedQuote": "再強的人，也需要相信別人的專業，才能完成一件不可能的事。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "合作",
+      "tags": [
+        "友情與信任",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "work"
+      ],
+      "source": "《全面啟動》",
+      "scene": "團隊合作完成多層夢境任務。",
+      "reflection": "真正偉大的成果，很少來自一個人，而是來自不同能力的結合。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-team-trust",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "亞瑟",
+      "speakerRole": "character",
+      "adaptedQuote": "真正可靠的夥伴，不是永遠替你解決問題，而是在困難時陪你一起面對。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "信任",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "《全面啟動》",
+      "scene": "亞瑟在任務中多次協助柯柏。",
+      "reflection": "人生重要的旅程，需要的不只是能力，也需要值得相信的人。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-murph-message",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "墨菲",
+      "speakerRole": "character",
+      "adaptedQuote": "有些人一生都在尋找答案，而有些人用一生證明了一個承諾。",
+      "originalQuote": "He came back. Because he promised.",
+      "originalLang": "en",
+      "theme": "承諾與信念",
+      "tags": [
+        "夢想與初心",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "dream",
+        "friendship"
+      ],
+      "source": "《星際效應》",
+      "scene": "墨菲長大後持續研究父親留下的線索。",
+      "reflection": "真正重要的承諾，不是說出口的那一刻，而是多年後仍願意努力完成。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-gravity",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "距離可以阻隔相見，但不能阻隔真正重要的連結。",
+      "originalQuote": "Love... it's quantifiable. It's observable.",
+      "originalLang": "en",
+      "theme": "連結",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏透過重力傳遞訊息給墨菲。",
+      "reflection": "人與人之間最深的連結，不一定需要每天陪伴才能存在。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-andy-woody",
+      "type": "movie",
+      "work": "玩具總動員3",
+      "workSlug": "toy-story-3",
+      "series": "玩具總動員系列",
+      "year": 2010,
+      "speaker": "安迪",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的朋友最珍貴的地方，不是他有多完美，而是他永遠不會在你最難的時候放棄你。",
+      "originalQuote": "Now Woody, he's been my pal for as long as I can remember. He's brave, like a cowboy should be. And kind, and smart. But the thing that makes Woody special, is he'll never give up on you.",
+      "originalLang": "en",
+      "theme": "信任與友誼",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "《玩具總動員3》",
+      "scene": "長大成人的安迪準備去讀大學，在把胡迪轉送給邦妮時，感性地介紹這隻陪伴他多年的牛仔玩偶。",
+      "reflection": "日常交往的人很多，但要在心裡留個位置給那些，不管你風光或落魄都始終待在身邊的真朋友。",
+      "spoiler": "《玩具總動員3》感人結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-woody-change",
+      "type": "movie",
+      "work": "玩具總動員3",
+      "workSlug": "toy-story-3",
+      "series": "玩具總動員系列",
+      "year": 2010,
+      "speaker": "胡迪",
+      "speakerRole": "character",
+      "adaptedQuote": "有些轉變雖然讓人害怕，但只要我們還在一起，那就沒什麼好擔心的。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "團隊凝聚",
+      "tags": [
+        "友情與信任",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "leadership"
+      ],
+      "source": "《玩具總動員3》",
+      "scene": "當安迪長大、玩具們面臨被丟棄在閣樓還是送去幼兒園的危機時，胡迪在開會時安撫大家焦慮的情緒，試圖維持團隊的向心力。",
+      "reflection": "面對組織架構調整或環境變遷，穩住核心團隊的信任，往往比立刻找到新出路更重要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "work": {
+    "slug": "the-pursuit-of-happyness",
+    "title": "當幸福來敲門",
+    "type": "movie",
+    "year": 2006,
+    "originalLang": "en"
+  },
+  "quotes": [
+    {
+      "id": "ph-chris-dream",
+      "speaker": "克里斯・賈納",
+      "speakerRole": "character",
+      "adaptedQuote": "如果你有夢想，就要努力去守護它。別讓任何人告訴你你成不了大器。",
+      "originalQuote": "You got a dream, you gotta protect it. People can't do something themselves, they wanna tell you you can't do it.",
+      "theme": "夢想與守護",
+      "tags": [
+        "夢想與初心"
+      ],
+      "scene": "在屋頂的籃球場上，克里斯因為一時失言打擊了兒子的籃球夢，隨即後悔並堅定地對兒子說出了這段震撼人心的教誨。",
+      "reflection": "阻礙你前行的往往不是困難本身，而是周圍人對你投射的懷疑與設限。守護自己的熱情，用結果來證明自己。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

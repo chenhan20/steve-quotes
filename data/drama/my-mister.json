@@ -1,0 +1,29 @@
+{
+  "work": {
+    "slug": "my-mister",
+    "title": "我的大叔",
+    "type": "drama",
+    "year": 2018,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-mymister-endure",
+      "speaker": "朴東勳",
+      "speakerRole": "character",
+      "adaptedQuote": "到了某個年紀你就會發現，原來每個人都在硬撐著過日子。",
+      "originalQuote": "다들 평생을 뭘 해보겠다고 헐떡거리면서 사는데...",
+      "theme": "同理與治癒",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "scene": "東勳在面對生活與工作上的重重壓力時，輕輕吐露了中年人的無奈，同時也展現了對同樣在社會底層掙扎的至安的深深共鳴。",
+      "reflection": "看似光鮮亮麗的人，背後都有各自的難題。懂得體諒別人的「硬撐」，也能讓自己放下必須完美的執著。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

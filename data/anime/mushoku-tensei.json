@@ -1,0 +1,554 @@
+{
+  "work": {
+    "slug": "mushoku-tensei",
+    "title": "無職轉生～到了異世界就拿出真本事～",
+    "aliases": [
+      "無職転生",
+      "Mushoku Tensei",
+      "Mushoku Tensei: Isekai Ittara Honki Dasu"
+    ],
+    "type": "anime",
+    "year": 2021,
+    "originalLang": "ja"
+  },
+  "quotes": [
+    {
+      "id": "mt-s3e4-lucky-action",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "幸運的其實是我。珍惜不是說出口，而是往後每天都用行動做到。",
+      "originalQuote": "幸運なのは僕の方だ。言葉じゃなくて、これからの行動で示していくよ。",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "source": "動畫第 3 季第 4 話〈水王級魔術師〉／輕小說第 13 卷",
+      "scene": "夕陽下三人共乘返家。洛琪希與希露菲都覺得自己幸運，魯迪想到兩人如何改變並接住自己。",
+      "reflection": "幸福不是得到誰，而是願意照顧已經得到的關係。",
+      "spoiler": "動畫第三季",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://us.oricon-group.com/news/9061/",
+        "https://tricast.org/mushokutensei3-04/",
+        "https://www.kashiwa1969.online/novel-mushokutensei-13-review/"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e1-live-seriously",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "這一次，不求活得漂亮；只求跌倒之後，仍願意站起來面對人生。",
+      "originalQuote": "今度こそ、本気で生きていく。",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始"
+      ],
+      "source": "動畫第 1 季第 1 話〈無職轉生〉",
+      "scene": "帶著前世的後悔重生後，第一次相信自己或許還能重新學著生活。",
+      "reflection": "重新開始不是洗掉過去，而是不再讓過去決定下一步。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e1-experience",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "一次做不好不等於失敗，只是比剛才多了一次經驗。",
+      "originalQuote": "一度でできないのは失敗じゃない。ただ、さっきより一度多く経験しただけだ。",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "source": "動畫第 1 季第 1 話〈無職轉生〉",
+      "scene": "年幼的魯迪在洛琪希施法失誤時，用不同的角度看待做錯這件事。",
+      "reflection": "把失敗改叫經驗，不是安慰，而是提醒自己下一次有東西可以調整。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e3-treasure-friend",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "就算還不懂怎麼相處，也可以先真心珍惜眼前這個朋友。",
+      "originalQuote": "付き合い方が分からなくても、目の前の友達を大切にすることはできる。",
+      "theme": "關係與理解",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "動畫第 1 季第 3 話〈朋友〉",
+      "scene": "知道希露菲是女孩後，他決定不讓自己的慌亂破壞新世界裡珍貴的友誼。",
+      "reflection": "不熟練不等於不能真誠；關係可以一邊相處、一邊學。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e7-future-regret",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "現在逃開很容易，難的是多年以後，不再被『如果當時』困住。",
+      "originalQuote": "今逃げるのは簡単だけど、「あの時こうしていれば」って後悔に縛られ続けるのは辛い。",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "source": "動畫第 1 季第 7 話〈努力的前方〉",
+      "scene": "看見艾莉絲想放棄舞蹈，魯迪想起前世一次次逃避後留下的遺憾。",
+      "reflection": "不是每件事都要硬撐，但要分清楚自己是在選擇，還是在重複逃避。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e7-earned-joy",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "越是不會的事，越值得用力到會；完成那一刻的踏實，不會騙人。",
+      "originalQuote": "できないことほど、できるようになった時の喜びは大きい。その達成感は嘘をつかない。",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "source": "動畫第 1 季第 7 話〈努力的前方〉",
+      "scene": "魯迪說明為什麼面對不擅長的事情，仍值得花力氣練習。",
+      "reflection": "能力帶來方便，練會原本不會的事，才會建立真正的自信。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e12-right-mission",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "真正該做的未必是變得更強，而是把答應帶回家的人平安帶回去。",
+      "originalQuote": "本当にすべきことは、強くなることじゃなく、約束した人を無事に連れ帰ることだ。",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "source": "動畫第 1 季第 12 話〈擁有魔眼的女人〉",
+      "scene": "得到新力量後，他重新把注意力拉回護送艾莉絲返鄉的核心目標。",
+      "reflection": "成長不只是增加能力，也是在很多想做的事裡守住最重要的一件。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e12-say-it-now",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "現在能說的心意，就不要留給下一次失去之後才後悔。",
+      "originalQuote": "今言える気持ちは、失ってから後悔するために残しておくべきじゃない。",
+      "theme": "關係與理解",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "動畫第 2 季第 12 話〈想告訴你〉",
+      "scene": "認出菲茲就是希露菲後，他不想再次因沉默而讓重要的人離開。",
+      "reflection": "坦白不保證得到想要的答案，卻能避免關係永遠停在沒說出口的地方。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e13-return-kindness",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "她曾在我最需要的時候拉住我；接下來，輪到我回應她想要的生活。",
+      "originalQuote": "一番必要な時に僕を引っ張り上げてくれた彼女に、今度は僕が応える番だ。",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "source": "動畫第 2 季第 13 話〈夢想之家〉",
+      "scene": "得到希露菲的幫助後，魯迪開始思考婚姻不是一句承諾，而是一連串需要共同討論的生活。",
+      "reflection": "感謝若只停在心裡，對方感受不到；回應要落進日常安排。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e15-home-table",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "有地方可以回去，有喜歡的人一起吃飯——原來平凡就是我一直想要的幸福。",
+      "originalQuote": "帰る場所があって、好きな人と一緒にご飯を食べる——それが僕のずっと欲しかった幸せなんだ。",
+      "theme": "平凡的幸福",
+      "tags": [
+        "活在當下"
+      ],
+      "source": "動畫第 2 季第 15 話〈遙遠〉",
+      "scene": "成家後，魯迪第一次清楚感受到固定的歸處與共同生活有多珍貴。",
+      "reflection": "幸福不只在大事件裡，也在每天能重複、卻不該被視為理所當然的事。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e16-family-slowly",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "家人不會只因為是家人就自然親近；沒關係，我們可以慢慢學會相處。",
+      "originalQuote": "家族だからって自然に親しくなれるわけじゃない。ゆっくりやっていけばいい。",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "source": "動畫第 2 季第 16 話〈諾倫與愛夏〉",
+      "scene": "妹妹們住進家裡後，魯迪接受家人之間也需要界線、時間與重新認識。",
+      "reflection": "血緣不是免除溝通的通行證，願意慢慢來本身就是一種負責。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e17-closed-door-reason",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有人故意把自己關起來；走不出房門的人，也有他走不出的理由。",
+      "originalQuote": "好きで自分を閉じ込めている奴なんていない。部屋から出られない奴には、出られない理由がある。",
+      "theme": "低潮與陪伴",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "source": "動畫第 2 季第 17 話〈哥哥的心情〉",
+      "scene": "諾倫把自己關在房裡，勾起魯迪前世長期繭居的記憶。",
+      "reflection": "理解原因不代表放任，而是先停止用責罵處理一個已經很痛的人。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e17-stay-present",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "我也許還不知道怎麼幫你，但我可以先留下來，不消失，也不逼你立刻好起來。",
+      "originalQuote": "どうやって助ければいいか分からないけど、ここにいることはできる。消えないし、無理に立ち直らせようともしない。",
+      "theme": "低潮與陪伴",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "source": "動畫第 2 季第 17 話〈哥哥的心情〉",
+      "scene": "面對諾倫的封閉，魯迪沒有找到漂亮答案，只選擇在門內陪著她。",
+      "reflection": "有時候陪伴的價值，不是把問題解掉，而是讓對方不用獨自承受。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e18-ordinary-progress",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "在相似的日子裡仍一步一步向前，就是我上一段人生從未得到的生活。",
+      "originalQuote": "似たような毎日でも、一歩ずつ前に進んでいる。これが前の人生では手に入らなかった生活だ。",
+      "theme": "平凡的幸福",
+      "tags": [
+        "活在當下"
+      ],
+      "source": "動畫第 2 季第 18 話〈轉折點 3〉",
+      "scene": "魯迪看著逐漸完整的家庭，理解平穩而持續的日常就是幸福。",
+      "reflection": "成長通常沒有戲劇性的配樂，而是今天仍比昨天多承擔一點。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e18-can-go",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "我不是沒有能力前往，只是在害怕代價；既然家人需要我，我就做出選擇。",
+      "originalQuote": "行けないんじゃない、代償が怖いだけだ。家族が僕を必要としているなら、僕は選ぶ。",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "source": "動畫第 2 季第 18 話〈轉折點 3〉",
+      "scene": "在妻子即將生產與父母需要救援之間掙扎後，魯迪決定前往貝卡利特大陸。",
+      "reflection": "艱難的選擇沒有毫無代價的版本，只能誠實承認自己要守住什麼。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e21-eternal-teacher",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "無論過了多久，當初教我跨出門、看見世界的人，永遠是我的老師。",
+      "originalQuote": "どれだけ時間が経っても、僕を家の外に連れ出し、世界を見せてくれた人は、永遠に僕の師匠です。",
+      "theme": "感謝與尊敬",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "動畫第 2 季第 21 話〈第六階層的魔法陣〉",
+      "scene": "重逢後的實力早已改變，但魯迪仍堅持以老師稱呼洛琪希。",
+      "reflection": "真正的尊敬不取決於現在誰更強，而是記得對方曾替自己打開哪一扇門。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e22-answer-trust",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "那是父親的覺悟，也是他交給我的信任；我能做的，就是好好回應。",
+      "originalQuote": "それは父の覚悟であり、僕への信頼だ。僕にできるのは、それにしっかり応えることだ。",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "source": "動畫第 2 季第 22 話〈父母〉",
+      "scene": "決戰前理解保羅的安排不只是命令，而是把最重要的責任交給兒子。",
+      "reflection": "被信任不是被要求完美，而是在關鍵時刻知道自己該站在哪裡。",
+      "spoiler": "動畫第二季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e23-imperfect-choice",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "與其日後反覆後悔沒做，我寧願承認自己並不完美，仍為選擇負責。",
+      "originalQuote": "後になって「あの時やっておけば」と後悔するくらいなら、完璧じゃないと認めた上で、選択の責任を取る方がいい。",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "source": "動畫第 2 季第 23 話〈回家吧〉",
+      "scene": "失去父親、面對新的家庭關係時，魯迪選擇不把矛盾藏在漂亮話後面。",
+      "reflection": "負責不是證明自己永遠正確，而是不逃避選擇造成的影響。",
+      "spoiler": "動畫第二季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e24-inner-sword",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "想守護重要的人，先在心裡握住一把劍；但別把決心誤認成自己已經足夠強大。",
+      "originalQuote": "大切な人を守りたいなら、まず心の中に剣を持て。でも、決意を「自分が強くなった」と勘違いするな。",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "source": "動畫第 2 季第 24 話〈繼承〉",
+      "scene": "魯迪向妹妹說明，守護需要心中的準備，也需要對自己能力保持清醒。",
+      "reflection": "決心是行動的起點，不是免除學習、準備與求助的理由。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e24-grow-slowly",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "大人不是某天突然完成的；是在一次次失敗和煩惱裡，慢慢長出來的。",
+      "originalQuote": "大人はある日突然完成するもんじゃない。失敗や悩みを繰り返しながら、少しずつ成長していくもんだ。",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "source": "動畫第 2 季第 24 話〈繼承〉",
+      "scene": "在保羅墓前，魯迪承認自己沒有好好當過兒子，也接受往後仍會繼續犯錯。",
+      "reflection": "成熟不是不犯錯，而是能看見自己的不足，下一次多負責一點。",
+      "spoiler": "動畫第二季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s3e4-fear-into-work",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "害怕再次失去，就把恐懼變成今天能完成的一件事。",
+      "originalQuote": "また失うのが怖いなら、その恐怖を今日できることに変えればいい。",
+      "theme": "失去與守護",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "source": "動畫第 3 季第 4 話〈水王級魔術師〉",
+      "scene": "為避免家人再次遇險，魯迪持續研究吸魔石、義手並學習更高階魔術。",
+      "reflection": "焦慮最有用的出口，不是反覆想像最壞結果，而是準備下一個可行步驟。",
+      "spoiler": "動畫第三季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://us.oricon-group.com/news/9061/",
+        "https://tricast.org/mushokutensei3-04/"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s3e4-one-by-one",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "不用急著證明自己，把眼前能做的事一件一件完成就好。",
+      "originalQuote": "急いで自分を証明する必要はない。目の前のことを一つずつ終わらせていけばいい。",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "source": "動畫第 3 季第 4 話〈水王級魔術師〉",
+      "scene": "魯迪鼓勵茱麗不用著急，也像是在提醒因害怕失去而停不下來的自己。",
+      "reflection": "長期改變靠的不是一口氣衝完，而是願意把下一件小事做完。",
+      "spoiler": "動畫第三季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://tricast.org/mushokutensei3-04/"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-novel-v14-walk-with-uncertain-cure",
+      "speaker": "魯迪烏斯（與七星）",
+      "speakerRole": "character",
+      "adaptedQuote": "陪一個人走一段不保證有結果的路，本身就是一種答案——它說明了，你選擇不要讓對方一個人面對。",
+      "originalQuote": "",
+      "theme": "低潮與陪伴",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "source": "輕小說第 14 卷",
+      "scene": "同伴七星突然罹患罕見重病，魯迪烏斯不確定治不治得好，還是決定帶著她跨越大陸尋找可能的解方，過程中意外從一個乞丐身上得到關鍵線索。",
+      "reflection": "很多時候猶豫要不要出手幫忙，是因為不確定幫不幫得上；但陪伴的意義，有時候不在結果，而在『沒有讓對方一個人扛』這件事本身。",
+      "spoiler": "小說第 14 卷（動畫尚未演到）",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.kashiwa1969.online/novel-mushokutensei-14-review/",
+        "https://note.com/kashiwa1969/n/n1b785995e443"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-novel-v15-future-self-warning",
+      "speaker": "魯迪烏斯（與未來的自己）",
+      "speakerRole": "character",
+      "adaptedQuote": "如果有機會看到『再這樣下去會變成什麼樣子』，那就是提醒自己現在還來得及轉彎的時候。",
+      "originalQuote": "",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "source": "輕小說第 15 卷",
+      "scene": "魯迪烏斯遇見一位從未來旅行回來的老人，發現對方竟是失去了所有重要之人以後的自己。",
+      "reflection": "大部分人不會真的遇到未來的自己，但生活裡常常有類似的警訊，只是選擇不去看。看懂警訊、及早調整，比事後才後悔便宜多了。",
+      "spoiler": "小說第 15 卷重大情節（動畫尚未演到）",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://forum.gamer.com.tw/C.php?bsn=46004&snA=414",
+        "https://bookmeter.com/books/11997445"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-novel-v15-face-the-unwinnable-fight",
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "有些仗，開打之前就知道贏面很小；但逃避那一仗，代價往往比輸掉還要更大。",
+      "originalQuote": "",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "source": "輕小說第 15 卷",
+      "scene": "為了不重蹈未來自己的覆轍，魯迪烏斯決定正面挑戰幾乎不可能打贏的龍神奧爾斯帝德，也鼓起勇氣寫信給五年沒有聯絡的艾莉絲。",
+      "reflection": "拖延真正重要的對話或挑戰，往往不是因為沒時間，而是害怕面對可能的失敗。但拖得越久，回頭的路只會越難走。",
+      "spoiler": "小說第 15 卷重大情節（動畫尚未演到）",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://forum.gamer.com.tw/C.php?bsn=46004&snA=414",
+        "https://bookmeter.com/books/11997445"
+      ],
+      "addedAt": "2026-07-23"
+    }
+  ]
+}

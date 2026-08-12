@@ -1,0 +1,21 @@
+{
+  "description": "名言主題標籤白名單。每則語錄可掛 1-3 個標籤；不在此清單的標籤會被 validate 擋下。要新增標籤請先改這個檔案。",
+  "tags": [
+    { "slug": "resilience",   "name": "面對挫折",   "description": "跌倒、失敗、低潮當下怎麼撐住"},
+    { "slug": "restart",      "name": "重新開始",   "description": "重來一次、重生、翻篇" },
+    { "slug": "courage",      "name": "勇氣與恐懼", "description": "害怕但還是往前走" },
+    { "slug": "growth",       "name": "努力與成長", "description": "練習、累積、突破極限" },
+    { "slug": "identity",     "name": "自我認同",   "description": "我是誰、為自己而活、接納自己" },
+    { "slug": "family",       "name": "家人",       "description": "親情、家庭、傳承" },
+    { "slug": "friendship",   "name": "友情與信任", "description": "夥伴、team、信任與理解" },
+    { "slug": "love",         "name": "愛與陪伴",   "description": "愛、陪伴、連結、同理" },
+    { "slug": "work",         "name": "職場與專業", "description": "工作、專業、競爭、經營" },
+    { "slug": "leadership",   "name": "領導與責任", "description": "帶人、扛責任、使命" },
+    { "slug": "choice",       "name": "選擇與代價", "description": "取捨、犧牲、後果" },
+    { "slug": "dream",        "name": "夢想與初心", "description": "信念、理想、不忘為什麼開始" },
+    { "slug": "letting-go",   "name": "放下與告別", "description": "放手、和解、道別、遺憾" },
+    { "slug": "present",      "name": "活在當下",   "description": "時間、當下、平凡的幸福" },
+    { "slug": "reality",      "name": "人性與現實", "description": "看清現實、人性、真相" },
+    { "slug": "hope",         "name": "希望",       "description": "還有明天、光、相信會更好" }
+  ]
+}

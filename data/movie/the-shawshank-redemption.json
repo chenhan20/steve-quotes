@@ -1,0 +1,48 @@
+{
+  "work": {
+    "slug": "the-shawshank-redemption",
+    "title": "刺激1995",
+    "type": "movie",
+    "year": 1994,
+    "originalLang": "en"
+  },
+  "quotes": [
+    {
+      "id": "sr-andy-hope",
+      "speaker": "安迪・杜弗倫",
+      "speakerRole": "character",
+      "adaptedQuote": "希望是美好的，也許是人間至善，而美好的事物永不消逝。",
+      "originalQuote": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
+      "theme": "希望與信念",
+      "tags": [
+        "希望",
+        "夢想與初心"
+      ],
+      "scene": "安迪成功逃獄後，在寫給老友瑞德的信中，留下了這句對希望的終極詮釋，鼓勵瑞德不要放棄對自由的嚮往。",
+      "reflection": "哪怕身處黑暗的低谷與重重的枷鎖中，心懷希望的人永遠能在靈魂深處保留一片光亮，並最終找到出路。",
+      "spoiler": "電影後半段情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "sr-andy-living",
+      "speaker": "安迪・杜弗倫",
+      "speakerRole": "character",
+      "adaptedQuote": "人生只有兩種選擇：要麼忙著活，要麼趕著去死。",
+      "originalQuote": "Get busy living, or get busy dying.",
+      "theme": "生命態度",
+      "tags": [
+        "活在當下"
+      ],
+      "scene": "安迪與瑞德在監獄操場上談論未來與自由時，安迪表達了即便身處牢籠，依然要為自己所渴望的生命狀態做出抉擇。",
+      "reflection": "被動順從命運的擺佈只是緩慢的凋零，主動為理想邁出腳步才是真正的活著。每一天，你都在做出選擇。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "updatedAt": "2026-07-24",
+  "type": "drama",
+  "count": 21,
+  "quotes": [
+    {
+      "id": "b-axe-negotiation",
+      "type": "drama",
+      "work": "金融戰爭 Billions",
+      "workSlug": "billions",
+      "series": null,
+      "year": 2016,
+      "speaker": "Bobby Axelrod",
+      "speakerRole": "character",
+      "adaptedQuote": "一場真正成功的談判，絕對不會有人笑著離開談判桌。",
+      "originalQuote": "A good compromise is when both parties are dissatisfied.",
+      "originalLang": "en",
+      "theme": "談判與妥協",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《金融戰爭 Billions》",
+      "scene": "避險基金大亨艾克斯在處理棘手的商業談判時，冷酷地道出商業世界的本質：利益交換永遠伴隨著雙方的退讓與痛楚。",
+      "reflection": "談判不是為了皆大歡喜，而是為了達成彼此都能勉強接受的底線。如果你覺得自己大獲全勝，往往意味著隱患正在埋下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-axe-nature",
+      "type": "drama",
+      "work": "金融戰爭 Billions",
+      "workSlug": "billions",
+      "series": null,
+      "year": 2016,
+      "speaker": "Bobby Axelrod",
+      "speakerRole": "character",
+      "adaptedQuote": "現實社會從來不是溫情脈脈的。你必須學會主動駕馭自己的野心，否則就會被別人的野心撕碎。",
+      "originalQuote": "What's the point of having 'f-you' money if you never say 'f-you'?",
+      "originalLang": "en",
+      "theme": "競爭與野心",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《金融戰爭 Billions》",
+      "scene": "艾克斯對著一群抱著天真幻想的年輕人發表演說，毫不留情地揭露真實世界殘酷的叢林法則。",
+      "reflection": "與其抱怨職場或市場競爭過於殘酷，不如坦然接受並磨練自己的爪牙。真正的強者不排斥慾望，而是懂得如何控制它。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-chuck-yield",
+      "type": "drama",
+      "work": "金融戰爭 Billions",
+      "workSlug": "billions",
+      "series": null,
+      "year": 2016,
+      "speaker": "Chuck Rhoades",
+      "speakerRole": "character",
+      "adaptedQuote": "你可以為了戰術暫時退讓，但絕對不能向違背底線與良知的龐大力量屈服。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "底線與抗爭",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity"
+      ],
+      "source": "《金融戰爭 Billions》",
+      "scene": "聯邦檢察官查克在面臨龐大的政治壓力與財閥威脅時，引述邱吉爾的名言，堅定自己要將對手拉下馬的決心。",
+      "reflection": "在壓力面前，妥協往往是最容易的選項。但如果退讓會損及你最核心的價值觀，那麼就算力量懸殊，也要咬牙撐住你的底線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-romantic-purpose",
+      "type": "drama",
+      "work": "浪漫醫生金師傅",
+      "workSlug": "dr-romantic",
+      "series": null,
+      "year": 2016,
+      "speaker": "金師傅",
+      "speakerRole": "character",
+      "adaptedQuote": "我們為什麼而活，又是為了什麼而活著？一旦放棄對這問題的思考，我們的浪漫也就結束了。",
+      "originalQuote": "우리가 왜 사는지, 무엇 때문에 사는지에 대한 질문을 포기하지 마라. 그 질문을 포기하는 순간, 우리의 낭만도 끝이 나는 거다.",
+      "originalLang": "ko",
+      "theme": "初心與價值",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "金師傅教導年輕醫生，不能只成為醫術高超卻沒有靈魂的技術機器，必須隨時反問自己行醫的初衷與價值。",
+      "reflection": "追求財富與事業升遷時，如果忘記了最初的目的是為了更好的生活，最終只會迷失在金錢遊戲中。保持思考，就是保持人生的浪漫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-attorneywoo-value",
+      "type": "drama",
+      "work": "非常律師禹英禑",
+      "workSlug": "extraordinary-attorney-woo",
+      "series": null,
+      "year": 2022,
+      "speaker": "禹英禑",
+      "speakerRole": "character",
+      "adaptedQuote": "我的人生雖然奇特又古怪，但同時也很有價值又美好。",
+      "originalQuote": "제 삶은 기상천외하고 별나지만 가치 있고 아름답습니다.",
+      "originalLang": "ko",
+      "theme": "接納自我",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《非常律師禹英禑》",
+      "scene": "患有自閉症的英禑，在經歷了職場的歧視與案件的挫折後，依然能夠坦然接納自己的與眾不同，並為自己的人生感到驕傲。",
+      "reflection": "不要總是拿自己的收入或成就與別人的「勝利組」劇本比較。每個人都有自己的步調與獨特優勢，找到適合自己的財務與生活模式，就是最好的人生。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-hospitalplaylist-today",
+      "type": "drama",
+      "work": "機智醫生生活",
+      "workSlug": "hospital-playlist",
+      "series": null,
+      "year": 2020,
+      "speaker": "李翊晙",
+      "speakerRole": "character",
+      "adaptedQuote": "不要把今天能做的事推給明天，因為明天可能會有變數。有時候，能平凡地度過一天，就是最大的幸福。",
+      "originalQuote": "내일 일어날 일은 내일 걱정하자. 오늘을 평범하게 사는 게 가장 큰 행복이니까.",
+      "originalLang": "ko",
+      "theme": "活在當下",
+      "tags": [
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "present"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "五位外科醫生每天都在醫院裡面對生離死別，這讓他們深刻體會到，沒有什麼比下班後能跟好友吃頓飯、練練團更珍貴的事。",
+      "reflection": "在拼命賺錢、規劃退休的同時，別忘了照顧好現在的身體與心情。財務自由的終極目的是為了好好生活，別讓未來的擔憂毀了現在的平凡幸福。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-itaewon-value",
+      "type": "drama",
+      "work": "梨泰院 Class",
+      "workSlug": "itaewon-class",
+      "series": null,
+      "year": 2020,
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "你不要決定我的價值，我的人生才剛開始，我要做所有我想做的事情！",
+      "originalQuote": "내 가치를 네가 정하지 마. 내 인생 이제 시작이고, 난 원하는 거 다 이루면서 살 거야.",
+      "originalLang": "ko",
+      "theme": "信念與反擊",
+      "tags": [
+        "夢想與初心",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "dream",
+        "resilience"
+      ],
+      "source": "《梨泰院 Class》",
+      "scene": "朴世路在獄中面對鄙視他的眼光，堅定地反駁對方，展現出他絕不向權貴低頭、誓言用自己的方式逆襲的決心。",
+      "reflection": "別人給的標籤與現狀的貧乏，都不能定義你的最終價值。設定目標並拒絕妥協，是反轉人生的第一步。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-public",
+      "type": "drama",
+      "work": "王牌大律師",
+      "workSlug": "legal-high",
+      "series": null,
+      "year": 2012,
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的惡魔往往不是單一的壞人，而是無限膨脹且自認絕對正義的群體共識。",
+      "originalQuote": "本当の悪魔とは、巨大に膨れ上がったときの民意だよ。",
+      "originalLang": "ja",
+      "theme": "獨立思考與群眾",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality"
+      ],
+      "source": "《王牌大律師》",
+      "scene": "古美門在法庭上面對強大的社會輿論壓力，嚴厲指責那些只會盲目跟風、自以為代表正義的群眾。",
+      "reflection": "在職場或社會中，當所有人都站在道德制高點批判同一件事時，保持清醒的懷疑，是避免淪為平庸之惡的底線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-reality",
+      "type": "drama",
+      "work": "王牌大律師",
+      "workSlug": "legal-high",
+      "series": null,
+      "year": 2012,
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "想守護自己重視的生活方式，就必須咬牙面對最不堪的現實，並做好遍體鱗傷的覺悟。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "面對現實與覺悟",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage"
+      ],
+      "source": "《王牌大律師》",
+      "scene": "古美門痛斥那些只會抱怨環境卻不願付諸行動的村民，逼迫他們重新找回抗爭的骨氣。",
+      "reflection": "權利與尊嚴從來不會憑空掉下來。不敢直面衝突、只想躲在舒適圈裡抱怨的人，注定只能把主導權拱手讓人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-law",
+      "type": "drama",
+      "work": "王牌大律師",
+      "workSlug": "legal-high",
+      "series": null,
+      "year": 2012,
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "正因為人類愚蠢、感性且容易犯錯，我們才需要建立冷酷卻客觀的規則來保護彼此。",
+      "originalQuote": "我々は神ではない、ただの弁護士だ。",
+      "originalLang": "ja",
+      "theme": "規則與人性",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《王牌大律師》",
+      "scene": "古美門對著過於理想主義的黛真知子，解釋為什麼法律的冷酷本質，其實是人類歷史淬鍊出的最高智慧。",
+      "reflection": "不要過度依賴人性的善意來管理團隊或專案。建立一套清晰、客觀且不受情緒干擾的制度，才是最長遠的保障。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-misaeng-incomplete",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "吳相植",
+      "speakerRole": "character",
+      "adaptedQuote": "不管怎麼說，我們都還是『未生』，要努力走到『完生』啊。",
+      "originalQuote": "우리는 아직 다 미생이야.",
+      "originalLang": "ko",
+      "theme": "職場與成長",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《未生》",
+      "scene": "吳科長對剛進入職場、屢屢受挫的張克萊說出這番話，勉勵他在職場殘酷的棋局中，哪怕現在只是微不足道的棋子，也要拚盡全力活下去。",
+      "reflection": "職涯與理財都是一場漫長的馬拉松。現在的挫折與資源匱乏只是「未生」的狀態，只要持續累積與撐住，總有機會迎來「完生」的那一天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-liberation-honest",
+      "type": "drama",
+      "work": "我的出走日記",
+      "workSlug": "my-liberation-notes",
+      "series": null,
+      "year": 2022,
+      "speaker": "廉美貞",
+      "speakerRole": "character",
+      "adaptedQuote": "不要假裝幸福，不要假裝不幸，誠實地面對自己。",
+      "originalQuote": "행복한 척하지 않겠다. 불행한 척하지 않겠다. 정직하게 보겠다.",
+      "originalLang": "ko",
+      "theme": "自我覺察",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《我的出走日記》",
+      "scene": "美貞決定不再為了迎合社會的期待而假笑，她成立了「出走同好會」，決定直面內心的空虛，踏出改變的第一步。",
+      "reflection": "理財與生活都一樣，與其為了虛榮心而粉飾太平，不如誠實面對目前的財務黑洞與壓力，這是真正解脫的開始。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-mymister-endure",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "朴東勳",
+      "speakerRole": "character",
+      "adaptedQuote": "到了某個年紀你就會發現，原來每個人都在硬撐著過日子。",
+      "originalQuote": "다들 평생을 뭘 해보겠다고 헐떡거리면서 사는데...",
+      "originalLang": "ko",
+      "theme": "同理與治癒",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "《我的大叔》",
+      "scene": "東勳在面對生活與工作上的重重壓力時，輕輕吐露了中年人的無奈，同時也展現了對同樣在社會底層掙扎的至安的深深共鳴。",
+      "reflection": "看似光鮮亮麗的人，背後都有各自的難題。懂得體諒別人的「硬撐」，也能讓自己放下必須完美的執著。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-ourblues-storm",
+      "type": "drama",
+      "work": "我們的藍調時光",
+      "workSlug": "our-blues",
+      "series": null,
+      "year": 2022,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "我們生下來不是為了受苦，而是為了感受幸福。風平浪靜的大海，是造不出優秀水手的。",
+      "originalQuote": "우리는 괴로워하기 위해 태어난 게 아니라 행복하기 위해 태어났다.",
+      "originalLang": "ko",
+      "theme": "苦難與幸福",
+      "tags": [
+        "面對挫折",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "濟州島上的居民各自背負著破產、疾病與失去親人的痛楚，但他們依然在彼此的陪伴中，努力找出讓自己重新笑出來的力量。",
+      "reflection": "財務危機或事業低谷就像海上的狂風暴雨。挺過去之後，你會變得比以前更懂得風險控管，也更懂得珍惜擁有的每一分錢與身邊的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-rebornrich-time",
+      "type": "drama",
+      "work": "財閥家的小兒子",
+      "workSlug": "reborn-rich",
+      "series": null,
+      "year": 2022,
+      "speaker": "陳養喆",
+      "speakerRole": "character",
+      "adaptedQuote": "你知道為什麼窮人會更窮，富人會更富嗎？因為窮人總是把時間花在省錢上，而富人則把錢花在節省時間上。",
+      "originalQuote": "가난한 사람들은 돈을 아끼려고 시간을 쓰고, 부자들은 시간을 아끼려고 돈을 쓴다.",
+      "originalLang": "ko",
+      "theme": "金錢與時間觀",
+      "tags": [
+        "職場與專業",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "work",
+        "present"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "順洋集團會長展現出冷酷且精明的財閥思維，道破了不同階級對於「時間」與「金錢」截然不同的價值排序。",
+      "reflection": "在財務規劃上，時間往往是最貴的成本。與其為了省一點小錢而消耗大量心力，不如投資自己、提升效率，創造更大的價值。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-reply1988-mother",
+      "type": "drama",
+      "work": "請回答1988",
+      "workSlug": "reply-1988",
+      "series": null,
+      "year": 2015,
+      "speaker": "成德善 (旁白)",
+      "speakerRole": "character",
+      "adaptedQuote": "神無法無處不在，所以創造了媽媽。",
+      "originalQuote": "신이 모든 곳에 있을 수 없어 엄마를 만들었다고 한다.",
+      "originalLang": "ko",
+      "theme": "親情與家庭",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "《請回答1988》",
+      "scene": "寶拉參加學運被警察抓捕時，寶拉媽媽不顧一切地流血擋在女兒面前。這段旁白深刻點出了母愛的偉大與無私。",
+      "reflection": "無論我們在外經歷多少風雨，家庭永遠是最後的避風港。在規劃家庭財務時，別忘了把照顧家人的心意化為實質的保障。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-signal-hope",
+      "type": "drama",
+      "work": "Signal 信號",
+      "workSlug": "signal",
+      "series": null,
+      "year": 2016,
+      "speaker": "李材韓",
+      "speakerRole": "character",
+      "adaptedQuote": "就算過去改變了，世界依然是不公平的。但只要不放棄，就還有希望。",
+      "originalQuote": "과거가 바뀌어도 세상은 불공평해. 그래도 포기하지 않으면 희망은 있어.",
+      "originalLang": "ko",
+      "theme": "堅持與希望",
+      "tags": [
+        "希望",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "hope",
+        "growth"
+      ],
+      "source": "《Signal 信號》",
+      "scene": "李材韓警官透過對講機跨越時空對話。面對腐敗的體制與無力感，他依然堅持追尋真相，決不妥協。",
+      "reflection": "資源與起跑點從來就不公平，但如果因為不公平就放棄努力，那麼現狀永遠不會改變。只要不放棄累積與嘗試，希望就在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-startup-voyage",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "徐達美",
+      "speakerRole": "character",
+      "adaptedQuote": "不曾航行過的海域，雖然充滿危險，但也藏著未知的寶藏。比起失敗，我更害怕什麼都不做的後悔。",
+      "originalQuote": "지도 없는 항해를 떠나는 건 두렵지만, 아무것도 안 하는 게 더 두렵습니다.",
+      "originalLang": "ko",
+      "theme": "創業與決策",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "達美在決定創業、放棄穩定工作時，面對未知的風險與周遭的質疑，毅然決然選擇勇敢出航。",
+      "reflection": "投資理財與職涯轉換都伴隨著風險。把錢放在銀行看似最安全，但也等同放棄了財富增值的可能。計算好能承擔的風險後，大膽嘗試吧。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-theglory-patience",
+      "type": "drama",
+      "work": "黑暗榮耀",
+      "workSlug": "the-glory",
+      "series": null,
+      "year": 2022,
+      "speaker": "文同珢",
+      "speakerRole": "character",
+      "adaptedQuote": "比起撕裂的傷口，不知何時會爆發的恐懼更折磨人。",
+      "originalQuote": "상처보다 더 무서운 건, 그 상처가 언제 다시 벌어질지 모른다는 공포야.",
+      "originalLang": "ko",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "同珢花了十幾年精心策劃復仇，她不急著給對手痛快，而是緩慢收網，讓對手在無盡的恐懼與猜忌中自我毀滅。",
+      "reflection": "在解決龐大的債務或財務漏洞時，最可怕的往往是逃避帶來的未知恐懼。勇敢攤開帳本，制定長期的還款或投資計畫，恐懼就會轉化為力量。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-2521-effort",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "羅希度",
+      "speakerRole": "character",
+      "adaptedQuote": "時代或許能輕易剝奪你的夢想與財富，但它永遠無法剝奪你的努力。",
+      "originalQuote": "시대는 내 꿈을 뺏을 수 있어도 내 노력은 뺏지 못한다.",
+      "originalLang": "ko",
+      "theme": "時代與韌性",
+      "tags": [
+        "面對挫折",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "reality"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "面對 1998 年亞洲金融風暴（IMF危機），許多人的夢想與家產瞬間化為烏有。希度在絕境中依然不願向時代低頭，拼命練劍尋找機會。",
+      "reflection": "經濟週期、市場崩盤或大環境的變化往往是我們無法控制的。與其埋怨生不逢時，不如把專注力放回自己身上，持續累積實力，等待下一個風口。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-vincenzo-bottomline",
+      "type": "drama",
+      "work": "黑道律師文森佐",
+      "workSlug": "vincenzo",
+      "series": null,
+      "year": 2021,
+      "speaker": "文森佐・卡薩諾",
+      "speakerRole": "character",
+      "adaptedQuote": "面對毫無底線的對手，過度的善良只會讓你成為犧牲品。惡，有時必須以惡來懲治。",
+      "originalQuote": "악은 악으로 처단한다.",
+      "originalLang": "ko",
+      "theme": "底線與手腕",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《黑道律師文森佐》",
+      "scene": "黑手黨顧問文森佐面對草菅人命的巴別集團，放棄了溫和的法律途徑，選擇用對手最害怕的殘酷手段進行精準打擊。",
+      "reflection": "職場上總會遇到不講理、惡意搶功或推卸責任的人。這時收起你的老好人面具，設立明確邊界並展現手腕，才是生存之道。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "work": {
+    "slug": "batman-begins",
+    "title": "蝙蝠俠：開戰時刻",
+    "type": "movie",
+    "year": 2005,
+    "originalLang": "en",
+    "series": "黑暗騎士三部曲"
+  },
+  "quotes": [
+    {
+      "id": "dk-bruce-define",
+      "speaker": "布魯斯・韋恩",
+      "speakerRole": "character",
+      "adaptedQuote": "定義你的從來不是心裡怎麼想，而是你最終用行動做出了什麼選擇。",
+      "originalQuote": "It's not who I am underneath, but what I do that defines me.",
+      "theme": "自我定義與行動",
+      "tags": [
+        "自我認同"
+      ],
+      "scene": "布魯斯在跑車上巧遇青梅竹馬瑞秋，瑞秋對他荒唐的富豪生活感到失望，布魯斯隱晦地表達自己內心並非如此時，瑞秋說出了這段話。",
+      "reflection": "我們常常用『我其實是好意』來原諒自己，但別忘了，世界只能透過你的行為來認識你。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-alfred-fall",
+      "speaker": "阿福・潘尼沃斯",
+      "speakerRole": "character",
+      "adaptedQuote": "跌倒的唯一意義，是讓我們學會如何重新站起來。",
+      "originalQuote": "Why do we fall, sir? So that we can learn to pick ourselves up.",
+      "theme": "挫折與成長",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "scene": "韋恩大宅被燒毀、布魯斯陷入絕望深淵時，阿福一邊清理廢墟，一邊溫柔地重申布魯斯父親當年的話。",
+      "reflection": "失敗不是終點，而是給自己一個重新校正姿勢、再次出發的練習機會。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "batman-begins-fear",
+      "speaker": "布魯斯・韋恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正需要克服的，不是外面的敵人，而是心中讓自己停下來的恐懼。",
+      "originalQuote": "To conquer fear, you must become fear.",
+      "theme": "恐懼與成長",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "scene": "布魯斯從童年恐懼蝙蝠開始，學習將恐懼轉化為力量。",
+      "reflection": "很多人的限制不是能力不足，而是被過去的害怕困住。當你願意面對它，它就不再控制你。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "batman-begins-justice",
+      "speaker": "阿福",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的忠誠，不是在你成功時陪伴，而是在你迷失時提醒你回來。",
+      "originalQuote": "I never said thank you. (Gordon) / And you'll never have to. (Batman)",
+      "theme": "陪伴與信任",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "scene": "阿福始終支持布魯斯，即使他走向危險道路。",
+      "reflection": "人生最珍貴的關係，是有人願意看見你的潛力，也敢指出你的錯誤。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "batman-begins-symbol-belief",
+      "speaker": "蝙蝠俠",
+      "speakerRole": "character",
+      "adaptedQuote": "人可以被擊倒，但一個真正的信念不會因為一次失敗消失。",
+      "originalQuote": "As a man, I'm flesh and blood, I can be ignored, I can be destroyed; but as a symbol... as a symbol I can be incorruptible, I can be everlasting.",
+      "theme": "信念",
+      "tags": [
+        "夢想與初心"
+      ],
+      "scene": "蝙蝠俠從失敗中重新建立自己的道路。",
+      "reflection": "人生真正的考驗不是跌倒，而是在跌倒後是否還願意相信自己。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

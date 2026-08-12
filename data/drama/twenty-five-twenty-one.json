@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "twenty-five-twenty-one",
+    "title": "二十五，二十一",
+    "type": "drama",
+    "year": 2022,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-2521-effort",
+      "speaker": "羅希度",
+      "speakerRole": "character",
+      "adaptedQuote": "時代或許能輕易剝奪你的夢想與財富，但它永遠無法剝奪你的努力。",
+      "originalQuote": "시대는 내 꿈을 뺏을 수 있어도 내 노력은 뺏지 못한다.",
+      "theme": "時代與韌性",
+      "tags": [
+        "面對挫折",
+        "人性與現實"
+      ],
+      "scene": "面對 1998 年亞洲金融風暴（IMF危機），許多人的夢想與家產瞬間化為烏有。希度在絕境中依然不願向時代低頭，拼命練劍尋找機會。",
+      "reflection": "經濟週期、市場崩盤或大環境的變化往往是我們無法控制的。與其埋怨生不逢時，不如把專注力放回自己身上，持續累積實力，等待下一個風口。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

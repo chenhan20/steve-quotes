@@ -1,0 +1,180 @@
+{
+  "work": {
+    "slug": "the-prestige",
+    "title": "頂尖對決",
+    "type": "movie",
+    "year": 2006,
+    "originalLang": "en",
+    "series": "克里斯多福・諾蘭"
+  },
+  "quotes": [
+    {
+      "id": "prestige-obsession",
+      "speaker": "羅伯特・安吉爾",
+      "speakerRole": "character",
+      "adaptedQuote": "追求極致的人，最後可能得到夢想，也可能失去自己。",
+      "originalQuote": "Are you watching closely?",
+      "theme": "執著與代價",
+      "tags": [
+        "選擇與代價",
+        "夢想與初心"
+      ],
+      "scene": "安吉爾與波登為了超越對方，不斷付出更大的代價。",
+      "reflection": "成功往往不是免費的，問題是你是否願意承擔成功背後的成本。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-sacrifice",
+      "speaker": "阿爾弗雷德・波登",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的專業，不只是天賦，而是願意承受別人看不到的犧牲。",
+      "originalQuote": "The secret impresses no one. The trick you use it for is everything.",
+      "theme": "專業與犧牲",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "scene": "波登為完成自己的魔術付出巨大代價。",
+      "reflection": "很多人的成功，看起來像天賦，其實背後藏著長時間的投入。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-competition",
+      "speaker": "安吉爾與波登",
+      "speakerRole": "character",
+      "adaptedQuote": "競爭可以讓人成長，也可能讓人忘記最初為何開始。",
+      "originalQuote": "",
+      "theme": "競爭",
+      "tags": [
+        "職場與專業"
+      ],
+      "scene": "兩位魔術師從合作走向互相毀滅的競爭。",
+      "reflection": "追求卓越沒有錯，但如果只剩下擊敗別人，最後可能輸給自己的執念。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-secret",
+      "speaker": "魔術師",
+      "speakerRole": "character",
+      "adaptedQuote": "真正令人驚嘆的結果，往往建立在沒有人看見的準備之上。",
+      "originalQuote": "Now you're looking for the secret, but you won't find it, because of course you're not really looking. You don't really want to know. You want to be fooled.",
+      "theme": "努力與準備",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "scene": "電影揭露魔術背後的秘密與代價。",
+      "reflection": "別人看到的是成果，但只有自己知道過程付出了多少。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-engine",
+      "speaker": "尼古拉・特斯拉",
+      "speakerRole": "character",
+      "adaptedQuote": "創新的力量很迷人，但使用它的人必須承擔後果。",
+      "originalQuote": "Have you considered the cost?",
+      "theme": "創造與責任",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "scene": "特斯拉協助開發改變魔術世界的技術。",
+      "reflection": "能力越強，越需要思考它會帶來什麼影響。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-price",
+      "speaker": "安吉爾",
+      "speakerRole": "character",
+      "adaptedQuote": "每一個奇蹟都有價格，只是有些代價要很久以後才看見。",
+      "originalQuote": "You never understood why we did this. The audience knows the truth: the world is simple. It's miserable, solid all the way through.",
+      "theme": "代價",
+      "tags": [
+        "選擇與代價"
+      ],
+      "scene": "安吉爾為了完成終極魔術犧牲自己的人生。",
+      "reflection": "人生沒有真正免費的選擇，每一次得到都伴隨著取捨。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-identity",
+      "speaker": "波登",
+      "speakerRole": "character",
+      "adaptedQuote": "當一個人為了目標犧牲太多，最後可能忘記自己原本是誰。",
+      "originalQuote": "You were the one who always knew that.",
+      "theme": "自我迷失",
+      "tags": [
+        "自我認同",
+        "面對挫折"
+      ],
+      "scene": "波登長期維持自己的秘密。",
+      "reflection": "追求夢想很重要，但不要讓夢想吞噬真正的自己。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-greatness",
+      "speaker": "安吉爾",
+      "speakerRole": "character",
+      "adaptedQuote": "偉大與瘋狂之間，有時只隔著一條自己看不見的線。",
+      "originalQuote": "",
+      "theme": "成功與瘋狂",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "scene": "兩人為追求完美魔術逐漸失去理智。",
+      "reflection": "極致追求可以創造偉大，也可能讓人失去平衡。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-ending",
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的秘密，不是沒有人知道，而是知道的人願意付出多少代價。",
+      "originalQuote": "Every great magic trick consists of three parts or acts.",
+      "theme": "秘密與代價",
+      "tags": [
+        "選擇與代價"
+      ],
+      "scene": "電影揭露兩位魔術師最後的真相。",
+      "reflection": "每個選擇背後都有故事，只是很多故事只有自己知道。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

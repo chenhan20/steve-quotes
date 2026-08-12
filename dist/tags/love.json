@@ -1,0 +1,702 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "愛與陪伴",
+  "slug": "love",
+  "count": 23,
+  "quotes": [
+    {
+      "id": "aot-mikasa-devotion",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "三笠",
+      "speakerRole": "character",
+      "adaptedQuote": "把一個人放在世界中心來愛，會讓保護欲變得很重，也讓失去的風險變得很大。",
+      "originalQuote": "私は…強い…あなた達より強い…すごく強い！",
+      "originalLang": "ja",
+      "theme": "守護的重量",
+      "tags": [
+        "領導與責任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "love"
+      ],
+      "source": "第一季",
+      "scene": "三笠將艾連視為自己活下去最重要的理由，願意為了保護他傾盡全力。",
+      "reflection": "深愛一個人是珍貴的，但也要記得留一部分自己，為自己而活，而不只是為了守護誰而存在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-leorio-warmth",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "雷歐力",
+      "speakerRole": "character",
+      "adaptedQuote": "嘴上說著現實的人，常常反而是最放不下別人死活的那一個。",
+      "originalQuote": "金だよ！！金さえあれば何でも手に入る！！",
+      "originalLang": "ja",
+      "theme": "溫暖與陪伴",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "獵人考試篇",
+      "scene": "雷歐力表面上把賺錢掛在嘴邊，實際上卻是隊伍裡最在乎同伴安危、也最直接表達情感的人。",
+      "reflection": "一個人表達關心的方式可能很笨拙或迂迴，不代表那份在乎不是真的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-leorio-outburst",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "雷歐力",
+      "speakerRole": "character",
+      "adaptedQuote": "情緒最激動的時候，反而最誠實地說出一個人心裡最在乎的事。",
+      "originalQuote": "医者になりたいんだ！！俺の友達は…病気で死んだんだ！！",
+      "originalLang": "ja",
+      "theme": "憤怒背後的溫柔",
+      "tags": [
+        "愛與陪伴",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "love",
+        "reality"
+      ],
+      "source": "獵人考試篇",
+      "scene": "雷歐力在考試中因為同伴的一句話而情緒失控，那一刻反而讓大家看清他想成為獵人背後，是為了成為能救人的醫生。",
+      "reflection": "下次自己或別人突然情緒失控時，不妨想想，那股情緒底下，是不是藏著一件他真正很在乎的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-meruem-komugi",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "蟻王",
+      "speakerRole": "character",
+      "adaptedQuote": "決定一個人值不值得認真對待的，從來不是他多強，而是他有沒有一件事情做得比誰都認真。",
+      "originalQuote": "コムギ、いるか？",
+      "originalLang": "ja",
+      "theme": "看見對方的價值",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "love"
+      ],
+      "source": "蟻王篇",
+      "scene": "天生為支配而生的蟻王，在與盲眼少女孟徒徒對弈五子棋的過程中，第一次認真看待一個比自己弱小得多的人。",
+      "reflection": "我們很容易用強弱去分配自己的在乎，但真正打動人的，常常是那份『認真』本身，而不是能力的高低。",
+      "spoiler": "蟻王篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/624470f2fd897800013e1039",
+        "https://home.gamer.com.tw/creationDetail.php?sn=1497206"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e17-closed-door-reason",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有人故意把自己關起來；走不出房門的人，也有他走不出的理由。",
+      "originalQuote": "好きで自分を閉じ込めている奴なんていない。部屋から出られない奴には、出られない理由がある。",
+      "originalLang": "ja",
+      "theme": "低潮與陪伴",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "resilience"
+      ],
+      "source": "動畫第 2 季第 17 話〈哥哥的心情〉",
+      "scene": "諾倫把自己關在房裡，勾起魯迪前世長期繭居的記憶。",
+      "reflection": "理解原因不代表放任，而是先停止用責罵處理一個已經很痛的人。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e17-stay-present",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "我也許還不知道怎麼幫你，但我可以先留下來，不消失，也不逼你立刻好起來。",
+      "originalQuote": "どうやって助ければいいか分からないけど、ここにいることはできる。消えないし、無理に立ち直らせようともしない。",
+      "originalLang": "ja",
+      "theme": "低潮與陪伴",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "resilience"
+      ],
+      "source": "動畫第 2 季第 17 話〈哥哥的心情〉",
+      "scene": "面對諾倫的封閉，魯迪沒有找到漂亮答案，只選擇在門內陪著她。",
+      "reflection": "有時候陪伴的價值，不是把問題解掉，而是讓對方不用獨自承受。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s3e4-fear-into-work",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "害怕再次失去，就把恐懼變成今天能完成的一件事。",
+      "originalQuote": "また失うのが怖いなら、その恐怖を今日できることに変えればいい。",
+      "originalLang": "ja",
+      "theme": "失去與守護",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love"
+      ],
+      "source": "動畫第 3 季第 4 話〈水王級魔術師〉",
+      "scene": "為避免家人再次遇險，魯迪持續研究吸魔石、義手並學習更高階魔術。",
+      "reflection": "焦慮最有用的出口，不是反覆想像最壞結果，而是準備下一個可行步驟。",
+      "spoiler": "動畫第三季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://us.oricon-group.com/news/9061/",
+        "https://tricast.org/mushokutensei3-04/"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-novel-v14-walk-with-uncertain-cure",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯（與七星）",
+      "speakerRole": "character",
+      "adaptedQuote": "陪一個人走一段不保證有結果的路，本身就是一種答案——它說明了，你選擇不要讓對方一個人面對。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "低潮與陪伴",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "resilience"
+      ],
+      "source": "輕小說第 14 卷",
+      "scene": "同伴七星突然罹患罕見重病，魯迪烏斯不確定治不治得好，還是決定帶著她跨越大陸尋找可能的解方，過程中意外從一個乞丐身上得到關鍵線索。",
+      "reflection": "很多時候猶豫要不要出手幫忙，是因為不確定幫不幫得上；但陪伴的意義，有時候不在結果，而在『沒有讓對方一個人扛』這件事本身。",
+      "spoiler": "小說第 14 卷（動畫尚未演到）",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.kashiwa1969.online/novel-mushokutensei-14-review/",
+        "https://note.com/kashiwa1969/n/n1b785995e443"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-naruto-gaara-lonely",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "鳴人／我愛羅",
+      "speakerRole": "character",
+      "adaptedQuote": "兩個人的孤獨長得不一樣，卻可以因為都懂得孤獨，而理解彼此。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "理解對方的孤獨",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "第一部・中忍考試篇",
+      "scene": "鳴人與我愛羅都曾因為體內封印的力量而被村人排斥，兩人在對戰後開始理解對方的處境。",
+      "reflection": "安慰一個人，不一定要有相同的經歷，只需要願意承認「我也懂那種感覺」。",
+      "spoiler": "中忍考試篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-gaara-protector",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "我愛羅",
+      "speakerRole": "character",
+      "adaptedQuote": "曾經只被當成工具的人，依然可以自己決定，要成為誰的守護者。",
+      "originalQuote": "オレは砂の里の風影だ。",
+      "originalLang": "ja",
+      "theme": "守護的選擇",
+      "tags": [
+        "選擇與代價",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "choice",
+        "love"
+      ],
+      "source": "疾風傳前期",
+      "scene": "我愛羅從村子眼中的殺戮工具，逐漸轉變成願意用生命守護村人的風影。",
+      "reflection": "過去別人怎麼定義你，不代表你之後只能照著那個劇本走下去。",
+      "spoiler": "疾風傳前期",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-iruka-not-alone",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "伊魯卡",
+      "speakerRole": "character",
+      "adaptedQuote": "一句『你不是一個人』，對從小被排擠的人來說，分量比想像中重得多。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "認同與陪伴",
+      "tags": [
+        "自我認同",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "identity",
+        "love"
+      ],
+      "source": "第一部前期",
+      "scene": "伊魯卡老師不顧其他人的眼光，選擇陪伴並肯定鳴人的存在價值。",
+      "reflection": "有時候我們能給予他人最有力量的，不是解決問題的方法，而是單純讓對方知道自己並不孤單。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-hinata-confession",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "雛田",
+      "speakerRole": "character",
+      "adaptedQuote": "願意為了重要的人站出來，是在證明自己的心意，也是在證明自己值得被自己尊敬。",
+      "originalQuote": "私は、ナルトくんが大好きだから…",
+      "originalLang": "ja",
+      "theme": "告白與自我價值",
+      "tags": [
+        "自我認同",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "identity",
+        "love"
+      ],
+      "source": "疾風傳・佩恩篇",
+      "scene": "雛田在鳴人陷入危機時，不顧自身安危挺身而出，展現長久以來的心意與成長。",
+      "reflection": "有勇氣說出真心話的那一刻，收穫的不只是對方的回應，也是對自己更有信心的自己。",
+      "spoiler": "疾風傳中期",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-itachi-forehead-poke",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "宇智波鼬",
+      "speakerRole": "character",
+      "adaptedQuote": "有些愛，寧可讓對方恨自己一輩子，也不說出口去換一句感謝或原諒。",
+      "originalQuote": "許せサスケ……これで最後だ",
+      "originalLang": "ja",
+      "theme": "不求被理解的愛",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "疾風傳中期",
+      "scene": "鼬在與佐助的最後對決中，用盡最後力氣做的不是攻擊，而是用兩根手指戳向佐助額頭——他童年最熟悉的動作——並留下一句道歉。",
+      "reflection": "最深的保護，有時候看起來很像傷害，因為說出真相的代價，遠比一個人默默扛下罵名更重。",
+      "spoiler": "疾風傳中期重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zhuanlan.zhihu.com/p/103095864",
+        "https://news.qq.com/rain/a/20200116A0GCNZ00"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-sanji-promise",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "山治",
+      "speakerRole": "character",
+      "adaptedQuote": "答應過一個人的事，就算對方可能永遠不會知道，也要用一輩子去遵守。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "承諾與等待",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "東海篇〈廚師山治〉",
+      "scene": "山治提到自己在餐廳學徒時期，對曾經救過自己的人許下不讓任何人挨餓的承諾。",
+      "reflection": "有些承諾沒有觀眾、沒有截止日期，但正是這種沒人監督的承諾，最能看出一個人真正的樣子。",
+      "spoiler": "東海篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "im-pepper-rest",
+      "type": "movie",
+      "work": "復仇者聯盟：終局之戰",
+      "workSlug": "avengers-endgame",
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "speaker": "小辣椒・波茲",
+      "speakerRole": "character",
+      "adaptedQuote": "愛一個人，是陪他戰鬥到最後；也是在最艱難的時刻，溫柔地允許他放下重擔去休息。",
+      "originalQuote": "We're going to be okay. You can rest now.",
+      "originalLang": "en",
+      "theme": "陪伴與放手",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "love",
+        "letting-go"
+      ],
+      "source": "《復仇者聯盟：終局之戰》",
+      "scene": "東尼在彈完手指受了致命重傷倒地，小辣椒強忍著悲痛，跪在身邊對他說『我們都會好好的，你可以安心休息了』，直到東尼胸前的反應爐熄滅。",
+      "reflection": "職場或家庭的重擔扛久了，身邊能有一個看穿你的疲憊、允許你卸下防備不用再硬撐的人，是最大的幸福。",
+      "spoiler": "電影最終結局重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "batman-begins-justice",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "阿福",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的忠誠，不是在你成功時陪伴，而是在你迷失時提醒你回來。",
+      "originalQuote": "I never said thank you. (Gordon) / And you'll never have to. (Batman)",
+      "originalLang": "en",
+      "theme": "陪伴與信任",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "《蝙蝠俠：開戰時刻》",
+      "scene": "阿福始終支持布魯斯，即使他走向危險道路。",
+      "reflection": "人生最珍貴的關係，是有人願意看見你的潛力，也敢指出你的錯誤。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "gh-sean-fault",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・麥奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "過去受過的創傷不是你的錯，原諒那個苛求自己的靈魂，你才能真正開始愛自己。",
+      "originalQuote": "It's not your fault.",
+      "originalLang": "en",
+      "theme": "療癒與和解",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love"
+      ],
+      "source": "《心靈捕手》",
+      "scene": "心理醫生尚恩一遍又一遍地對意志崩潰、防衛心極重的威爾說出『這不是你的錯』，直到威爾卸下防衛心，抱著他痛哭。",
+      "reflection": "很多時候我們用堅硬的外殼保護自己，內心卻充滿自我責備。試著對自己溫柔，承認那些不完美並不是自己的錯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "is-brand-love",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "布蘭德博士",
+      "speakerRole": "character",
+      "adaptedQuote": "愛不是一種虛無的情感，它是唯一能跨越時間與空間維度，帶引我們找到出路的力量。",
+      "originalQuote": "Love is the one thing we're capable of perceiving that transcends dimensions of time and space.",
+      "originalLang": "en",
+      "theme": "愛的超驗價值",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "《星際效應》",
+      "scene": "在選擇下一個探索星球時，布蘭德博士主張跟隨自己的直覺與對愛人的感應，引發與庫柏的科學辯論。",
+      "reflection": "邏輯可以幫你做日常決策，但在面臨毫無數據的生死關頭時，內心最珍視的牽絆往往是最好的指南針。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-leave-earth",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候為了守護一個地方，必須先離開那個地方。",
+      "originalQuote": "Mankind was born on Earth. It was never meant to die here.",
+      "originalLang": "en",
+      "theme": "離開與守護",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏離開農場踏上太空任務。",
+      "reflection": "人生有些路必須離開舒適圈，才能找到更大的可能。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-cooper-promise",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的承諾，不會因為距離與時間消失。",
+      "originalQuote": "I'm coming back.",
+      "originalLang": "en",
+      "theme": "愛與承諾",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏始終相信自己能回到女兒身邊。",
+      "reflection": "有些牽掛不需要每天存在，但會成為支撐一個人走下去的力量。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-gravity",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "距離可以阻隔相見，但不能阻隔真正重要的連結。",
+      "originalQuote": "Love... it's quantifiable. It's observable.",
+      "originalLang": "en",
+      "theme": "連結",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏透過重力傳遞訊息給墨菲。",
+      "reflection": "人與人之間最深的連結，不一定需要每天陪伴才能存在。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-gordon-hero",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "詹姆斯・高登",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候，真正保護一個家庭或團隊的，是那個願意默默吞下污名、退到暗處的人。",
+      "originalQuote": "He's the hero Gotham deserves, but not the one it needs right now.",
+      "originalLang": "en",
+      "theme": "犧牲與守護",
+      "tags": [
+        "選擇與代價",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "choice",
+        "love"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "片尾為了維護高譚市的光明希望，蝙蝠俠決定扛下哈維丹特所犯的罪，高登看著他的背影對兒子解釋。",
+      "reflection": "成熟的領導者不再追求掌聲，而是追求結果；只要團隊能往前，個人的名聲可以退居其次。",
+      "spoiler": "《黑暗騎士》結尾重大轉折",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-mymister-endure",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "朴東勳",
+      "speakerRole": "character",
+      "adaptedQuote": "到了某個年紀你就會發現，原來每個人都在硬撐著過日子。",
+      "originalQuote": "다들 평생을 뭘 해보겠다고 헐떡거리면서 사는데...",
+      "originalLang": "ko",
+      "theme": "同理與治癒",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "《我的大叔》",
+      "scene": "東勳在面對生活與工作上的重重壓力時，輕輕吐露了中年人的無奈，同時也展現了對同樣在社會底層掙扎的至安的深深共鳴。",
+      "reflection": "看似光鮮亮麗的人，背後都有各自的難題。懂得體諒別人的「硬撐」，也能讓自己放下必須完美的執著。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

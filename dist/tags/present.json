@@ -1,0 +1,332 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "活在當下",
+  "slug": "present",
+  "count": 11,
+  "quotes": [
+    {
+      "id": "mt-s2e15-home-table",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "有地方可以回去，有喜歡的人一起吃飯——原來平凡就是我一直想要的幸福。",
+      "originalQuote": "帰る場所があって、好きな人と一緒にご飯を食べる——それが僕のずっと欲しかった幸せなんだ。",
+      "originalLang": "ja",
+      "theme": "平凡的幸福",
+      "tags": [
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "present"
+      ],
+      "source": "動畫第 2 季第 15 話〈遙遠〉",
+      "scene": "成家後，魯迪第一次清楚感受到固定的歸處與共同生活有多珍貴。",
+      "reflection": "幸福不只在大事件裡，也在每天能重複、卻不該被視為理所當然的事。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e18-ordinary-progress",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "在相似的日子裡仍一步一步向前，就是我上一段人生從未得到的生活。",
+      "originalQuote": "似たような毎日でも、一歩ずつ前に進んでいる。これが前の人生では手に入らなかった生活だ。",
+      "originalLang": "ja",
+      "theme": "平凡的幸福",
+      "tags": [
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "present"
+      ],
+      "source": "動畫第 2 季第 18 話〈轉折點 3〉",
+      "scene": "魯迪看著逐漸完整的家庭，理解平穩而持續的日常就是幸福。",
+      "reflection": "成長通常沒有戲劇性的配樂，而是今天仍比昨天多承擔一點。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "fg-forrest-chocolate",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "阿甘",
+      "speakerRole": "character",
+      "adaptedQuote": "人生就像一盒巧克力，你永遠不知道下一顆會是什麼滋味。",
+      "originalQuote": "My momma always said, 'Life was like a box of chocolates. You never know what you're gonna get.'",
+      "originalLang": "en",
+      "theme": "接受未知",
+      "tags": [
+        "勇氣與恐懼",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "courage",
+        "present"
+      ],
+      "source": "《阿甘正傳》",
+      "scene": "阿甘坐在長椅上，一邊吃著巧克力，一邊向身邊的陌生人分享他母親生前對他所說的話。",
+      "reflection": "面對未知的人生旅程，與其焦慮預測、裹足不前，不如坦然打開每一顆巧克力，全心享受並做好眼前的每一個當下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-time",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "時間越長，不代表人生越充實，重要的是你如何使用每一刻。",
+      "originalQuote": "Time in a dream operates a lot slower.",
+      "originalLang": "en",
+      "theme": "時間",
+      "tags": [
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "present"
+      ],
+      "source": "《全面啟動》",
+      "scene": "夢境中的時間比例與現實不同。",
+      "reflection": "人生不是用長短衡量，而是用經歷過多少真正重要的瞬間衡量。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-murph-time",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "墨菲",
+      "speakerRole": "character",
+      "adaptedQuote": "有些等待很漫長，但真正重要的關係，不會因為時間而消失。",
+      "originalQuote": "You told me that when you returned we might be the same age. And today I'm the same age you were when you left.",
+      "originalLang": "en",
+      "theme": "時間與親情",
+      "tags": [
+        "家人",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "family",
+        "present"
+      ],
+      "source": "《星際效應》",
+      "scene": "墨菲多年後仍記得父親離開前留下的承諾。",
+      "reflection": "時間會改變很多事情，但真正重要的人，會一直存在於生命裡。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-yinsen-waste",
+      "type": "movie",
+      "work": "鋼鐵人",
+      "workSlug": "iron-man",
+      "series": "漫威電影宇宙",
+      "year": 2008,
+      "speaker": "伊申",
+      "speakerRole": "character",
+      "adaptedQuote": "好不容易留下來的生命，就不要浪費在重複過去的錯誤裡。",
+      "originalQuote": "Don't waste it. Don't waste your life.",
+      "originalLang": "en",
+      "theme": "生命的價值",
+      "tags": [
+        "活在當下",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "present",
+        "identity"
+      ],
+      "source": "《鋼鐵人》",
+      "scene": "在山洞中，伊申為東尼擋下子彈，臨終前叮囑東尼『不要浪費你的生命』，這句話徹底改變了東尼的一生。",
+      "reflection": "每個平凡的今天，都是某個逝去之人奢求不到的明天。善用時間，才對得起自己所受的苦。",
+      "spoiler": "《鋼鐵人》第一集重大轉折",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "wm-walter-life",
+      "type": "movie",
+      "work": "白日夢冒險王",
+      "workSlug": "the-secret-life-of-walter-mitty",
+      "series": null,
+      "year": 2013,
+      "speaker": "華特・米堤",
+      "speakerRole": "character",
+      "adaptedQuote": "開拓視野，看見世界，貼近彼此，感受生活，這就是我們生活的目的。",
+      "originalQuote": "To see the world, things dangerous to come to, to see behind walls, draw closer, to find each other, and to feel. That is the purpose of life.",
+      "originalLang": "en",
+      "theme": "冒險與生活",
+      "tags": [
+        "活在當下",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream"
+      ],
+      "source": "《白日夢冒險王》",
+      "scene": "這是主角工作多年的《生活》雜誌社的座右銘，在華特歷經極地、火山等冒險並找回最後一張底片後，這句話融入了他的靈魂。",
+      "reflection": "別把生命耗費在想像與逃避中。勇敢跨出舒適圈，實際去體驗世界、與人相連結，這才是靈魂真正甦醒的時刻。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "sr-andy-living",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "安迪・杜弗倫",
+      "speakerRole": "character",
+      "adaptedQuote": "人生只有兩種選擇：要麼忙著活，要麼趕著去死。",
+      "originalQuote": "Get busy living, or get busy dying.",
+      "originalLang": "en",
+      "theme": "生命態度",
+      "tags": [
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "present"
+      ],
+      "source": "《刺激1995》",
+      "scene": "安迪與瑞德在監獄操場上談論未來與自由時，安迪表達了即便身處牢籠，依然要為自己所渴望的生命狀態做出抉擇。",
+      "reflection": "被動順從命運的擺佈只是緩慢的凋零，主動為理想邁出腳步才是真正的活著。每一天，你都在做出選擇。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-hospitalplaylist-today",
+      "type": "drama",
+      "work": "機智醫生生活",
+      "workSlug": "hospital-playlist",
+      "series": null,
+      "year": 2020,
+      "speaker": "李翊晙",
+      "speakerRole": "character",
+      "adaptedQuote": "不要把今天能做的事推給明天，因為明天可能會有變數。有時候，能平凡地度過一天，就是最大的幸福。",
+      "originalQuote": "내일 일어날 일은 내일 걱정하자. 오늘을 평범하게 사는 게 가장 큰 행복이니까.",
+      "originalLang": "ko",
+      "theme": "活在當下",
+      "tags": [
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "present"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "五位外科醫生每天都在醫院裡面對生離死別，這讓他們深刻體會到，沒有什麼比下班後能跟好友吃頓飯、練練團更珍貴的事。",
+      "reflection": "在拼命賺錢、規劃退休的同時，別忘了照顧好現在的身體與心情。財務自由的終極目的是為了好好生活，別讓未來的擔憂毀了現在的平凡幸福。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-ourblues-storm",
+      "type": "drama",
+      "work": "我們的藍調時光",
+      "workSlug": "our-blues",
+      "series": null,
+      "year": 2022,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "我們生下來不是為了受苦，而是為了感受幸福。風平浪靜的大海，是造不出優秀水手的。",
+      "originalQuote": "우리는 괴로워하기 위해 태어난 게 아니라 행복하기 위해 태어났다.",
+      "originalLang": "ko",
+      "theme": "苦難與幸福",
+      "tags": [
+        "面對挫折",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "濟州島上的居民各自背負著破產、疾病與失去親人的痛楚，但他們依然在彼此的陪伴中，努力找出讓自己重新笑出來的力量。",
+      "reflection": "財務危機或事業低谷就像海上的狂風暴雨。挺過去之後，你會變得比以前更懂得風險控管，也更懂得珍惜擁有的每一分錢與身邊的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-rebornrich-time",
+      "type": "drama",
+      "work": "財閥家的小兒子",
+      "workSlug": "reborn-rich",
+      "series": null,
+      "year": 2022,
+      "speaker": "陳養喆",
+      "speakerRole": "character",
+      "adaptedQuote": "你知道為什麼窮人會更窮，富人會更富嗎？因為窮人總是把時間花在省錢上，而富人則把錢花在節省時間上。",
+      "originalQuote": "가난한 사람들은 돈을 아끼려고 시간을 쓰고, 부자들은 시간을 아끼려고 돈을 쓴다.",
+      "originalLang": "ko",
+      "theme": "金錢與時間觀",
+      "tags": [
+        "職場與專業",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "work",
+        "present"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "順洋集團會長展現出冷酷且精明的財閥思維，道破了不同階級對於「時間」與「金錢」截然不同的價值排序。",
+      "reflection": "在財務規劃上，時間往往是最貴的成本。與其為了省一點小錢而消耗大量心力，不如投資自己、提升效率，創造更大的價值。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "work": {
+    "slug": "toy-story",
+    "title": "玩具總動員",
+    "type": "movie",
+    "year": 1995,
+    "originalLang": "en",
+    "series": "玩具總動員系列"
+  },
+  "quotes": [
+    {
+      "id": "ts-woody-toy",
+      "speaker": "胡迪",
+      "speakerRole": "character",
+      "adaptedQuote": "接受自己的平凡與限制，反而能看清自己在某個人生命中，有多麼不可取代。",
+      "originalQuote": "You are a toy! You aren't the real Buzz Lightyear! You're an action figure! You are a child's plaything!",
+      "theme": "自我認同",
+      "tags": [
+        "自我認同"
+      ],
+      "scene": "胡迪對著陷入低潮、發現自己只是大量生產玩具的巴斯光年喊話，告訴他雖然我們不能飛，但我們是安迪的玩具。",
+      "reflection": "我們不需要成為無所不能的超人，只要在在乎的人眼裡，那個獨一無二的自己就足夠了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-buzz-infinity",
+      "speaker": "巴斯光年",
+      "speakerRole": "character",
+      "adaptedQuote": "不要被眼前的限制框架住，把目光投向更遙遠的未知，那是我們前行的終極意義。",
+      "originalQuote": "To infinity, and beyond!",
+      "theme": "夢想與跨越",
+      "tags": [
+        "夢想與初心",
+        "勇氣與恐懼"
+      ],
+      "scene": "巴斯光年張開翅膀躍下時的經典口號『飛向宇宙，浩瀚無垠』，從最初荒謬的自大，演變成後來玩具夥伴們互相激勵、突破難關的信念。",
+      "reflection": "很多時候，阻礙我們的只是自己設下的心靈高牆。給自己一個偉大的願景，哪怕只是小步前進，也能跨越當下的局限。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

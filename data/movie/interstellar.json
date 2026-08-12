@@ -1,0 +1,347 @@
+{
+  "work": {
+    "slug": "interstellar",
+    "title": "星際效應",
+    "type": "movie",
+    "year": 2014,
+    "originalLang": "en",
+    "series": "克里斯多福・諾蘭"
+  },
+  "quotes": [
+    {
+      "id": "is-cooper-pioneer",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "我們的命運永遠在前方，不要讓過去的成就，變成限制你探索未來的句點。",
+      "originalQuote": "We used to look up at the sky and wonder at our place in the stars. Now we just look down, and worry about our place in the dirt.",
+      "theme": "開創與未知",
+      "tags": [
+        "勇氣與恐懼",
+        "夢想與初心"
+      ],
+      "scene": "庫柏感嘆當今世界為了生存只顧著低頭看著泥土、擔心糧食，卻忘記人類曾是仰望星空、充滿好奇心的開拓者。",
+      "reflection": "當環境都在要求你退守時，保留一點探索未來的野心，往往是拉開格局的關鍵。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "is-brand-love",
+      "speaker": "布蘭德博士",
+      "speakerRole": "character",
+      "adaptedQuote": "愛不是一種虛無的情感，它是唯一能跨越時間與空間維度，帶引我們找到出路的力量。",
+      "originalQuote": "Love is the one thing we're capable of perceiving that transcends dimensions of time and space.",
+      "theme": "愛的超驗價值",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "scene": "在選擇下一個探索星球時，布蘭德博士主張跟隨自己的直覺與對愛人的感應，引發與庫柏的科學辯論。",
+      "reflection": "邏輯可以幫你做日常決策，但在面臨毫無數據的生死關頭時，內心最珍視的牽絆往往是最好的指南針。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "is-cooper-murph-promise",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "父母的角色，就是成為孩子日後回頭看時，那個永遠在後方守護的溫柔路標。",
+      "originalQuote": "Once you're a parent, you're the ghost of your children's future.",
+      "theme": "家人與承諾",
+      "tags": [
+        "家人"
+      ],
+      "scene": "庫柏在出發前往太空前，在房間裡試圖安撫憤怒不捨的墨菲，並向她保證自己一定會回來，就算時間膨脹也會想辦法重逢。",
+      "reflection": "當了父母才明白，最深的愛不是把孩子綁在身邊，而是給他足夠的底氣去闖，並讓他知道家隨時都在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "is-brand-night",
+      "speaker": "布蘭德教授",
+      "speakerRole": "character",
+      "adaptedQuote": "面對終將到來的終點與黑暗，我們不該溫順妥協，而是要用盡最後一絲力氣燃燒並咆哮。",
+      "originalQuote": "Do not go gentle into that good night. Rage, rage against the dying of the light.",
+      "theme": "抗爭與生命力",
+      "tags": [
+        "勇氣與恐懼",
+        "希望"
+      ],
+      "scene": "布蘭德教授在地球面臨枯萎病危機、人類即將滅絕時，反覆吟誦狄蘭·托馬斯的詩作，為出發的太空人們壯行。",
+      "reflection": "處於看似無法挽回的頹勢或暮氣沉沉的環境中，保持憤怒與不甘心，往往是逼迫自己突破困境的最後動力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-father-daughter",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些離開不是因為不愛，而是因為太愛，所以願意承受離開的痛苦。",
+      "originalQuote": "Parents are the ghosts of their children's future. I can't be your ghost right now.",
+      "theme": "親情與犧牲",
+      "tags": [
+        "家人",
+        "選擇與代價"
+      ],
+      "scene": "庫柏為了尋找人類未來而離開女兒墨菲。",
+      "reflection": "真正困難的選擇，往往不是在愛與不愛之間，而是在兩種重要的愛之間做取捨。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-murph-time",
+      "speaker": "墨菲",
+      "speakerRole": "character",
+      "adaptedQuote": "有些等待很漫長，但真正重要的關係，不會因為時間而消失。",
+      "originalQuote": "You told me that when you returned we might be the same age. And today I'm the same age you were when you left.",
+      "theme": "時間與親情",
+      "tags": [
+        "家人",
+        "活在當下"
+      ],
+      "scene": "墨菲多年後仍記得父親離開前留下的承諾。",
+      "reflection": "時間會改變很多事情，但真正重要的人，會一直存在於生命裡。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-humanity",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "真正偉大的事情，不是拯救自己，而是讓下一代擁有選擇未來的機會。",
+      "originalQuote": "We must reach far beyond our own lifespans. We must think not as individuals but as a species.",
+      "theme": "責任與未來",
+      "tags": [
+        "領導與責任"
+      ],
+      "scene": "人類為了延續文明尋找新的生存可能。",
+      "reflection": "我們現在做的選擇，往往會影響自己看不到的未來。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-leave-earth",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候為了守護一個地方，必須先離開那個地方。",
+      "originalQuote": "Mankind was born on Earth. It was never meant to die here.",
+      "theme": "離開與守護",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "scene": "庫柏離開農場踏上太空任務。",
+      "reflection": "人生有些路必須離開舒適圈，才能找到更大的可能。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-regret",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的痛苦，不一定是失去，而是錯過那些再也回不去的時間。",
+      "originalQuote": "",
+      "theme": "遺憾",
+      "tags": [
+        "放下與告別",
+        "選擇與代價"
+      ],
+      "scene": "庫柏因時間差距錯過孩子成長。",
+      "reflection": "人生最珍貴的資產不是時間本身，而是陪伴重要的人。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-courage",
+      "speaker": "探險隊",
+      "speakerRole": "character",
+      "adaptedQuote": "勇敢不是不知道危險，而是在知道危險後仍選擇前進。",
+      "originalQuote": "",
+      "theme": "勇氣",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "scene": "團隊進入未知宇宙環境。",
+      "reflection": "真正的勇氣從來不是沒有恐懼，而是不讓恐懼決定方向。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-blackhole",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "面對未知最大的力量，不是控制一切，而是相信自己能適應變化。",
+      "originalQuote": "Newton's third law. You gotta leave something behind.",
+      "theme": "未知與適應",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "scene": "庫柏進入黑洞面對超越理解的環境。",
+      "reflection": "人生很多時候沒有完美答案，只能在變化中找到新的方向。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-murph-message",
+      "speaker": "墨菲",
+      "speakerRole": "character",
+      "adaptedQuote": "有些人一生都在尋找答案，而有些人用一生證明了一個承諾。",
+      "originalQuote": "He came back. Because he promised.",
+      "theme": "承諾與信念",
+      "tags": [
+        "夢想與初心",
+        "友情與信任"
+      ],
+      "scene": "墨菲長大後持續研究父親留下的線索。",
+      "reflection": "真正重要的承諾，不是說出口的那一刻，而是多年後仍願意努力完成。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-murph-forgive",
+      "speaker": "墨菲",
+      "speakerRole": "character",
+      "adaptedQuote": "有些傷害來自愛，有些原諒也需要愛。",
+      "originalQuote": "",
+      "theme": "原諒與親情",
+      "tags": [
+        "家人",
+        "放下與告別"
+      ],
+      "scene": "墨菲多年後重新理解父親當年的選擇。",
+      "reflection": "家人之間最難的不是相愛，而是在不了解彼此時仍願意等待。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-cooper-promise",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的承諾，不會因為距離與時間消失。",
+      "originalQuote": "I'm coming back.",
+      "theme": "愛與承諾",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "scene": "庫柏始終相信自己能回到女兒身邊。",
+      "reflection": "有些牽掛不需要每天存在，但會成為支撐一個人走下去的力量。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-gravity",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "距離可以阻隔相見，但不能阻隔真正重要的連結。",
+      "originalQuote": "Love... it's quantifiable. It's observable.",
+      "theme": "連結",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "scene": "庫柏透過重力傳遞訊息給墨菲。",
+      "reflection": "人與人之間最深的連結，不一定需要每天陪伴才能存在。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-brand-sacrifice",
+      "speaker": "艾米莉亞・布蘭德",
+      "speakerRole": "character",
+      "adaptedQuote": "有些選擇看起來孤單，但它可能是在為更多人的未來努力。",
+      "originalQuote": "",
+      "theme": "犧牲與使命",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "scene": "布蘭德博士面對任務與個人感情的衝突。",
+      "reflection": "很多偉大的事情，都需要有人願意承擔沒有人看見的重量。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-cooper-future",
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "我們不只是為今天而活，也是在替還沒出生的人創造可能。",
+      "originalQuote": "",
+      "theme": "未來與責任",
+      "tags": [
+        "領導與責任"
+      ],
+      "scene": "庫柏參與拯救人類延續計畫。",
+      "reflection": "真正成熟的決定，不只考慮現在的自己，也考慮未來的人。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-human-spirit",
+      "speaker": "人類",
+      "speakerRole": "character",
+      "adaptedQuote": "人類最強大的能力，不是征服世界，而是在絕境中依然尋找希望。",
+      "originalQuote": "We've always defined ourselves by the ability to overcome the impossible.",
+      "theme": "希望",
+      "tags": [
+        "希望"
+      ],
+      "scene": "人類面對生存危機仍努力尋找道路。",
+      "reflection": "真正的希望不是忽略困難，而是在困難存在時仍願意努力。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "work": {
+    "slug": "billions",
+    "title": "金融戰爭 Billions",
+    "type": "drama",
+    "year": 2016,
+    "originalLang": "en"
+  },
+  "quotes": [
+    {
+      "id": "b-axe-negotiation",
+      "speaker": "Bobby Axelrod",
+      "speakerRole": "character",
+      "adaptedQuote": "一場真正成功的談判，絕對不會有人笑著離開談判桌。",
+      "originalQuote": "A good compromise is when both parties are dissatisfied.",
+      "theme": "談判與妥協",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "scene": "避險基金大亨艾克斯在處理棘手的商業談判時，冷酷地道出商業世界的本質：利益交換永遠伴隨著雙方的退讓與痛楚。",
+      "reflection": "談判不是為了皆大歡喜，而是為了達成彼此都能勉強接受的底線。如果你覺得自己大獲全勝，往往意味著隱患正在埋下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-axe-nature",
+      "speaker": "Bobby Axelrod",
+      "speakerRole": "character",
+      "adaptedQuote": "現實社會從來不是溫情脈脈的。你必須學會主動駕馭自己的野心，否則就會被別人的野心撕碎。",
+      "originalQuote": "What's the point of having 'f-you' money if you never say 'f-you'?",
+      "theme": "競爭與野心",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "scene": "艾克斯對著一群抱著天真幻想的年輕人發表演說，毫不留情地揭露真實世界殘酷的叢林法則。",
+      "reflection": "與其抱怨職場或市場競爭過於殘酷，不如坦然接受並磨練自己的爪牙。真正的強者不排斥慾望，而是懂得如何控制它。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-chuck-yield",
+      "speaker": "Chuck Rhoades",
+      "speakerRole": "character",
+      "adaptedQuote": "你可以為了戰術暫時退讓，但絕對不能向違背底線與良知的龐大力量屈服。",
+      "originalQuote": "",
+      "theme": "底線與抗爭",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "scene": "聯邦檢察官查克在面臨龐大的政治壓力與財閥威脅時，引述邱吉爾的名言，堅定自己要將對手拉下馬的決心。",
+      "reflection": "在壓力面前，妥協往往是最容易的選項。但如果退讓會損及你最核心的價值觀，那麼就算力量懸殊，也要咬牙撐住你的底線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

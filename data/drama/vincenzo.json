@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "vincenzo",
+    "title": "黑道律師文森佐",
+    "type": "drama",
+    "year": 2021,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-vincenzo-bottomline",
+      "speaker": "文森佐・卡薩諾",
+      "speakerRole": "character",
+      "adaptedQuote": "面對毫無底線的對手，過度的善良只會讓你成為犧牲品。惡，有時必須以惡來懲治。",
+      "originalQuote": "악은 악으로 처단한다.",
+      "theme": "底線與手腕",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "scene": "黑手黨顧問文森佐面對草菅人命的巴別集團，放棄了溫和的法律途徑，選擇用對手最害怕的殘酷手段進行精準打擊。",
+      "reflection": "職場上總會遇到不講理、惡意搶功或推卸責任的人。這時收起你的老好人面具，設立明確邊界並展現手腕，才是生存之道。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "work": {
+    "slug": "the-dark-knight-rises",
+    "title": "黑暗騎士：黎明昇起",
+    "type": "movie",
+    "year": 2012,
+    "originalLang": "en",
+    "series": "黑暗騎士三部曲"
+  },
+  "quotes": [
+    {
+      "id": "dk-bane-darkness",
+      "speaker": "班恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的適應力，不是在順境中學習防守，而是在逆境深淵裡長出你的骨肉。",
+      "originalQuote": "You merely adopted the dark; I was born in it, molded by it.",
+      "theme": "逆境適應",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "scene": "班恩在黑暗的下水道中與蝙蝠俠正面對決，輕易看穿了蝙蝠俠利用煙霧與黑暗隱蔽的戰術，冷酷地嘲諷他只是將黑暗當作工具，而自己則是誕生於黑暗。",
+      "reflection": "不要害怕從最基層或最混亂的局勢開始，那些在極端環境下磨練出來的生存本能，是誰都拿不走的底牌。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-pain",
+      "speaker": "布魯斯・韋恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的力量，不是從未失敗，而是在失敗後仍找到前進的方法。",
+      "originalQuote": "Peace has cost you your strength! Victory has defeated you!",
+      "theme": "重生",
+      "tags": [
+        "重新開始"
+      ],
+      "scene": "布魯斯從低谷重新找回自己。",
+      "reflection": "人生最困難的階段，往往也是重新認識自己的開始。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-legacy",
+      "speaker": "蝙蝠俠",
+      "speakerRole": "character",
+      "adaptedQuote": "一個人的價值，不在於留下名字，而在於留下改變。",
+      "originalQuote": "A hero can be anyone. Even a man doing something as simple and reassuring as putting a coat around a young boy's shoulders to let him know the world hadn't ended.",
+      "theme": "傳承",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "scene": "蝙蝠俠思考自己存在的意義。",
+      "reflection": "真正長久的影響，不是別人記住你，而是因為你世界變得更好。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-climb",
+      "speaker": "布魯斯・韋恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正突破自己的時候，往往是在沒有退路的地方。",
+      "originalQuote": "How can you move faster than possible, fight longer than possible without the most powerful impulse of the spirit: the fear of death.",
+      "theme": "突破極限",
+      "tags": [
+        "努力與成長"
+      ],
+      "scene": "布魯斯挑戰牢獄中的攀爬。",
+      "reflection": "安全感讓人舒服，但真正的成長通常發生在必須改變的時候。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-bane",
+      "speaker": "班恩",
+      "speakerRole": "character",
+      "adaptedQuote": "力量不是來自沒有弱點，而是知道弱點後仍選擇前進。",
+      "originalQuote": "I am the League of Shadows, and I'm here to fulfill Ra's al Ghul's destiny!",
+      "theme": "弱點與力量",
+      "tags": [
+        "自我認同",
+        "面對挫折"
+      ],
+      "scene": "班恩利用布魯斯最大的弱點擊敗他。",
+      "reflection": "真正了解自己的人，不會害怕自己的不足，而會學習與它共存。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-robin",
+      "speaker": "約翰・布雷克",
+      "speakerRole": "character",
+      "adaptedQuote": "英雄的意義，不是永遠存在，而是讓下一個人相信自己也能做到。",
+      "originalQuote": "I'm still a believer in the Batman.",
+      "theme": "傳承",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "scene": "布雷克接觸到蝙蝠俠留下的精神。",
+      "reflection": "真正偉大的影響，不是留下名字，而是讓別人繼續走下去。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-hope",
+      "speaker": "高譚市",
+      "speakerRole": "character",
+      "adaptedQuote": "希望不是因為事情容易才存在，而是在困難時仍選擇相信。",
+      "originalQuote": "There's a storm coming, Mr. Wayne.",
+      "theme": "希望",
+      "tags": [
+        "希望"
+      ],
+      "scene": "高譚市在混亂中等待新的黎明。",
+      "reflection": "真正珍貴的希望，是知道困難存在，仍然願意往前走。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

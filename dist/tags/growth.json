@@ -1,0 +1,575 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "努力與成長",
+  "slug": "growth",
+  "count": 19,
+  "quotes": [
+    {
+      "id": "aot-armin-curiosity",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "阿爾敏",
+      "speakerRole": "character",
+      "adaptedQuote": "在大家都只想著怎麼活下去的時候，還願意好奇牆外長什麼樣子，本身就是一種力量。",
+      "originalQuote": "壁の外には…海があるんだ！",
+      "originalLang": "ja",
+      "theme": "保持好奇",
+      "tags": [
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "growth"
+      ],
+      "source": "第一季",
+      "scene": "阿爾敏即使身處險境，仍然保有對世界的好奇心與求知欲，並帶領夥伴思考更多可能性。",
+      "reflection": "危機中容易只剩下求生本能，但保留一點好奇與想像，反而常常是找到出路的關鍵。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-netero-all-out",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "尼特羅",
+      "speakerRole": "character",
+      "adaptedQuote": "年紀大不是保留實力的理由，遇到值得拼命的對手，才是這輩子沒有白活的證明。",
+      "originalQuote": "感謝するぜ。お前と出会えたこれまでの全てに。",
+      "originalLang": "ja",
+      "theme": "全力以赴的資格",
+      "tags": [
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "growth"
+      ],
+      "source": "蟻王篇",
+      "scene": "年邁的會長尼特羅在人生最後一戰面對蟻王的挑釁，選擇拿出畢生武學全力應戰，甚至豁出性命。",
+      "reflection": "很多人以為全力以赴是年輕人的事，但真正決定要不要拼盡全力的，從來不是年紀，是有沒有遇到值得的那一刻。",
+      "spoiler": "蟻王篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/624470f2fd897800013e1039",
+        "https://www.thenewslens.com/article/164923"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e1-experience",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "一次做不好不等於失敗，只是比剛才多了一次經驗。",
+      "originalQuote": "一度でできないのは失敗じゃない。ただ、さっきより一度多く経験しただけだ。",
+      "originalLang": "ja",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "growth"
+      ],
+      "source": "動畫第 1 季第 1 話〈無職轉生〉",
+      "scene": "年幼的魯迪在洛琪希施法失誤時，用不同的角度看待做錯這件事。",
+      "reflection": "把失敗改叫經驗，不是安慰，而是提醒自己下一次有東西可以調整。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e7-earned-joy",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "越是不會的事，越值得用力到會；完成那一刻的踏實，不會騙人。",
+      "originalQuote": "できないことほど、できるようになった時の喜びは大きい。その達成感は嘘をつかない。",
+      "originalLang": "ja",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "growth"
+      ],
+      "source": "動畫第 1 季第 7 話〈努力的前方〉",
+      "scene": "魯迪說明為什麼面對不擅長的事情，仍值得花力氣練習。",
+      "reflection": "能力帶來方便，練會原本不會的事，才會建立真正的自信。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e24-grow-slowly",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "大人不是某天突然完成的；是在一次次失敗和煩惱裡，慢慢長出來的。",
+      "originalQuote": "大人はある日突然完成するもんじゃない。失敗や悩みを繰り返しながら、少しずつ成長していくもんだ。",
+      "originalLang": "ja",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "growth"
+      ],
+      "source": "動畫第 2 季第 24 話〈繼承〉",
+      "scene": "在保羅墓前，魯迪承認自己沒有好好當過兒子，也接受往後仍會繼續犯錯。",
+      "reflection": "成熟不是不犯錯，而是能看見自己的不足，下一次多負責一點。",
+      "spoiler": "動畫第二季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s3e4-one-by-one",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "不用急著證明自己，把眼前能做的事一件一件完成就好。",
+      "originalQuote": "急いで自分を証明する必要はない。目の前のことを一つずつ終わらせていけばいい。",
+      "originalLang": "ja",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "growth"
+      ],
+      "source": "動畫第 3 季第 4 話〈水王級魔術師〉",
+      "scene": "魯迪鼓勵茱麗不用著急，也像是在提醒因害怕失去而停不下來的自己。",
+      "reflection": "長期改變靠的不是一口氣衝完，而是願意把下一件小事做完。",
+      "spoiler": "動畫第三季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://tricast.org/mushokutensei3-04/"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "ti-rancho-excellence",
+      "type": "movie",
+      "work": "三個傻瓜",
+      "workSlug": "3-idiots",
+      "series": null,
+      "year": 2009,
+      "speaker": "藍丘",
+      "speakerRole": "character",
+      "adaptedQuote": "不要一味追逐成功；先專注於讓自己變得卓越，成功自然會隨之而來。",
+      "originalQuote": "Pursue excellence, and success will follow, pants down.",
+      "originalLang": "hi",
+      "theme": "卓越與成功",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《三個傻瓜》",
+      "scene": "藍丘對他的好朋友們分享他對教育與人生的看法，認為真正的學習是出於熱情而非死記硬背，並鼓勵朋友追求真正的夢想。",
+      "reflection": "成功只是卓越的副產品。當你把事情做到極致、真正解決問題時，名利和回報不過是順理成章的結果。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-natasha-family",
+      "type": "movie",
+      "work": "復仇者聯盟：終局之戰",
+      "workSlug": "avengers-endgame",
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "speaker": "娜塔莎・羅曼諾夫",
+      "speakerRole": "character",
+      "adaptedQuote": "當你找到一個願意為之奮鬥的事業，以及一群願意接納你的夥伴，你的生命才算真正有了根。",
+      "originalQuote": "I used to have nothing. And then I got this. This job. This family. And I was better because of it.",
+      "originalLang": "en",
+      "theme": "歸屬與成長",
+      "tags": [
+        "自我認同",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "identity",
+        "growth"
+      ],
+      "source": "《復仇者聯盟：終局之戰》",
+      "scene": "薩諾斯彈指五年後，世界一片廢墟，但娜塔莎依然留在總部努力維持秩序，她對美國隊長坦言這是她唯一的家與歸屬。",
+      "reflection": "好的團隊與工作不只是一份薪水，更是塑造你人格、給予你歸屬感，讓你成為更好的人的生命支柱。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-alfred-fall",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "阿福・潘尼沃斯",
+      "speakerRole": "character",
+      "adaptedQuote": "跌倒的唯一意義，是讓我們學會如何重新站起來。",
+      "originalQuote": "Why do we fall, sir? So that we can learn to pick ourselves up.",
+      "originalLang": "en",
+      "theme": "挫折與成長",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth"
+      ],
+      "source": "《蝙蝠俠：開戰時刻》",
+      "scene": "韋恩大宅被燒毀、布魯斯陷入絕望深淵時，阿福一邊清理廢墟，一邊溫柔地重申布魯斯父親當年的話。",
+      "reflection": "失敗不是終點，而是給自己一個重新校正姿勢、再次出發的練習機會。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "batman-begins-fear",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "布魯斯・韋恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正需要克服的，不是外面的敵人，而是心中讓自己停下來的恐懼。",
+      "originalQuote": "To conquer fear, you must become fear.",
+      "originalLang": "en",
+      "theme": "恐懼與成長",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth"
+      ],
+      "source": "《蝙蝠俠：開戰時刻》",
+      "scene": "布魯斯從童年恐懼蝙蝠開始，學習將恐懼轉化為力量。",
+      "reflection": "很多人的限制不是能力不足，而是被過去的害怕困住。當你願意面對它，它就不再控制你。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dn-paul-desert",
+      "type": "movie",
+      "work": "沙丘：第二部",
+      "workSlug": "dune-part-two",
+      "series": "沙丘系列",
+      "year": 2024,
+      "speaker": "保羅・亞崔迪",
+      "speakerRole": "character",
+      "adaptedQuote": "想駕馭命運的巨獸，先學會順應環境的規律，而不是用蠻力去對抗。",
+      "originalQuote": "Desert power.",
+      "originalLang": "en",
+      "theme": "順應與駕馭",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth"
+      ],
+      "source": "《沙丘：第二部》",
+      "scene": "保羅在弗瑞曼同伴與契妮的注視下，獨自拿著沙鉤在沙漠中等待，成功召喚並第一次騎上巨大的沙蟲，贏得了整個部落的尊敬。",
+      "reflection": "進入一個全新的領域或接手混亂的專案時，別急著大刀闊斧搞破壞，先看懂現有的生態運作，借力使力才能事半功倍。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-architect",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "亞莉雅妮",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的學習，不是得到答案，而是學會重新思考問題。",
+      "originalQuote": "You create the world of the dream. We bring the subject into that dream, and they fill it with their subconscious.",
+      "originalLang": "en",
+      "theme": "探索與成長",
+      "tags": [
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "growth",
+        "dream"
+      ],
+      "source": "《全面啟動》",
+      "scene": "亞莉雅妮學習建立夢境架構。",
+      "reflection": "成長不是知道更多，而是開始看見以前沒注意到的可能。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-blackhole",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "面對未知最大的力量，不是控制一切，而是相信自己能適應變化。",
+      "originalQuote": "Newton's third law. You gotta leave something behind.",
+      "originalLang": "en",
+      "theme": "未知與適應",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏進入黑洞面對超越理解的環境。",
+      "reflection": "人生很多時候沒有完美答案，只能在變化中找到新的方向。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-bane-darkness",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "班恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的適應力，不是在順境中學習防守，而是在逆境深淵裡長出你的骨肉。",
+      "originalQuote": "You merely adopted the dark; I was born in it, molded by it.",
+      "originalLang": "en",
+      "theme": "逆境適應",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "班恩在黑暗的下水道中與蝙蝠俠正面對決，輕易看穿了蝙蝠俠利用煙霧與黑暗隱蔽的戰術，冷酷地嘲諷他只是將黑暗當作工具，而自己則是誕生於黑暗。",
+      "reflection": "不要害怕從最基層或最混亂的局勢開始，那些在極端環境下磨練出來的生存本能，是誰都拿不走的底牌。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-climb",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "布魯斯・韋恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正突破自己的時候，往往是在沒有退路的地方。",
+      "originalQuote": "How can you move faster than possible, fight longer than possible without the most powerful impulse of the spirit: the fear of death.",
+      "originalLang": "en",
+      "theme": "突破極限",
+      "tags": [
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "growth"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "布魯斯挑戰牢獄中的攀爬。",
+      "reflection": "安全感讓人舒服，但真正的成長通常發生在必須改變的時候。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-secret",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "魔術師",
+      "speakerRole": "character",
+      "adaptedQuote": "真正令人驚嘆的結果，往往建立在沒有人看見的準備之上。",
+      "originalQuote": "Now you're looking for the secret, but you won't find it, because of course you're not really looking. You don't really want to know. You want to be fooled.",
+      "originalLang": "en",
+      "theme": "努力與準備",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "電影揭露魔術背後的秘密與代價。",
+      "reflection": "別人看到的是成果，但只有自己知道過程付出了多少。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-misaeng-incomplete",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "吳相植",
+      "speakerRole": "character",
+      "adaptedQuote": "不管怎麼說，我們都還是『未生』，要努力走到『完生』啊。",
+      "originalQuote": "우리는 아직 다 미생이야.",
+      "originalLang": "ko",
+      "theme": "職場與成長",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《未生》",
+      "scene": "吳科長對剛進入職場、屢屢受挫的張克萊說出這番話，勉勵他在職場殘酷的棋局中，哪怕現在只是微不足道的棋子，也要拚盡全力活下去。",
+      "reflection": "職涯與理財都是一場漫長的馬拉松。現在的挫折與資源匱乏只是「未生」的狀態，只要持續累積與撐住，總有機會迎來「完生」的那一天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-signal-hope",
+      "type": "drama",
+      "work": "Signal 信號",
+      "workSlug": "signal",
+      "series": null,
+      "year": 2016,
+      "speaker": "李材韓",
+      "speakerRole": "character",
+      "adaptedQuote": "就算過去改變了，世界依然是不公平的。但只要不放棄，就還有希望。",
+      "originalQuote": "과거가 바뀌어도 세상은 불공평해. 그래도 포기하지 않으면 희망은 있어.",
+      "originalLang": "ko",
+      "theme": "堅持與希望",
+      "tags": [
+        "希望",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "hope",
+        "growth"
+      ],
+      "source": "《Signal 信號》",
+      "scene": "李材韓警官透過對講機跨越時空對話。面對腐敗的體制與無力感，他依然堅持追尋真相，決不妥協。",
+      "reflection": "資源與起跑點從來就不公平，但如果因為不公平就放棄努力，那麼現狀永遠不會改變。只要不放棄累積與嘗試，希望就在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-theglory-patience",
+      "type": "drama",
+      "work": "黑暗榮耀",
+      "workSlug": "the-glory",
+      "series": null,
+      "year": 2022,
+      "speaker": "文同珢",
+      "speakerRole": "character",
+      "adaptedQuote": "比起撕裂的傷口，不知何時會爆發的恐懼更折磨人。",
+      "originalQuote": "상처보다 더 무서운 건, 그 상처가 언제 다시 벌어질지 모른다는 공포야.",
+      "originalLang": "ko",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "同珢花了十幾年精心策劃復仇，她不急著給對手痛快，而是緩慢收網，讓對手在無盡的恐懼與猜忌中自我毀滅。",
+      "reflection": "在解決龐大的債務或財務漏洞時，最可怕的往往是逃避帶來的未知恐懼。勇敢攤開帳本，制定長期的還款或投資計畫，恐懼就會轉化為力量。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

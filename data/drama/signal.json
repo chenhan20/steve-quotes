@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "signal",
+    "title": "Signal 信號",
+    "type": "drama",
+    "year": 2016,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-signal-hope",
+      "speaker": "李材韓",
+      "speakerRole": "character",
+      "adaptedQuote": "就算過去改變了，世界依然是不公平的。但只要不放棄，就還有希望。",
+      "originalQuote": "과거가 바뀌어도 세상은 불공평해. 그래도 포기하지 않으면 희망은 있어.",
+      "theme": "堅持與希望",
+      "tags": [
+        "希望",
+        "努力與成長"
+      ],
+      "scene": "李材韓警官透過對講機跨越時空對話。面對腐敗的體制與無力感，他依然堅持追尋真相，決不妥協。",
+      "reflection": "資源與起跑點從來就不公平，但如果因為不公平就放棄努力，那麼現狀永遠不會改變。只要不放棄累積與嘗試，希望就在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

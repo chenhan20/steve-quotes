@@ -1,0 +1,29 @@
+{
+  "work": {
+    "slug": "extraordinary-attorney-woo",
+    "title": "非常律師禹英禑",
+    "type": "drama",
+    "year": 2022,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-attorneywoo-value",
+      "speaker": "禹英禑",
+      "speakerRole": "character",
+      "adaptedQuote": "我的人生雖然奇特又古怪，但同時也很有價值又美好。",
+      "originalQuote": "제 삶은 기상천외하고 별나지만 가치 있고 아름답습니다.",
+      "theme": "接納自我",
+      "tags": [
+        "自我認同"
+      ],
+      "scene": "患有自閉症的英禑，在經歷了職場的歧視與案件的挫折後，依然能夠坦然接納自己的與眾不同，並為自己的人生感到驕傲。",
+      "reflection": "不要總是拿自己的收入或成就與別人的「勝利組」劇本比較。每個人都有自己的步調與獨特優勢，找到適合自己的財務與生活模式，就是最好的人生。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

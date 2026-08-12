@@ -1,0 +1,236 @@
+{
+  "work": {
+    "slug": "one-piece",
+    "title": "海賊王",
+    "aliases": [
+      "ONE PIECE",
+      "One Piece",
+      "航海王"
+    ],
+    "type": "anime",
+    "year": 1999,
+    "originalLang": "ja"
+  },
+  "quotes": [
+    {
+      "id": "op-nami-ask-for-help",
+      "speaker": "娜美",
+      "speakerRole": "character",
+      "adaptedQuote": "開口說『救救我』需要的不是脆弱，而是終於敢把重擔交給別人分攤的勇氣。",
+      "originalQuote": "ルフィ… 助けて…",
+      "theme": "夥伴與信任",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "東海篇〈亞爾麗塔村〉",
+      "scene": "娜美在魯夫等人面前終於說出真心話，坦承自己一直獨自背負的重擔。",
+      "reflection": "常誤以為求助是能力不足的證明，但真正的夥伴關係，是允許彼此在撐不住時開口。",
+      "spoiler": "東海篇後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-luffy-freedom-dream",
+      "speaker": "魯夫",
+      "speakerRole": "character",
+      "adaptedQuote": "想成為最自由的人，比想擁有全世界的財寶更難，也更值得。",
+      "originalQuote": "支配なんかしねェよ。この海で一番自由な奴が海賊王だ！",
+      "theme": "夢想與自由",
+      "tags": [
+        "夢想與初心"
+      ],
+      "source": "東海篇",
+      "scene": "魯夫向夥伴解釋，自己想當海賊王不是為了財寶或名聲，而是想要那種誰都無法束縛的自由。",
+      "reflection": "目標具體很重要，但先問自己「為什麼想要」，答案往往比目標本身更能撐住一路的堅持。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-sanji-promise",
+      "speaker": "山治",
+      "speakerRole": "character",
+      "adaptedQuote": "答應過一個人的事，就算對方可能永遠不會知道，也要用一輩子去遵守。",
+      "originalQuote": "",
+      "theme": "承諾與等待",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "source": "東海篇〈廚師山治〉",
+      "scene": "山治提到自己在餐廳學徒時期，對曾經救過自己的人許下不讓任何人挨餓的承諾。",
+      "reflection": "有些承諾沒有觀眾、沒有截止日期，但正是這種沒人監督的承諾，最能看出一個人真正的樣子。",
+      "spoiler": "東海篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-usopp-return",
+      "speaker": "騙人布",
+      "speakerRole": "character",
+      "adaptedQuote": "害怕不是弱點，轉身逃跑之後還願意回頭面對，才是真正的勇氣。",
+      "originalQuote": "",
+      "theme": "勇氣的重新定義",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "source": "司法島篇",
+      "scene": "騙人布一度因為害怕而與夥伴分開，後來在關鍵時刻選擇回到大家身邊。",
+      "reflection": "承認自己害怕過，比假裝自己一直很勇敢更誠實，也更有力量重新站起來。",
+      "spoiler": "頂上戰爭篇前",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-ace-grateful",
+      "speaker": "艾斯",
+      "speakerRole": "character",
+      "adaptedQuote": "能在最後一刻，由衷感謝自己曾經活過、曾經被愛過，是很多人一輩子都不敢奢求的溫柔。",
+      "originalQuote": "今日までこんなどうしようもねェおれを、鬼の血を引くこのおれを……愛してくれて……ありがとう！！！",
+      "theme": "犧牲與傳承",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "source": "頂上戰爭篇",
+      "scene": "艾斯在最終戰役前，對弟弟表達自己這一生無悔、慶幸自己出生並遇見重要的人。",
+      "reflection": "與其擔心自己來不及被認可，不如趁還有機會的時候，好好把感謝說出口。",
+      "spoiler": "頂上戰爭篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-robin-want-to-live",
+      "speaker": "妮可・羅賓",
+      "speakerRole": "character",
+      "adaptedQuote": "敢說出『我想活下去』，是需要練習的，尤其是對一個一直被教導自己不該存在的人。",
+      "originalQuote": "生きたいっ！！！！…私も一緒に 海へ連れてって！！！",
+      "theme": "理解與立場",
+      "tags": [
+        "友情與信任",
+        "人性與現實"
+      ],
+      "source": "司法島篇",
+      "scene": "妮可・羅賓在同伴們面前，終於喊出自己一直不敢說出口的求生渴望。",
+      "reflection": "有些人不是不想被拯救，而是花了太久時間說服自己不值得被拯救；願意伸手，永遠不嫌晚。",
+      "spoiler": "司法島篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-whitebeard-torch",
+      "speaker": "白鬍子",
+      "speakerRole": "character",
+      "adaptedQuote": "一個人可能無法親眼見證結果，但只要相信是真的，就值得把火炬交給下一個願意跑下去的人。",
+      "originalQuote": "血縁を絶てど、あいつらの炎が消えることはねェ。そうやって遠い昔から脈々と受け継がれてきた……!!",
+      "theme": "信念的重量",
+      "tags": [
+        "夢想與初心"
+      ],
+      "source": "頂上戰爭篇",
+      "scene": "老一輩的角色即使無法親自抵達終點，仍選擇相信夢想是真實的，並把希望留給後來的人。",
+      "reflection": "有些成果本來就不是我們這一代能收割的，但這不代表現在做的事沒有意義。",
+      "spoiler": "頂上戰爭篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-vivi-stand-beside",
+      "speaker": "薇薇",
+      "speakerRole": "character",
+      "adaptedQuote": "真正在乎一個地方，不是替它做決定，而是願意站在旁邊，陪它撐過最難的那段時間。",
+      "originalQuote": "",
+      "theme": "夥伴與信任",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "阿拉巴斯坦篇",
+      "scene": "薇薇在面對自己國家的內亂時，學習到守護不等於代替人民做選擇。",
+      "reflection": "想幫助一個人或一個群體時，先問自己是在陪伴，還是在替對方決定他們該怎麼過日子。",
+      "spoiler": "阿拉巴斯坦篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-merry-farewell",
+      "speaker": "魯夫與草帽一行",
+      "speakerRole": "character",
+      "adaptedQuote": "有些陪伴會走到終點，好好道別，才是對那段時間最誠實的感謝。",
+      "originalQuote": "ごめんね…もっとみんなを遠くまで運んであげたかった…",
+      "theme": "好好道別",
+      "tags": [
+        "放下與告別"
+      ],
+      "source": "空島篇尾聲／水之七島篇",
+      "scene": "陪伴草帽一行走過重重風浪的梅利號油盡燈枯，一行人以火葬的方式送別這艘曾拚盡全力載他們前行的船。",
+      "reflection": "捨不得放手，有時候不是因為還能繼續，而是害怕承認一段關係已經盡了全力。真正的感謝，是讓它體面地結束。",
+      "spoiler": "水之七島篇前",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://onepiece.fandom.com/zh/wiki/%E5%89%8D%E9%80%B2%E6%A2%85%E5%88%A9%E8%99%9F",
+        "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/106807/%E6%9C%89%E6%B4%8B%E8%94%A5-one-piece%E9%80%A3%E8%BC%8920%E5%B9%B4-%E9%87%8D%E6%BA%AB20%E5%80%8B%E6%84%9F%E4%BA%BA%E5%A0%B4%E9%9D%A2"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-sanji-chosen-family",
+      "speaker": "香吉士",
+      "speakerRole": "character",
+      "adaptedQuote": "家人不是誰生下你，而是誰在你最難的時候，願意為你擋下一切。",
+      "originalQuote": "オレの…親父は…赫足のゼフだ！！！",
+      "theme": "家人的定義",
+      "tags": [
+        "家人"
+      ],
+      "source": "蛋糕島篇",
+      "scene": "出身王室的香吉士，在血緣家族與草帽海賊團之間，最終選擇了後者——那個他自己走進去、而不是生下來就困住他的家。",
+      "reflection": "有時候最讓人安心的歸屬，不是血緣給的，而是自己一步步選擇、也被對方選擇的關係。",
+      "spoiler": "蛋糕島篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://onepiece.fandom.com/zh/wiki/%E8%9B%8B%E7%B3%95%E5%B3%B6%E7%AF%87",
+        "https://onepiece.fandom.com/zh/wiki/%E8%B3%93%E4%BB%80%E8%8E%AB%E5%85%8B%C2%B7%E9%A6%99%E5%90%89%E5%A3%AB"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-tom-existence",
+      "speaker": "湯姆",
+      "speakerRole": "character",
+      "adaptedQuote": "『光是存在著，就已經不是一種罪』——這句話聽起來簡單，卻是很多人一輩子都不敢真正相信的事。",
+      "originalQuote": "男はドンと胸を張れ！！！",
+      "theme": "存在的價值",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "水之七島篇（回憶）",
+      "scene": "身為魚人、卻活在對魚人充滿偏見的世界裡，傳說船匠湯姆始終告訴弟子們，光是存在著，就不是一種罪。",
+      "reflection": "有些人從小被暗示自己的存在是種麻煩或負擔，其實不需要先做出什麼成就，才有資格好好活著。",
+      "spoiler": "水之七島篇（回憶情節）",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://onepiece.fandom.com/zh/wiki/%E6%B9%AF%E5%A7%86",
+        "https://mapotofublog.pixnet.net/blog/post/328953637"
+      ],
+      "addedAt": "2026-07-23"
+    }
+  ]
+}

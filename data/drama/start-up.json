@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "start-up",
+    "title": "Start-Up：我的新創時代",
+    "type": "drama",
+    "year": 2020,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-startup-voyage",
+      "speaker": "徐達美",
+      "speakerRole": "character",
+      "adaptedQuote": "不曾航行過的海域，雖然充滿危險，但也藏著未知的寶藏。比起失敗，我更害怕什麼都不做的後悔。",
+      "originalQuote": "지도 없는 항해를 떠나는 건 두렵지만, 아무것도 안 하는 게 더 두렵습니다.",
+      "theme": "創業與決策",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "scene": "達美在決定創業、放棄穩定工作時，面對未知的風險與周遭的質疑，毅然決然選擇勇敢出航。",
+      "reflection": "投資理財與職涯轉換都伴隨著風險。把錢放在銀行看似最安全，但也等同放棄了財富增值的可能。計算好能承擔的風險後，大膽嘗試吧。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

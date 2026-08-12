@@ -1,0 +1,45 @@
+{
+  "_comment": "真人語錄範本。底線開頭的檔案不會進 build。複製一份改名成作品 slug（例：steve-jobs.json）即可。真人與影劇共用同一套 schema，差別只在 work 放「講這段話的場合」、speakerRole 用 self。",
+  "work": {
+    "slug": "steve-jobs",
+    "title": "史丹佛大學畢業演講",
+    "type": "person",
+    "year": 2005,
+    "originalLang": "en",
+    "series": "史蒂夫・賈伯斯"
+  },
+  "quotes": [
+    {
+      "id": "jobs-stanford-connect-dots",
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "（你自己咀嚼後寫的中文版，這是整包最有價值的欄位）",
+      "originalQuote": "You can't connect the dots looking forward; you can only connect them looking backwards.",
+      "theme": "（自由文字，細膩一點沒關係，用來當文案）",
+      "tags": ["夢想與初心", "選擇與代價"],
+      "scene": "（真人語錄放講話的場合與前後脈絡）",
+      "reflection": "（你想帶回工作／家庭／生活的體悟）",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": ["https://news.stanford.edu/2005/06/12/youve-got-find-love-jobs-says/"],
+      "addedAt": "2026-08-12"
+    },
+    {
+      "id": "jobs-stanford-unverified-example",
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "（原文還沒查證時，originalQuote 留空並把 verified 設成 false）",
+      "originalQuote": "",
+      "theme": "（範例）",
+      "tags": ["希望"],
+      "scene": "（範例）",
+      "reflection": "（範例）",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-08-12"
+    }
+  ]
+}

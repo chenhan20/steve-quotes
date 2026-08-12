@@ -1,0 +1,1089 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "選擇與代價",
+  "slug": "choice",
+  "count": 36,
+  "quotes": [
+    {
+      "id": "aot-levi-no-regret",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "里維",
+      "speakerRole": "character",
+      "adaptedQuote": "不後悔的方法不是每次都選對，而是在做決定的當下，已經想到自己能想到的極限。",
+      "originalQuote": "俺にはわからない。ずっとそうだ…自分の力を信じても…信頼に足る仲間の選択を信じても…結果は誰にもわからなかった。",
+      "originalLang": "ja",
+      "theme": "決斷的哲學",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "第二季",
+      "scene": "里維在戰況混亂、必須立刻做出攸關生死的決定時，說明自己判斷的原則。",
+      "reflection": "事後諸葛總是輕鬆，但真正的成熟，是接受自己在有限資訊下已經盡力思考過。",
+      "spoiler": "第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-erwin-sacrifice",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "艾爾文",
+      "speakerRole": "character",
+      "adaptedQuote": "當領導者，有時候要做的不是保護每一個人，而是誠實面對自己也可能是被犧牲的那一個。",
+      "originalQuote": "夢を諦めて死んでくれ。新兵達を地獄へ導け。",
+      "originalLang": "ja",
+      "theme": "犧牲與領導",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "第三季",
+      "scene": "艾爾文團長在關鍵戰役前，必須決定是否讓部下冒著生命危險前進，同時清楚自己也可能無法倖存。",
+      "reflection": "承擔責任的人，往往要先接受自己也可能承受最壞的結果，而不是把風險都推給別人。",
+      "spoiler": "第三季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-ymir-own-choice",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "尤米爾",
+      "speakerRole": "character",
+      "adaptedQuote": "就算選擇要付出很大的代價，那依然是自己的選擇，而不是被誰安排的命運。",
+      "originalQuote": "お前…胸張って生きろよ。",
+      "originalLang": "ja",
+      "theme": "自主的選擇",
+      "tags": [
+        "選擇與代價",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "choice",
+        "identity"
+      ],
+      "source": "第一季",
+      "scene": "尤米爾在得知自己命運的殘酷真相後，依然選擇了自己想要的道路，而不是別人期待她走的那條。",
+      "reflection": "有時候我們無法改變處境的殘酷，但仍然可以決定，要用什麼態度和選擇去面對它。",
+      "spoiler": "第一季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-gon-cost-of-rage",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "小傑",
+      "speakerRole": "character",
+      "adaptedQuote": "有些代價，付出去的當下感覺不到，但要花上後半輩子，才會真正明白自己失去了什麼。",
+      "originalQuote": "もう、これで終わってもいい。だから、ありったけを…！",
+      "originalLang": "ja",
+      "theme": "憤怒的代價",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "蟻王篇",
+      "scene": "得知救命恩人凱特已無法挽回地死去後，小傑放棄自己的念能力與未來，強行讓自己爆發成年人的姿態去復仇。",
+      "reflection": "憤怒當下最容易做出的決定，往往是最不考慮明天的決定；真正愛你的人，不會希望你為了他們，賠上自己的以後。",
+      "spoiler": "蟻王篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vocus.cc/article/62e0f8bbfd8978000179a5f1",
+        "https://forum.gamer.com.tw/C.php?bsn=1272&snA=10821"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e7-future-regret",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "現在逃開很容易，難的是多年以後，不再被『如果當時』困住。",
+      "originalQuote": "今逃げるのは簡単だけど、「あの時こうしていれば」って後悔に縛られ続けるのは辛い。",
+      "originalLang": "ja",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "動畫第 1 季第 7 話〈努力的前方〉",
+      "scene": "看見艾莉絲想放棄舞蹈，魯迪想起前世一次次逃避後留下的遺憾。",
+      "reflection": "不是每件事都要硬撐，但要分清楚自己是在選擇，還是在重複逃避。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s1e12-right-mission",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "真正該做的未必是變得更強，而是把答應帶回家的人平安帶回去。",
+      "originalQuote": "本当にすべきことは、強くなることじゃなく、約束した人を無事に連れ帰ることだ。",
+      "originalLang": "ja",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "動畫第 1 季第 12 話〈擁有魔眼的女人〉",
+      "scene": "得到新力量後，他重新把注意力拉回護送艾莉絲返鄉的核心目標。",
+      "reflection": "成長不只是增加能力，也是在很多想做的事裡守住最重要的一件。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-mushokutenseirudeusu"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e18-can-go",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "我不是沒有能力前往，只是在害怕代價；既然家人需要我，我就做出選擇。",
+      "originalQuote": "行けないんじゃない、代償が怖いだけだ。家族が僕を必要としているなら、僕は選ぶ。",
+      "originalLang": "ja",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "動畫第 2 季第 18 話〈轉折點 3〉",
+      "scene": "在妻子即將生產與父母需要救援之間掙扎後，魯迪決定前往貝卡利特大陸。",
+      "reflection": "艱難的選擇沒有毫無代價的版本，只能誠實承認自己要守住什麼。",
+      "spoiler": "動畫第二季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e22-answer-trust",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "那是父親的覺悟，也是他交給我的信任；我能做的，就是好好回應。",
+      "originalQuote": "それは父の覚悟であり、僕への信頼だ。僕にできるのは、それにしっかり応えることだ。",
+      "originalLang": "ja",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "動畫第 2 季第 22 話〈父母〉",
+      "scene": "決戰前理解保羅的安排不只是命令，而是把最重要的責任交給兒子。",
+      "reflection": "被信任不是被要求完美，而是在關鍵時刻知道自己該站在哪裡。",
+      "spoiler": "動畫第二季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s2e23-imperfect-choice",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "與其日後反覆後悔沒做，我寧願承認自己並不完美，仍為選擇負責。",
+      "originalQuote": "後になって「あの時やっておけば」と後悔するくらいなら、完璧じゃないと認めた上で、選択の責任を取る方がいい。",
+      "originalLang": "ja",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "動畫第 2 季第 23 話〈回家吧〉",
+      "scene": "失去父親、面對新的家庭關係時，魯迪選擇不把矛盾藏在漂亮話後面。",
+      "reflection": "負責不是證明自己永遠正確，而是不逃避選擇造成的影響。",
+      "spoiler": "動畫第二季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://animemanga33.com/archives/52513"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-novel-v15-future-self-warning",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯（與未來的自己）",
+      "speakerRole": "character",
+      "adaptedQuote": "如果有機會看到『再這樣下去會變成什麼樣子』，那就是提醒自己現在還來得及轉彎的時候。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "輕小說第 15 卷",
+      "scene": "魯迪烏斯遇見一位從未來旅行回來的老人，發現對方竟是失去了所有重要之人以後的自己。",
+      "reflection": "大部分人不會真的遇到未來的自己，但生活裡常常有類似的警訊，只是選擇不去看。看懂警訊、及早調整，比事後才後悔便宜多了。",
+      "spoiler": "小說第 15 卷重大情節（動畫尚未演到）",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://forum.gamer.com.tw/C.php?bsn=46004&snA=414",
+        "https://bookmeter.com/books/11997445"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-novel-v15-face-the-unwinnable-fight",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "有些仗，開打之前就知道贏面很小；但逃避那一仗，代價往往比輸掉還要更大。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "輕小說第 15 卷",
+      "scene": "為了不重蹈未來自己的覆轍，魯迪烏斯決定正面挑戰幾乎不可能打贏的龍神奧爾斯帝德，也鼓起勇氣寫信給五年沒有聯絡的艾莉絲。",
+      "reflection": "拖延真正重要的對話或挑戰，往往不是因為沒時間，而是害怕面對可能的失敗。但拖得越久，回頭的路只會越難走。",
+      "spoiler": "小說第 15 卷重大情節（動畫尚未演到）",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://forum.gamer.com.tw/C.php?bsn=46004&snA=414",
+        "https://bookmeter.com/books/11997445"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-gaara-protector",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "我愛羅",
+      "speakerRole": "character",
+      "adaptedQuote": "曾經只被當成工具的人，依然可以自己決定，要成為誰的守護者。",
+      "originalQuote": "オレは砂の里の風影だ。",
+      "originalLang": "ja",
+      "theme": "守護的選擇",
+      "tags": [
+        "選擇與代價",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "choice",
+        "love"
+      ],
+      "source": "疾風傳前期",
+      "scene": "我愛羅從村子眼中的殺戮工具，逐漸轉變成願意用生命守護村人的風影。",
+      "reflection": "過去別人怎麼定義你，不代表你之後只能照著那個劇本走下去。",
+      "spoiler": "疾風傳前期",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-ace-grateful",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "艾斯",
+      "speakerRole": "character",
+      "adaptedQuote": "能在最後一刻，由衷感謝自己曾經活過、曾經被愛過，是很多人一輩子都不敢奢求的溫柔。",
+      "originalQuote": "今日までこんなどうしようもねェおれを、鬼の血を引くこのおれを……愛してくれて……ありがとう！！！",
+      "originalLang": "ja",
+      "theme": "犧牲與傳承",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "頂上戰爭篇",
+      "scene": "艾斯在最終戰役前，對弟弟表達自己這一生無悔、慶幸自己出生並遇見重要的人。",
+      "reflection": "與其擔心自己來不及被認可，不如趁還有機會的時候，好好把感謝說出口。",
+      "spoiler": "頂上戰爭篇重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "im-tony-ironman",
+      "type": "movie",
+      "work": "復仇者聯盟：終局之戰",
+      "workSlug": "avengers-endgame",
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "speaker": "東尼・史塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "即使勝算微乎其微，只要這是我該站的位置，我就會用盡全力扛到最後。",
+      "originalQuote": "And I... am... Iron Man.",
+      "originalLang": "en",
+      "theme": "責任與宿命",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "《復仇者聯盟：終局之戰》",
+      "scene": "東尼從薩諾斯手上奪回無限寶石，說出他最經典的台詞『我就是鋼鐵人』，隨後彈下手指。",
+      "reflection": "從一個自私的軍火商到拯救宇宙的英雄，承擔責任往往意味著要放下個人的安全感。",
+      "spoiler": "電影最終核心高潮劇情",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-cobb-guilt",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些痛苦不是來自失去，而是來自我們不願接受已經失去。",
+      "originalQuote": "I can't stay with her anymore because she doesn't exist.",
+      "originalLang": "en",
+      "theme": "執著與愧疚",
+      "tags": [
+        "放下與告別",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "choice"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏被亡妻梅爾的記憶困擾。",
+      "reflection": "放下不是忘記，而是承認過去已經結束，重新允許自己往前走。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-totem",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些答案不一定需要被證明，只需要知道自己選擇相信什麼。",
+      "originalQuote": "An elegant solution for keeping track of reality.",
+      "originalLang": "en",
+      "theme": "信念與選擇",
+      "tags": [
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "dream",
+        "choice"
+      ],
+      "source": "《全面啟動》",
+      "scene": "電影最後柯柏旋轉陀螺後選擇離開，不再等待答案。",
+      "reflection": "人生很多事情沒有絕對答案，真正重要的是你選擇用什麼態度面對它。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-sacrifice",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些選擇看起來像放棄，其實是在保護更重要的東西。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "犧牲",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏必須面對過去與未來之間的選擇。",
+      "reflection": "真正的愛不是永遠抓住，而是在必要時願意承擔痛苦。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-father-daughter",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些離開不是因為不愛，而是因為太愛，所以願意承受離開的痛苦。",
+      "originalQuote": "Parents are the ghosts of their children's future. I can't be your ghost right now.",
+      "originalLang": "en",
+      "theme": "親情與犧牲",
+      "tags": [
+        "家人",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "family",
+        "choice"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏為了尋找人類未來而離開女兒墨菲。",
+      "reflection": "真正困難的選擇，往往不是在愛與不愛之間，而是在兩種重要的愛之間做取捨。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-regret",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的痛苦，不一定是失去，而是錯過那些再也回不去的時間。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "遺憾",
+      "tags": [
+        "放下與告別",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "choice"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏因時間差距錯過孩子成長。",
+      "reflection": "人生最珍貴的資產不是時間本身，而是陪伴重要的人。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-brand-sacrifice",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "艾米莉亞・布蘭德",
+      "speakerRole": "character",
+      "adaptedQuote": "有些選擇看起來孤單，但它可能是在為更多人的未來努力。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "犧牲與使命",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "《星際效應》",
+      "scene": "布蘭德博士面對任務與個人感情的衝突。",
+      "reflection": "很多偉大的事情，都需要有人願意承擔沒有人看見的重量。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-creator",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "J. Robert Oppenheimer",
+      "speakerRole": "character",
+      "adaptedQuote": "創造一個改變世界的力量，也意味著必須承擔改變世界的重量。",
+      "originalQuote": "Now I am become Death, the destroyer of worlds.",
+      "originalLang": "en",
+      "theme": "創造與責任",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "《奧本海默》",
+      "scene": "奧本海默領導曼哈頓計畫，開發原子彈。",
+      "reflection": "能力越強，責任越大。真正困難的不是做到，而是面對做到之後的結果。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-trinity-test",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "有些時刻改變歷史，而親手創造那個時刻的人，也會被歷史改變。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "歷史與個人",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《奧本海默》",
+      "scene": "三位一體核試驗成功。",
+      "reflection": "我們以為自己正在塑造時代，但時代也同時塑造了我們。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-knowledge",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "知識本身沒有善惡，真正重要的是人如何使用它。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "知識與倫理",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "《奧本海默》",
+      "scene": "科學家們討論核武器帶來的影響。",
+      "reflection": "技術的進步永遠需要價值觀跟上，否則能力會超越智慧。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-choice",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "人生最困難的問題，不是能不能做到，而是做了之後是否能接受自己。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "選擇與後果",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "《奧本海默》",
+      "scene": "奧本海默重新審視自己的選擇。",
+      "reflection": "成熟不是追求所有可能，而是知道哪些事情值得承擔。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-gordon-hero",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "詹姆斯・高登",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候，真正保護一個家庭或團隊的，是那個願意默默吞下污名、退到暗處的人。",
+      "originalQuote": "He's the hero Gotham deserves, but not the one it needs right now.",
+      "originalLang": "en",
+      "theme": "犧牲與守護",
+      "tags": [
+        "選擇與代價",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "choice",
+        "love"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "片尾為了維護高譚市的光明希望，蝙蝠俠決定扛下哈維丹特所犯的罪，高登看著他的背影對兒子解釋。",
+      "reflection": "成熟的領導者不再追求掌聲，而是追求結果；只要團隊能往前，個人的名聲可以退居其次。",
+      "spoiler": "《黑暗騎士》結尾重大轉折",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-sacrifice",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "蝙蝠俠",
+      "speakerRole": "character",
+      "adaptedQuote": "有些責任最大的代價，是沒有人知道你為什麼這麼做。",
+      "originalQuote": "Because he's the hero Gotham deserves, but not the one it needs right now.",
+      "originalLang": "en",
+      "theme": "犧牲",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "蝙蝠俠選擇承擔城市的憤怒。",
+      "reflection": "成熟不是獲得所有人的理解，而是在重要時刻仍做正確的事。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-gordon",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "詹姆斯・戈登",
+      "speakerRole": "character",
+      "adaptedQuote": "有些時候，守護希望需要承擔被誤解的重量。",
+      "originalQuote": "He's a silent guardian, a watchful protector. A dark knight.",
+      "originalLang": "en",
+      "theme": "希望與犧牲",
+      "tags": [
+        "希望",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "hope",
+        "choice"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "戈登理解蝙蝠俠必須背負城市的仇恨。",
+      "reflection": "不是所有正確的事情都會立即被理解，但時間會證明選擇的價值。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rachel-choice",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "瑞秋・道斯",
+      "speakerRole": "character",
+      "adaptedQuote": "真正重要的人生，不是成為別人期待的樣子，而是成為自己相信的樣子。",
+      "originalQuote": "It's not who you are underneath, it's what you do that defines you.",
+      "originalLang": "en",
+      "theme": "自我選擇",
+      "tags": [
+        "選擇與代價",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "choice",
+        "identity"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "瑞秋面對布魯斯與哈維不同的人生道路。",
+      "reflection": "人生最後留下的，不是別人的評價，而是自己是否忠於內心。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-obsession",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "羅伯特・安吉爾",
+      "speakerRole": "character",
+      "adaptedQuote": "追求極致的人，最後可能得到夢想，也可能失去自己。",
+      "originalQuote": "Are you watching closely?",
+      "originalLang": "en",
+      "theme": "執著與代價",
+      "tags": [
+        "選擇與代價",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "choice",
+        "dream"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "安吉爾與波登為了超越對方，不斷付出更大的代價。",
+      "reflection": "成功往往不是免費的，問題是你是否願意承擔成功背後的成本。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-sacrifice",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "阿爾弗雷德・波登",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的專業，不只是天賦，而是願意承受別人看不到的犧牲。",
+      "originalQuote": "The secret impresses no one. The trick you use it for is everything.",
+      "originalLang": "en",
+      "theme": "專業與犧牲",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "波登為完成自己的魔術付出巨大代價。",
+      "reflection": "很多人的成功，看起來像天賦，其實背後藏著長時間的投入。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-engine",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "尼古拉・特斯拉",
+      "speakerRole": "character",
+      "adaptedQuote": "創新的力量很迷人，但使用它的人必須承擔後果。",
+      "originalQuote": "Have you considered the cost?",
+      "originalLang": "en",
+      "theme": "創造與責任",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "特斯拉協助開發改變魔術世界的技術。",
+      "reflection": "能力越強，越需要思考它會帶來什麼影響。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-price",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "安吉爾",
+      "speakerRole": "character",
+      "adaptedQuote": "每一個奇蹟都有價格，只是有些代價要很久以後才看見。",
+      "originalQuote": "You never understood why we did this. The audience knows the truth: the world is simple. It's miserable, solid all the way through.",
+      "originalLang": "en",
+      "theme": "代價",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "安吉爾為了完成終極魔術犧牲自己的人生。",
+      "reflection": "人生沒有真正免費的選擇，每一次得到都伴隨著取捨。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-greatness",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "安吉爾",
+      "speakerRole": "character",
+      "adaptedQuote": "偉大與瘋狂之間，有時只隔著一條自己看不見的線。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "成功與瘋狂",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "兩人為追求完美魔術逐漸失去理智。",
+      "reflection": "極致追求可以創造偉大，也可能讓人失去平衡。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-ending",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的秘密，不是沒有人知道，而是知道的人願意付出多少代價。",
+      "originalQuote": "Every great magic trick consists of three parts or acts.",
+      "originalLang": "en",
+      "theme": "秘密與代價",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "電影揭露兩位魔術師最後的真相。",
+      "reflection": "每個選擇背後都有故事，只是很多故事只有自己知道。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-axe-nature",
+      "type": "drama",
+      "work": "金融戰爭 Billions",
+      "workSlug": "billions",
+      "series": null,
+      "year": 2016,
+      "speaker": "Bobby Axelrod",
+      "speakerRole": "character",
+      "adaptedQuote": "現實社會從來不是溫情脈脈的。你必須學會主動駕馭自己的野心，否則就會被別人的野心撕碎。",
+      "originalQuote": "What's the point of having 'f-you' money if you never say 'f-you'?",
+      "originalLang": "en",
+      "theme": "競爭與野心",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《金融戰爭 Billions》",
+      "scene": "艾克斯對著一群抱著天真幻想的年輕人發表演說，毫不留情地揭露真實世界殘酷的叢林法則。",
+      "reflection": "與其抱怨職場或市場競爭過於殘酷，不如坦然接受並磨練自己的爪牙。真正的強者不排斥慾望，而是懂得如何控制它。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-startup-voyage",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "徐達美",
+      "speakerRole": "character",
+      "adaptedQuote": "不曾航行過的海域，雖然充滿危險，但也藏著未知的寶藏。比起失敗，我更害怕什麼都不做的後悔。",
+      "originalQuote": "지도 없는 항해를 떠나는 건 두렵지만, 아무것도 안 하는 게 더 두렵습니다.",
+      "originalLang": "ko",
+      "theme": "創業與決策",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "達美在決定創業、放棄穩定工作時，面對未知的風險與周遭的質疑，毅然決然選擇勇敢出航。",
+      "reflection": "投資理財與職涯轉換都伴隨著風險。把錢放在銀行看似最安全，但也等同放棄了財富增值的可能。計算好能承擔的風險後，大膽嘗試吧。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "勇氣與恐懼",
+  "slug": "courage",
+  "count": 16,
+  "quotes": [
+    {
+      "id": "hxh-killua-shadow",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "奇犽",
+      "speakerRole": "character",
+      "adaptedQuote": "過去被教導成什麼樣子，不代表未來只能繼續扮演那個角色。",
+      "originalQuote": "オレは…オレのやりたいようにやる",
+      "originalLang": "ja",
+      "theme": "克服陰影",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage"
+      ],
+      "source": "奇犽家族篇",
+      "scene": "奇犽必須面對自己身為刺客世家一員的訓練與陰影，才能真正保護重要的朋友。",
+      "reflection": "想保護別人之前，常常要先願意面對自己內心那些還沒整理好的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-obito-mask",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "宇智波帶土",
+      "speakerRole": "character",
+      "adaptedQuote": "換一個身分、換一張面具，或許能暫時避開最痛的那部分，但被藏起來的自己，遲早要找一天重新被面對。",
+      "originalQuote": "俺は誰でもない…誰でもいたくないのさ",
+      "originalLang": "ja",
+      "theme": "逃避與正視現實",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage"
+      ],
+      "source": "疾風傳前期",
+      "scene": "帶土目睹心愛的琳為了守護木葉而死去後，選擇戴上面具切割過去的自己，用另一個身分逃避無法承受的現實。",
+      "reflection": "逃避不是錯，是很多人撐過最痛時刻的方式；但長期把真正的自己關在面具後面，代價是連想回頭的路都會找不到。",
+      "spoiler": "疾風傳前期重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.qq.com/rain/a/20231213A07RP200",
+        "https://www.sohu.com/a/639697200_120612278"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-usopp-return",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "騙人布",
+      "speakerRole": "character",
+      "adaptedQuote": "害怕不是弱點，轉身逃跑之後還願意回頭面對，才是真正的勇氣。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "勇氣的重新定義",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "courage"
+      ],
+      "source": "司法島篇",
+      "scene": "騙人布一度因為害怕而與夥伴分開，後來在關鍵時刻選擇回到大家身邊。",
+      "reflection": "承認自己害怕過，比假裝自己一直很勇敢更誠實，也更有力量重新站起來。",
+      "spoiler": "頂上戰爭篇前",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "batman-begins-fear",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "布魯斯・韋恩",
+      "speakerRole": "character",
+      "adaptedQuote": "真正需要克服的，不是外面的敵人，而是心中讓自己停下來的恐懼。",
+      "originalQuote": "To conquer fear, you must become fear.",
+      "originalLang": "en",
+      "theme": "恐懼與成長",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth"
+      ],
+      "source": "《蝙蝠俠：開戰時刻》",
+      "scene": "布魯斯從童年恐懼蝙蝠開始，學習將恐懼轉化為力量。",
+      "reflection": "很多人的限制不是能力不足，而是被過去的害怕困住。當你願意面對它，它就不再控制你。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dn-paul-fear",
+      "type": "movie",
+      "work": "沙丘",
+      "workSlug": "dune",
+      "series": "沙丘系列",
+      "year": 2021,
+      "speaker": "保羅・亞崔迪",
+      "speakerRole": "character",
+      "adaptedQuote": "恐懼會扼殺心智，唯有選擇迎面凝視它，讓它如風穿過，留下來的才會是真實的自己。",
+      "originalQuote": "I must not fear. Fear is the mind-killer. Fear is the little-death that brings total obliteration.",
+      "originalLang": "en",
+      "theme": "面對恐懼",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "courage"
+      ],
+      "source": "《沙丘》",
+      "scene": "保羅接受聖母的戈姆刺考驗，將手放入痛苦難耐的黑盒子中，在極致的痛苦與恐懼下，他在心中默唸家族的『抗懼真言』。",
+      "reflection": "感到焦慮或害怕時，越想逃避，恐懼就越巨大。試著坐在原地，看清楚你到底在怕什麼，恐懼反而會逐漸縮小。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "fg-forrest-chocolate",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "阿甘",
+      "speakerRole": "character",
+      "adaptedQuote": "人生就像一盒巧克力，你永遠不知道下一顆會是什麼滋味。",
+      "originalQuote": "My momma always said, 'Life was like a box of chocolates. You never know what you're gonna get.'",
+      "originalLang": "en",
+      "theme": "接受未知",
+      "tags": [
+        "勇氣與恐懼",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "courage",
+        "present"
+      ],
+      "source": "《阿甘正傳》",
+      "scene": "阿甘坐在長椅上，一邊吃著巧克力，一邊向身邊的陌生人分享他母親生前對他所說的話。",
+      "reflection": "面對未知的人生旅程，與其焦慮預測、裹足不前，不如坦然打開每一顆巧克力，全心享受並做好眼前的每一個當下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ic-cobb-regret",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "不要等到滿懷遺憾、即將走到生命盡頭時，才後悔自己沒能及早醒來。",
+      "originalQuote": "Do you want to take a leap of faith? Or become an old man, filled with regret, waiting to die alone?",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏在潛意識深層對瀕死且衰老的齊藤說話，試圖喚醒他，一起回到現實世界。",
+      "reflection": "活在過去的成就或痛苦中就像一場大夢，再美再痛都是假的，只有當下的現實值得你出力衝刺。",
+      "spoiler": "電影核心高潮情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-fear",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "最難突破的障礙，通常不是外面的敵人，而是自己內心的恐懼。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "內心障礙",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity"
+      ],
+      "source": "《全面啟動》",
+      "scene": "團隊進入費雪的潛意識深處。",
+      "reflection": "很多人生問題，看似來自外界，其實源頭藏在自己的內心。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "is-cooper-pioneer",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "我們的命運永遠在前方，不要讓過去的成就，變成限制你探索未來的句點。",
+      "originalQuote": "We used to look up at the sky and wonder at our place in the stars. Now we just look down, and worry about our place in the dirt.",
+      "originalLang": "en",
+      "theme": "開創與未知",
+      "tags": [
+        "勇氣與恐懼",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "dream"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏感嘆當今世界為了生存只顧著低頭看著泥土、擔心糧食，卻忘記人類曾是仰望星空、充滿好奇心的開拓者。",
+      "reflection": "當環境都在要求你退守時，保留一點探索未來的野心，往往是拉開格局的關鍵。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "is-brand-night",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "布蘭德教授",
+      "speakerRole": "character",
+      "adaptedQuote": "面對終將到來的終點與黑暗，我們不該溫順妥協，而是要用盡最後一絲力氣燃燒並咆哮。",
+      "originalQuote": "Do not go gentle into that good night. Rage, rage against the dying of the light.",
+      "originalLang": "en",
+      "theme": "抗爭與生命力",
+      "tags": [
+        "勇氣與恐懼",
+        "希望"
+      ],
+      "tagSlugs": [
+        "courage",
+        "hope"
+      ],
+      "source": "《星際效應》",
+      "scene": "布蘭德教授在地球面臨枯萎病危機、人類即將滅絕時，反覆吟誦狄蘭·托馬斯的詩作，為出發的太空人們壯行。",
+      "reflection": "處於看似無法挽回的頹勢或暮氣沉沉的環境中，保持憤怒與不甘心，往往是逼迫自己突破困境的最後動力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-courage",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "探險隊",
+      "speakerRole": "character",
+      "adaptedQuote": "勇敢不是不知道危險，而是在知道危險後仍選擇前進。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "勇氣",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "courage"
+      ],
+      "source": "《星際效應》",
+      "scene": "團隊進入未知宇宙環境。",
+      "reflection": "真正的勇氣從來不是沒有恐懼，而是不讓恐懼決定方向。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-blackhole",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "面對未知最大的力量，不是控制一切，而是相信自己能適應變化。",
+      "originalQuote": "Newton's third law. You gotta leave something behind.",
+      "originalLang": "en",
+      "theme": "未知與適應",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏進入黑洞面對超越理解的環境。",
+      "reflection": "人生很多時候沒有完美答案，只能在變化中找到新的方向。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "hg-katniss-burn",
+      "type": "movie",
+      "work": "飢餓遊戲：自由幻夢",
+      "workSlug": "the-hunger-games-mockingjay",
+      "series": "飢餓遊戲系列",
+      "year": 2014,
+      "speaker": "凱妮絲・艾佛丁",
+      "speakerRole": "character",
+      "adaptedQuote": "如果我們要一起承受代價，那我絕不允許你若無其事地全身而退。",
+      "originalQuote": "If we burn, you burn with us!",
+      "originalLang": "en",
+      "theme": "反抗與承擔",
+      "tags": [
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "courage",
+        "leadership"
+      ],
+      "source": "《飢餓遊戲：自由幻夢》",
+      "scene": "凱妮絲在目睹都城炸毀醫院後，憤怒地對著攝影機向史諾總統宣告：『如果我們毀滅，你也要與我們同歸於盡！』",
+      "reflection": "當退讓已經無法換取和平時，勇敢展現你的底線，才能逼迫對方認真看待你的訴求。",
+      "spoiler": "系列第三部情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-buzz-infinity",
+      "type": "movie",
+      "work": "玩具總動員",
+      "workSlug": "toy-story",
+      "series": "玩具總動員系列",
+      "year": 1995,
+      "speaker": "巴斯光年",
+      "speakerRole": "character",
+      "adaptedQuote": "不要被眼前的限制框架住，把目光投向更遙遠的未知，那是我們前行的終極意義。",
+      "originalQuote": "To infinity, and beyond!",
+      "originalLang": "en",
+      "theme": "夢想與跨越",
+      "tags": [
+        "夢想與初心",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "dream",
+        "courage"
+      ],
+      "source": "《玩具總動員》",
+      "scene": "巴斯光年張開翅膀躍下時的經典口號『飛向宇宙，浩瀚無垠』，從最初荒謬的自大，演變成後來玩具夥伴們互相激勵、突破難關的信念。",
+      "reflection": "很多時候，阻礙我們的只是自己設下的心靈高牆。給自己一個偉大的願景，哪怕只是小步前進，也能跨越當下的局限。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-chuck-yield",
+      "type": "drama",
+      "work": "金融戰爭 Billions",
+      "workSlug": "billions",
+      "series": null,
+      "year": 2016,
+      "speaker": "Chuck Rhoades",
+      "speakerRole": "character",
+      "adaptedQuote": "你可以為了戰術暫時退讓，但絕對不能向違背底線與良知的龐大力量屈服。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "底線與抗爭",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity"
+      ],
+      "source": "《金融戰爭 Billions》",
+      "scene": "聯邦檢察官查克在面臨龐大的政治壓力與財閥威脅時，引述邱吉爾的名言，堅定自己要將對手拉下馬的決心。",
+      "reflection": "在壓力面前，妥協往往是最容易的選項。但如果退讓會損及你最核心的價值觀，那麼就算力量懸殊，也要咬牙撐住你的底線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-reality",
+      "type": "drama",
+      "work": "王牌大律師",
+      "workSlug": "legal-high",
+      "series": null,
+      "year": 2012,
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "想守護自己重視的生活方式，就必須咬牙面對最不堪的現實，並做好遍體鱗傷的覺悟。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "面對現實與覺悟",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage"
+      ],
+      "source": "《王牌大律師》",
+      "scene": "古美門痛斥那些只會抱怨環境卻不願付諸行動的村民，逼迫他們重新找回抗爭的骨氣。",
+      "reflection": "權利與尊嚴從來不會憑空掉下來。不敢直面衝突、只想躲在舒適圈裡抱怨的人，注定只能把主導權拱手讓人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

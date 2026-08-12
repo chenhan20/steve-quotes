@@ -1,0 +1,34 @@
+{
+  "work": {
+    "slug": "the-glory",
+    "title": "黑暗榮耀",
+    "aliases": [
+      "The Glory",
+      "더 글로리"
+    ],
+    "type": "drama",
+    "year": 2022,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-theglory-patience",
+      "speaker": "文同珢",
+      "speakerRole": "character",
+      "adaptedQuote": "比起撕裂的傷口，不知何時會爆發的恐懼更折磨人。",
+      "originalQuote": "상처보다 더 무서운 건, 그 상처가 언제 다시 벌어질지 모른다는 공포야.",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "scene": "同珢花了十幾年精心策劃復仇，她不急著給對手痛快，而是緩慢收網，讓對手在無盡的恐懼與猜忌中自我毀滅。",
+      "reflection": "在解決龐大的債務或財務漏洞時，最可怕的往往是逃避帶來的未知恐懼。勇敢攤開帳本，制定長期的還款或投資計畫，恐懼就會轉化為力量。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

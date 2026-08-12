@@ -1,0 +1,483 @@
+{
+  "updatedAt": "2026-07-24",
+  "count": 44,
+  "byType": {
+    "anime": 5,
+    "movie": 22,
+    "drama": 17,
+    "person": 0
+  },
+  "works": [
+    {
+      "slug": "attack-on-titan",
+      "title": "進擊的巨人",
+      "type": "anime",
+      "aliases": [
+        "進撃の巨人",
+        "Attack on Titan",
+        "Shingeki no Kyojin"
+      ],
+      "series": null,
+      "year": 2013,
+      "originalLang": "ja",
+      "count": 12
+    },
+    {
+      "slug": "hunter-x-hunter",
+      "title": "獵人 HUNTER×HUNTER",
+      "type": "anime",
+      "aliases": [
+        "HUNTER×HUNTER",
+        "Hunter x Hunter",
+        "ハンター×ハンター"
+      ],
+      "series": null,
+      "year": 2011,
+      "originalLang": "ja",
+      "count": 11
+    },
+    {
+      "slug": "mushoku-tensei",
+      "title": "無職轉生～到了異世界就拿出真本事～",
+      "type": "anime",
+      "aliases": [
+        "無職転生",
+        "Mushoku Tensei",
+        "Mushoku Tensei: Isekai Ittara Honki Dasu"
+      ],
+      "series": null,
+      "year": 2021,
+      "originalLang": "ja",
+      "count": 25
+    },
+    {
+      "slug": "naruto",
+      "title": "火影忍者",
+      "type": "anime",
+      "aliases": [
+        "NARUTO",
+        "Naruto",
+        "ナルト",
+        "NARUTO -ナルト-"
+      ],
+      "series": null,
+      "year": 2002,
+      "originalLang": "ja",
+      "count": 11
+    },
+    {
+      "slug": "one-piece",
+      "title": "海賊王",
+      "type": "anime",
+      "aliases": [
+        "ONE PIECE",
+        "One Piece",
+        "航海王"
+      ],
+      "series": null,
+      "year": 1999,
+      "originalLang": "ja",
+      "count": 11
+    },
+    {
+      "slug": "3-idiots",
+      "title": "三個傻瓜",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 2009,
+      "originalLang": "hi",
+      "count": 1
+    },
+    {
+      "slug": "avengers-endgame",
+      "title": "復仇者聯盟：終局之戰",
+      "type": "movie",
+      "aliases": [],
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "originalLang": "en",
+      "count": 5
+    },
+    {
+      "slug": "batman-begins",
+      "title": "蝙蝠俠：開戰時刻",
+      "type": "movie",
+      "aliases": [],
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "originalLang": "en",
+      "count": 5
+    },
+    {
+      "slug": "dune-part-two",
+      "title": "沙丘：第二部",
+      "type": "movie",
+      "aliases": [
+        "Dune: Part Two"
+      ],
+      "series": "沙丘系列",
+      "year": 2024,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "dune",
+      "title": "沙丘",
+      "type": "movie",
+      "aliases": [
+        "Dune",
+        "沙丘瀚戰"
+      ],
+      "series": "沙丘系列",
+      "year": 2021,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "forrest-gump",
+      "title": "阿甘正傳",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1994,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "good-will-hunting",
+      "title": "心靈捕手",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1997,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "inception",
+      "title": "全面啟動",
+      "type": "movie",
+      "aliases": [],
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "originalLang": "en",
+      "count": 17
+    },
+    {
+      "slug": "interstellar",
+      "title": "星際效應",
+      "type": "movie",
+      "aliases": [],
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "originalLang": "en",
+      "count": 18
+    },
+    {
+      "slug": "iron-man",
+      "title": "鋼鐵人",
+      "type": "movie",
+      "aliases": [],
+      "series": "漫威電影宇宙",
+      "year": 2008,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "oppenheimer",
+      "title": "奧本海默",
+      "type": "movie",
+      "aliases": [
+        "Oppenheimer"
+      ],
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "originalLang": "en",
+      "count": 10
+    },
+    {
+      "slug": "the-dark-knight-rises",
+      "title": "黑暗騎士：黎明昇起",
+      "type": "movie",
+      "aliases": [],
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "originalLang": "en",
+      "count": 7
+    },
+    {
+      "slug": "the-dark-knight",
+      "title": "黑暗騎士",
+      "type": "movie",
+      "aliases": [],
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "originalLang": "en",
+      "count": 11
+    },
+    {
+      "slug": "the-hunger-games-mockingjay",
+      "title": "飢餓遊戲：自由幻夢",
+      "type": "movie",
+      "aliases": [],
+      "series": "飢餓遊戲系列",
+      "year": 2014,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "the-hunger-games",
+      "title": "飢餓遊戲",
+      "type": "movie",
+      "aliases": [],
+      "series": "飢餓遊戲系列",
+      "year": 2012,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "the-prestige",
+      "title": "頂尖對決",
+      "type": "movie",
+      "aliases": [],
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "originalLang": "en",
+      "count": 9
+    },
+    {
+      "slug": "the-pursuit-of-happyness",
+      "title": "當幸福來敲門",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 2006,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "the-secret-life-of-walter-mitty",
+      "title": "白日夢冒險王",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 2013,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "the-shawshank-redemption",
+      "title": "刺激1995",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1994,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "the-truman-show",
+      "title": "楚門的世界",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1998,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "toy-story-3",
+      "title": "玩具總動員3",
+      "type": "movie",
+      "aliases": [],
+      "series": "玩具總動員系列",
+      "year": 2010,
+      "originalLang": "en",
+      "count": 3
+    },
+    {
+      "slug": "toy-story",
+      "title": "玩具總動員",
+      "type": "movie",
+      "aliases": [],
+      "series": "玩具總動員系列",
+      "year": 1995,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "billions",
+      "title": "金融戰爭 Billions",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2016,
+      "originalLang": "en",
+      "count": 3
+    },
+    {
+      "slug": "dr-romantic",
+      "title": "浪漫醫生金師傅",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2016,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "extraordinary-attorney-woo",
+      "title": "非常律師禹英禑",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "hospital-playlist",
+      "title": "機智醫生生活",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2020,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "itaewon-class",
+      "title": "梨泰院 Class",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2020,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "legal-high",
+      "title": "王牌大律師",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2012,
+      "originalLang": "ja",
+      "count": 3
+    },
+    {
+      "slug": "misaeng",
+      "title": "未生",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2014,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "my-liberation-notes",
+      "title": "我的出走日記",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "my-mister",
+      "title": "我的大叔",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2018,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "our-blues",
+      "title": "我們的藍調時光",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "reborn-rich",
+      "title": "財閥家的小兒子",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "reply-1988",
+      "title": "請回答1988",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2015,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "signal",
+      "title": "Signal 信號",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2016,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "start-up",
+      "title": "Start-Up：我的新創時代",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2020,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "the-glory",
+      "title": "黑暗榮耀",
+      "type": "drama",
+      "aliases": [
+        "The Glory",
+        "더 글로리"
+      ],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "twenty-five-twenty-one",
+      "title": "二十五，二十一",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ko",
+      "count": 1
+    },
+    {
+      "slug": "vincenzo",
+      "title": "黑道律師文森佐",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2021,
+      "originalLang": "ko",
+      "count": 1
+    }
+  ]
+}

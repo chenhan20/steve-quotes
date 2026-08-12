@@ -1,0 +1,29 @@
+{
+  "work": {
+    "slug": "the-truman-show",
+    "title": "楚門的世界",
+    "type": "movie",
+    "year": 1998,
+    "originalLang": "en"
+  },
+  "quotes": [
+    {
+      "id": "tm-truman-goodbye",
+      "speaker": "楚門・伯班克",
+      "speakerRole": "character",
+      "adaptedQuote": "如果再也見不到你，祝你下午好，晚上好，晚安！",
+      "originalQuote": "In case I don't see ya, good afternoon, good evening, and good night!",
+      "theme": "真實與告別",
+      "tags": [
+        "放下與告別"
+      ],
+      "scene": "楚門在發現自己的一生都是一場被操縱的電視秀後，最終站在出口的大門前，微笑著向導演及全球觀眾鞠躬告別，跨向真實的未知。",
+      "reflection": "面對虛假但安穩的溫室，與其妥協苟活，不如體面且優雅地向過去告別，勇敢走向屬於自己的真實人生。",
+      "spoiler": "電影最終結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

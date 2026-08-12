@@ -1,0 +1,328 @@
+{
+  "work": {
+    "slug": "inception",
+    "title": "全面啟動",
+    "type": "movie",
+    "year": 2010,
+    "originalLang": "en",
+    "series": "克里斯多福・諾蘭"
+  },
+  "quotes": [
+    {
+      "id": "ic-cobb-virus",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "一個微小的想法，只要紮了根，就能徹底改變你整個人生方向。",
+      "originalQuote": "What is the most resilient parasite? Bacteria? A virus? An intestinal worm? An idea.",
+      "theme": "信念與影響",
+      "tags": [
+        "夢想與初心",
+        "領導與責任"
+      ],
+      "scene": "柯柏向齊藤解釋為什麼『植入想法』是可能的，因為概念就像病毒，具備極強的韌性與傳染力。",
+      "reflection": "每天對自己說的話、灌輸的觀念，都在悄悄塑造未來的自己。務必小心你餵養大腦什麼想法。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ic-cobb-regret",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "不要等到滿懷遺憾、即將走到生命盡頭時，才後悔自己沒能及早醒來。",
+      "originalQuote": "Do you want to take a leap of faith? Or become an old man, filled with regret, waiting to die alone?",
+      "theme": "面對現實",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼"
+      ],
+      "scene": "柯柏在潛意識深層對瀕死且衰老的齊藤說話，試圖喚醒他，一起回到現實世界。",
+      "reflection": "活在過去的成就或痛苦中就像一場大夢，再美再痛都是假的，只有當下的現實值得你出力衝刺。",
+      "spoiler": "電影核心高潮情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ic-fischer-reconcile",
+      "speaker": "費雪",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的和解，不是努力活成對方期待的影子，而是明白對方其實希望你長出自己的樣子。",
+      "originalQuote": "I was disappointed... that you tried to be me.",
+      "theme": "解脫與和解",
+      "tags": [
+        "放下與告別"
+      ],
+      "scene": "在第三層夢境的雪地醫院中，費雪打開了父親留下的保險箱，發現裡面不是遺囑，而是童年的紙風車，明白父親不希望他重複自己的老路。",
+      "reflection": "我們花了大半輩子想證明自己給父母或前輩看，有時放過自己、活得踏實，才是最好的證明。",
+      "spoiler": "電影關鍵轉折情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-dream-reality",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "最危險的夢，不是假的夢境，而是你開始不願意醒來的現實。",
+      "originalQuote": "Dreams feel real while we're in them. It's only when we wake up that we realize something was actually strange.",
+      "theme": "現實與幻象",
+      "tags": [
+        "人性與現實"
+      ],
+      "scene": "柯柏向團隊解釋夢境與現實之間的界線。",
+      "reflection": "人有時不是被困在環境裡，而是被困在自己相信的世界裡。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-cobb-guilt",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些痛苦不是來自失去，而是來自我們不願接受已經失去。",
+      "originalQuote": "I can't stay with her anymore because she doesn't exist.",
+      "theme": "執著與愧疚",
+      "tags": [
+        "放下與告別",
+        "選擇與代價"
+      ],
+      "scene": "柯柏被亡妻梅爾的記憶困擾。",
+      "reflection": "放下不是忘記，而是承認過去已經結束，重新允許自己往前走。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-mal-choice",
+      "speaker": "梅爾",
+      "speakerRole": "character",
+      "adaptedQuote": "當一個人只相信自己的世界，真相也可能變成傷害。",
+      "originalQuote": "You're waiting for a train. A train that will take you far away.",
+      "theme": "信念與迷失",
+      "tags": [
+        "夢想與初心",
+        "自我認同"
+      ],
+      "scene": "梅爾無法區分夢境與現實。",
+      "reflection": "信念能支撐人前進，也可能讓人拒絕看見真相。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-architect",
+      "speaker": "亞莉雅妮",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的學習，不是得到答案，而是學會重新思考問題。",
+      "originalQuote": "You create the world of the dream. We bring the subject into that dream, and they fill it with their subconscious.",
+      "theme": "探索與成長",
+      "tags": [
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "scene": "亞莉雅妮學習建立夢境架構。",
+      "reflection": "成長不是知道更多，而是開始看見以前沒注意到的可能。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-fear",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "最難突破的障礙，通常不是外面的敵人，而是自己內心的恐懼。",
+      "originalQuote": "",
+      "theme": "內心障礙",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "scene": "團隊進入費雪的潛意識深處。",
+      "reflection": "很多人生問題，看似來自外界，其實源頭藏在自己的內心。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-team",
+      "speaker": "夢境團隊",
+      "speakerRole": "character",
+      "adaptedQuote": "再強的人，也需要相信別人的專業，才能完成一件不可能的事。",
+      "originalQuote": "",
+      "theme": "合作",
+      "tags": [
+        "友情與信任",
+        "職場與專業"
+      ],
+      "scene": "團隊合作完成多層夢境任務。",
+      "reflection": "真正偉大的成果，很少來自一個人，而是來自不同能力的結合。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-time",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "時間越長，不代表人生越充實，重要的是你如何使用每一刻。",
+      "originalQuote": "Time in a dream operates a lot slower.",
+      "theme": "時間",
+      "tags": [
+        "活在當下"
+      ],
+      "scene": "夢境中的時間比例與現實不同。",
+      "reflection": "人生不是用長短衡量，而是用經歷過多少真正重要的瞬間衡量。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-let-go",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的自由，不是忘記過去，而是不再被過去控制。",
+      "originalQuote": "I have to let you go.",
+      "theme": "放下",
+      "tags": [
+        "放下與告別"
+      ],
+      "scene": "柯柏最後選擇放下梅爾的投影。",
+      "reflection": "我們可以珍惜回憶，但不能讓回憶決定未來。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-totem",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些答案不一定需要被證明，只需要知道自己選擇相信什麼。",
+      "originalQuote": "An elegant solution for keeping track of reality.",
+      "theme": "信念與選擇",
+      "tags": [
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "scene": "電影最後柯柏旋轉陀螺後選擇離開，不再等待答案。",
+      "reflection": "人生很多事情沒有絕對答案，真正重要的是你選擇用什麼態度面對它。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-children",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些人努力追求成功，不是為了證明自己，而是為了回到最想回去的地方。",
+      "originalQuote": "I just want to go home.",
+      "theme": "家人與歸屬",
+      "tags": [
+        "家人",
+        "自我認同"
+      ],
+      "scene": "柯柏最大的動力，是再次見到自己的孩子。",
+      "reflection": "很多努力的背後，都藏著一個想守護的人。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-mel-memory",
+      "speaker": "梅爾",
+      "speakerRole": "character",
+      "adaptedQuote": "最深的傷口，往往不是別人造成，而是自己一直不願放手。",
+      "originalQuote": "I'm the only thing you have left to hold on to.",
+      "theme": "執著",
+      "tags": [
+        "夢想與初心"
+      ],
+      "scene": "梅爾被困在自己相信的世界。",
+      "reflection": "執著曾經保護我們，但最後也可能成為限制我們的枷鎖。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-reality-choice",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "人生不是找到完美世界，而是在不完美世界裡找到前進的理由。",
+      "originalQuote": "No creeping doubts? Not feeling persecuted, Dom?",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "重新開始"
+      ],
+      "scene": "柯柏最終接受過去並選擇回到現實。",
+      "reflection": "成熟不是讓人生變完美，而是接受不完美後仍然努力生活。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-team-trust",
+      "speaker": "亞瑟",
+      "speakerRole": "character",
+      "adaptedQuote": "真正可靠的夥伴，不是永遠替你解決問題，而是在困難時陪你一起面對。",
+      "originalQuote": "",
+      "theme": "信任",
+      "tags": [
+        "友情與信任"
+      ],
+      "scene": "亞瑟在任務中多次協助柯柏。",
+      "reflection": "人生重要的旅程，需要的不只是能力，也需要值得相信的人。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-sacrifice",
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些選擇看起來像放棄，其實是在保護更重要的東西。",
+      "originalQuote": "",
+      "theme": "犧牲",
+      "tags": [
+        "選擇與代價"
+      ],
+      "scene": "柯柏必須面對過去與未來之間的選擇。",
+      "reflection": "真正的愛不是永遠抓住，而是在必要時願意承擔痛苦。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

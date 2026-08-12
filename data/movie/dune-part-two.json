@@ -1,0 +1,52 @@
+{
+  "work": {
+    "slug": "dune-part-two",
+    "title": "沙丘：第二部",
+    "aliases": [
+      "Dune: Part Two"
+    ],
+    "type": "movie",
+    "year": 2024,
+    "originalLang": "en",
+    "series": "沙丘系列"
+  },
+  "quotes": [
+    {
+      "id": "dn-chani-freedom",
+      "speaker": "契妮",
+      "speakerRole": "character",
+      "adaptedQuote": "當神話被當作統治的工具時，保持清醒的質疑，才是對自由最起碼的堅持。",
+      "originalQuote": "This prophecy is how they enslave us!",
+      "theme": "保持清醒",
+      "tags": [
+        "人性與現實"
+      ],
+      "scene": "契妮看著弗瑞曼人的南部狂熱信徒將保羅奉為預言中的救世主「利桑阿爾蓋布」時，她對周遭的盲從感到擔憂，並對保羅表達了自己的立場。",
+      "reflection": "不論是在職場風向還是社會浪潮中，大眾都在吹捧某個絕對正確的標籤時，多留一分理智與冷靜，才不會淪為別人的棋子。",
+      "spoiler": "《沙丘》第二部重大核心主題",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dn-paul-desert",
+      "speaker": "保羅・亞崔迪",
+      "speakerRole": "character",
+      "adaptedQuote": "想駕馭命運的巨獸，先學會順應環境的規律，而不是用蠻力去對抗。",
+      "originalQuote": "Desert power.",
+      "theme": "順應與駕馭",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "scene": "保羅在弗瑞曼同伴與契妮的注視下，獨自拿著沙鉤在沙漠中等待，成功召喚並第一次騎上巨大的沙蟲，贏得了整個部落的尊敬。",
+      "reflection": "進入一個全新的領域或接手混亂的專案時，別急著大刀闊斧搞破壞，先看懂現有的生態運作，借力使力才能事半功倍。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

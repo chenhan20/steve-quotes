@@ -1,0 +1,49 @@
+{
+  "work": {
+    "slug": "the-hunger-games",
+    "title": "飢餓遊戲",
+    "type": "movie",
+    "year": 2012,
+    "originalLang": "en",
+    "series": "飢餓遊戲系列"
+  },
+  "quotes": [
+    {
+      "id": "hg-peeta-change",
+      "speaker": "比德・梅拉克",
+      "speakerRole": "character",
+      "adaptedQuote": "不管外在環境多麼殘酷，我唯一在乎的，是不要讓這個世界奪走我原本的善良。",
+      "originalQuote": "I just keep wishing I could think of a way to... to show the Capitol they don't own me. That I'm more than just a piece in their Games.",
+      "theme": "守護初心",
+      "tags": [
+        "夢想與初心"
+      ],
+      "scene": "在比賽前一晚，比德坐在窗邊對凱妮絲坦言，他知道自己贏面很小，但他不想被主辦方扭曲成另一個人。",
+      "reflection": "為了適應職場或社會，我們常變得冷酷，但真正的強大是看過黑暗後，依然選擇做一個溫暖的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "hg-haymitch-survive",
+      "speaker": "黑密契・阿勃納西",
+      "speakerRole": "character",
+      "adaptedQuote": "實力是底牌，但學會如何建立人緣、讓他人願意支持你，才是生存的關鍵技術。",
+      "originalQuote": "You really wanna know how to stay alive? You get people to like you.",
+      "theme": "生存與社交",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "scene": "黑密契作為導師，告誡毫無社交技巧、脾氣倔強的凱妮絲，要在殘酷的飢餓遊戲中生存，就必須學會爭取贊助商的喜愛。",
+      "reflection": "職場不只是把工作做好，人緣與信任關係往往決定了在關鍵時刻誰會拉你一把。懂得展現親和力也是一種實力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

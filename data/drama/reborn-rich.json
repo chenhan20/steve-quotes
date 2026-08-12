@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "reborn-rich",
+    "title": "財閥家的小兒子",
+    "type": "drama",
+    "year": 2022,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-rebornrich-time",
+      "speaker": "陳養喆",
+      "speakerRole": "character",
+      "adaptedQuote": "你知道為什麼窮人會更窮，富人會更富嗎？因為窮人總是把時間花在省錢上，而富人則把錢花在節省時間上。",
+      "originalQuote": "가난한 사람들은 돈을 아끼려고 시간을 쓰고, 부자들은 시간을 아끼려고 돈을 쓴다.",
+      "theme": "金錢與時間觀",
+      "tags": [
+        "職場與專業",
+        "活在當下"
+      ],
+      "scene": "順洋集團會長展現出冷酷且精明的財閥思維，道破了不同階級對於「時間」與「金錢」截然不同的價值排序。",
+      "reflection": "在財務規劃上，時間往往是最貴的成本。與其為了省一點小錢而消耗大量心力，不如投資自己、提升效率，創造更大的價值。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

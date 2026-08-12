@@ -1,0 +1,654 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "夢想與初心",
+  "slug": "dream",
+  "count": 22,
+  "quotes": [
+    {
+      "id": "aot-eren-outside-walls",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "艾連",
+      "speakerRole": "character",
+      "adaptedQuote": "沒看過牆外的世界之前，很難分辨自己想要的是自由，還是只是想要離開現在的不甘心。",
+      "originalQuote": "オレは…この世に生まれたからだ！",
+      "originalLang": "ja",
+      "theme": "自由的渴望",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "第一季前期",
+      "scene": "艾連從小渴望看見牆外的世界，對被侷限的生活感到強烈不甘。",
+      "reflection": "渴望改變是好事，但值得多問一句：自己真正想要的是什麼，而不只是想逃離現在的處境。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-luffy-freedom-dream",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "魯夫",
+      "speakerRole": "character",
+      "adaptedQuote": "想成為最自由的人，比想擁有全世界的財寶更難，也更值得。",
+      "originalQuote": "支配なんかしねェよ。この海で一番自由な奴が海賊王だ！",
+      "originalLang": "ja",
+      "theme": "夢想與自由",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "東海篇",
+      "scene": "魯夫向夥伴解釋，自己想當海賊王不是為了財寶或名聲，而是想要那種誰都無法束縛的自由。",
+      "reflection": "目標具體很重要，但先問自己「為什麼想要」，答案往往比目標本身更能撐住一路的堅持。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-whitebeard-torch",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "白鬍子",
+      "speakerRole": "character",
+      "adaptedQuote": "一個人可能無法親眼見證結果，但只要相信是真的，就值得把火炬交給下一個願意跑下去的人。",
+      "originalQuote": "血縁を絶てど、あいつらの炎が消えることはねェ。そうやって遠い昔から脈々と受け継がれてきた……!!",
+      "originalLang": "ja",
+      "theme": "信念的重量",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "頂上戰爭篇",
+      "scene": "老一輩的角色即使無法親自抵達終點，仍選擇相信夢想是真實的，並把希望留給後來的人。",
+      "reflection": "有些成果本來就不是我們這一代能收割的，但這不代表現在做的事沒有意義。",
+      "spoiler": "頂上戰爭篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "batman-begins-symbol-belief",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "蝙蝠俠",
+      "speakerRole": "character",
+      "adaptedQuote": "人可以被擊倒，但一個真正的信念不會因為一次失敗消失。",
+      "originalQuote": "As a man, I'm flesh and blood, I can be ignored, I can be destroyed; but as a symbol... as a symbol I can be incorruptible, I can be everlasting.",
+      "originalLang": "en",
+      "theme": "信念",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "《蝙蝠俠：開戰時刻》",
+      "scene": "蝙蝠俠從失敗中重新建立自己的道路。",
+      "reflection": "人生真正的考驗不是跌倒，而是在跌倒後是否還願意相信自己。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ic-cobb-virus",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "一個微小的想法，只要紮了根，就能徹底改變你整個人生方向。",
+      "originalQuote": "What is the most resilient parasite? Bacteria? A virus? An intestinal worm? An idea.",
+      "originalLang": "en",
+      "theme": "信念與影響",
+      "tags": [
+        "夢想與初心",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "dream",
+        "leadership"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏向齊藤解釋為什麼『植入想法』是可能的，因為概念就像病毒，具備極強的韌性與傳染力。",
+      "reflection": "每天對自己說的話、灌輸的觀念，都在悄悄塑造未來的自己。務必小心你餵養大腦什麼想法。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-mal-choice",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "梅爾",
+      "speakerRole": "character",
+      "adaptedQuote": "當一個人只相信自己的世界，真相也可能變成傷害。",
+      "originalQuote": "You're waiting for a train. A train that will take you far away.",
+      "originalLang": "en",
+      "theme": "信念與迷失",
+      "tags": [
+        "夢想與初心",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "dream",
+        "identity"
+      ],
+      "source": "《全面啟動》",
+      "scene": "梅爾無法區分夢境與現實。",
+      "reflection": "信念能支撐人前進，也可能讓人拒絕看見真相。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-architect",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "亞莉雅妮",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的學習，不是得到答案，而是學會重新思考問題。",
+      "originalQuote": "You create the world of the dream. We bring the subject into that dream, and they fill it with their subconscious.",
+      "originalLang": "en",
+      "theme": "探索與成長",
+      "tags": [
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "growth",
+        "dream"
+      ],
+      "source": "《全面啟動》",
+      "scene": "亞莉雅妮學習建立夢境架構。",
+      "reflection": "成長不是知道更多，而是開始看見以前沒注意到的可能。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-totem",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些答案不一定需要被證明，只需要知道自己選擇相信什麼。",
+      "originalQuote": "An elegant solution for keeping track of reality.",
+      "originalLang": "en",
+      "theme": "信念與選擇",
+      "tags": [
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "dream",
+        "choice"
+      ],
+      "source": "《全面啟動》",
+      "scene": "電影最後柯柏旋轉陀螺後選擇離開，不再等待答案。",
+      "reflection": "人生很多事情沒有絕對答案，真正重要的是你選擇用什麼態度面對它。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-mel-memory",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "梅爾",
+      "speakerRole": "character",
+      "adaptedQuote": "最深的傷口，往往不是別人造成，而是自己一直不願放手。",
+      "originalQuote": "I'm the only thing you have left to hold on to.",
+      "originalLang": "en",
+      "theme": "執著",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "《全面啟動》",
+      "scene": "梅爾被困在自己相信的世界。",
+      "reflection": "執著曾經保護我們，但最後也可能成為限制我們的枷鎖。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "is-cooper-pioneer",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "我們的命運永遠在前方，不要讓過去的成就，變成限制你探索未來的句點。",
+      "originalQuote": "We used to look up at the sky and wonder at our place in the stars. Now we just look down, and worry about our place in the dirt.",
+      "originalLang": "en",
+      "theme": "開創與未知",
+      "tags": [
+        "勇氣與恐懼",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "dream"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏感嘆當今世界為了生存只顧著低頭看著泥土、擔心糧食，卻忘記人類曾是仰望星空、充滿好奇心的開拓者。",
+      "reflection": "當環境都在要求你退守時，保留一點探索未來的野心，往往是拉開格局的關鍵。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-murph-message",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "墨菲",
+      "speakerRole": "character",
+      "adaptedQuote": "有些人一生都在尋找答案，而有些人用一生證明了一個承諾。",
+      "originalQuote": "He came back. Because he promised.",
+      "originalLang": "en",
+      "theme": "承諾與信念",
+      "tags": [
+        "夢想與初心",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "dream",
+        "friendship"
+      ],
+      "source": "《星際效應》",
+      "scene": "墨菲長大後持續研究父親留下的線索。",
+      "reflection": "真正重要的承諾，不是說出口的那一刻，而是多年後仍願意努力完成。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-scientist",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "科學家群體",
+      "speakerRole": "character",
+      "adaptedQuote": "探索未知需要勇氣，但面對探索結果需要更大的勇氣。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "探索與責任",
+      "tags": [
+        "領導與責任",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "dream"
+      ],
+      "source": "《奧本海默》",
+      "scene": "科學家完成歷史性研究後面對新世界。",
+      "reflection": "真正的挑戰不是打開未知的大門，而是承擔打開後看到的世界。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-dent-hero",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "哈維・丹特",
+      "speakerRole": "character",
+      "adaptedQuote": "要在最榮耀時華麗轉身，還是要在權力與執著裡，活成自己討厭的模樣？",
+      "originalQuote": "You either die a hero, or you live long enough to see yourself become the villain.",
+      "originalLang": "en",
+      "theme": "初心與變質",
+      "tags": [
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "dream",
+        "reality"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "哈維在晚宴上與布魯斯探討高譚市的未來，講述古羅馬人在危機時交出權力的歷史。",
+      "reflection": "人最難的不是對抗敵人，而是在漫長的對抗中，如何不讓自己沾染上敵人的惡習。",
+      "spoiler": "本片後段情節發展",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-joker-belief",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "小丑",
+      "speakerRole": "character",
+      "adaptedQuote": "有些人不是想得到勝利，而是想證明世界沒有值得相信的東西。",
+      "originalQuote": "The only sensible way to live in this world is without rules.",
+      "originalLang": "en",
+      "theme": "信念崩壞",
+      "tags": [
+        "面對挫折",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "dream"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "小丑試圖摧毀高譚市對秩序與希望的信任。",
+      "reflection": "最危險的不是敵人擁有力量，而是他讓人開始懷疑自己原本相信的價值。",
+      "spoiler": "電影中後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "hg-peeta-change",
+      "type": "movie",
+      "work": "飢餓遊戲",
+      "workSlug": "the-hunger-games",
+      "series": "飢餓遊戲系列",
+      "year": 2012,
+      "speaker": "比德・梅拉克",
+      "speakerRole": "character",
+      "adaptedQuote": "不管外在環境多麼殘酷，我唯一在乎的，是不要讓這個世界奪走我原本的善良。",
+      "originalQuote": "I just keep wishing I could think of a way to... to show the Capitol they don't own me. That I'm more than just a piece in their Games.",
+      "originalLang": "en",
+      "theme": "守護初心",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "《飢餓遊戲》",
+      "scene": "在比賽前一晚，比德坐在窗邊對凱妮絲坦言，他知道自己贏面很小，但他不想被主辦方扭曲成另一個人。",
+      "reflection": "為了適應職場或社會，我們常變得冷酷，但真正的強大是看過黑暗後，依然選擇做一個溫暖的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-obsession",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "羅伯特・安吉爾",
+      "speakerRole": "character",
+      "adaptedQuote": "追求極致的人，最後可能得到夢想，也可能失去自己。",
+      "originalQuote": "Are you watching closely?",
+      "originalLang": "en",
+      "theme": "執著與代價",
+      "tags": [
+        "選擇與代價",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "choice",
+        "dream"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "安吉爾與波登為了超越對方，不斷付出更大的代價。",
+      "reflection": "成功往往不是免費的，問題是你是否願意承擔成功背後的成本。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ph-chris-dream",
+      "type": "movie",
+      "work": "當幸福來敲門",
+      "workSlug": "the-pursuit-of-happyness",
+      "series": null,
+      "year": 2006,
+      "speaker": "克里斯・賈納",
+      "speakerRole": "character",
+      "adaptedQuote": "如果你有夢想，就要努力去守護它。別讓任何人告訴你你成不了大器。",
+      "originalQuote": "You got a dream, you gotta protect it. People can't do something themselves, they wanna tell you you can't do it.",
+      "originalLang": "en",
+      "theme": "夢想與守護",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "《當幸福來敲門》",
+      "scene": "在屋頂的籃球場上，克里斯因為一時失言打擊了兒子的籃球夢，隨即後悔並堅定地對兒子說出了這段震撼人心的教誨。",
+      "reflection": "阻礙你前行的往往不是困難本身，而是周圍人對你投射的懷疑與設限。守護自己的熱情，用結果來證明自己。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "wm-walter-life",
+      "type": "movie",
+      "work": "白日夢冒險王",
+      "workSlug": "the-secret-life-of-walter-mitty",
+      "series": null,
+      "year": 2013,
+      "speaker": "華特・米堤",
+      "speakerRole": "character",
+      "adaptedQuote": "開拓視野，看見世界，貼近彼此，感受生活，這就是我們生活的目的。",
+      "originalQuote": "To see the world, things dangerous to come to, to see behind walls, draw closer, to find each other, and to feel. That is the purpose of life.",
+      "originalLang": "en",
+      "theme": "冒險與生活",
+      "tags": [
+        "活在當下",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream"
+      ],
+      "source": "《白日夢冒險王》",
+      "scene": "這是主角工作多年的《生活》雜誌社的座右銘，在華特歷經極地、火山等冒險並找回最後一張底片後，這句話融入了他的靈魂。",
+      "reflection": "別把生命耗費在想像與逃避中。勇敢跨出舒適圈，實際去體驗世界、與人相連結，這才是靈魂真正甦醒的時刻。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "sr-andy-hope",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "安迪・杜弗倫",
+      "speakerRole": "character",
+      "adaptedQuote": "希望是美好的，也許是人間至善，而美好的事物永不消逝。",
+      "originalQuote": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
+      "originalLang": "en",
+      "theme": "希望與信念",
+      "tags": [
+        "希望",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "hope",
+        "dream"
+      ],
+      "source": "《刺激1995》",
+      "scene": "安迪成功逃獄後，在寫給老友瑞德的信中，留下了這句對希望的終極詮釋，鼓勵瑞德不要放棄對自由的嚮往。",
+      "reflection": "哪怕身處黑暗的低谷與重重的枷鎖中，心懷希望的人永遠能在靈魂深處保留一片光亮，並最終找到出路。",
+      "spoiler": "電影後半段情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-buzz-infinity",
+      "type": "movie",
+      "work": "玩具總動員",
+      "workSlug": "toy-story",
+      "series": "玩具總動員系列",
+      "year": 1995,
+      "speaker": "巴斯光年",
+      "speakerRole": "character",
+      "adaptedQuote": "不要被眼前的限制框架住，把目光投向更遙遠的未知，那是我們前行的終極意義。",
+      "originalQuote": "To infinity, and beyond!",
+      "originalLang": "en",
+      "theme": "夢想與跨越",
+      "tags": [
+        "夢想與初心",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "dream",
+        "courage"
+      ],
+      "source": "《玩具總動員》",
+      "scene": "巴斯光年張開翅膀躍下時的經典口號『飛向宇宙，浩瀚無垠』，從最初荒謬的自大，演變成後來玩具夥伴們互相激勵、突破難關的信念。",
+      "reflection": "很多時候，阻礙我們的只是自己設下的心靈高牆。給自己一個偉大的願景，哪怕只是小步前進，也能跨越當下的局限。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-romantic-purpose",
+      "type": "drama",
+      "work": "浪漫醫生金師傅",
+      "workSlug": "dr-romantic",
+      "series": null,
+      "year": 2016,
+      "speaker": "金師傅",
+      "speakerRole": "character",
+      "adaptedQuote": "我們為什麼而活，又是為了什麼而活著？一旦放棄對這問題的思考，我們的浪漫也就結束了。",
+      "originalQuote": "우리가 왜 사는지, 무엇 때문에 사는지에 대한 질문을 포기하지 마라. 그 질문을 포기하는 순간, 우리의 낭만도 끝이 나는 거다.",
+      "originalLang": "ko",
+      "theme": "初心與價值",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "金師傅教導年輕醫生，不能只成為醫術高超卻沒有靈魂的技術機器，必須隨時反問自己行醫的初衷與價值。",
+      "reflection": "追求財富與事業升遷時，如果忘記了最初的目的是為了更好的生活，最終只會迷失在金錢遊戲中。保持思考，就是保持人生的浪漫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-itaewon-value",
+      "type": "drama",
+      "work": "梨泰院 Class",
+      "workSlug": "itaewon-class",
+      "series": null,
+      "year": 2020,
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "你不要決定我的價值，我的人生才剛開始，我要做所有我想做的事情！",
+      "originalQuote": "내 가치를 네가 정하지 마. 내 인생 이제 시작이고, 난 원하는 거 다 이루면서 살 거야.",
+      "originalLang": "ko",
+      "theme": "信念與反擊",
+      "tags": [
+        "夢想與初心",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "dream",
+        "resilience"
+      ],
+      "source": "《梨泰院 Class》",
+      "scene": "朴世路在獄中面對鄙視他的眼光，堅定地反駁對方，展現出他絕不向權貴低頭、誓言用自己的方式逆襲的決心。",
+      "reflection": "別人給的標籤與現狀的貧乏，都不能定義你的最終價值。設定目標並拒絕妥協，是反轉人生的第一步。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

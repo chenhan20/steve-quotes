@@ -1,0 +1,31 @@
+{
+  "work": {
+    "slug": "iron-man",
+    "title": "鋼鐵人",
+    "type": "movie",
+    "year": 2008,
+    "originalLang": "en",
+    "series": "漫威電影宇宙"
+  },
+  "quotes": [
+    {
+      "id": "im-yinsen-waste",
+      "speaker": "伊申",
+      "speakerRole": "character",
+      "adaptedQuote": "好不容易留下來的生命，就不要浪費在重複過去的錯誤裡。",
+      "originalQuote": "Don't waste it. Don't waste your life.",
+      "theme": "生命的價值",
+      "tags": [
+        "活在當下",
+        "自我認同"
+      ],
+      "scene": "在山洞中，伊申為東尼擋下子彈，臨終前叮囑東尼『不要浪費你的生命』，這句話徹底改變了東尼的一生。",
+      "reflection": "每個平凡的今天，都是某個逝去之人奢求不到的明天。善用時間，才對得起自己所受的苦。",
+      "spoiler": "《鋼鐵人》第一集重大轉折",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

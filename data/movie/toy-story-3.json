@@ -1,0 +1,67 @@
+{
+  "work": {
+    "slug": "toy-story-3",
+    "title": "玩具總動員3",
+    "type": "movie",
+    "year": 2010,
+    "originalLang": "en",
+    "series": "玩具總動員系列"
+  },
+  "quotes": [
+    {
+      "id": "ts-andy-woody",
+      "speaker": "安迪",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的朋友最珍貴的地方，不是他有多完美，而是他永遠不會在你最難的時候放棄你。",
+      "originalQuote": "Now Woody, he's been my pal for as long as I can remember. He's brave, like a cowboy should be. And kind, and smart. But the thing that makes Woody special, is he'll never give up on you.",
+      "theme": "信任與友誼",
+      "tags": [
+        "友情與信任"
+      ],
+      "scene": "長大成人的安迪準備去讀大學，在把胡迪轉送給邦妮時，感性地介紹這隻陪伴他多年的牛仔玩偶。",
+      "reflection": "日常交往的人很多，但要在心裡留個位置給那些，不管你風光或落魄都始終待在身邊的真朋友。",
+      "spoiler": "《玩具總動員3》感人結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-woody-change",
+      "speaker": "胡迪",
+      "speakerRole": "character",
+      "adaptedQuote": "有些轉變雖然讓人害怕，但只要我們還在一起，那就沒什麼好擔心的。",
+      "originalQuote": "",
+      "theme": "團隊凝聚",
+      "tags": [
+        "友情與信任",
+        "領導與責任"
+      ],
+      "scene": "當安迪長大、玩具們面臨被丟棄在閣樓還是送去幼兒園的危機時，胡迪在開會時安撫大家焦慮的情緒，試圖維持團隊的向心力。",
+      "reflection": "面對組織架構調整或環境變遷，穩住核心團隊的信任，往往比立刻找到新出路更重要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-woody-goodbye",
+      "speaker": "胡迪 / 巴斯光年",
+      "speakerRole": "character",
+      "adaptedQuote": "有一種深厚的體貼，是微笑著看著你走向更好的人生，然後默默在心裡說再見。",
+      "originalQuote": "So long, partner.",
+      "theme": "優雅放手",
+      "tags": [
+        "放下與告別"
+      ],
+      "scene": "安迪開車駛向大學校園，胡迪站在邦妮家的走廊上，看著安迪離去的背影，輕聲說道：『再見了，老夥伴。』",
+      "reflection": "無論是帶領團隊的專案交接，還是看著子女、伴侶跨向新的階段，學會得體而優雅地放手，是最高級的成熟。",
+      "spoiler": "《玩具總動員3》經典結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

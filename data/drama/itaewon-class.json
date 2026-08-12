@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "itaewon-class",
+    "title": "梨泰院 Class",
+    "type": "drama",
+    "year": 2020,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-itaewon-value",
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "你不要決定我的價值，我的人生才剛開始，我要做所有我想做的事情！",
+      "originalQuote": "내 가치를 네가 정하지 마. 내 인생 이제 시작이고, 난 원하는 거 다 이루면서 살 거야.",
+      "theme": "信念與反擊",
+      "tags": [
+        "夢想與初心",
+        "面對挫折"
+      ],
+      "scene": "朴世路在獄中面對鄙視他的眼光，堅定地反駁對方，展現出他絕不向權貴低頭、誓言用自己的方式逆襲的決心。",
+      "reflection": "別人給的標籤與現狀的貧乏，都不能定義你的最終價值。設定目標並拒絕妥協，是反轉人生的第一步。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "good-will-hunting",
+    "title": "心靈捕手",
+    "type": "movie",
+    "year": 1997,
+    "originalLang": "en"
+  },
+  "quotes": [
+    {
+      "id": "gh-sean-fault",
+      "speaker": "尚恩・麥奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "過去受過的創傷不是你的錯，原諒那個苛求自己的靈魂，你才能真正開始愛自己。",
+      "originalQuote": "It's not your fault.",
+      "theme": "療癒與和解",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "scene": "心理醫生尚恩一遍又一遍地對意志崩潰、防衛心極重的威爾說出『這不是你的錯』，直到威爾卸下防衛心，抱著他痛哭。",
+      "reflection": "很多時候我們用堅硬的外殼保護自己，內心卻充滿自我責備。試著對自己溫柔，承認那些不完美並不是自己的錯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

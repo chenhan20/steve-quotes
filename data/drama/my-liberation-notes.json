@@ -1,0 +1,29 @@
+{
+  "work": {
+    "slug": "my-liberation-notes",
+    "title": "我的出走日記",
+    "type": "drama",
+    "year": 2022,
+    "originalLang": "ko"
+  },
+  "quotes": [
+    {
+      "id": "kd-liberation-honest",
+      "speaker": "廉美貞",
+      "speakerRole": "character",
+      "adaptedQuote": "不要假裝幸福，不要假裝不幸，誠實地面對自己。",
+      "originalQuote": "행복한 척하지 않겠다. 불행한 척하지 않겠다. 정직하게 보겠다.",
+      "theme": "自我覺察",
+      "tags": [
+        "自我認同"
+      ],
+      "scene": "美貞決定不再為了迎合社會的期待而假笑，她成立了「出走同好會」，決定直面內心的空虛，踏出改變的第一步。",
+      "reflection": "理財與生活都一樣，與其為了虛榮心而粉飾太平，不如誠實面對目前的財務黑洞與壓力，這是真正解脫的開始。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

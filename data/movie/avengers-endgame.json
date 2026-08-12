@@ -1,0 +1,106 @@
+{
+  "work": {
+    "slug": "avengers-endgame",
+    "title": "復仇者聯盟：終局之戰",
+    "type": "movie",
+    "year": 2019,
+    "originalLang": "en",
+    "series": "漫威電影宇宙"
+  },
+  "quotes": [
+    {
+      "id": "im-tony-end",
+      "speaker": "東尼・史塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "終點也是旅程的一部分，好好把該做的事做完，道別就不會只有遺憾。",
+      "originalQuote": "Part of the journey is the end.",
+      "theme": "坦然與告別",
+      "tags": [
+        "放下與告別"
+      ],
+      "scene": "漂流在太空中、面臨絕境的東尼，錄下給小辣椒的預留訊息，坦然面對死亡的可能。",
+      "reflection": "無論是專案的結束、關係的告終還是生命，懂得優雅收尾，是給這段經歷最體面的致敬。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-tony-ironman",
+      "speaker": "東尼・史塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "即使勝算微乎其微，只要這是我該站的位置，我就會用盡全力扛到最後。",
+      "originalQuote": "And I... am... Iron Man.",
+      "theme": "責任與宿命",
+      "tags": [
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "scene": "東尼從薩諾斯手上奪回無限寶石，說出他最經典的台詞『我就是鋼鐵人』，隨後彈下手指。",
+      "reflection": "從一個自私的軍火商到拯救宇宙的英雄，承擔責任往往意味著要放下個人的安全感。",
+      "spoiler": "電影最終核心高潮劇情",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-pepper-rest",
+      "speaker": "小辣椒・波茲",
+      "speakerRole": "character",
+      "adaptedQuote": "愛一個人，是陪他戰鬥到最後；也是在最艱難的時刻，溫柔地允許他放下重擔去休息。",
+      "originalQuote": "We're going to be okay. You can rest now.",
+      "theme": "陪伴與放手",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別"
+      ],
+      "scene": "東尼在彈完手指受了致命重傷倒地，小辣椒強忍著悲痛，跪在身邊對他說『我們都會好好的，你可以安心休息了』，直到東尼胸前的反應爐熄滅。",
+      "reflection": "職場或家庭的重擔扛久了，身邊能有一個看穿你的疲憊、允許你卸下防備不用再硬撐的人，是最大的幸福。",
+      "spoiler": "電影最終結局重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-cap-odyssey",
+      "speaker": "美國隊長",
+      "speakerRole": "character",
+      "adaptedQuote": "只要還有一個人在戰場上，這條底線就絕對不能向對手妥協。",
+      "originalQuote": "I can do this all day.",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "scene": "面對薩諾斯排山倒海的大軍壓境，美國隊長盾牌碎裂、滿身是傷，依然掙扎著站起來，獨自一人拉緊了盾牌的皮帶，直面敵軍。",
+      "reflection": "很多時候我們想放棄只是因為孤立無援。但往往正是那個『再撐一秒』的堅持，才會等來轉機與隊友的支援。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-natasha-family",
+      "speaker": "娜塔莎・羅曼諾夫",
+      "speakerRole": "character",
+      "adaptedQuote": "當你找到一個願意為之奮鬥的事業，以及一群願意接納你的夥伴，你的生命才算真正有了根。",
+      "originalQuote": "I used to have nothing. And then I got this. This job. This family. And I was better because of it.",
+      "theme": "歸屬與成長",
+      "tags": [
+        "自我認同",
+        "努力與成長"
+      ],
+      "scene": "薩諾斯彈指五年後，世界一片廢墟，但娜塔莎依然留在總部努力維持秩序，她對美國隊長坦言這是她唯一的家與歸屬。",
+      "reflection": "好的團隊與工作不只是一份薪水，更是塑造你人格、給予你歸屬感，讓你成為更好的人的生命支柱。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

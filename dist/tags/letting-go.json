@@ -1,0 +1,512 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "放下與告別",
+  "slug": "letting-go",
+  "count": 17,
+  "quotes": [
+    {
+      "id": "hxh-kurapika-chain",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "庫拉皮卡",
+      "speakerRole": "character",
+      "adaptedQuote": "給自己設下規則，不是不相信自己，而是承認有些情緒一旦失控，連自己都會後悔。",
+      "originalQuote": "私は…誇りを持たない者を相手にする時ほど、己の業の深さを思い知ることはない。",
+      "originalLang": "ja",
+      "theme": "理智與復仇",
+      "tags": [
+        "放下與告別",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "reality"
+      ],
+      "source": "第一部",
+      "scene": "庫拉皮卡為了在復仇路上不失去自我，對自己的能力設下重重限制與代價。",
+      "reflection": "真正的自制不是壓抑情緒，而是清楚知道自己在什麼情況下容易失控，並提前做好準備。",
+      "spoiler": "第一部",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-s3e4-fear-into-work",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "害怕再次失去，就把恐懼變成今天能完成的一件事。",
+      "originalQuote": "また失うのが怖いなら、その恐怖を今日できることに変えればいい。",
+      "originalLang": "ja",
+      "theme": "失去與守護",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love"
+      ],
+      "source": "動畫第 3 季第 4 話〈水王級魔術師〉",
+      "scene": "為避免家人再次遇險，魯迪持續研究吸魔石、義手並學習更高階魔術。",
+      "reflection": "焦慮最有用的出口，不是反覆想像最壞結果，而是準備下一個可行步驟。",
+      "spoiler": "動畫第三季",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://us.oricon-group.com/news/9061/",
+        "https://tricast.org/mushokutensei3-04/"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-pain-shared-weight",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "長門（佩恩）",
+      "speakerRole": "character",
+      "adaptedQuote": "真正理解他人的痛，不是說一句同情就結束，而是願意背負跟對方一樣重的東西。",
+      "originalQuote": "お前達の平和は俺達への暴力だ。",
+      "originalLang": "ja",
+      "theme": "痛苦與和平",
+      "tags": [
+        "面對挫折",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "letting-go"
+      ],
+      "source": "疾風傳・佩恩篇",
+      "scene": "長門向鳴人闡述自己對痛苦與和平之間關係的看法，以及自己選擇的道路。",
+      "reflection": "說「我懂你的痛苦」很容易，但願意真的花時間陪對方一起扛，才是理解的證明。",
+      "spoiler": "疾風傳中期重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-merry-farewell",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "魯夫與草帽一行",
+      "speakerRole": "character",
+      "adaptedQuote": "有些陪伴會走到終點，好好道別，才是對那段時間最誠實的感謝。",
+      "originalQuote": "ごめんね…もっとみんなを遠くまで運んであげたかった…",
+      "originalLang": "ja",
+      "theme": "好好道別",
+      "tags": [
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "letting-go"
+      ],
+      "source": "空島篇尾聲／水之七島篇",
+      "scene": "陪伴草帽一行走過重重風浪的梅利號油盡燈枯，一行人以火葬的方式送別這艘曾拚盡全力載他們前行的船。",
+      "reflection": "捨不得放手，有時候不是因為還能繼續，而是害怕承認一段關係已經盡了全力。真正的感謝，是讓它體面地結束。",
+      "spoiler": "水之七島篇前",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://onepiece.fandom.com/zh/wiki/%E5%89%8D%E9%80%B2%E6%A2%85%E5%88%A9%E8%99%9F",
+        "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/106807/%E6%9C%89%E6%B4%8B%E8%94%A5-one-piece%E9%80%A3%E8%BC%8920%E5%B9%B4-%E9%87%8D%E6%BA%AB20%E5%80%8B%E6%84%9F%E4%BA%BA%E5%A0%B4%E9%9D%A2"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "im-tony-end",
+      "type": "movie",
+      "work": "復仇者聯盟：終局之戰",
+      "workSlug": "avengers-endgame",
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "speaker": "東尼・史塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "終點也是旅程的一部分，好好把該做的事做完，道別就不會只有遺憾。",
+      "originalQuote": "Part of the journey is the end.",
+      "originalLang": "en",
+      "theme": "坦然與告別",
+      "tags": [
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "letting-go"
+      ],
+      "source": "《復仇者聯盟：終局之戰》",
+      "scene": "漂流在太空中、面臨絕境的東尼，錄下給小辣椒的預留訊息，坦然面對死亡的可能。",
+      "reflection": "無論是專案的結束、關係的告終還是生命，懂得優雅收尾，是給這段經歷最體面的致敬。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-pepper-rest",
+      "type": "movie",
+      "work": "復仇者聯盟：終局之戰",
+      "workSlug": "avengers-endgame",
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "speaker": "小辣椒・波茲",
+      "speakerRole": "character",
+      "adaptedQuote": "愛一個人，是陪他戰鬥到最後；也是在最艱難的時刻，溫柔地允許他放下重擔去休息。",
+      "originalQuote": "We're going to be okay. You can rest now.",
+      "originalLang": "en",
+      "theme": "陪伴與放手",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "love",
+        "letting-go"
+      ],
+      "source": "《復仇者聯盟：終局之戰》",
+      "scene": "東尼在彈完手指受了致命重傷倒地，小辣椒強忍著悲痛，跪在身邊對他說『我們都會好好的，你可以安心休息了』，直到東尼胸前的反應爐熄滅。",
+      "reflection": "職場或家庭的重擔扛久了，身邊能有一個看穿你的疲憊、允許你卸下防備不用再硬撐的人，是最大的幸福。",
+      "spoiler": "電影最終結局重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "gh-sean-fault",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・麥奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "過去受過的創傷不是你的錯，原諒那個苛求自己的靈魂，你才能真正開始愛自己。",
+      "originalQuote": "It's not your fault.",
+      "originalLang": "en",
+      "theme": "療癒與和解",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love"
+      ],
+      "source": "《心靈捕手》",
+      "scene": "心理醫生尚恩一遍又一遍地對意志崩潰、防衛心極重的威爾說出『這不是你的錯』，直到威爾卸下防衛心，抱著他痛哭。",
+      "reflection": "很多時候我們用堅硬的外殼保護自己，內心卻充滿自我責備。試著對自己溫柔，承認那些不完美並不是自己的錯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ic-fischer-reconcile",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "費雪",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的和解，不是努力活成對方期待的影子，而是明白對方其實希望你長出自己的樣子。",
+      "originalQuote": "I was disappointed... that you tried to be me.",
+      "originalLang": "en",
+      "theme": "解脫與和解",
+      "tags": [
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "letting-go"
+      ],
+      "source": "《全面啟動》",
+      "scene": "在第三層夢境的雪地醫院中，費雪打開了父親留下的保險箱，發現裡面不是遺囑，而是童年的紙風車，明白父親不希望他重複自己的老路。",
+      "reflection": "我們花了大半輩子想證明自己給父母或前輩看，有時放過自己、活得踏實，才是最好的證明。",
+      "spoiler": "電影關鍵轉折情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-cobb-guilt",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些痛苦不是來自失去，而是來自我們不願接受已經失去。",
+      "originalQuote": "I can't stay with her anymore because she doesn't exist.",
+      "originalLang": "en",
+      "theme": "執著與愧疚",
+      "tags": [
+        "放下與告別",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "choice"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏被亡妻梅爾的記憶困擾。",
+      "reflection": "放下不是忘記，而是承認過去已經結束，重新允許自己往前走。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-let-go",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的自由，不是忘記過去，而是不再被過去控制。",
+      "originalQuote": "I have to let you go.",
+      "originalLang": "en",
+      "theme": "放下",
+      "tags": [
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "letting-go"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏最後選擇放下梅爾的投影。",
+      "reflection": "我們可以珍惜回憶，但不能讓回憶決定未來。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-reality-choice",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "人生不是找到完美世界，而是在不完美世界裡找到前進的理由。",
+      "originalQuote": "No creeping doubts? Not feeling persecuted, Dom?",
+      "originalLang": "en",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "restart"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏最終接受過去並選擇回到現實。",
+      "reflection": "成熟不是讓人生變完美，而是接受不完美後仍然努力生活。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-leave-earth",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候為了守護一個地方，必須先離開那個地方。",
+      "originalQuote": "Mankind was born on Earth. It was never meant to die here.",
+      "originalLang": "en",
+      "theme": "離開與守護",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏離開農場踏上太空任務。",
+      "reflection": "人生有些路必須離開舒適圈，才能找到更大的可能。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-regret",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "庫柏",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的痛苦，不一定是失去，而是錯過那些再也回不去的時間。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "遺憾",
+      "tags": [
+        "放下與告別",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "choice"
+      ],
+      "source": "《星際效應》",
+      "scene": "庫柏因時間差距錯過孩子成長。",
+      "reflection": "人生最珍貴的資產不是時間本身，而是陪伴重要的人。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "interstellar-murph-forgive",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "墨菲",
+      "speakerRole": "character",
+      "adaptedQuote": "有些傷害來自愛，有些原諒也需要愛。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "原諒與親情",
+      "tags": [
+        "家人",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "family",
+        "letting-go"
+      ],
+      "source": "《星際效應》",
+      "scene": "墨菲多年後重新理解父親當年的選擇。",
+      "reflection": "家人之間最難的不是相愛，而是在不了解彼此時仍願意等待。",
+      "spoiler": "電影結尾",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-guilt",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的懲罰，不一定來自別人，而是來自自己知道自己做過什麼。",
+      "originalQuote": "I feel I have blood on my hands.",
+      "originalLang": "en",
+      "theme": "罪惡感",
+      "tags": [
+        "面對挫折",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "letting-go"
+      ],
+      "source": "《奧本海默》",
+      "scene": "奧本海默開始反思原子彈造成的後果。",
+      "reflection": "外界可以原諒你，但真正困難的是自己如何面對自己。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "tm-truman-goodbye",
+      "type": "movie",
+      "work": "楚門的世界",
+      "workSlug": "the-truman-show",
+      "series": null,
+      "year": 1998,
+      "speaker": "楚門・伯班克",
+      "speakerRole": "character",
+      "adaptedQuote": "如果再也見不到你，祝你下午好，晚上好，晚安！",
+      "originalQuote": "In case I don't see ya, good afternoon, good evening, and good night!",
+      "originalLang": "en",
+      "theme": "真實與告別",
+      "tags": [
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "letting-go"
+      ],
+      "source": "《楚門的世界》",
+      "scene": "楚門在發現自己的一生都是一場被操縱的電視秀後，最終站在出口的大門前，微笑著向導演及全球觀眾鞠躬告別，跨向真實的未知。",
+      "reflection": "面對虛假但安穩的溫室，與其妥協苟活，不如體面且優雅地向過去告別，勇敢走向屬於自己的真實人生。",
+      "spoiler": "電影最終結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-woody-goodbye",
+      "type": "movie",
+      "work": "玩具總動員3",
+      "workSlug": "toy-story-3",
+      "series": "玩具總動員系列",
+      "year": 2010,
+      "speaker": "胡迪 / 巴斯光年",
+      "speakerRole": "character",
+      "adaptedQuote": "有一種深厚的體貼，是微笑著看著你走向更好的人生，然後默默在心裡說再見。",
+      "originalQuote": "So long, partner.",
+      "originalLang": "en",
+      "theme": "優雅放手",
+      "tags": [
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "letting-go"
+      ],
+      "source": "《玩具總動員3》",
+      "scene": "安迪開車駛向大學校園，胡迪站在邦妮家的走廊上，看著安迪離去的背影，輕聲說道：『再見了，老夥伴。』",
+      "reflection": "無論是帶領團隊的專案交接，還是看著子女、伴侶跨向新的階段，學會得體而優雅地放手，是最高級的成熟。",
+      "spoiler": "《玩具總動員3》經典結尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

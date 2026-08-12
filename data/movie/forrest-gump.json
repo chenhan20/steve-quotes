@@ -1,0 +1,30 @@
+{
+  "work": {
+    "slug": "forrest-gump",
+    "title": "阿甘正傳",
+    "type": "movie",
+    "year": 1994,
+    "originalLang": "en"
+  },
+  "quotes": [
+    {
+      "id": "fg-forrest-chocolate",
+      "speaker": "阿甘",
+      "speakerRole": "character",
+      "adaptedQuote": "人生就像一盒巧克力，你永遠不知道下一顆會是什麼滋味。",
+      "originalQuote": "My momma always said, 'Life was like a box of chocolates. You never know what you're gonna get.'",
+      "theme": "接受未知",
+      "tags": [
+        "勇氣與恐懼",
+        "活在當下"
+      ],
+      "scene": "阿甘坐在長椅上，一邊吃著巧克力，一邊向身邊的陌生人分享他母親生前對他所說的話。",
+      "reflection": "面對未知的人生旅程，與其焦慮預測、裹足不前，不如坦然打開每一顆巧克力，全心享受並做好眼前的每一個當下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}

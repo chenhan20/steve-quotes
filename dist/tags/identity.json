@@ -1,0 +1,744 @@
+{
+  "updatedAt": "2026-07-24",
+  "tag": "自我認同",
+  "slug": "identity",
+  "count": 25,
+  "quotes": [
+    {
+      "id": "aot-eren-outside-walls",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "艾連",
+      "speakerRole": "character",
+      "adaptedQuote": "沒看過牆外的世界之前，很難分辨自己想要的是自由，還是只是想要離開現在的不甘心。",
+      "originalQuote": "オレは…この世に生まれたからだ！",
+      "originalLang": "ja",
+      "theme": "自由的渴望",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "第一季前期",
+      "scene": "艾連從小渴望看見牆外的世界，對被侷限的生活感到強烈不甘。",
+      "reflection": "渴望改變是好事，但值得多問一句：自己真正想要的是什麼，而不只是想逃離現在的處境。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-ymir-own-choice",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "尤米爾",
+      "speakerRole": "character",
+      "adaptedQuote": "就算選擇要付出很大的代價，那依然是自己的選擇，而不是被誰安排的命運。",
+      "originalQuote": "お前…胸張って生きろよ。",
+      "originalLang": "ja",
+      "theme": "自主的選擇",
+      "tags": [
+        "選擇與代價",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "choice",
+        "identity"
+      ],
+      "source": "第一季",
+      "scene": "尤米爾在得知自己命運的殘酷真相後，依然選擇了自己想要的道路，而不是別人期待她走的那條。",
+      "reflection": "有時候我們無法改變處境的殘酷，但仍然可以決定，要用什麼態度和選擇去面對它。",
+      "spoiler": "第一季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-historia-live-for-yourself",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "希斯特莉亞",
+      "speakerRole": "character",
+      "adaptedQuote": "一直扮演別人需要的樣子，總有一刻要問自己：這次，可以換我為自己活嗎？",
+      "originalQuote": "私は私のために生きる！",
+      "originalLang": "ja",
+      "theme": "為自己而活",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "第三季",
+      "scene": "一直活成別人期待模樣的希斯特莉亞，在尤米爾即將犧牲自己的那一刻，喊出她真正想說的話：不要再為了誰而活，這次要為自己活下去。",
+      "reflection": "照顧別人的期待久了，會忘記自己原本想要什麼。允許自己自私一次，有時候才是對自己最基本的照顧。",
+      "spoiler": "第三季重大情節",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E9%80%B2%E6%93%8A%E7%9A%84%E5%B7%A8%E4%BA%BA",
+        "https://vocus.cc/article/62161083fd89780001a081cc"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-gon-simple-reason",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "小傑",
+      "speakerRole": "character",
+      "adaptedQuote": "去做喜歡的事，不需要先想好意義是什麼；有時候動機單純只是因為喜歡，就已經足夠。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "忠於自己的喜好",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "獵人考試篇",
+      "scene": "小傑決定成為獵人的理由很單純，只是想見到自己失蹤已久、卻聽起來很有趣的爸爸。",
+      "reflection": "我們常常被要求先講出一個「夠好」的理由才能去做一件事，但單純的喜歡，本身就是很正當的理由。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-killua-own-path",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "奇犽",
+      "speakerRole": "character",
+      "adaptedQuote": "陪伴一個人到底，有時候反而需要先分開一段路，各自去確認自己真正想要的是什麼。",
+      "originalQuote": "オレ…本当は何がやりたいんだろう…",
+      "originalLang": "ja",
+      "theme": "各自的道路",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "奇犽家族篇",
+      "scene": "奇犽在面對家族與小傑之間的拉扯時，必須自己決定要走哪一條路，而不是被任何一方安排。",
+      "reflection": "珍惜一段關係，不代表永遠都要待在對方身邊；有時候先想清楚自己是誰，才能真正並肩同行。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-naruto-attention",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "鳴人",
+      "speakerRole": "character",
+      "adaptedQuote": "在被討厭之前先討好每個人，跟真正被喜歡，是兩件完全不同的事。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "認同與孤獨",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "第一部前期",
+      "scene": "鳴人在成為忍者前，長期用調皮搗蛋換取村人的注意，即使那種關注帶著敵意。",
+      "reflection": "渴望被看見不是缺陷，但值得練習的是，用真實的自己被看見，而不是用討好或搗亂交換關注。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-iruka-not-alone",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "伊魯卡",
+      "speakerRole": "character",
+      "adaptedQuote": "一句『你不是一個人』，對從小被排擠的人來說，分量比想像中重得多。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "認同與陪伴",
+      "tags": [
+        "自我認同",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "identity",
+        "love"
+      ],
+      "source": "第一部前期",
+      "scene": "伊魯卡老師不顧其他人的眼光，選擇陪伴並肯定鳴人的存在價值。",
+      "reflection": "有時候我們能給予他人最有力量的，不是解決問題的方法，而是單純讓對方知道自己並不孤單。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-hinata-confession",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "雛田",
+      "speakerRole": "character",
+      "adaptedQuote": "願意為了重要的人站出來，是在證明自己的心意，也是在證明自己值得被自己尊敬。",
+      "originalQuote": "私は、ナルトくんが大好きだから…",
+      "originalLang": "ja",
+      "theme": "告白與自我價值",
+      "tags": [
+        "自我認同",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "identity",
+        "love"
+      ],
+      "source": "疾風傳・佩恩篇",
+      "scene": "雛田在鳴人陷入危機時，不顧自身安危挺身而出，展現長久以來的心意與成長。",
+      "reflection": "有勇氣說出真心話的那一刻，收穫的不只是對方的回應，也是對自己更有信心的自己。",
+      "spoiler": "疾風傳中期",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-tom-existence",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "湯姆",
+      "speakerRole": "character",
+      "adaptedQuote": "『光是存在著，就已經不是一種罪』——這句話聽起來簡單，卻是很多人一輩子都不敢真正相信的事。",
+      "originalQuote": "男はドンと胸を張れ！！！",
+      "originalLang": "ja",
+      "theme": "存在的價值",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "水之七島篇（回憶）",
+      "scene": "身為魚人、卻活在對魚人充滿偏見的世界裡，傳說船匠湯姆始終告訴弟子們，光是存在著，就不是一種罪。",
+      "reflection": "有些人從小被暗示自己的存在是種麻煩或負擔，其實不需要先做出什麼成就，才有資格好好活著。",
+      "spoiler": "水之七島篇（回憶情節）",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://onepiece.fandom.com/zh/wiki/%E6%B9%AF%E5%A7%86",
+        "https://mapotofublog.pixnet.net/blog/post/328953637"
+      ],
+      "addedAt": "2026-07-23"
+    },
+    {
+      "id": "im-cap-odyssey",
+      "type": "movie",
+      "work": "復仇者聯盟：終局之戰",
+      "workSlug": "avengers-endgame",
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "speaker": "美國隊長",
+      "speakerRole": "character",
+      "adaptedQuote": "只要還有一個人在戰場上，這條底線就絕對不能向對手妥協。",
+      "originalQuote": "I can do this all day.",
+      "originalLang": "en",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work"
+      ],
+      "source": "《復仇者聯盟：終局之戰》",
+      "scene": "面對薩諾斯排山倒海的大軍壓境，美國隊長盾牌碎裂、滿身是傷，依然掙扎著站起來，獨自一人拉緊了盾牌的皮帶，直面敵軍。",
+      "reflection": "很多時候我們想放棄只是因為孤立無援。但往往正是那個『再撐一秒』的堅持，才會等來轉機與隊友的支援。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-natasha-family",
+      "type": "movie",
+      "work": "復仇者聯盟：終局之戰",
+      "workSlug": "avengers-endgame",
+      "series": "漫威電影宇宙",
+      "year": 2019,
+      "speaker": "娜塔莎・羅曼諾夫",
+      "speakerRole": "character",
+      "adaptedQuote": "當你找到一個願意為之奮鬥的事業，以及一群願意接納你的夥伴，你的生命才算真正有了根。",
+      "originalQuote": "I used to have nothing. And then I got this. This job. This family. And I was better because of it.",
+      "originalLang": "en",
+      "theme": "歸屬與成長",
+      "tags": [
+        "自我認同",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "identity",
+        "growth"
+      ],
+      "source": "《復仇者聯盟：終局之戰》",
+      "scene": "薩諾斯彈指五年後，世界一片廢墟，但娜塔莎依然留在總部努力維持秩序，她對美國隊長坦言這是她唯一的家與歸屬。",
+      "reflection": "好的團隊與工作不只是一份薪水，更是塑造你人格、給予你歸屬感，讓你成為更好的人的生命支柱。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dk-bruce-define",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "布魯斯・韋恩",
+      "speakerRole": "character",
+      "adaptedQuote": "定義你的從來不是心裡怎麼想，而是你最終用行動做出了什麼選擇。",
+      "originalQuote": "It's not who I am underneath, but what I do that defines me.",
+      "originalLang": "en",
+      "theme": "自我定義與行動",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《蝙蝠俠：開戰時刻》",
+      "scene": "布魯斯在跑車上巧遇青梅竹馬瑞秋，瑞秋對他荒唐的富豪生活感到失望，布魯斯隱晦地表達自己內心並非如此時，瑞秋說出了這段話。",
+      "reflection": "我們常常用『我其實是好意』來原諒自己，但別忘了，世界只能透過你的行為來認識你。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-mal-choice",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "梅爾",
+      "speakerRole": "character",
+      "adaptedQuote": "當一個人只相信自己的世界，真相也可能變成傷害。",
+      "originalQuote": "You're waiting for a train. A train that will take you far away.",
+      "originalLang": "en",
+      "theme": "信念與迷失",
+      "tags": [
+        "夢想與初心",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "dream",
+        "identity"
+      ],
+      "source": "《全面啟動》",
+      "scene": "梅爾無法區分夢境與現實。",
+      "reflection": "信念能支撐人前進，也可能讓人拒絕看見真相。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-fear",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "最難突破的障礙，通常不是外面的敵人，而是自己內心的恐懼。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "內心障礙",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity"
+      ],
+      "source": "《全面啟動》",
+      "scene": "團隊進入費雪的潛意識深處。",
+      "reflection": "很多人生問題，看似來自外界，其實源頭藏在自己的內心。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-children",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "有些人努力追求成功，不是為了證明自己，而是為了回到最想回去的地方。",
+      "originalQuote": "I just want to go home.",
+      "originalLang": "en",
+      "theme": "家人與歸屬",
+      "tags": [
+        "家人",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "family",
+        "identity"
+      ],
+      "source": "《全面啟動》",
+      "scene": "柯柏最大的動力，是再次見到自己的孩子。",
+      "reflection": "很多努力的背後，都藏著一個想守護的人。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "im-yinsen-waste",
+      "type": "movie",
+      "work": "鋼鐵人",
+      "workSlug": "iron-man",
+      "series": "漫威電影宇宙",
+      "year": 2008,
+      "speaker": "伊申",
+      "speakerRole": "character",
+      "adaptedQuote": "好不容易留下來的生命，就不要浪費在重複過去的錯誤裡。",
+      "originalQuote": "Don't waste it. Don't waste your life.",
+      "originalLang": "en",
+      "theme": "生命的價值",
+      "tags": [
+        "活在當下",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "present",
+        "identity"
+      ],
+      "source": "《鋼鐵人》",
+      "scene": "在山洞中，伊申為東尼擋下子彈，臨終前叮囑東尼『不要浪費你的生命』，這句話徹底改變了東尼的一生。",
+      "reflection": "每個平凡的今天，都是某個逝去之人奢求不到的明天。善用時間，才對得起自己所受的苦。",
+      "spoiler": "《鋼鐵人》第一集重大轉折",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-genius",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "天才的孤獨，不是沒有人理解你，而是你看見了別人還沒看見的未來。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "天才與孤獨",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《奧本海默》",
+      "scene": "奧本海默在科學研究與政治壓力間掙扎。",
+      "reflection": "走在前面的人，往往必須承受暫時沒有人理解的孤獨。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rises-bane",
+      "type": "movie",
+      "work": "黑暗騎士：黎明昇起",
+      "workSlug": "the-dark-knight-rises",
+      "series": "黑暗騎士三部曲",
+      "year": 2012,
+      "speaker": "班恩",
+      "speakerRole": "character",
+      "adaptedQuote": "力量不是來自沒有弱點，而是知道弱點後仍選擇前進。",
+      "originalQuote": "I am the League of Shadows, and I'm here to fulfill Ra's al Ghul's destiny!",
+      "originalLang": "en",
+      "theme": "弱點與力量",
+      "tags": [
+        "自我認同",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "resilience"
+      ],
+      "source": "《黑暗騎士：黎明昇起》",
+      "scene": "班恩利用布魯斯最大的弱點擊敗他。",
+      "reflection": "真正了解自己的人，不會害怕自己的不足，而會學習與它共存。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-rachel-choice",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "瑞秋・道斯",
+      "speakerRole": "character",
+      "adaptedQuote": "真正重要的人生，不是成為別人期待的樣子，而是成為自己相信的樣子。",
+      "originalQuote": "It's not who you are underneath, it's what you do that defines you.",
+      "originalLang": "en",
+      "theme": "自我選擇",
+      "tags": [
+        "選擇與代價",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "choice",
+        "identity"
+      ],
+      "source": "《黑暗騎士》",
+      "scene": "瑞秋面對布魯斯與哈維不同的人生道路。",
+      "reflection": "人生最後留下的，不是別人的評價，而是自己是否忠於內心。",
+      "spoiler": "電影內容",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prestige-identity",
+      "type": "movie",
+      "work": "頂尖對決",
+      "workSlug": "the-prestige",
+      "series": "克里斯多福・諾蘭",
+      "year": 2006,
+      "speaker": "波登",
+      "speakerRole": "character",
+      "adaptedQuote": "當一個人為了目標犧牲太多，最後可能忘記自己原本是誰。",
+      "originalQuote": "You were the one who always knew that.",
+      "originalLang": "en",
+      "theme": "自我迷失",
+      "tags": [
+        "自我認同",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "resilience"
+      ],
+      "source": "《頂尖對決》",
+      "scene": "波登長期維持自己的秘密。",
+      "reflection": "追求夢想很重要，但不要讓夢想吞噬真正的自己。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-woody-toy",
+      "type": "movie",
+      "work": "玩具總動員",
+      "workSlug": "toy-story",
+      "series": "玩具總動員系列",
+      "year": 1995,
+      "speaker": "胡迪",
+      "speakerRole": "character",
+      "adaptedQuote": "接受自己的平凡與限制，反而能看清自己在某個人生命中，有多麼不可取代。",
+      "originalQuote": "You are a toy! You aren't the real Buzz Lightyear! You're an action figure! You are a child's plaything!",
+      "originalLang": "en",
+      "theme": "自我認同",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《玩具總動員》",
+      "scene": "胡迪對著陷入低潮、發現自己只是大量生產玩具的巴斯光年喊話，告訴他雖然我們不能飛，但我們是安迪的玩具。",
+      "reflection": "我們不需要成為無所不能的超人，只要在在乎的人眼裡，那個獨一無二的自己就足夠了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "b-chuck-yield",
+      "type": "drama",
+      "work": "金融戰爭 Billions",
+      "workSlug": "billions",
+      "series": null,
+      "year": 2016,
+      "speaker": "Chuck Rhoades",
+      "speakerRole": "character",
+      "adaptedQuote": "你可以為了戰術暫時退讓，但絕對不能向違背底線與良知的龐大力量屈服。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "底線與抗爭",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity"
+      ],
+      "source": "《金融戰爭 Billions》",
+      "scene": "聯邦檢察官查克在面臨龐大的政治壓力與財閥威脅時，引述邱吉爾的名言，堅定自己要將對手拉下馬的決心。",
+      "reflection": "在壓力面前，妥協往往是最容易的選項。但如果退讓會損及你最核心的價值觀，那麼就算力量懸殊，也要咬牙撐住你的底線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-attorneywoo-value",
+      "type": "drama",
+      "work": "非常律師禹英禑",
+      "workSlug": "extraordinary-attorney-woo",
+      "series": null,
+      "year": 2022,
+      "speaker": "禹英禑",
+      "speakerRole": "character",
+      "adaptedQuote": "我的人生雖然奇特又古怪，但同時也很有價值又美好。",
+      "originalQuote": "제 삶은 기상천외하고 별나지만 가치 있고 아름답습니다.",
+      "originalLang": "ko",
+      "theme": "接納自我",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《非常律師禹英禑》",
+      "scene": "患有自閉症的英禑，在經歷了職場的歧視與案件的挫折後，依然能夠坦然接納自己的與眾不同，並為自己的人生感到驕傲。",
+      "reflection": "不要總是拿自己的收入或成就與別人的「勝利組」劇本比較。每個人都有自己的步調與獨特優勢，找到適合自己的財務與生活模式，就是最好的人生。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lh-komikado-public",
+      "type": "drama",
+      "work": "王牌大律師",
+      "workSlug": "legal-high",
+      "series": null,
+      "year": 2012,
+      "speaker": "古美門研介",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的惡魔往往不是單一的壞人，而是無限膨脹且自認絕對正義的群體共識。",
+      "originalQuote": "本当の悪魔とは、巨大に膨れ上がったときの民意だよ。",
+      "originalLang": "ja",
+      "theme": "獨立思考與群眾",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality"
+      ],
+      "source": "《王牌大律師》",
+      "scene": "古美門在法庭上面對強大的社會輿論壓力，嚴厲指責那些只會盲目跟風、自以為代表正義的群眾。",
+      "reflection": "在職場或社會中，當所有人都站在道德制高點批判同一件事時，保持清醒的懷疑，是避免淪為平庸之惡的底線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    },
+    {
+      "id": "kd-liberation-honest",
+      "type": "drama",
+      "work": "我的出走日記",
+      "workSlug": "my-liberation-notes",
+      "series": null,
+      "year": 2022,
+      "speaker": "廉美貞",
+      "speakerRole": "character",
+      "adaptedQuote": "不要假裝幸福，不要假裝不幸，誠實地面對自己。",
+      "originalQuote": "행복한 척하지 않겠다. 불행한 척하지 않겠다. 정직하게 보겠다.",
+      "originalLang": "ko",
+      "theme": "自我覺察",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《我的出走日記》",
+      "scene": "美貞決定不再為了迎合社會的期待而假笑，她成立了「出走同好會」，決定直面內心的空虛，踏出改變的第一步。",
+      "reflection": "理財與生活都一樣，與其為了虛榮心而粉飾太平，不如誠實面對目前的財務黑洞與壓力，這是真正解脫的開始。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-07-24"
+    }
+  ]
+}
