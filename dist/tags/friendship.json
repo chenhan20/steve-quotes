@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "tag": "友情與信任",
   "slug": "friendship",
-  "count": 19,
+  "count": 21,
   "quotes": [
     {
       "id": "aot-marley-perspective",
@@ -363,6 +363,41 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "the-first-slam-dunk-this-is-shohoku",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "安西教練",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的團隊不是五個全能的人，而是每個人把自己的武器帶來，接到前人打好的地基上。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "團隊由差異組成",
+      "tags": [
+        "友情與信任",
+        "領導與責任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "leadership",
+        "identity"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》安西教練暫停談話",
+      "scene": "決勝階段，安西教練逐一點出櫻木、宮城、三井、流川、赤木與木暮為湘北帶來的能力。",
+      "reflection": "好的領導不是把所有人磨成同一種人，而是讓不同長處在同一個目標下彼此成立。",
+      "spoiler": "電影後段／決勝階段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.subtitlecat.com/subs/722/The%20First%20Slam%20Dunk%20%282022%29_track4_%5Beng%5D.html",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
       "id": "batman-begins-justice",
       "type": "movie",
       "work": "蝙蝠俠：開戰時刻",
@@ -509,6 +544,41 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "the-odyssey-defy-the-gods",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "如果命運只准我一個人活著回家，那我寧可反抗命運，也不把同伴當成代價。",
+      "originalQuote": "Then I defy the Gods.",
+      "originalLang": "en",
+      "theme": "反抗被指定的命運",
+      "tags": [
+        "友情與信任",
+        "領導與責任",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "leadership",
+        "courage"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "喀耳刻預言只有奧德修斯能返鄉，他拒絕接受船員注定被犧牲的結局。",
+      "reflection": "領導不是把自己送到終點，而是拒絕把身邊的人降格成達成目標的耗材。",
+      "spoiler": "電影中段／冥界之前",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "ts-andy-woody",

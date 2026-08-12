@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-07-24",
-  "count": 44,
+  "updatedAt": "2026-08-13",
+  "count": 46,
   "byType": {
-    "anime": 5,
-    "movie": 22,
+    "anime": 6,
+    "movie": 23,
     "drama": 17,
     "person": 0
   },
@@ -78,6 +78,19 @@
       "year": 1999,
       "originalLang": "ja",
       "count": 11
+    },
+    {
+      "slug": "the-first-slam-dunk",
+      "title": "灌籃高手 THE FIRST SLAM DUNK",
+      "type": "anime",
+      "aliases": [
+        "THE FIRST SLAM DUNK",
+        "灌籃高手電影版"
+      ],
+      "series": "灌籃高手",
+      "year": 2022,
+      "originalLang": "ja",
+      "count": 8
     },
     {
       "slug": "3-idiots",
@@ -235,6 +248,19 @@
       "year": 2012,
       "originalLang": "en",
       "count": 2
+    },
+    {
+      "slug": "the-odyssey",
+      "title": "奧德賽",
+      "type": "movie",
+      "aliases": [
+        "The Odyssey",
+        "奧得賽"
+      ],
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "originalLang": "en",
+      "count": 8
     },
     {
       "slug": "the-prestige",

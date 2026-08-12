@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "tag": "重新開始",
   "slug": "restart",
-  "count": 5,
+  "count": 7,
   "quotes": [
     {
       "id": "aot-reiner-carry-the-guilt",
@@ -66,6 +66,74 @@
         "https://bontoku.com/meigen-mushokutenseirudeusu"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "the-first-slam-dunk-after-the-fall",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "宮城宗太",
+      "speakerRole": "character",
+      "adaptedQuote": "跌倒不是較量的結束；真正的勝負，是倒下之後你還做不做下一個動作。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "跌倒之後",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "年幼的良田跌倒後，宗太提醒他，真正的戰鬥從跌倒之後才開始。",
+      "reflection": "挫折本身很少替我們下結論，真正改變結果的是接下來的反應。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.subtitlecat.com/subs/722/The%20First%20Slam%20Dunk%20%282022%29_track4_%5Beng%5D.html",
+        "https://www.netflix.com/tw/title/81765372"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-defeat-as-asset",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "堂本五郎",
+      "speakerRole": "character",
+      "adaptedQuote": "一場失敗不會自動變成養分；但只要你肯帶著它繼續走，它終有一天會成為別人拿不走的資產。",
+      "originalQuote": "負けたことがあるというのがいつか大きな財産になる",
+      "originalLang": "ja",
+      "theme": "讓失敗成為資產",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth",
+        "restart"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "山王的連勝紀錄遭到終結後，堂本教練對落淚的球員說。",
+      "reflection": "失敗真正的價值不在痛過，而在它是否改變你下一次看問題、做準備與承受壓力的方式。",
+      "spoiler": "電影結局／比賽結果",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.yahoo.co.jp/column/detail/2023053000003-spnaviow",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "inception-reality-choice",

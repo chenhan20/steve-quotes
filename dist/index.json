@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "stats": {
-    "total": 194,
-    "verified": 160,
-    "unverified": 34,
+    "total": 210,
+    "verified": 174,
+    "unverified": 36,
     "byType": {
-      "anime": 70,
-      "movie": 103,
+      "anime": 78,
+      "movie": 111,
       "drama": 21,
       "person": 0
     }
@@ -16,43 +16,43 @@
       "slug": "resilience",
       "name": "面對挫折",
       "description": "跌倒、失敗、低潮當下怎麼撐住",
-      "count": 16
+      "count": 20
     },
     {
       "slug": "restart",
       "name": "重新開始",
       "description": "重來一次、重生、翻篇",
-      "count": 5
+      "count": 7
     },
     {
       "slug": "courage",
       "name": "勇氣與恐懼",
       "description": "害怕但還是往前走",
-      "count": 16
+      "count": 19
     },
     {
       "slug": "growth",
       "name": "努力與成長",
       "description": "練習、累積、突破極限",
-      "count": 19
+      "count": 22
     },
     {
       "slug": "identity",
       "name": "自我認同",
       "description": "我是誰、為自己而活、接納自己",
-      "count": 25
+      "count": 27
     },
     {
       "slug": "family",
       "name": "家人",
       "description": "親情、家庭、傳承",
-      "count": 15
+      "count": 16
     },
     {
       "slug": "friendship",
       "name": "友情與信任",
       "description": "夥伴、team、信任與理解",
-      "count": 19
+      "count": 21
     },
     {
       "slug": "love",
@@ -70,43 +70,43 @@
       "slug": "leadership",
       "name": "領導與責任",
       "description": "帶人、扛責任、使命",
-      "count": 24
+      "count": 27
     },
     {
       "slug": "choice",
       "name": "選擇與代價",
       "description": "取捨、犧牲、後果",
-      "count": 36
+      "count": 39
     },
     {
       "slug": "dream",
       "name": "夢想與初心",
       "description": "信念、理想、不忘為什麼開始",
-      "count": 22
+      "count": 24
     },
     {
       "slug": "letting-go",
       "name": "放下與告別",
       "description": "放手、和解、道別、遺憾",
-      "count": 17
+      "count": 20
     },
     {
       "slug": "present",
       "name": "活在當下",
       "description": "時間、當下、平凡的幸福",
-      "count": 11
+      "count": 13
     },
     {
       "slug": "reality",
       "name": "人性與現實",
       "description": "看清現實、人性、真相",
-      "count": 29
+      "count": 33
     },
     {
       "slug": "hope",
       "name": "希望",
       "description": "還有明天、光、相信會更好",
-      "count": 7
+      "count": 11
     }
   ],
   "works": [
@@ -180,6 +180,19 @@
       "year": 1999,
       "originalLang": "ja",
       "count": 11
+    },
+    {
+      "slug": "the-first-slam-dunk",
+      "title": "灌籃高手 THE FIRST SLAM DUNK",
+      "type": "anime",
+      "aliases": [
+        "THE FIRST SLAM DUNK",
+        "灌籃高手電影版"
+      ],
+      "series": "灌籃高手",
+      "year": 2022,
+      "originalLang": "ja",
+      "count": 8
     },
     {
       "slug": "billions",
@@ -405,6 +418,19 @@
       "year": 2006,
       "originalLang": "en",
       "count": 9
+    },
+    {
+      "slug": "the-odyssey",
+      "title": "奧德賽",
+      "type": "movie",
+      "aliases": [
+        "The Odyssey",
+        "奧得賽"
+      ],
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "originalLang": "en",
+      "count": 8
     },
     {
       "slug": "the-dark-knight-rises",

@@ -1,0 +1,204 @@
+{
+  "work": {
+    "slug": "the-first-slam-dunk",
+    "title": "灌籃高手 THE FIRST SLAM DUNK",
+    "aliases": [
+      "THE FIRST SLAM DUNK",
+      "灌籃高手電影版"
+    ],
+    "type": "anime",
+    "year": 2022,
+    "originalLang": "ja",
+    "series": "灌籃高手"
+  },
+  "quotes": [
+    {
+      "id": "the-first-slam-dunk-pretend-calm",
+      "speaker": "宮城良田",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的勇敢不是心臟不狂跳，而是害怕時仍讓自己看起來能繼續打。",
+      "originalQuote": "キツくても…心臓バクバクでも…めいっぱい平気なフリをする",
+      "theme": "帶著恐懼前進",
+      "tags": [
+        "勇氣與恐懼",
+        "面對挫折"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "良田面對山王的全場壓迫防守時，以哥哥宗太教過他的話穩住自己。",
+      "reflection": "鎮定有時不是一種感覺，而是一個先做出來的動作；身體還在怕，人已經可以往前。",
+      "spoiler": "電影中後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.pintscope.com/serial-story/eiganokotoba73/",
+        "https://slamdunk-movie.jp/about/character/?char=miyagi"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-after-the-fall",
+      "speaker": "宮城宗太",
+      "speakerRole": "character",
+      "adaptedQuote": "跌倒不是較量的結束；真正的勝負，是倒下之後你還做不做下一個動作。",
+      "originalQuote": "",
+      "theme": "跌倒之後",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "年幼的良田跌倒後，宗太提醒他，真正的戰鬥從跌倒之後才開始。",
+      "reflection": "挫折本身很少替我們下結論，真正改變結果的是接下來的反應。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.subtitlecat.com/subs/722/The%20First%20Slam%20Dunk%20%282022%29_track4_%5Beng%5D.html",
+        "https://www.netflix.com/tw/title/81765372"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-reason-to-keep-going",
+      "speaker": "宮城良田",
+      "speakerRole": "character",
+      "adaptedQuote": "失去重要的人之後，支撐你活下去的事，也可能成為你重新與家人說話的方式。",
+      "originalQuote": "ソーちゃんがいない世界で、オレにとって、バスケだけが生きる支えでした。",
+      "theme": "失去之後的支點",
+      "tags": [
+        "家人",
+        "放下與告別",
+        "夢想與初心"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》良田寫給母親的信",
+      "scene": "良田在寫給母親的信裡，終於說出哥哥離世後，籃球如何支撐他走到今天。",
+      "reflection": "悲傷不一定會消失，但人可以找到一件事承接它，直到自己有力量把沉默說出口。",
+      "spoiler": "電影後段／家庭主線",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tokinohikigane/n/n6570eb90aa12",
+        "https://www.subtitlecat.com/subs/722/The%20First%20Slam%20Dunk%20%282022%29_track4_%5Beng%5D.html"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-small-player-way",
+      "speaker": "宮城良田",
+      "speakerRole": "character",
+      "adaptedQuote": "別只想補掉自己的劣勢；把它逼到極致，它也可能長成只有你能用的武器。",
+      "originalQuote": "ドリブルこそチビの生きる道なんだよ！！",
+      "theme": "把劣勢練成武器",
+      "tags": [
+        "自我認同",
+        "努力與成長"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "身材較矮的良田以貼地運球突破山王雙人包夾。",
+      "reflection": "真正的差異化，不一定來自擁有別人沒有的條件，也可能來自比別人更懂自己的限制。",
+      "spoiler": "電影後段／山王戰",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/323488",
+        "https://slamdunk-movie.jp/about/character/?char=miyagi"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-game-is-over",
+      "speaker": "安西教練",
+      "speakerRole": "character",
+      "adaptedQuote": "局面再差都還只是比分；真正宣告結束的，是你先在心裡放棄。",
+      "originalQuote": "あきらめたらそこで試合終了ですよ",
+      "theme": "不先替自己判輸",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "湘北遭山王拉開比分時，安西教練提醒眾人比賽還沒有結束。",
+      "reflection": "堅持不保證逆轉，但放棄會讓所有尚未發生的可能立刻歸零。",
+      "spoiler": "電影中段／山王戰",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.oricon.co.jp/news/2271057/full/",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-right-now",
+      "speaker": "櫻木花道",
+      "speakerRole": "character",
+      "adaptedQuote": "別把最重要的自己留給想像中的未來；有些榮耀時刻，就是你願意為此付出一切的現在。",
+      "originalQuote": "オヤジの栄光時代はいつだよ…全日本の時か？ 俺は……俺は今なんだよ!!",
+      "theme": "我的時刻就是現在",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "櫻木背部受傷仍要求回到場上，向安西教練說出自己的選擇。",
+      "reflection": "成熟不只是保護未來，也包括辨認生命中少數值得全力以赴、不能延後的現在。",
+      "spoiler": "電影後段／山王戰",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magazine.weverse.io/article/view/662?lang=ja",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-this-is-shohoku",
+      "speaker": "安西教練",
+      "speakerRole": "character",
+      "adaptedQuote": "真正的團隊不是五個全能的人，而是每個人把自己的武器帶來，接到前人打好的地基上。",
+      "originalQuote": "",
+      "theme": "團隊由差異組成",
+      "tags": [
+        "友情與信任",
+        "領導與責任",
+        "自我認同"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》安西教練暫停談話",
+      "scene": "決勝階段，安西教練逐一點出櫻木、宮城、三井、流川、赤木與木暮為湘北帶來的能力。",
+      "reflection": "好的領導不是把所有人磨成同一種人，而是讓不同長處在同一個目標下彼此成立。",
+      "spoiler": "電影後段／決勝階段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.subtitlecat.com/subs/722/The%20First%20Slam%20Dunk%20%282022%29_track4_%5Beng%5D.html",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-defeat-as-asset",
+      "speaker": "堂本五郎",
+      "speakerRole": "character",
+      "adaptedQuote": "一場失敗不會自動變成養分；但只要你肯帶著它繼續走，它終有一天會成為別人拿不走的資產。",
+      "originalQuote": "負けたことがあるというのがいつか大きな財産になる",
+      "theme": "讓失敗成為資產",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "重新開始"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "山王的連勝紀錄遭到終結後，堂本教練對落淚的球員說。",
+      "reflection": "失敗真正的價值不在痛過，而在它是否改變你下一次看問題、做準備與承受壓力的方式。",
+      "spoiler": "電影結局／比賽結果",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.yahoo.co.jp/column/detail/2023053000003-spnaviow",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
+    }
+  ]
+}

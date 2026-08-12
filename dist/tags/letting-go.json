@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "tag": "放下與告別",
   "slug": "letting-go",
-  "count": 17,
+  "count": 20,
   "quotes": [
     {
       "id": "hxh-kurapika-chain",
@@ -127,6 +127,41 @@
         "https://www.hk01.com/%E9%81%8A%E6%88%B2%E5%8B%95%E6%BC%AB/106807/%E6%9C%89%E6%B4%8B%E8%94%A5-one-piece%E9%80%A3%E8%BC%8920%E5%B9%B4-%E9%87%8D%E6%BA%AB20%E5%80%8B%E6%84%9F%E4%BA%BA%E5%A0%B4%E9%9D%A2"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "the-first-slam-dunk-reason-to-keep-going",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "宮城良田",
+      "speakerRole": "character",
+      "adaptedQuote": "失去重要的人之後，支撐你活下去的事，也可能成為你重新與家人說話的方式。",
+      "originalQuote": "ソーちゃんがいない世界で、オレにとって、バスケだけが生きる支えでした。",
+      "originalLang": "ja",
+      "theme": "失去之後的支點",
+      "tags": [
+        "家人",
+        "放下與告別",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "family",
+        "letting-go",
+        "dream"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》良田寫給母親的信",
+      "scene": "良田在寫給母親的信裡，終於說出哥哥離世後，籃球如何支撐他走到今天。",
+      "reflection": "悲傷不一定會消失，但人可以找到一件事承接它，直到自己有力量把沉默說出口。",
+      "spoiler": "電影後段／家庭主線",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tokinohikigane/n/n6570eb90aa12",
+        "https://www.subtitlecat.com/subs/722/The%20First%20Slam%20Dunk%20%282022%29_track4_%5Beng%5D.html"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "im-tony-end",
@@ -451,6 +486,72 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "the-odyssey-already-had-and-lost",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "最折磨人的誘惑，未必是得不到的未來，而是它讓你看見自己曾擁有、卻已失去的一切。",
+      "originalQuote": "What you most can’t have is what you already had and lost.",
+      "originalLang": "en",
+      "theme": "慾望與失去",
+      "tags": [
+        "放下與告別",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "reality"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯回憶海妖的歌聲如何喚起人最深的渴望與未履行的承諾。",
+      "reflection": "誘惑之所以有力量，常因它借用了遺憾的聲音。分清自己是在追求未來，還是在追回過去，是一種清醒。",
+      "spoiler": "電影中後段／海妖段落",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://www.imdb.com/title/tt33764258/quotes/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-songs-remember",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "當文字與城牆都留不下來，故事仍能替消失的人保存名字。",
+      "originalQuote": "Because songs will be all they have to remember those of us who could write.",
+      "originalLang": "en",
+      "theme": "故事替人留下記憶",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "hope"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯與潘妮洛普向西航行，談起後世為何只能用歌傳下他們的故事。",
+      "reflection": "留下故事不只是為了歌頌英雄，也是替那些沒能回家、沒能親自說話的人保留存在過的證明。",
+      "spoiler": "電影結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "tm-truman-goodbye",

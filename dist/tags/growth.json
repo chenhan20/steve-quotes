@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "tag": "努力與成長",
   "slug": "growth",
-  "count": 19,
+  "count": 22,
   "quotes": [
     {
       "id": "aot-armin-curiosity",
@@ -182,6 +182,74 @@
         "https://tricast.org/mushokutensei3-04/"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "the-first-slam-dunk-small-player-way",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "宮城良田",
+      "speakerRole": "character",
+      "adaptedQuote": "別只想補掉自己的劣勢；把它逼到極致，它也可能長成只有你能用的武器。",
+      "originalQuote": "ドリブルこそチビの生きる道なんだよ！！",
+      "originalLang": "ja",
+      "theme": "把劣勢練成武器",
+      "tags": [
+        "自我認同",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "identity",
+        "growth"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "身材較矮的良田以貼地運球突破山王雙人包夾。",
+      "reflection": "真正的差異化，不一定來自擁有別人沒有的條件，也可能來自比別人更懂自己的限制。",
+      "spoiler": "電影後段／山王戰",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/323488",
+        "https://slamdunk-movie.jp/about/character/?char=miyagi"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-defeat-as-asset",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "堂本五郎",
+      "speakerRole": "character",
+      "adaptedQuote": "一場失敗不會自動變成養分；但只要你肯帶著它繼續走，它終有一天會成為別人拿不走的資產。",
+      "originalQuote": "負けたことがあるというのがいつか大きな財産になる",
+      "originalLang": "ja",
+      "theme": "讓失敗成為資產",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth",
+        "restart"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "山王的連勝紀錄遭到終結後，堂本教練對落淚的球員說。",
+      "reflection": "失敗真正的價值不在痛過，而在它是否改變你下一次看問題、做準備與承受壓力的方式。",
+      "spoiler": "電影結局／比賽結果",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.yahoo.co.jp/column/detail/2023053000003-spnaviow",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "ti-rancho-excellence",
@@ -450,6 +518,39 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "the-odyssey-help-themselves",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "你可以祈求順風，但第一支槳仍得由自己划下去。",
+      "originalQuote": "The Gods help those who help themselves.",
+      "originalLang": "en",
+      "theme": "先採取行動",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "船員認為海神與風都在阻止返鄉，奧德修斯要眾人別只依賴預兆與祭祀。",
+      "reflection": "希望可以來自外界，行動卻不能外包；真正能改變局面的，通常是自己先做的那一步。",
+      "spoiler": "電影中段／返鄉航程",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "prestige-secret",

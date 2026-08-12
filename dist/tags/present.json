@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "tag": "活在當下",
   "slug": "present",
-  "count": 11,
+  "count": 13,
   "quotes": [
     {
       "id": "mt-s2e15-home-table",
@@ -63,6 +63,41 @@
         "https://animemanga33.com/archives/52513"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "the-first-slam-dunk-right-now",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "櫻木花道",
+      "speakerRole": "character",
+      "adaptedQuote": "別把最重要的自己留給想像中的未來；有些榮耀時刻，就是你願意為此付出一切的現在。",
+      "originalQuote": "オヤジの栄光時代はいつだよ…全日本の時か？ 俺は……俺は今なんだよ!!",
+      "originalLang": "ja",
+      "theme": "我的時刻就是現在",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "choice"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "櫻木背部受傷仍要求回到場上，向安西教練說出自己的選擇。",
+      "reflection": "成熟不只是保護未來，也包括辨認生命中少數值得全力以赴、不能延後的現在。",
+      "spoiler": "電影後段／山王戰",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magazine.weverse.io/article/view/662?lang=ja",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "fg-forrest-chocolate",
@@ -181,6 +216,39 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "the-odyssey-language-of-gods",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "雅典娜",
+      "speakerRole": "character",
+      "adaptedQuote": "我們總想等一個無法誤解的答案，卻常忽略雷聲、火光、孩子的笑與一次豐收早已在說話。",
+      "originalQuote": "Who doesn’t understand thunder? Or fire? A child’s smile? Or a good harvest?",
+      "originalLang": "en",
+      "theme": "答案藏在日常",
+      "tags": [
+        "活在當下",
+        "希望"
+      ],
+      "tagSlugs": [
+        "present",
+        "hope"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯抱怨神明不用人能理解的方式說話，雅典娜反問他。",
+      "reflection": "人生未必會給我們一份解答書；很多方向，只能從眼前反覆出現的訊號慢慢讀懂。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "wm-walter-life",

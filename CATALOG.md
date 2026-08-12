@@ -1,16 +1,16 @@
 # 收錄清單
 
-> 由 `node scripts/build.mjs` 自動產生，請勿手改。共 44 個作品、194 則語錄。
+> 由 `node scripts/build.mjs` 自動產生，請勿手改。共 46 個作品、210 則語錄。
 
 | 類型 | 作品數 | 語錄數 |
 | --- | ---: | ---: |
-| 動畫 | 5 | 70 |
-| 電影 | 22 | 103 |
+| 動畫 | 6 | 78 |
+| 電影 | 23 | 111 |
 | 影集 | 17 | 21 |
 | 真人 | 0 | 0 |
-| **合計** | **44** | **194** |
+| **合計** | **46** | **210** |
 
-## 動畫（5）
+## 動畫（6）
 
 | 作品 | 年份 | 系列 | 語錄 | 待查證 | 檔案 |
 | --- | ---: | --- | ---: | ---: | --- |
@@ -19,8 +19,9 @@
 | 獵人 HUNTER×HUNTER | 2011 | — | 11 | 2 | [`hunter-x-hunter.json`](data/anime/hunter-x-hunter.json) |
 | 火影忍者 | 2002 | — | 11 | 4 | [`naruto.json`](data/anime/naruto.json) |
 | 海賊王 | 1999 | — | 11 | 3 | [`one-piece.json`](data/anime/one-piece.json) |
+| 灌籃高手 THE FIRST SLAM DUNK | 2022 | 灌籃高手 | 8 | 2 | [`the-first-slam-dunk.json`](data/anime/the-first-slam-dunk.json) |
 
-## 電影（22）
+## 電影（23）
 
 | 作品 | 年份 | 系列 | 語錄 | 待查證 | 檔案 |
 | --- | ---: | --- | ---: | ---: | --- |
@@ -29,6 +30,7 @@
 | 黑暗騎士 | 2008 | 黑暗騎士三部曲 | 11 | — | [`the-dark-knight.json`](data/movie/the-dark-knight.json) |
 | 奧本海默 | 2023 | 克里斯多福・諾蘭 | 10 | 7 | [`oppenheimer.json`](data/movie/oppenheimer.json) |
 | 頂尖對決 | 2006 | 克里斯多福・諾蘭 | 9 | 2 | [`the-prestige.json`](data/movie/the-prestige.json) |
+| 奧德賽 | 2026 | 克里斯多福・諾蘭 | 8 | — | [`the-odyssey.json`](data/movie/the-odyssey.json) |
 | 黑暗騎士：黎明昇起 | 2012 | 黑暗騎士三部曲 | 7 | — | [`the-dark-knight-rises.json`](data/movie/the-dark-knight-rises.json) |
 | 復仇者聯盟：終局之戰 | 2019 | 漫威電影宇宙 | 5 | — | [`avengers-endgame.json`](data/movie/avengers-endgame.json) |
 | 蝙蝠俠：開戰時刻 | 2005 | 黑暗騎士三部曲 | 5 | — | [`batman-begins.json`](data/movie/batman-begins.json) |
@@ -77,19 +79,19 @@ _還沒有收錄，歡迎新增。_
 
 | 標籤 | 語錄數 |
 | --- | ---: |
-| 面對挫折 | 16 |
-| 重新開始 | 5 |
-| 勇氣與恐懼 | 16 |
-| 努力與成長 | 19 |
-| 自我認同 | 25 |
-| 家人 | 15 |
-| 友情與信任 | 19 |
+| 面對挫折 | 20 |
+| 重新開始 | 7 |
+| 勇氣與恐懼 | 19 |
+| 努力與成長 | 22 |
+| 自我認同 | 27 |
+| 家人 | 16 |
+| 友情與信任 | 21 |
 | 愛與陪伴 | 23 |
 | 職場與專業 | 16 |
-| 領導與責任 | 24 |
-| 選擇與代價 | 36 |
-| 夢想與初心 | 22 |
-| 放下與告別 | 17 |
-| 活在當下 | 11 |
-| 人性與現實 | 29 |
-| 希望 | 7 |
+| 領導與責任 | 27 |
+| 選擇與代價 | 39 |
+| 夢想與初心 | 24 |
+| 放下與告別 | 20 |
+| 活在當下 | 13 |
+| 人性與現實 | 33 |
+| 希望 | 11 |

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "tag": "夢想與初心",
   "slug": "dream",
-  "count": 22,
+  "count": 24,
   "quotes": [
     {
       "id": "aot-eren-outside-walls",
@@ -89,6 +89,76 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "the-first-slam-dunk-reason-to-keep-going",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "宮城良田",
+      "speakerRole": "character",
+      "adaptedQuote": "失去重要的人之後，支撐你活下去的事，也可能成為你重新與家人說話的方式。",
+      "originalQuote": "ソーちゃんがいない世界で、オレにとって、バスケだけが生きる支えでした。",
+      "originalLang": "ja",
+      "theme": "失去之後的支點",
+      "tags": [
+        "家人",
+        "放下與告別",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "family",
+        "letting-go",
+        "dream"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》良田寫給母親的信",
+      "scene": "良田在寫給母親的信裡，終於說出哥哥離世後，籃球如何支撐他走到今天。",
+      "reflection": "悲傷不一定會消失，但人可以找到一件事承接它，直到自己有力量把沉默說出口。",
+      "spoiler": "電影後段／家庭主線",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tokinohikigane/n/n6570eb90aa12",
+        "https://www.subtitlecat.com/subs/722/The%20First%20Slam%20Dunk%20%282022%29_track4_%5Beng%5D.html"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-first-slam-dunk-right-now",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "櫻木花道",
+      "speakerRole": "character",
+      "adaptedQuote": "別把最重要的自己留給想像中的未來；有些榮耀時刻，就是你願意為此付出一切的現在。",
+      "originalQuote": "オヤジの栄光時代はいつだよ…全日本の時か？ 俺は……俺は今なんだよ!!",
+      "originalLang": "ja",
+      "theme": "我的時刻就是現在",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "choice"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "櫻木背部受傷仍要求回到場上，向安西教練說出自己的選擇。",
+      "reflection": "成熟不只是保護未來，也包括辨認生命中少數值得全力以赴、不能延後的現在。",
+      "spoiler": "電影後段／山王戰",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magazine.weverse.io/article/view/662?lang=ja",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "batman-begins-symbol-belief",

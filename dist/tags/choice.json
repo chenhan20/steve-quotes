@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "tag": "選擇與代價",
   "slug": "choice",
-  "count": 36,
+  "count": 39,
   "quotes": [
     {
       "id": "aot-levi-no-regret",
@@ -404,6 +404,41 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "the-first-slam-dunk-right-now",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "櫻木花道",
+      "speakerRole": "character",
+      "adaptedQuote": "別把最重要的自己留給想像中的未來；有些榮耀時刻，就是你願意為此付出一切的現在。",
+      "originalQuote": "オヤジの栄光時代はいつだよ…全日本の時か？ 俺は……俺は今なんだよ!!",
+      "originalLang": "ja",
+      "theme": "我的時刻就是現在",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "choice"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "櫻木背部受傷仍要求回到場上，向安西教練說出自己的選擇。",
+      "reflection": "成熟不只是保護未來，也包括辨認生命中少數值得全力以赴、不能延後的現在。",
+      "spoiler": "電影後段／山王戰",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magazine.weverse.io/article/view/662?lang=ja",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "im-tony-ironman",
@@ -848,6 +883,72 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "the-odyssey-real-or-earned",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "如果一份幸福必須靠遺忘真相才能維持，那它既不真實，也不是你真正掙得的。",
+      "originalQuote": "Then it wasn’t real. Or earned.",
+      "originalLang": "en",
+      "theme": "真相與安逸",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "卡呂普索問奧德修斯，如果記憶會摧毀他的幸福，他是否仍要記起過去。",
+      "reflection": "舒服不必然等於自由。能經得起完整記憶與真相檢驗的生活，才真正屬於自己。",
+      "spoiler": "電影中段／卡呂普索段落",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-blind-until-broken",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "人往往要等一個世界被自己打碎，才看見原來的秩序有多珍貴。",
+      "originalQuote": "We lived in a world of palaces and trade and language ... blind to its beauty until we broke it.",
+      "originalLang": "en",
+      "theme": "文明的脆弱",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯回望特洛伊戰爭，理解眾人摧毀的不只是一座城，也是一整個時代。",
+      "reflection": "文明、信任與日常秩序看似理所當然，實際上都靠無數人持續維護；破壞總比重建快。",
+      "spoiler": "電影後段／返抵伊薩卡",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "prestige-obsession",

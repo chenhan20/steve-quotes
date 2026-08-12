@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "type": "movie",
-  "count": 103,
+  "count": 111,
   "quotes": [
     {
       "id": "ti-rancho-excellence",
@@ -2458,6 +2458,274 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "the-odyssey-language-of-gods",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "雅典娜",
+      "speakerRole": "character",
+      "adaptedQuote": "我們總想等一個無法誤解的答案，卻常忽略雷聲、火光、孩子的笑與一次豐收早已在說話。",
+      "originalQuote": "Who doesn’t understand thunder? Or fire? A child’s smile? Or a good harvest?",
+      "originalLang": "en",
+      "theme": "答案藏在日常",
+      "tags": [
+        "活在當下",
+        "希望"
+      ],
+      "tagSlugs": [
+        "present",
+        "hope"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯抱怨神明不用人能理解的方式說話，雅典娜反問他。",
+      "reflection": "人生未必會給我們一份解答書；很多方向，只能從眼前反覆出現的訊號慢慢讀懂。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-real-or-earned",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "如果一份幸福必須靠遺忘真相才能維持，那它既不真實，也不是你真正掙得的。",
+      "originalQuote": "Then it wasn’t real. Or earned.",
+      "originalLang": "en",
+      "theme": "真相與安逸",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "卡呂普索問奧德修斯，如果記憶會摧毀他的幸福，他是否仍要記起過去。",
+      "reflection": "舒服不必然等於自由。能經得起完整記憶與真相檢驗的生活，才真正屬於自己。",
+      "spoiler": "電影中段／卡呂普索段落",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-help-themselves",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "你可以祈求順風，但第一支槳仍得由自己划下去。",
+      "originalQuote": "The Gods help those who help themselves.",
+      "originalLang": "en",
+      "theme": "先採取行動",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "船員認為海神與風都在阻止返鄉，奧德修斯要眾人別只依賴預兆與祭祀。",
+      "reflection": "希望可以來自外界，行動卻不能外包；真正能改變局面的，通常是自己先做的那一步。",
+      "spoiler": "電影中段／返鄉航程",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-defy-the-gods",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "如果命運只准我一個人活著回家，那我寧可反抗命運，也不把同伴當成代價。",
+      "originalQuote": "Then I defy the Gods.",
+      "originalLang": "en",
+      "theme": "反抗被指定的命運",
+      "tags": [
+        "友情與信任",
+        "領導與責任",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "leadership",
+        "courage"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "喀耳刻預言只有奧德修斯能返鄉，他拒絕接受船員注定被犧牲的結局。",
+      "reflection": "領導不是把自己送到終點，而是拒絕把身邊的人降格成達成目標的耗材。",
+      "spoiler": "電影中段／冥界之前",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-already-had-and-lost",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "最折磨人的誘惑，未必是得不到的未來，而是它讓你看見自己曾擁有、卻已失去的一切。",
+      "originalQuote": "What you most can’t have is what you already had and lost.",
+      "originalLang": "en",
+      "theme": "慾望與失去",
+      "tags": [
+        "放下與告別",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "reality"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯回憶海妖的歌聲如何喚起人最深的渴望與未履行的承諾。",
+      "reflection": "誘惑之所以有力量，常因它借用了遺憾的聲音。分清自己是在追求未來，還是在追回過去，是一種清醒。",
+      "spoiler": "電影中後段／海妖段落",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://www.imdb.com/title/tt33764258/quotes/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-blind-until-broken",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "人往往要等一個世界被自己打碎，才看見原來的秩序有多珍貴。",
+      "originalQuote": "We lived in a world of palaces and trade and language ... blind to its beauty until we broke it.",
+      "originalLang": "en",
+      "theme": "文明的脆弱",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯回望特洛伊戰爭，理解眾人摧毀的不只是一座城，也是一整個時代。",
+      "reflection": "文明、信任與日常秩序看似理所當然，實際上都靠無數人持續維護；破壞總比重建快。",
+      "spoiler": "電影後段／返抵伊薩卡",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-songs-remember",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "當文字與城牆都留不下來，故事仍能替消失的人保存名字。",
+      "originalQuote": "Because songs will be all they have to remember those of us who could write.",
+      "originalLang": "en",
+      "theme": "故事替人留下記憶",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "hope"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯與潘妮洛普向西航行，談起後世為何只能用歌傳下他們的故事。",
+      "reflection": "留下故事不只是為了歌頌英雄，也是替那些沒能回家、沒能親自說話的人保留存在過的證明。",
+      "spoiler": "電影結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-mistakes-forgotten",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "黑暗之後總會有新的黎明；真正危險的是，人類也會在天亮後再次忘記自己犯過的錯。",
+      "originalQuote": "A new dawn will break over the darkened world... And our mistakes will once again be forgotten.",
+      "originalLang": "en",
+      "theme": "希望與遺忘的循環",
+      "tags": [
+        "希望",
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "hope",
+        "reality",
+        "leadership"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "結尾回到燃燒的特洛伊，奧德修斯的旁白預見文明重生，也預見錯誤再次被遺忘。",
+      "reflection": "樂觀如果沒有記憶，只會讓循環重來。真正的希望不只是相信會重建，也要把代價帶進下一次選擇。",
+      "spoiler": "電影最終畫面／主題揭示",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://www.odysseymovie.com/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "prestige-obsession",

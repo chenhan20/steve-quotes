@@ -1,9 +1,42 @@
 {
-  "updatedAt": "2026-07-24",
+  "updatedAt": "2026-08-13",
   "tag": "希望",
   "slug": "hope",
-  "count": 7,
+  "count": 11,
   "quotes": [
+    {
+      "id": "the-first-slam-dunk-game-is-over",
+      "type": "anime",
+      "work": "灌籃高手 THE FIRST SLAM DUNK",
+      "workSlug": "the-first-slam-dunk",
+      "series": "灌籃高手",
+      "year": 2022,
+      "speaker": "安西教練",
+      "speakerRole": "character",
+      "adaptedQuote": "局面再差都還只是比分；真正宣告結束的，是你先在心裡放棄。",
+      "originalQuote": "あきらめたらそこで試合終了ですよ",
+      "originalLang": "ja",
+      "theme": "不先替自己判輸",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope"
+      ],
+      "source": "《灌籃高手 THE FIRST SLAM DUNK》電影台詞",
+      "scene": "湘北遭山王拉開比分時，安西教練提醒眾人比賽還沒有結束。",
+      "reflection": "堅持不保證逆轉，但放棄會讓所有尚未發生的可能立刻歸零。",
+      "spoiler": "電影中段／山王戰",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.oricon.co.jp/news/2271057/full/",
+        "https://slamdunk-movie.jp/"
+      ],
+      "addedAt": "2026-08-13"
+    },
     {
       "id": "is-brand-night",
       "type": "movie",
@@ -149,6 +182,107 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "the-odyssey-language-of-gods",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "雅典娜",
+      "speakerRole": "character",
+      "adaptedQuote": "我們總想等一個無法誤解的答案，卻常忽略雷聲、火光、孩子的笑與一次豐收早已在說話。",
+      "originalQuote": "Who doesn’t understand thunder? Or fire? A child’s smile? Or a good harvest?",
+      "originalLang": "en",
+      "theme": "答案藏在日常",
+      "tags": [
+        "活在當下",
+        "希望"
+      ],
+      "tagSlugs": [
+        "present",
+        "hope"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯抱怨神明不用人能理解的方式說話，雅典娜反問他。",
+      "reflection": "人生未必會給我們一份解答書；很多方向，只能從眼前反覆出現的訊號慢慢讀懂。",
+      "spoiler": "電影前段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-songs-remember",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "當文字與城牆都留不下來，故事仍能替消失的人保存名字。",
+      "originalQuote": "Because songs will be all they have to remember those of us who could write.",
+      "originalLang": "en",
+      "theme": "故事替人留下記憶",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "hope"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "奧德修斯與潘妮洛普向西航行，談起後世為何只能用歌傳下他們的故事。",
+      "reflection": "留下故事不只是為了歌頌英雄，也是替那些沒能回家、沒能親自說話的人保留存在過的證明。",
+      "spoiler": "電影結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
+      ],
+      "addedAt": "2026-08-13"
+    },
+    {
+      "id": "the-odyssey-mistakes-forgotten",
+      "type": "movie",
+      "work": "奧德賽",
+      "workSlug": "the-odyssey",
+      "series": "克里斯多福・諾蘭",
+      "year": 2026,
+      "speaker": "奧德修斯",
+      "speakerRole": "character",
+      "adaptedQuote": "黑暗之後總會有新的黎明；真正危險的是，人類也會在天亮後再次忘記自己犯過的錯。",
+      "originalQuote": "A new dawn will break over the darkened world... And our mistakes will once again be forgotten.",
+      "originalLang": "en",
+      "theme": "希望與遺忘的循環",
+      "tags": [
+        "希望",
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "hope",
+        "reality",
+        "leadership"
+      ],
+      "source": "Christopher Nolan, The Odyssey: The Official Screenplay",
+      "scene": "結尾回到燃燒的特洛伊，奧德修斯的旁白預見文明重生，也預見錯誤再次被遺忘。",
+      "reflection": "樂觀如果沒有記憶，只會讓循環重來。真正的希望不只是相信會重建，也要把代價帶進下一次選擇。",
+      "spoiler": "電影最終畫面／主題揭示",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://archive.org/details/odyssey-nolan-screenplay",
+        "https://www.odysseymovie.com/"
+      ],
+      "addedAt": "2026-08-13"
     },
     {
       "id": "sr-andy-hope",
