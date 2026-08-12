@@ -108,7 +108,7 @@ index.html         ← demo 頁
 ## 本機
 
 ```bash
-npm install
+npm ci               # 依 package-lock.json 安裝鎖定版本
 npm run build          # 驗證 + 產出
 npm run check          # 只驗證
 npm run radar          # 看看有什麼新片沒收

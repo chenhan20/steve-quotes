@@ -20,9 +20,64 @@ const write = (rel, obj) => {
 
 const errors = [];
 const fail = (file, msg) => errors.push(`${file}: ${msg}`);
+const isObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
+const TYPE_NAME = { string: "字串", number: "數字", boolean: "布林值", object: "物件", undefined: "未提供" };
+const typeName = (value) => {
+  if (value === null) return "null";
+  if (Array.isArray(value)) return "陣列";
+  return TYPE_NAME[typeof value] ?? typeof value;
+};
+const reportErrors = () => {
+  console.error(`\n驗證失敗，共 ${errors.length} 個問題：\n`);
+  for (const e of errors) console.error("  ✗ " + e);
+  process.exit(1);
+};
+const requireString = (obj, key, where) => {
+  const value = obj[key];
+  if (value === undefined || value === null || (typeof value === "string" && !value.trim())) {
+    fail(where, `缺少必填欄位 ${key}`);
+    return false;
+  }
+  if (typeof value !== "string") {
+    fail(where, `${key} 型別錯誤：預期字串，收到${typeName(value)}`);
+    return false;
+  }
+  return true;
+};
+const optionalType = (obj, key, expected, where) => {
+  const value = obj[key];
+  if (value === undefined || value === null) return true;
+  const valid = expected === "array" ? Array.isArray(value) : typeof value === expected;
+  const expectedName = expected === "array" ? "陣列" : TYPE_NAME[expected];
+  if (!valid) fail(where, `${key} 型別錯誤：預期${expectedName}，收到${typeName(value)}`);
+  return valid;
+};
 
 // ---------- 標籤白名單 ----------
-const tagMeta = read(path.join(ROOT, "meta/tags.json")).tags;
+const tagFile = "meta/tags.json";
+let tagMeta = [];
+try {
+  const tagDoc = read(path.join(ROOT, tagFile));
+  if (!isObject(tagDoc)) {
+    fail(tagFile, `根節點型別錯誤：預期物件，收到${typeName(tagDoc)}`);
+  } else if (!Array.isArray(tagDoc.tags)) {
+    fail(tagFile, `tags 型別錯誤：預期陣列，收到${typeName(tagDoc.tags)}`);
+  } else {
+    tagMeta = tagDoc.tags;
+    for (const [i, tag] of tagMeta.entries()) {
+      const where = `${tagFile} [tags.${i}]`;
+      if (!isObject(tag)) {
+        fail(where, `型別錯誤：預期物件，收到${typeName(tag)}`);
+        continue;
+      }
+      requireString(tag, "name", where);
+      requireString(tag, "slug", where);
+    }
+  }
+} catch (e) {
+  fail(tagFile, `JSON 解析失敗 — ${e.message}`);
+}
+if (errors.length) reportErrors();
 const tagSlug = new Map(tagMeta.map((t) => [t.name, t.slug]));
 
 // ---------- 載入 data/ ----------
@@ -37,7 +92,7 @@ for (const type of TYPES) {
   }
 }
 
-const REQUIRED = ["id", "speaker", "adaptedQuote", "theme", "tags", "scene", "reflection"];
+const REQUIRED_STRINGS = ["id", "speaker", "adaptedQuote", "theme", "scene", "reflection"];
 const seenIds = new Map();
 const seenOriginals = new Map();
 const works = [];
@@ -51,12 +106,34 @@ for (const f of files) {
     fail(f.rel, `JSON 解析失敗 — ${e.message}`);
     continue;
   }
+  if (!isObject(doc)) {
+    fail(f.rel, `根節點型別錯誤：預期物件，收到${typeName(doc)}`);
+    continue;
+  }
   const w = doc.work;
-  if (!w || typeof w !== "object") { fail(f.rel, "缺少 work 區塊"); continue; }
-  if (w.slug !== f.slug) fail(f.rel, `work.slug "${w.slug}" 與檔名 "${f.slug}" 不符`);
-  if (w.type !== f.type) fail(f.rel, `work.type "${w.type}" 與資料夾 "${f.type}" 不符`);
-  if (!w.title) fail(f.rel, "work.title 不可空白");
-  if (!Array.isArray(doc.quotes) || doc.quotes.length === 0) { fail(f.rel, "quotes 為空"); continue; }
+  if (!isObject(w)) {
+    fail(f.rel, w === undefined || w === null ? "缺少 work 區塊" : `work 型別錯誤：預期物件，收到${typeName(w)}`);
+    continue;
+  }
+  const slugIsString = requireString(w, "slug", `${f.rel} [work]`);
+  const typeIsString = requireString(w, "type", `${f.rel} [work]`);
+  requireString(w, "title", `${f.rel} [work]`);
+  optionalType(w, "aliases", "array", `${f.rel} [work]`);
+  optionalType(w, "series", "string", `${f.rel} [work]`);
+  optionalType(w, "year", "number", `${f.rel} [work]`);
+  optionalType(w, "originalLang", "string", `${f.rel} [work]`);
+  if (Array.isArray(w.aliases)) {
+    for (const [i, alias] of w.aliases.entries()) {
+      if (typeof alias !== "string") fail(`${f.rel} [work]`, `aliases.${i} 型別錯誤：預期字串，收到${typeName(alias)}`);
+    }
+  }
+  if (slugIsString && w.slug !== f.slug) fail(f.rel, `work.slug "${w.slug}" 與檔名 "${f.slug}" 不符`);
+  if (typeIsString && w.type !== f.type) fail(f.rel, `work.type "${w.type}" 與資料夾 "${f.type}" 不符`);
+  if (!Array.isArray(doc.quotes)) {
+    fail(f.rel, `quotes 型別錯誤：預期陣列，收到${typeName(doc.quotes)}`);
+    continue;
+  }
+  if (doc.quotes.length === 0) { fail(f.rel, "quotes 為空"); continue; }
 
   works.push({
     slug: w.slug, title: w.title, type: w.type,
@@ -65,27 +142,49 @@ for (const f of files) {
   });
 
   for (const q of doc.quotes) {
+    if (!isObject(q)) {
+      fail(f.rel, `quotes 項目型別錯誤：預期物件，收到${typeName(q)}`);
+      continue;
+    }
     const where = `${f.rel} [${q.id ?? "無 id"}]`;
-    for (const k of REQUIRED) {
-      if (q[k] === undefined || q[k] === null || (typeof q[k] === "string" && !q[k].trim())) {
-        fail(where, `缺少必填欄位 ${k}`);
+    for (const k of REQUIRED_STRINGS) requireString(q, k, where);
+    if (!Array.isArray(q.tags)) {
+      if (q.tags === undefined || q.tags === null) fail(where, "缺少必填欄位 tags");
+      else fail(where, `tags 型別錯誤：預期陣列，收到${typeName(q.tags)}`);
+    }
+    optionalType(q, "originalQuote", "string", where);
+    optionalType(q, "speakerRole", "string", where);
+    optionalType(q, "source", "string", where);
+    optionalType(q, "spoiler", "string", where);
+    optionalType(q, "featured", "boolean", where);
+    optionalType(q, "verified", "boolean", where);
+    optionalType(q, "sourceUrls", "array", where);
+    optionalType(q, "addedAt", "string", where);
+    if (Array.isArray(q.sourceUrls)) {
+      for (const [i, url] of q.sourceUrls.entries()) {
+        if (typeof url !== "string") fail(where, `sourceUrls.${i} 型別錯誤：預期字串，收到${typeName(url)}`);
       }
     }
-    if (q.id) {
+    if (typeof q.id === "string" && q.id) {
       if (!/^[a-z0-9][a-z0-9-]*$/.test(q.id)) fail(where, "id 只能用小寫英數與連字號");
       if (seenIds.has(q.id)) fail(where, `id 與 ${seenIds.get(q.id)} 重複`);
       else seenIds.set(q.id, where);
     }
     if (Array.isArray(q.tags)) {
       if (q.tags.length < 1 || q.tags.length > 3) fail(where, `tags 需 1-3 個，目前 ${q.tags.length} 個`);
-      for (const t of q.tags) if (!tagSlug.has(t)) fail(where, `標籤 "${t}" 不在 meta/tags.json 白名單`);
+      for (const [i, t] of q.tags.entries()) {
+        if (typeof t !== "string") fail(where, `tags.${i} 型別錯誤：預期字串，收到${typeName(t)}`);
+        else if (!tagSlug.has(t)) fail(where, `標籤 "${t}" 不在 meta/tags.json 白名單`);
+      }
     }
-    if (q.addedAt && !/^\d{4}-\d{2}-\d{2}$/.test(q.addedAt)) fail(where, `addedAt "${q.addedAt}" 需為 YYYY-MM-DD`);
-    if (q.verified === false && q.originalQuote) fail(where, "verified:false 時 originalQuote 應留空");
-    if (q.verified !== false && !q.originalQuote) fail(where, "有原文才算 verified，否則請設 verified:false");
+    if (typeof q.addedAt === "string" && q.addedAt && !/^\d{4}-\d{2}-\d{2}$/.test(q.addedAt)) fail(where, `addedAt "${q.addedAt}" 需為 YYYY-MM-DD`);
+    if ((q.verified === undefined || typeof q.verified === "boolean") && (q.originalQuote === undefined || typeof q.originalQuote === "string")) {
+      if (q.verified === false && q.originalQuote) fail(where, "verified:false 時 originalQuote 應留空");
+      if (q.verified !== false && !q.originalQuote) fail(where, "有原文才算 verified，否則請設 verified:false");
+    }
 
     // 同一作品內原文重複偵測
-    if (q.originalQuote) {
+    if (typeof q.originalQuote === "string" && q.originalQuote) {
       const key = `${w.slug}::${q.originalQuote.replace(/\s+/g, "").toLowerCase()}`;
       if (seenOriginals.has(key)) fail(where, `原文與 ${seenOriginals.get(key)} 重複`);
       else seenOriginals.set(key, q.id);
@@ -98,31 +197,27 @@ for (const f of files) {
       workSlug: w.slug,
       series: w.series ?? null,
       year: w.year ?? null,
-      speaker: q.speaker,
-      speakerRole: q.speakerRole ?? "character",
-      adaptedQuote: q.adaptedQuote,
-      originalQuote: q.originalQuote ?? "",
-      originalLang: w.originalLang ?? null,
-      theme: q.theme,
-      tags: q.tags,
-      tagSlugs: (q.tags ?? []).map((t) => tagSlug.get(t)).filter(Boolean),
-      source: q.source ?? `《${w.title}》`,
-      scene: q.scene,
-      reflection: q.reflection,
-      spoiler: q.spoiler ?? "無",
+      speaker: typeof q.speaker === "string" ? q.speaker : "",
+      speakerRole: typeof q.speakerRole === "string" ? q.speakerRole : "character",
+      adaptedQuote: typeof q.adaptedQuote === "string" ? q.adaptedQuote : "",
+      originalQuote: typeof q.originalQuote === "string" ? q.originalQuote : "",
+      originalLang: typeof w.originalLang === "string" ? w.originalLang : null,
+      theme: typeof q.theme === "string" ? q.theme : "",
+      tags: Array.isArray(q.tags) ? q.tags.filter((t) => typeof t === "string") : [],
+      tagSlugs: Array.isArray(q.tags) ? q.tags.filter((t) => typeof t === "string").map((t) => tagSlug.get(t)).filter(Boolean) : [],
+      source: typeof q.source === "string" ? q.source : `《${w.title}》`,
+      scene: typeof q.scene === "string" ? q.scene : "",
+      reflection: typeof q.reflection === "string" ? q.reflection : "",
+      spoiler: typeof q.spoiler === "string" ? q.spoiler : "無",
       featured: Boolean(q.featured),
       verified: q.verified !== false,
-      sourceUrls: q.sourceUrls ?? [],
-      addedAt: q.addedAt ?? null,
+      sourceUrls: Array.isArray(q.sourceUrls) ? q.sourceUrls.filter((url) => typeof url === "string") : [],
+      addedAt: typeof q.addedAt === "string" ? q.addedAt : null,
     });
   }
 }
 
-if (errors.length) {
-  console.error(`\n驗證失敗，共 ${errors.length} 個問題：\n`);
-  for (const e of errors) console.error("  ✗ " + e);
-  process.exit(1);
-}
+if (errors.length) reportErrors();
 console.log(`驗證通過：${works.length} 個作品、${quotes.length} 則語錄`);
 if (CHECK_ONLY) process.exit(0);
 

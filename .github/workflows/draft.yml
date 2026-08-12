@@ -36,7 +36,8 @@ jobs:
         with:
           node-version: "20"
 
-      - run: npm install --no-audit --no-fund
+      # package-lock.json 固定實際安裝版本，避免每次產草稿時依賴漂移
+      - run: npm ci --no-audit --no-fund
 
       - name: 產生草稿
         env:
