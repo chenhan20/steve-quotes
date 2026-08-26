@@ -1,9 +1,112 @@
 {
-  "updatedAt": "2026-08-13",
+  "updatedAt": "2026-08-26",
   "tag": "放下與告別",
   "slug": "letting-go",
-  "count": 20,
+  "count": 28,
   "quotes": [
+    {
+      "id": "demon-slayer-keep-living-after-loss",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "竈門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "就算一再失去、一再被打倒，也只能繼續活下去。",
+      "originalQuote": "失っても失っても生きていくしかないです どんなに打ちのめされようと",
+      "originalLang": "ja",
+      "theme": "只能繼續活下去",
+      "tags": [
+        "放下與告別",
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "resilience",
+        "hope"
+      ],
+      "source": "《鬼滅之刃》炭治郎談失去",
+      "scene": "全家被殺、同伴接連死去之後，炭治郎說出他對失去的理解。",
+      "reflection": "「只能」兩個字沒有勵志感，卻比任何鼓勵誠實；很多時候人不是想通了才走下去，是走下去很久以後才慢慢想通。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-should-have-known-him",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "明明早就知道人類的壽命很短，為什麼我當時沒有想過要多了解他一點呢。",
+      "originalQuote": "人間の寿命は短いってわかっていたのに……なんでもっと知ろうと思わなかったんだろう……",
+      "originalLang": "ja",
+      "theme": "來不及了解的那個人",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》第 1 話 辛美爾的葬禮",
+      "scene": "旅程結束五十年後，芙莉蓮站在勇者辛美爾的葬禮上，第一次為人類的短暫哭出來。",
+      "reflection": "「知道對方不會一直在」跟「因此改變相處方式」是兩件事；多數遺憾不是不知情，是知情卻沒有換一種活法。",
+      "spoiler": "第 1 話",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268",
+        "https://meigenmeikan.com/frieren-beyond-journeys-end/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-so-you-wont-be-alone",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的理由，大概是希望你在未來不會變成孤單一個人吧。",
+      "originalQuote": "君が未来で一人ぼっちにならないようにするためかな。",
+      "originalLang": "ja",
+      "theme": "替未來的人留下標記",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "letting-go",
+        "friendship"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾說明為何四處立銅像",
+      "scene": "芙莉蓮問辛美爾為什麼要在各地留下自己的銅像，他給出的真正理由不是虛榮。",
+      "reflection": "有些安排是為了自己不在場的那一天做的；真正的體貼常常沒有現場回饋，做的人也不會等到謝謝。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
     {
       "id": "hxh-kurapika-chain",
       "type": "anime",
@@ -33,6 +136,40 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "jjk-rest-is-up-to-you",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "虎杖同學，接下來就拜託你了。",
+      "originalQuote": "虎杖君、後は頼みます",
+      "originalLang": "ja",
+      "theme": "交棒的那一句",
+      "tags": [
+        "領導與責任",
+        "放下與告別",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "letting-go",
+        "friendship"
+      ],
+      "source": "《咒術迴戰 澀谷事變》七海的最後一句話",
+      "scene": "重傷的七海在最後一刻，把接下來的事交給趕到的虎杖。",
+      "reflection": "交棒最難的不是放手，是相信對方會用他自己的方式做完；能把「後面拜託你」講得這麼乾脆的人，通常早就準備了很久。",
+      "spoiler": "澀谷事變／角色結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/8642172"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "mt-s3e4-fear-into-work",
@@ -220,6 +357,76 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "coco-the-final-death",
+      "type": "movie",
+      "work": "可可夜總會",
+      "workSlug": "coco",
+      "series": "皮克斯",
+      "year": 2017,
+      "speaker": "赫克特",
+      "speakerRole": "character",
+      "adaptedQuote": "當活著的世界裡再也沒有人記得你，你就會從這裡消失。我們把那叫做終極死亡。",
+      "originalQuote": "When there's no one left in the living world who remembers you, you disappear from this world. We call it the Final Death.",
+      "originalLang": "en",
+      "theme": "被遺忘才是真的死",
+      "tags": [
+        "家人",
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "letting-go",
+        "love"
+      ],
+      "source": "《可可夜總會》赫克特向米格解釋亡靈的規則",
+      "scene": "赫克特看著即將徹底消失的老友，向米格說明這個世界的規則。",
+      "reflection": "把死亡的界線從呼吸移到記憶，家庭裡那些看似瑣碎的重述就有了重量——講一次舊事，就是把一個人再留住一點。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Coco_(2017_film)",
+        "https://www.imdb.com/title/tt2380307/quotes/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fg-put-the-past-behind-you",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "阿甘",
+      "speakerRole": "character",
+      "adaptedQuote": "媽媽總說，你得先把過去放到身後，才有辦法往前走。",
+      "originalQuote": "My Mama always said you've got to put the past behind you before you can move on.",
+      "originalLang": "en",
+      "theme": "先放下才走得動",
+      "tags": [
+        "放下與告別",
+        "重新開始",
+        "家人"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "restart",
+        "family"
+      ],
+      "source": "《阿甘正傳》阿甘的旁白",
+      "scene": "阿甘解釋自己為什麼開始漫無目的地一直跑。",
+      "reflection": "「放到身後」不是忘記，是不再讓它決定你今天往哪走；帶著它走跟被它牽著走，差別在誰在決定方向。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "gh-sean-fault",
@@ -554,6 +761,41 @@
       "addedAt": "2026-08-13"
     },
     {
+      "id": "sr-red-birds-not-caged",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "瑞德",
+      "speakerRole": "character",
+      "adaptedQuote": "我得提醒自己，有些鳥是關不住的，牠們的羽毛太亮了。牠飛走的時候，你心裡明白關住牠本來就是罪過的那部分，是會為牠高興的。",
+      "originalQuote": "I have to remind myself that some birds aren't meant to be caged. Their feathers are just too bright.",
+      "originalLang": "en",
+      "theme": "關不住的鳥",
+      "tags": [
+        "放下與告別",
+        "友情與信任",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "friendship",
+        "hope"
+      ],
+      "source": "《刺激1995》瑞德在安迪越獄後的旁白",
+      "scene": "安迪離開之後，瑞德一邊想念他，一邊替他高興。",
+      "reflection": "真心為別人的離開高興，跟捨不得可以同時存在；成熟的關係不是留住對方，是能承受他往更亮的地方去。",
+      "spoiler": "安迪越獄後",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0111161/quotes/",
+        "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "tm-truman-goodbye",
       "type": "movie",
       "work": "楚門的世界",
@@ -608,6 +850,41 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "yiyi-live-it-again",
+      "type": "movie",
+      "work": "一一",
+      "workSlug": "yi-yi",
+      "series": "楊德昌",
+      "year": 2000,
+      "speaker": "NJ",
+      "speakerRole": "character",
+      "adaptedQuote": "本來以為，我要是再活一次的話，也許會有什麼不一樣。結果，還是差不多，沒什麼不同。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "重來一次也差不多",
+      "tags": [
+        "放下與告別",
+        "人性與現實",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "reality",
+        "restart"
+      ],
+      "source": "《一一》NJ 在日本重逢初戀之後",
+      "scene": "NJ 與三十年前分手的初戀情人在東京重走一遍當年的路，回來之後這樣總結。",
+      "reflection": "把遺憾寄託在「如果當初」上，其實是把現在的責任外包給過去；發現重來也一樣，反而是能開始好好過現在的起點。",
+      "spoiler": "日本段落",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.readformore.com/%E7%94%9F%E6%B4%BB%EF%BC%8E%E6%97%A5%E5%B8%B8/%E9%9B%BB%E5%BD%B1%E9%96%B1%E8%AE%80%EF%BD%9C%E4%BA%BA%E7%94%9F%E5%8F%AA%E8%83%BD%E7%9C%8B%E5%88%B0%E4%B8%80%E5%8D%8A%EF%BC%9F%E6%A5%8A%E5%BE%B7%E6%98%8C%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%95%9F%E7%A4%BA%EF%BC%9A%E6%8F%9B%E5%80%8B%E8%A7%92%E5%BA%A6%E7%9C%8B%E4%B8%96%E7%95%8C-8427",
+        "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
+      ],
+      "addedAt": "2026-08-26"
     }
   ]
 }

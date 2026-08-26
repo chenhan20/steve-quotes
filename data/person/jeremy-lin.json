@@ -1,0 +1,147 @@
+{
+  "work": {
+    "slug": "jeremy-lin",
+    "title": "林書豪 演講與分享選",
+    "aliases": ["Jeremy Lin", "等待的藝術", "政大畢業演講"],
+    "type": "person",
+    "year": 2018,
+    "originalLang": "zh",
+    "series": "林書豪"
+  },
+  "quotes": [
+    {
+      "id": "lin-rock-bottom-keeps-deeper",
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "都說跌到谷底就只剩往上，但我的谷底一年比一年更深——有些低潮不會照勵志句的劇本走。",
+      "originalQuote": "有一句話說當你跌到谷底的時候你只有往上爬，但對我來講每年的谷底是愈來愈深",
+      "theme": "沒有盡頭的低谷",
+      "tags": ["面對挫折", "希望", "人性與現實"],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪在拿下 NBA 總冠軍後卻遲遲等不到球隊簽約，返台分享時談自由球員市場那段日子。",
+      "reflection": "承認低潮還沒到底，其實比硬喊「快過去了」更能撐；把期限拿掉之後，人反而不用每天檢查自己是不是還沒好起來。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191",
+        "https://www.youtube.com/watch?v=hWHFUHp_JZM"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-they-will-doubt-me",
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我一直知道，只要別人有任何機會可以懷疑我，他們就會懷疑我。",
+      "originalQuote": "我一直都認為當有任何機會別人可以懷疑我時，他們就會懷疑我。",
+      "theme": "被預設懷疑的位置",
+      "tags": ["自我認同", "人性與現實", "職場與專業"],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪談從高中、哈佛到 NBA 一路被低估，即使拿過冠軍，市場仍優先懷疑他。",
+      "reflection": "有些懷疑不會因為你做出成績就消失，只會換一個理由回來；與其等它結束，不如先決定自己還要不要打。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-life-is-so-hard",
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "人生好難——說出這句話不代表放棄，只代表你終於不再假裝輕鬆。",
+      "originalQuote": "人生好難！",
+      "theme": "承認難的那一刻",
+      "tags": ["面對挫折", "自我認同", "勇氣與恐懼"],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪在三千人面前一度哽咽，說出這句話。",
+      "reflection": "多數人撐不住不是因為事情太難，是因為得一邊難、一邊維持沒事的樣子；能對某個人說一次真話，難度就少掉一半。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-why-give-me-all-this",
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我心裡最深的問題是：既然給了我這一切，為什麼又讓我活在這麼難的處境裡？",
+      "originalQuote": "我最深的問題就是想問神，祢為什麼要給這一切，給我這一切，卻又讓我活在這麼艱難的狀況裡面？",
+      "theme": "擁有與艱難並存",
+      "tags": ["面對挫折", "人性與現實", "希望"],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪談信仰與現實的落差，說出自己最難回答的那個問題。",
+      "reflection": "擁有很多和過得很難可以同時成立，這不是不知足；先接受兩者並存，才不會因為「我明明該滿足」而不敢求救。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-growth-from-biggest-failure",
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我最大的成長，全部來自我最大的挫敗——舒適圈裡長不出那些東西。",
+      "originalQuote": "",
+      "theme": "成長長在挫敗上",
+      "tags": ["努力與成長", "面對挫折", "重新開始"],
+      "source": "《政治大學 2018 畢業典禮演講》第一課",
+      "scene": "林書豪對畢業生談把自己推出舒適圈，並回顧生涯裡幾次重大挫敗帶來的改變。",
+      "reflection": "順利的時期會累積成績，難堪的時期才會改寫方法；如果一段時間都沒有難堪過，通常代表也沒在長。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-normal-leads-to-average",
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "正常只會帶你走進平庸；要走向偉大，得有那麼一點瘋。",
+      "originalQuote": "",
+      "theme": "一點瘋才走得遠",
+      "tags": ["夢想與初心", "勇氣與恐懼", "選擇與代價"],
+      "source": "《政治大學 2018 畢業典禮演講》第二課",
+      "scene": "林書豪談追夢需要超出常規的投入，而不是選擇最安全的路。",
+      "reflection": "瘋不是不理性，是願意為一件事付出「以旁人標準來看不划算」的代價；差別只在那件事是不是你真的要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-enjoy-the-process",
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "享受不了過程的人，也享受不了衝過終點線的那一刻。",
+      "originalQuote": "",
+      "theme": "終點的快樂來自過程",
+      "tags": ["活在當下", "夢想與初心", "職場與專業"],
+      "source": "《政治大學 2018 畢業典禮演講》第三課",
+      "scene": "林書豪坦言初入 NBA 那幾年只顧著證明自己，事後才發現錯過了整段經歷。",
+      "reflection": "把快樂全部押在結果上，等於把長長的那段路都當成成本；但人生大部分時間都在路上，不在終點線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-13",
+  "updatedAt": "2026-08-26",
   "tag": "重新開始",
   "slug": "restart",
-  "count": 7,
+  "count": 16,
   "quotes": [
     {
       "id": "aot-reiner-carry-the-guilt",
@@ -36,6 +36,145 @@
         "https://forum.gamer.com.tw/C.php?bsn=43473&snA=12190"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "fma-stand-up-and-walk",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "愛德華・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "站起來走。往前走。你明明就有一雙好好的腿啊。",
+      "originalQuote": "立って歩け 前へ進め あんたには立派な足がついているじゃないか",
+      "originalLang": "ja",
+      "theme": "先站起來再說",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "courage"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 1 卷",
+      "scene": "失去半身、只能靠義肢行動的愛德華，對一個放棄站起來的人說出這句話。",
+      "reflection": "說這句話的人自己失去了手腳，所以它不是廉價的鼓勵，是提醒：真正還能動的部分，往往比自憐時估計的多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-your-past-doesnt-run",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "清瀨灰二",
+      "speakerRole": "character",
+      "adaptedQuote": "聽好，跑的不是你的過去或名聲，是現在的你自己在跑。別被迷惑，別回頭，變得更強。",
+      "originalQuote": "いいか、過去や評判が走るんじゃない。いまのきみ自身が走るんだ。惑わされるな。振り向くな。もっと強くなれ",
+      "originalLang": "ja",
+      "theme": "跑的是現在的你",
+      "tags": [
+        "自我認同",
+        "重新開始",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "restart",
+        "resilience"
+      ],
+      "source": "《強風吹拂》灰二對背負著過去的隊友所說",
+      "scene": "隊員因為過往的紀錄與名聲而動搖，灰二把他拉回當下。",
+      "reflection": "過去的成績會變成期待，過去的失敗會變成陰影，兩種都會讓人跑不動；上場的永遠只有現在這個版本的自己。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-the-reverse-also-happens",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "桐山零",
+      "speakerRole": "character",
+      "adaptedQuote": "人生是估不準的。大家只記得「前方一寸是黑暗」，但反過來的情況，其實也完全可能發生。",
+      "originalQuote": "人生は計り知れない ｢一寸先は闇」って言葉だけがメジャーだけど その逆もまた　充分起こりうるのだ",
+      "originalLang": "ja",
+      "theme": "反過來也可能發生",
+      "tags": [
+        "希望",
+        "重新開始",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "hope",
+        "restart",
+        "reality"
+      ],
+      "source": "《三月的獅子》桐山零的獨白",
+      "scene": "在一連串意外的好事之後，長期活在陰暗裡的桐山零修正了自己的預設。",
+      "reflection": "習慣做最壞打算的人，往往連好事發生時也接不住；把「意外」這個詞的兩面都算進去，日子才不會只剩防守。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-i-didnt-run-away",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "桐山零",
+      "speakerRole": "character",
+      "adaptedQuote": "我想，我大概只是想要一段「我沒有逃走」的記憶吧。",
+      "originalQuote": "多分「逃げなかった」って記憶が欲しかったんだと思います",
+      "originalLang": "ja",
+      "theme": "沒有逃走的記憶",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "restart"
+      ],
+      "source": "《三月的獅子》桐山零說明自己為何硬撐",
+      "scene": "被問到為什麼要留在那個對他不好的地方，桐山零給出這個理由。",
+      "reflection": "有些事撐下去不是為了結果，是為了日後回想時不必迴避那一段；那份記憶會在下一次更難的時候被拿出來用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "mt-s1e1-live-seriously",
@@ -136,6 +275,41 @@
       "addedAt": "2026-08-13"
     },
     {
+      "id": "fg-put-the-past-behind-you",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "阿甘",
+      "speakerRole": "character",
+      "adaptedQuote": "媽媽總說，你得先把過去放到身後，才有辦法往前走。",
+      "originalQuote": "My Mama always said you've got to put the past behind you before you can move on.",
+      "originalLang": "en",
+      "theme": "先放下才走得動",
+      "tags": [
+        "放下與告別",
+        "重新開始",
+        "家人"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "restart",
+        "family"
+      ],
+      "source": "《阿甘正傳》阿甘的旁白",
+      "scene": "阿甘解釋自己為什麼開始漫無目的地一直跑。",
+      "reflection": "「放到身後」不是忘記，是不再讓它決定你今天往哪走；帶著它走跟被它牽著走，差別在誰在決定方向。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "inception-reality-choice",
       "type": "movie",
       "work": "全面啟動",
@@ -222,6 +396,144 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "yiyi-live-it-again",
+      "type": "movie",
+      "work": "一一",
+      "workSlug": "yi-yi",
+      "series": "楊德昌",
+      "year": 2000,
+      "speaker": "NJ",
+      "speakerRole": "character",
+      "adaptedQuote": "本來以為，我要是再活一次的話，也許會有什麼不一樣。結果，還是差不多，沒什麼不同。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "重來一次也差不多",
+      "tags": [
+        "放下與告別",
+        "人性與現實",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "reality",
+        "restart"
+      ],
+      "source": "《一一》NJ 在日本重逢初戀之後",
+      "scene": "NJ 與三十年前分手的初戀情人在東京重走一遍當年的路，回來之後這樣總結。",
+      "reflection": "把遺憾寄託在「如果當初」上，其實是把現在的責任外包給過去；發現重來也一樣，反而是能開始好好過現在的起點。",
+      "spoiler": "日本段落",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.readformore.com/%E7%94%9F%E6%B4%BB%EF%BC%8E%E6%97%A5%E5%B8%B8/%E9%9B%BB%E5%BD%B1%E9%96%B1%E8%AE%80%EF%BD%9C%E4%BA%BA%E7%94%9F%E5%8F%AA%E8%83%BD%E7%9C%8B%E5%88%B0%E4%B8%80%E5%8D%8A%EF%BC%9F%E6%A5%8A%E5%BE%B7%E6%98%8C%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%95%9F%E7%A4%BA%EF%BC%9A%E6%8F%9B%E5%80%8B%E8%A7%92%E5%BA%A6%E7%9C%8B%E4%B8%96%E7%95%8C-8427",
+        "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-growth-from-biggest-failure",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我最大的成長，全部來自我最大的挫敗——舒適圈裡長不出那些東西。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "成長長在挫敗上",
+      "tags": [
+        "努力與成長",
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience",
+        "restart"
+      ],
+      "source": "《政治大學 2018 畢業典禮演講》第一課",
+      "scene": "林書豪對畢業生談把自己推出舒適圈，並回顧生涯裡幾次重大挫敗帶來的改變。",
+      "reflection": "順利的時期會累積成績，難堪的時期才會改寫方法；如果一段時間都沒有難堪過，通常代表也沒在長。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-no-such-thing-as-failure",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "世上沒有失敗這種東西。失敗只是人生想把你推往另一個方向。",
+      "originalQuote": "There is no such thing as failure. Failure is just life trying to move us in another direction.",
+      "originalLang": "en",
+      "theme": "失敗只是換方向",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "hope"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉談自己的電視網 OWN 開台後被媒體形容為徹底失敗，那段時間她每天問自己該怎麼辦。",
+      "reflection": "把失敗讀成「我不行」會讓人停在原地，讀成「這條路不通」才有下一步；重點不是安慰自己，是把注意力從評價自己移回評估路線。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/",
+        "https://www.thecrimson.com/article/2013/5/31/oprah-commencement-2013-speech/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-getting-fired",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "當時完全看不出來，但被自己創的公司開除，後來成了發生在我身上最好的事。",
+      "originalQuote": "I didn't see it then, but it turned out that getting fired from Apple was the best thing that could have ever happened to me.",
+      "originalLang": "en",
+      "theme": "被推開之後的自由",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "work"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第二個故事：愛與失去",
+      "scene": "賈伯斯回顧 30 歲那年被逐出蘋果，之後創辦 NeXT 與皮克斯，也遇見了妻子。",
+      "reflection": "失去頭銜的當下很難不把它讀成否定，但被移出原本位置，有時才有空間做原本不敢做的事；轉機不會在被開除那天出現，它出現在你重新開始動手的那天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
     }
   ]
 }

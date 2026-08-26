@@ -1,0 +1,184 @@
+{
+  "work": {
+    "slug": "frieren",
+    "title": "葬送的芙莉蓮",
+    "aliases": ["葬送のフリーレン", "Frieren: Beyond Journey's End", "芙莉蓮"],
+    "type": "anime",
+    "year": 2023,
+    "originalLang": "ja"
+  },
+  "quotes": [
+    {
+      "id": "frieren-should-have-known-him",
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "明明早就知道人類的壽命很短，為什麼我當時沒有想過要多了解他一點呢。",
+      "originalQuote": "人間の寿命は短いってわかっていたのに……なんでもっと知ろうと思わなかったんだろう……",
+      "theme": "來不及了解的那個人",
+      "tags": ["放下與告別", "愛與陪伴", "活在當下"],
+      "source": "《葬送的芙莉蓮》第 1 話 辛美爾的葬禮",
+      "scene": "旅程結束五十年後，芙莉蓮站在勇者辛美爾的葬禮上，第一次為人類的短暫哭出來。",
+      "reflection": "「知道對方不會一直在」跟「因此改變相處方式」是兩件事；多數遺憾不是不知情，是知情卻沒有換一種活法。",
+      "spoiler": "第 1 話",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268",
+        "https://meigenmeikan.com/frieren-beyond-journeys-end/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-so-you-wont-be-alone",
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的理由，大概是希望你在未來不會變成孤單一個人吧。",
+      "originalQuote": "君が未来で一人ぼっちにならないようにするためかな。",
+      "theme": "替未來的人留下標記",
+      "tags": ["愛與陪伴", "放下與告別", "友情與信任"],
+      "source": "《葬送的芙莉蓮》辛美爾說明為何四處立銅像",
+      "scene": "芙莉蓮問辛美爾為什麼要在各地留下自己的銅像，他給出的真正理由不是虛榮。",
+      "reflection": "有些安排是為了自己不在場的那一天做的；真正的體貼常常沒有現場回饋，做的人也不會等到謝謝。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-to-live-is-to-be-remembered",
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "所謂活著，就是被誰認識、被誰記得。",
+      "originalQuote": "生きているということは誰かに知ってもらって覚えていてもらうことだ。",
+      "theme": "活著＝被記得",
+      "tags": ["愛與陪伴", "人性與現實", "活在當下"],
+      "source": "《葬送的芙莉蓮》辛美爾對芙莉蓮所說",
+      "scene": "辛美爾向壽命漫長、對人類缺乏興趣的芙莉蓮解釋，他為何在乎與人建立關係。",
+      "reflection": "一個人的份量不是由他完成多少事決定，而是由多少人能具體說出他是什麼樣的人決定；把時間花在能記得你的人身上，不算浪費。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-wont-abandon-those-in-front-of-me",
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "可是我不打算對眼前正在受困的人視而不見。",
+      "originalQuote": "でも僕は目の前で困っている人を見捨てるつもりはないよ。",
+      "theme": "眼前的人優先",
+      "tags": ["領導與責任", "選擇與代價", "友情與信任"],
+      "source": "《葬送的芙莉蓮》辛美爾對艾冉所說",
+      "scene": "同伴提醒繞路救人會耽誤討伐魔王的正事，辛美爾仍選擇停下來。",
+      "reflection": "把「大局」當成不處理眼前的理由，久了會變成一種很體面的冷漠；效率之外總要留一點餘裕給不划算的事。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-feelings-need-words",
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "明明心意這種東西，不說出口就傳不到啊。",
+      "originalQuote": "想いっていうのは言葉にしないと伝わらないのに。",
+      "theme": "心意要說出口",
+      "tags": ["愛與陪伴", "友情與信任", "家人"],
+      "source": "《葬送的芙莉蓮》芙莉蓮對修塔爾克所說",
+      "scene": "芙莉蓮看著彆扭的年輕人，說出自己花了幾十年才學會的事。",
+      "reflection": "「他應該知道我的意思」是關係裡最貴的假設；說出口的成本是幾秒鐘的尷尬，不說的成本可能是幾年。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-searching-is-the-best-part",
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "魔法這種東西啊，在尋找的過程中才是最快樂的。",
+      "originalQuote": "魔法は探し求めている時が一番楽しいんだよ。",
+      "theme": "樂趣在尋找的途中",
+      "tags": ["活在當下", "夢想與初心", "努力與成長"],
+      "source": "《葬送的芙莉蓮》芙莉蓮對婕蕾所說",
+      "scene": "面對能給予任何魔法的大魔法使，芙莉蓮卻只要了一個微不足道的魔法。",
+      "reflection": "直接被給予答案的東西，通常不會變成自己的；願意慢慢找，一部分是因為找的過程本身就是報酬。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-glad-you-tried-to-know-me",
+      "speaker": "菲倫",
+      "speakerRole": "character",
+      "adaptedQuote": "你願意試著去了解我這件事本身，就已經讓我開心得受不了了。",
+      "originalQuote": "あなたが私を知ろうとしてくれたことが、堪らなく嬉しいのです。",
+      "theme": "被試著了解",
+      "tags": ["愛與陪伴", "友情與信任", "自我認同"],
+      "source": "《葬送的芙莉蓮》菲倫對芙莉蓮所說",
+      "scene": "芙莉蓮笨拙地想弄清楚菲倫喜歡什麼，菲倫的回應不是禮物本身。",
+      "reflection": "被理解很難，但「有人正在努力理解我」的訊號很便宜也很有效；很多時候對方要的不是你懂了，是你有在試。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-bring-back-stories",
+      "speaker": "修塔爾克",
+      "speakerRole": "character",
+      "adaptedQuote": "非得帶一大堆旅途上的故事回來不可。",
+      "originalQuote": "土産話をたっぷりと持って帰らないと駄目なんだ。",
+      "theme": "為了說給誰聽而走",
+      "tags": ["希望", "友情與信任", "活在當下"],
+      "source": "《葬送的芙莉蓮》修塔爾克對菲倫所說",
+      "scene": "修塔爾克說明自己為什麼要把這趟旅程好好走完。",
+      "reflection": "有一個等著聽你講的人，會讓難走的路變得可以走完；動力不一定要來自目標，也可以來自回去之後要說給誰聽。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-fear-brought-me-here",
+      "speaker": "艾冉",
+      "speakerRole": "character",
+      "adaptedQuote": "會害怕不是壞事。正是這份恐懼，把我一路帶到了這裡。",
+      "originalQuote": "",
+      "theme": "恐懼帶你走到這裡",
+      "tags": ["勇氣與恐懼", "自我認同", "努力與成長"],
+      "source": "《葬送的芙莉蓮》艾冉談自己的膽小",
+      "scene": "被視為最強戰士的艾冉，坦承自己一直是個會怕的人，而那正是他變強的起點。",
+      "reflection": "不怕的人不需要準備，會怕的人才會反覆確認；恐懼如果不拿來癱瘓自己，就是最誠實的風險評估。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://meigenmeikan.com/frieren-beyond-journeys-end/"
+      ],
+      "addedAt": "2026-08-26"
+    }
+  ]
+}

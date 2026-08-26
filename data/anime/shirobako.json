@@ -1,0 +1,159 @@
+{
+  "work": {
+    "slug": "shirobako",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "白箱 SHIROBAKO",
+    "aliases": [
+      "SHIROBAKO",
+      "白箱"
+    ],
+    "year": 2014
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "shirobako-i-can-support-yours",
+      "speaker": "宮森葵",
+      "adaptedQuote": "我沒有特別想做的事，也不知道以後找不找得到。但如果大家都有想做的事……那我可以做的，就是支援他們。",
+      "originalQuote": "やりたいことなんてない。これから見つけられるかどうかもわからない。でも、みんながやりたいことがあるなら・・・それを、援護することは出来る。",
+      "theme": "沒有夢想的人的位置",
+      "tags": [
+        "職場與專業",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "source": "《白箱 SHIROBAKO》宮森葵的自白",
+      "scene": "身邊的同事各有明確的創作志向，只有身為製作進行的宮森說不出自己想做什麼。",
+      "reflection": "「找到自己的熱情」的敘事會讓很多人覺得自己有缺陷；但把別人的熱情變得可執行，本身就是一種難度很高、也很值得的專業。",
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "shirobako-dont-carry-it-alone",
+      "speaker": "本田豐",
+      "adaptedQuote": "有什麼儘管說，別一個人扛。我沒看過哪個製作是不失敗就長大的。",
+      "originalQuote": "もっとなんでも言ってくれていいから、一人で抱え込まないで。失敗しないで成長した制作なんて俺知らないもんね。",
+      "theme": "別一個人扛",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "努力與成長"
+      ],
+      "source": "《白箱 SHIROBAKO》前輩本田對宮森所說",
+      "scene": "看著新人硬撐的本田，先把「你會失敗」講成正常的事，再開口要她求援。",
+      "reflection": "要人「有事就說」通常沒有用，因為對方怕的是被判定不適任；先把失敗說成必經流程，求助的門檻才會真的降下來。",
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "shirobako-no-job-without-hard-times",
+      "speaker": "小笠原綸子",
+      "adaptedQuote": "沒有哪一種職業是不會有難熬時期的。剩下的，就看你能把屈辱當成彈簧，撐出多少。",
+      "originalQuote": "辛い時期の無い職業なんてありません。ですから後は、屈辱をバネにどれだけ自分が頑張れるかです。",
+      "theme": "每種工作都有難熬的時候",
+      "tags": [
+        "職場與專業",
+        "面對挫折",
+        "努力與成長"
+      ],
+      "source": "《白箱 SHIROBAKO》資深作畫監督小笠原對後輩所說",
+      "scene": "後輩因為作品被退、被否定而動搖，小笠原用自己的資歷回答。",
+      "reflection": "以為別的行業比較輕鬆，是撐不下去時最常見的幻覺；先接受難熬是常態，才不會每次遇到低潮就重新懷疑整個選擇。",
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "shirobako-dont-let-sales-blur-it",
+      "speaker": "高梨太郎",
+      "adaptedQuote": "要是一直在意銷量，把想做的東西弄模糊了，還做得出好東西嗎？",
+      "originalQuote": "売上なんか気にしてやりたいことブレたら、良いもの作れませんよ？",
+      "theme": "別讓數字模糊掉初衷",
+      "tags": [
+        "職場與專業",
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "source": "《白箱 SHIROBAKO》高梨在製作會議上",
+      "scene": "面對商業考量壓過創作判斷的討論，平常最不可靠的高梨說出這句話。",
+      "reflection": "數字該進來的時機是「怎麼做」，不是「做什麼」；一旦順序倒過來，做出來的東西通常兩邊都不討好。",
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "shirobako-dont-blame-others",
+      "speaker": "北野三郎",
+      "adaptedQuote": "把不順利都推給別人的傢伙，乾脆別做了。",
+      "originalQuote": "上手くいかないことを人のせいにしているようなヤツは辞めちまえよ！",
+      "theme": "別把責任推出去",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "人性與現實"
+      ],
+      "source": "《白箱 SHIROBAKO》老牌動畫人北野的斥責",
+      "scene": "業界老前輩對推卸責任的工作方式毫不留情。",
+      "reflection": "歸咎他人短期最省力，長期最貴——因為它同時也交出了改善的權力；認下自己那一份，至少換回能動的部分。",
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "shirobako-do-what-you-can-now",
+      "speaker": "宮森葵",
+      "adaptedQuote": "都說現場是活的嘛，隨時都會出事……所以現在做得到的事，得先做起來放。",
+      "originalQuote": "現場は生き物って言うからね。何時も何かが起きる・・・だから、今出来る事をやっておかないとね！",
+      "theme": "先把現在能做的做完",
+      "tags": [
+        "職場與專業",
+        "活在當下",
+        "努力與成長"
+      ],
+      "source": "《白箱 SHIROBAKO》宮森談製作現場",
+      "scene": "在隨時會出狀況的動畫製作現場，宮森說出她的應對方式。",
+      "reflection": "計畫一定會被打亂，所以真正有效的準備不是把未來排滿，是把當下能結掉的先結掉——意外來的時候，手上空著的人才有餘裕。",
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ]
+    }
+  ]
+}

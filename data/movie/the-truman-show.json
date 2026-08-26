@@ -24,6 +24,54 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "tm-christof-accept-reality",
+      "speaker": "克里斯多福",
+      "adaptedQuote": "我們會接受眼前被呈現給我們的那個世界，就當它是真實。",
+      "originalQuote": "We accept the reality of the world with which we're presented.",
+      "theme": "被呈現的就當成真的",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "選擇與代價"
+      ],
+      "source": "《楚門的世界》製作人克里斯多福接受訪問",
+      "scene": "被問到楚門為何從沒發現真相，節目製作人給出他的解釋。",
+      "reflection": "演算法、同溫層、公司內部說法都在做同一件事：先決定你看得到什麼。要跳出來，得先養成問「這是全部嗎」的習慣。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0120382/quotes/",
+        "https://screenrant.com/best-quotes-truman-show/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "片尾",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "tm-truman-no-camera-in-my-head",
+      "speaker": "楚門・伯班克",
+      "adaptedQuote": "你從來沒有在我腦袋裡裝過攝影機。",
+      "originalQuote": "You never had a camera in my head!",
+      "theme": "你不擁有我的內在",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "人性與現實"
+      ],
+      "source": "《楚門的世界》楚門在片尾與克里斯多福對話",
+      "scene": "克里斯多福說自己比誰都了解楚門，楚門用這句話反駁。",
+      "reflection": "把你的一切都看在眼裡的人，還是不等於懂你；被觀察、被評分、被記錄的時候，唯一沒有交出去的是你怎麼理解自己。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0120382/quotes/",
+        "https://screenrant.com/best-quotes-truman-show/"
+      ]
     }
   ]
 }

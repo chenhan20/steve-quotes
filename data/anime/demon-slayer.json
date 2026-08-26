@@ -1,0 +1,146 @@
+{
+  "work": {
+    "slug": "demon-slayer",
+    "title": "鬼滅之刃",
+    "aliases": ["鬼滅の刃", "Demon Slayer", "無限列車篇"],
+    "type": "anime",
+    "year": 2019,
+    "originalLang": "ja"
+  },
+  "quotes": [
+    {
+      "id": "demon-slayer-set-your-heart-ablaze",
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "抬頭挺胸地活下去。無論被自己的軟弱與不中用打倒多少次，都要燃燒你的心，咬緊牙關向前看。",
+      "originalQuote": "胸を張って生きろ 己の弱さや不甲斐なさにどれだけ打ちのめされようと 心を燃やせ 歯を食いしばって前を向け",
+      "theme": "燃燒你的心",
+      "tags": ["面對挫折", "勇氣與恐懼", "自我認同"],
+      "source": "《鬼滅之刃 無限列車篇》煉獄的最後一段話",
+      "scene": "與猗窩座一戰後自知將死的煉獄，對著哭泣的炭治郎留下最後的交代。",
+      "reflection": "他沒有說「你很強」，而是預設你一定會被自己的不中用打倒——把挫敗當成前提，接下來那句「向前看」才站得住。",
+      "spoiler": "無限列車篇結局",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://nlab.itmedia.co.jp/research/articles/97755/",
+        "http://phoenix-wind.com/word/32770.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-time-does-not-wait",
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "就算你停下腳步蹲了下來，時間也不會為你停住，更不會陪在你身邊一起難過。",
+      "originalQuote": "君が足を止めて踞っても時間の流れは止まってくれない 共に寄り添って悲しんでくれない",
+      "theme": "時間不會等你",
+      "tags": ["面對挫折", "活在當下", "人性與現實"],
+      "source": "《鬼滅之刃 無限列車篇》煉獄的最後一段話",
+      "scene": "煉獄在同一段話裡，先講明現實的無情，才要求炭治郎抬頭挺胸。",
+      "reflection": "這不是催人快點好起來，是提醒難過本身不會替你完成任何事；允許自己蹲一下，但要知道那段時間是自己買單的。",
+      "spoiler": "無限列車篇結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/word/32770.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-why-you-were-born-strong",
+      "speaker": "煉獄瑠火",
+      "speakerRole": "character",
+      "adaptedQuote": "你知道自己為什麼生來就比別人強嗎？是為了保護弱小的人。",
+      "originalQuote": "なぜ自分が人よりも強く生まれたのかわかりますか、弱き人を助けるためです。",
+      "theme": "強者的用途",
+      "tags": ["領導與責任", "家人", "選擇與代價"],
+      "source": "《鬼滅之刃》煉獄杏壽郎的母親瑠火在病榻上的教導",
+      "scene": "病重的瑠火把年幼的杏壽郎叫到身邊，替他的天分定下用途。",
+      "reflection": "把天分講成禮物，人會拿去炫耀；講成用途，人才知道要放在哪。孩子問「我為什麼要讓」，答案不是「因為你比較乖」，而是「因為你做得到」。",
+      "spoiler": "煉獄回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magmix.jp/data/kimetsu/kimetsu-character/rengoku-ruka"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-gifted-must-serve",
+      "speaker": "煉獄瑠火",
+      "speakerRole": "character",
+      "adaptedQuote": "天生就比別人擁有更多才能的人，必須把那份力量用在世間與他人身上。",
+      "originalQuote": "生まれついて人よりも多くの才に恵まれた者は、その力を世のため人のために使わねばなりません。",
+      "theme": "多得到的人責任更重",
+      "tags": ["領導與責任", "職場與專業", "人性與現實"],
+      "source": "《鬼滅之刃》煉獄杏壽郎的母親瑠火在病榻上的教導",
+      "scene": "瑠火接著說明，用天賦傷人或中飽私囊，是不被允許的。",
+      "reflection": "在團隊裡能力最強的人，往往最容易覺得自己有權挑事情做；但能力落差本身就會製造責任，這不是道德要求，是結構事實。",
+      "spoiler": "煉獄回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magmix.jp/data/kimetsu/kimetsu-character/rengoku-ruka"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-ganbare-tanjiro",
+      "speaker": "竈門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "加油啊炭治郎，加油！我一路走來都做得很好！我是做得到的人！",
+      "originalQuote": "頑張れ炭治郎、頑張れ!! 俺は今までよくやってきた!! 俺はできる奴だ!!",
+      "theme": "自己替自己打氣",
+      "tags": ["自我認同", "勇氣與恐懼", "面對挫折"],
+      "source": "《鬼滅之刃》炭治郎在絕境中的自我喊話",
+      "scene": "體力與意志都到極限的炭治郎，沒有等別人鼓勵，直接在心裡對自己喊話。",
+      "reflection": "在沒人看見的時候有能力肯定自己，是撐過長期戰的必要技能；把「我一路走來都做得很好」講出來不是自我陶醉，是把過去的證據調出來用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-keep-living-after-loss",
+      "speaker": "竈門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "就算一再失去、一再被打倒，也只能繼續活下去。",
+      "originalQuote": "失っても失っても生きていくしかないです どんなに打ちのめされようと",
+      "theme": "只能繼續活下去",
+      "tags": ["放下與告別", "面對挫折", "希望"],
+      "source": "《鬼滅之刃》炭治郎談失去",
+      "scene": "全家被殺、同伴接連死去之後，炭治郎說出他對失去的理解。",
+      "reflection": "「只能」兩個字沒有勵志感，卻比任何鼓勵誠實；很多時候人不是想通了才走下去，是走下去很久以後才慢慢想通。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-answer-the-trust",
+      "speaker": "嘴平伊之助",
+      "speakerRole": "character",
+      "adaptedQuote": "別再講什麼做不做得到那種蠢話！有人說相信你，你就只要想著怎麼回應這份相信！",
+      "originalQuote": "なれるかなれねぇかなんてくだらねぇこと言うんじゃねぇ！！ 信じると言われたならそれに応えること以外考えんじゃねぇ！！",
+      "theme": "回應那份相信",
+      "tags": ["友情與信任", "自我認同", "勇氣與恐懼"],
+      "source": "《鬼滅之刃》伊之助對陷入自我懷疑的同伴所說",
+      "scene": "同伴反覆說自己不夠格，伊之助粗暴地把問題從「我能不能」拉回「別人已經相信我了」。",
+      "reflection": "自我懷疑很容易偽裝成謙虛，實際上是把責任丟回給還在等你的人；被信任的時候，最實際的回報方式是先動起來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    }
+  ]
+}

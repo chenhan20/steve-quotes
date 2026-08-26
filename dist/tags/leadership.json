@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-13",
+  "updatedAt": "2026-08-26",
   "tag": "領導與責任",
   "slug": "leadership",
-  "count": 27,
+  "count": 44,
   "quotes": [
     {
       "id": "aot-mikasa-devotion",
@@ -95,6 +95,174 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "demon-slayer-why-you-were-born-strong",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄瑠火",
+      "speakerRole": "character",
+      "adaptedQuote": "你知道自己為什麼生來就比別人強嗎？是為了保護弱小的人。",
+      "originalQuote": "なぜ自分が人よりも強く生まれたのかわかりますか、弱き人を助けるためです。",
+      "originalLang": "ja",
+      "theme": "強者的用途",
+      "tags": [
+        "領導與責任",
+        "家人",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family",
+        "choice"
+      ],
+      "source": "《鬼滅之刃》煉獄杏壽郎的母親瑠火在病榻上的教導",
+      "scene": "病重的瑠火把年幼的杏壽郎叫到身邊，替他的天分定下用途。",
+      "reflection": "把天分講成禮物，人會拿去炫耀；講成用途，人才知道要放在哪。孩子問「我為什麼要讓」，答案不是「因為你比較乖」，而是「因為你做得到」。",
+      "spoiler": "煉獄回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magmix.jp/data/kimetsu/kimetsu-character/rengoku-ruka"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-gifted-must-serve",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄瑠火",
+      "speakerRole": "character",
+      "adaptedQuote": "天生就比別人擁有更多才能的人，必須把那份力量用在世間與他人身上。",
+      "originalQuote": "生まれついて人よりも多くの才に恵まれた者は、その力を世のため人のために使わねばなりません。",
+      "originalLang": "ja",
+      "theme": "多得到的人責任更重",
+      "tags": [
+        "領導與責任",
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "work",
+        "reality"
+      ],
+      "source": "《鬼滅之刃》煉獄杏壽郎的母親瑠火在病榻上的教導",
+      "scene": "瑠火接著說明，用天賦傷人或中飽私囊，是不被允許的。",
+      "reflection": "在團隊裡能力最強的人，往往最容易覺得自己有權挑事情做；但能力落差本身就會製造責任，這不是道德要求，是結構事實。",
+      "spoiler": "煉獄回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magmix.jp/data/kimetsu/kimetsu-character/rengoku-ruka"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-wont-abandon-those-in-front-of-me",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "可是我不打算對眼前正在受困的人視而不見。",
+      "originalQuote": "でも僕は目の前で困っている人を見捨てるつもりはないよ。",
+      "originalLang": "ja",
+      "theme": "眼前的人優先",
+      "tags": [
+        "領導與責任",
+        "選擇與代價",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice",
+        "friendship"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾對艾冉所說",
+      "scene": "同伴提醒繞路救人會耽誤討伐魔王的正事，辛美爾仍選擇停下來。",
+      "reflection": "把「大局」當成不處理眼前的理由，久了會變成一種很體面的冷漠；效率之外總要留一點餘裕給不划算的事。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-live-and-change-this-country",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "羅伊・馬斯坦古",
+      "speakerRole": "character",
+      "adaptedQuote": "活下來，然後大家一起把這個國家改變給你看。",
+      "originalQuote": "生きて皆でこの国を変えて見せよう",
+      "originalLang": "ja",
+      "theme": "先活下來再改變",
+      "tags": [
+        "領導與責任",
+        "希望",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "hope",
+        "friendship"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 15 卷",
+      "scene": "背負著戰爭罪責的馬斯坦古，對同樣走不出過去的部下說出他的打算。",
+      "reflection": "贖罪最沒有用的形式是自我懲罰；真正能抵銷一點的，是留在場上把事情改好，那需要先讓自己活著。",
+      "spoiler": "第 15 卷",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-one-is-all",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "伊茲米・卡提斯",
+      "speakerRole": "character",
+      "adaptedQuote": "一即是全，全即是一——你只是整體裡的一小塊，但整體也少不了你這一塊。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "一即是全，全即是一",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality",
+        "leadership"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》伊茲米給兄弟倆的課題",
+      "scene": "伊茲米把兄弟倆丟到無人島求生一個月，要他們自己想出這句話的意思。",
+      "reflection": "看清自己只是很小的一部分，可以讓人謙卑，也可以讓人放棄；差別在有沒有同時記住後半句——整體真的會因為少了你而不一樣。",
+      "spoiler": "修行篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "hxh-gon-respect-elders",
       "type": "anime",
       "work": "獵人 HUNTER×HUNTER",
@@ -123,6 +291,144 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "jjk-overtime-starts-now",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "從這裡開始，算加班時間。",
+      "originalQuote": "ここからは時間外労働です",
+      "originalLang": "ja",
+      "theme": "劃清界線再全力以赴",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "choice"
+      ],
+      "source": "《咒術迴戰》七海解除自我限制時的宣告",
+      "scene": "堅持準時下班的七海，在必要時刻自己宣布進入加班模式，解除封印全力應戰。",
+      "reflection": "他不是不拚，是先把界線立好，才有辦法在該拚的時候拚到底；沒有界線的全力以赴，撐不過三個月。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/10129374?page=1"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-rest-is-up-to-you",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "虎杖同學，接下來就拜託你了。",
+      "originalQuote": "虎杖君、後は頼みます",
+      "originalLang": "ja",
+      "theme": "交棒的那一句",
+      "tags": [
+        "領導與責任",
+        "放下與告別",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "letting-go",
+        "friendship"
+      ],
+      "source": "《咒術迴戰 澀谷事變》七海的最後一句話",
+      "scene": "重傷的七海在最後一刻，把接下來的事交給趕到的虎杖。",
+      "reflection": "交棒最難的不是放手，是相信對方會用他自己的方式做完；能把「後面拜託你」講得這麼乾脆的人，通常早就準備了很久。",
+      "spoiler": "澀谷事變／角色結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/8642172"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-win-and-die-vs-win-even-if",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "五條悟",
+      "speakerRole": "character",
+      "adaptedQuote": "「拚死也要贏」跟「就算死也要贏」是完全不同的兩件事。",
+      "originalQuote": "「死んで勝つ」と「死んでも勝つ」は全然違うよ",
+      "originalLang": "ja",
+      "theme": "覺悟與送死的差別",
+      "tags": [
+        "選擇與代價",
+        "領導與責任",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership",
+        "courage"
+      ],
+      "source": "《咒術迴戰》五條悟對伏黑惠所說",
+      "scene": "五條指出學生那種抱著必死決心的打法，其實是在偷懶。",
+      "reflection": "把自己燒掉最容易，也最不負責；真正難的是在還有退路的時候，仍然把事情做成——那需要更多計算，也更不浪漫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://meigenmeikan.com/gojyousatoru-meigen-death/",
+        "http://phoenix-wind.com/character/jujutukaisen_gojo_satoru.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-rely-on-someone",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "林田高志",
+      "speakerRole": "character",
+      "adaptedQuote": "當你一個人真的撐不住的時候，就去依靠別人。不然的話，其實也沒有人能依靠你。",
+      "originalQuote": "一人じゃどうにもならなくなったら　誰かに頼れ　でないと実は　誰もお前にも頼れないんだ",
+      "originalLang": "ja",
+      "theme": "先學會依靠別人",
+      "tags": [
+        "友情與信任",
+        "面對挫折",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "resilience",
+        "leadership"
+      ],
+      "source": "《三月的獅子》班導林田對桐山零所說",
+      "scene": "面對什麼都獨自吞下去的桐山零，林田點出這種獨立其實切斷了雙向的關係。",
+      "reflection": "不求助的人常以為自己是在減少別人的麻煩，實際上是關掉了關係的通道；肯示弱一次，別人才敢對你示弱。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "mt-s1e12-right-mission",
@@ -312,6 +618,76 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "shirobako-dont-carry-it-alone",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "本田豐",
+      "speakerRole": "character",
+      "adaptedQuote": "有什麼儘管說，別一個人扛。我沒看過哪個製作是不失敗就長大的。",
+      "originalQuote": "もっとなんでも言ってくれていいから、一人で抱え込まないで。失敗しないで成長した制作なんて俺知らないもんね。",
+      "originalLang": "ja",
+      "theme": "別一個人扛",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "growth"
+      ],
+      "source": "《白箱 SHIROBAKO》前輩本田對宮森所說",
+      "scene": "看著新人硬撐的本田，先把「你會失敗」講成正常的事，再開口要她求援。",
+      "reflection": "要人「有事就說」通常沒有用，因為對方怕的是被判定不適任；先把失敗說成必經流程，求助的門檻才會真的降下來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-dont-blame-others",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "北野三郎",
+      "speakerRole": "character",
+      "adaptedQuote": "把不順利都推給別人的傢伙，乾脆別做了。",
+      "originalQuote": "上手くいかないことを人のせいにしているようなヤツは辞めちまえよ！",
+      "originalLang": "ja",
+      "theme": "別把責任推出去",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "reality"
+      ],
+      "source": "《白箱 SHIROBAKO》老牌動畫人北野的斥責",
+      "scene": "業界老前輩對推卸責任的工作方式毫不留情。",
+      "reflection": "歸咎他人短期最省力，長期最貴——因為它同時也交出了改善的權力；認下自己那一份，至少換回能動的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "the-first-slam-dunk-this-is-shohoku",
@@ -831,6 +1207,212 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "whiplash-next-charlie-parker",
+      "type": "movie",
+      "work": "爆裂鼓手",
+      "workSlug": "whiplash",
+      "series": null,
+      "year": 2014,
+      "speaker": "佛萊契",
+      "speakerRole": "character",
+      "adaptedQuote": "不會的。因為下一個查理・帕克，是絕對不會被打擊到放棄的。",
+      "originalQuote": "No, man, no. Because the next Charlie Parker would never be discouraged.",
+      "originalLang": "en",
+      "theme": "倖存者偏誤的信條",
+      "tags": [
+        "人性與現實",
+        "領導與責任",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "reality",
+        "leadership",
+        "resilience"
+      ],
+      "source": "《爆裂鼓手》佛萊契回應「你會不會逼走下一個天才」",
+      "scene": "安德魯質疑這種教法可能扼殺天才，佛萊契用這句話當作免責聲明。",
+      "reflection": "這是一句完美的自我豁免——撐下來的證明他對，被壓垮的自動不算數。帶人的時候值得警惕：任何無法被反證的信條，通常是在保護說的人，不是在保護被帶的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2582802/quotes/",
+        "https://tvtropes.org/pmwiki/pmwiki.php/Quotes/Whiplash2014"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-humility-ask-for-help",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "面對自己犯的錯，並且謙卑地開口求助——救了 NVIDIA 的是這兩件事，而它們對聰明又成功的人最難。",
+      "originalQuote": "Confronting our mistake and with humility asking for help, save NVIDIA. These traits are the hardest for the brightest and most successful like yourself.",
+      "originalLang": "en",
+      "theme": "承認錯誤與開口求助",
+      "tags": [
+        "領導與責任",
+        "職場與專業",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "work",
+        "identity"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》第二個故事",
+      "scene": "黃仁勳回顧 NVIDIA 早期在繪圖架構上走錯路、幾乎倒閉，最後靠承認錯誤並向外求援活下來。",
+      "reflection": "越被當成能解決問題的人，越容易把求助讀成失格；但求助真正的成本只是面子，硬撐的成本是整件事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-strategic-retreat",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "有策略地撤退、犧牲、決定什麼不要做——這難道不正是成功的核心嗎？",
+      "originalQuote": "Yet, strategic retreat, sacrifice, deciding what to give up, is that a core, the very core of success?",
+      "originalLang": "en",
+      "theme": "決定不做什麼",
+      "tags": [
+        "選擇與代價",
+        "領導與責任",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership",
+        "work"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》第三個故事",
+      "scene": "黃仁勳談 NVIDIA 主動退出當時獲利豐厚的手機晶片市場，把資源集中到還沒有市場的 CUDA 與 AI 運算。",
+      "reflection": "放棄之所以難，是因為它要你當著所有人的面承認先前的投入不會回來了；但策略之所以是策略，正是因為它包含不做的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-was-that-okay",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "訪問過三萬五千個人之後我才發現，所有人問的其實是同一件事：你有沒有聽見我？你有沒有看見我？我說的話對你來說有意義嗎？",
+      "originalQuote": "Was that okay? Did you hear me? Do you see me? Did what I said mean anything to you?",
+      "originalLang": "en",
+      "theme": "每個人都想被看見",
+      "tags": [
+        "愛與陪伴",
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "love",
+        "reality",
+        "leadership"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉說鏡頭一關，從總統到表演者都會轉頭問她同一句「剛剛那樣可以嗎？」",
+      "reflection": "帶人、當家人、當朋友，多數時候對方要的不是判斷或建議，是確認自己被接收到了；先讓人被看見，話才進得去。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/",
+        "https://singjupost.com/oprah-winfrey-speech-at-harvard-commencement-2013-full-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-internal-gps",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "替自己養一套內建的道德與情感導航，好讓你在沒有人給答案的時候，仍知道往哪走。",
+      "originalQuote": "Develop an internal moral, emotional GPS that can tell you which way to go.",
+      "originalLang": "en",
+      "theme": "內建的方向感",
+      "tags": [
+        "自我認同",
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice",
+        "leadership"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉談人生沒有標準答案，真正能長期依靠的是自己校準過的價值判斷。",
+      "reflection": "導航是平常校準的，不是迷路那天才裝的；日常那些沒人看見的小選擇，決定了關鍵時刻你有沒有方向感。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-max-out-your-humanity",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "把你的人性用到極限——用你的能量把自己、家人與身邊的人一起撐起來。",
+      "originalQuote": "You want to max out your humanity by using your energy to lift yourself up, your family, and the people around you.",
+      "originalLang": "en",
+      "theme": "把人性用到極限",
+      "tags": [
+        "家人",
+        "愛與陪伴",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "family",
+        "love",
+        "leadership"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉定義她心中的成功：活出身為人最真實、最高的樣子。",
+      "reflection": "衡量一份成就的方式之一，是看它有沒有讓身邊的人也往上一點；只把自己拉高的成功，撐不了太久也不太好玩。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
+      ],
+      "addedAt": "2026-08-26"
     }
   ]
 }

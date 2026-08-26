@@ -1,0 +1,148 @@
+{
+  "work": {
+    "slug": "jensen-huang",
+    "title": "黃仁勳 公開演講選",
+    "aliases": ["Jensen Huang", "台大 2023 畢業演講", "史丹佛 2024 對談"],
+    "type": "person",
+    "year": 2023,
+    "originalLang": "en",
+    "series": "黃仁勳"
+  },
+  "quotes": [
+    {
+      "id": "jensen-run-dont-walk",
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "記住，你要嘛是為了獵食而奔跑，要嘛是為了不被獵食而奔跑——分不清楚的人，才會用走的。",
+      "originalQuote": "Remember, either you're running for food, or you are running from being food.",
+      "theme": "跑起來的兩種理由",
+      "tags": ["職場與專業", "努力與成長", "人性與現實"],
+      "source": "《台灣大學 2023 畢業典禮演講》",
+      "scene": "黃仁勳以「Run, don't walk」作為給畢業生的最後叮嚀，說明無論身處哪個位置，都得跑起來。",
+      "reflection": "把危機感當唯一燃料會燒壞自己，但完全沒有也很危險；比較健康的版本是知道自己現在是哪一種奔跑，然後承認兩種都需要休息。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230",
+        "https://www.youtube.com/watch?v=_sftvrqIfIU"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-humility-ask-for-help",
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "面對自己犯的錯，並且謙卑地開口求助——救了 NVIDIA 的是這兩件事，而它們對聰明又成功的人最難。",
+      "originalQuote": "Confronting our mistake and with humility asking for help, save NVIDIA. These traits are the hardest for the brightest and most successful like yourself.",
+      "theme": "承認錯誤與開口求助",
+      "tags": ["領導與責任", "職場與專業", "自我認同"],
+      "source": "《台灣大學 2023 畢業典禮演講》第二個故事",
+      "scene": "黃仁勳回顧 NVIDIA 早期在繪圖架構上走錯路、幾乎倒閉，最後靠承認錯誤並向外求援活下來。",
+      "reflection": "越被當成能解決問題的人，越容易把求助讀成失格；但求助真正的成本只是面子，硬撐的成本是整件事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-strategic-retreat",
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "有策略地撤退、犧牲、決定什麼不要做——這難道不正是成功的核心嗎？",
+      "originalQuote": "Yet, strategic retreat, sacrifice, deciding what to give up, is that a core, the very core of success?",
+      "theme": "決定不做什麼",
+      "tags": ["選擇與代價", "領導與責任", "職場與專業"],
+      "source": "《台灣大學 2023 畢業典禮演講》第三個故事",
+      "scene": "黃仁勳談 NVIDIA 主動退出當時獲利豐厚的手機晶片市場，把資源集中到還沒有市場的 CUDA 與 AI 運算。",
+      "reflection": "放棄之所以難，是因為它要你當著所有人的面承認先前的投入不會回來了；但策略之所以是策略，正是因為它包含不做的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-endure-pain-for-dreams",
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "為了讓夢想成真，你會需要承受那些必要的痛苦與磨難。",
+      "originalQuote": "You will endure pain and suffering needed to realize your dreams.",
+      "theme": "夢想的必要成本",
+      "tags": ["夢想與初心", "面對挫折", "選擇與代價"],
+      "source": "《台灣大學 2023 畢業典禮演講》",
+      "scene": "黃仁勳提醒畢業生，追求願景的路上不會只有榮耀，一定會伴隨代價。",
+      "reflection": "先把痛苦算進預算，遇到的時候才不會誤判成走錯路；很多人放棄不是因為太苦，是因為以為苦代表選錯了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-greatness-from-character",
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "偉大不是聰明，偉大來自品格；而品格不是從聰明人身上長出來的，是從吃過苦的人身上長出來的。",
+      "originalQuote": "Greatness is not intelligence. Greatness comes from character. And character isn't formed out of smart people, it's formed out of people who suffered.",
+      "theme": "品格由吃苦煉成",
+      "tags": ["努力與成長", "面對挫折", "自我認同"],
+      "source": "《史丹佛大學經濟政策研究所對談》2024",
+      "scene": "黃仁勳被問到成功的關鍵時，回答他更看重一個人吃過的苦，而不是履歷上的聰明。",
+      "reflection": "面試看得出誰聰明，看不太出誰扛得住；真正該問的不是解過什麼難題，而是撐過什麼難堪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html",
+        "https://www.startuparchive.org/p/jensen-huang-greatness-comes-from-character"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-wish-pain-and-suffering",
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "我真心祝福你們——經歷足夠份量的痛苦與磨難。",
+      "originalQuote": "So for all you Stanford students, I wish upon you ample doses of pain and suffering.",
+      "theme": "祝你吃夠苦",
+      "tags": ["面對挫折", "努力與成長", "希望"],
+      "source": "《史丹佛大學經濟政策研究所對談》2024",
+      "scene": "黃仁勳在史丹佛學生面前，把「祝你順利」換成了「祝你吃到足夠的苦」。",
+      "reflection": "這不是歌頌受苦，是提醒被保護得太好的人：從沒被難倒過的人，第一次被難倒時最容易碎。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-high-expectations-low-resilience",
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "期待值很高的人，韌性通常很低；而決定結果的，偏偏是韌性。",
+      "originalQuote": "People with very high expectations have very low resilience.",
+      "theme": "期待值與韌性",
+      "tags": ["面對挫折", "人性與現實", "職場與專業"],
+      "source": "《史丹佛大學經濟政策研究所對談》2024",
+      "scene": "黃仁勳談到一路順遂、對自己期待極高的名校學生，反而最缺乏面對挫折的能力。",
+      "reflection": "降低期待不是認輸，是把「事情應該照我想的走」這個前提拿掉；前提拿掉之後，意外就只是意外，不再附帶一份自我否定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html"
+      ],
+      "addedAt": "2026-08-26"
+    }
+  ]
+}

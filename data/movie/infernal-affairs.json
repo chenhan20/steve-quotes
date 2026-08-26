@@ -1,0 +1,110 @@
+{
+  "work": {
+    "slug": "infernal-affairs",
+    "type": "movie",
+    "originalLang": "zh",
+    "title": "無間道",
+    "aliases": [
+      "Infernal Affairs"
+    ],
+    "year": 2002,
+    "series": "無間道系列"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "ia-i-want-to-be-a-good-person",
+      "speaker": "劉建明",
+      "adaptedQuote": "我只想當好人——但想不想，跟還來不來得及，是兩件事。",
+      "originalQuote": "我只想當好人",
+      "theme": "來不及回頭的人",
+      "tags": [
+        "自我認同",
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "source": "《無間道》天台對峙",
+      "scene": "臥底在警隊多年的劉建明，在天台上對陳永仁說出自己真正的願望。",
+      "reflection": "身分不是某天決定的，是每天一點點累積成的；等到想換個活法時，攔住你的通常不是決心不夠，是前面那幾年已經替你決定好了。",
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E6%97%A0%E9%97%B4%E9%81%93",
+        "https://wireless80211.wordpress.com/2009/06/11/%E7%84%A1%E9%96%93%E9%81%93-%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "ia-what-goes-around",
+      "speaker": "韓琛",
+      "adaptedQuote": "出來混的，總是要還的。",
+      "originalQuote": "出來混的，總是要還的",
+      "theme": "遲早要還",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "source": "《無間道》韓琛的口頭禪",
+      "scene": "黑道大佬韓琛用這句話總結這一行的規矩。",
+      "reflection": "很多代價不是不用付，只是延後入帳；用「這次應該沒事」買來的方便，通常會在最不方便的時候一起結算。",
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E6%97%A0%E9%97%B4%E9%81%93",
+        "https://wireless80211.wordpress.com/2009/06/11/%E7%84%A1%E9%96%93%E9%81%93-%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "ia-three-more-years",
+      "speaker": "陳永仁",
+      "adaptedQuote": "明明說好三年，三年之後又三年，三年之後又三年，就快十年了，老大！",
+      "originalQuote": "明明說好三年，三年之後又三年，三年之後又三年，就快十年了，老大",
+      "theme": "一直被延後的那一天",
+      "tags": [
+        "職場與專業",
+        "面對挫折",
+        "自我認同"
+      ],
+      "source": "《無間道》陳永仁向黃志誠抗議",
+      "scene": "臥底在黑道十年、身分無法歸位的陳永仁，終於在上司面前爆發。",
+      "reflection": "「再撐一下就好」是最常見的拖延話術，用在自己身上時特別有效；如果一個期限已經被延過兩次，第三次要問的不是還能不能撐，是這個期限到底存不存在。",
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E6%97%A0%E9%97%B4%E9%81%93",
+        "https://wireless80211.wordpress.com/2009/06/11/%E7%84%A1%E9%96%93%E9%81%93-%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "片尾／角色結局",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "ia-sorry-im-a-cop",
+      "speaker": "陳永仁",
+      "adaptedQuote": "對不起，我是警察。",
+      "originalQuote": "對不起，我是警察",
+      "theme": "終於能說出自己是誰",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "source": "《無間道》電梯場",
+      "scene": "潛伏多年的陳永仁在電梯裡，第一次也是最後一次亮出真正的身分。",
+      "reflection": "能光明正大說出自己是誰，是一種被嚴重低估的自由；有些人一輩子的努力，只是為了讓那句話說出口的時候不用付代價。",
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E6%97%A0%E9%97%B4%E9%81%93",
+        "https://wireless80211.wordpress.com/2009/06/11/%E7%84%A1%E9%96%93%E9%81%93-%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD/"
+      ]
+    }
+  ]
+}

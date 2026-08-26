@@ -1,0 +1,62 @@
+{
+  "work": {
+    "slug": "the-wolf-of-wall-street",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "華爾街之狼",
+    "aliases": [
+      "The Wolf of Wall Street"
+    ],
+    "year": 2013,
+    "series": "馬丁・史柯西斯"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "wolf-bullshit-story",
+      "speaker": "喬丹・貝爾福",
+      "adaptedQuote": "擋在你和目標之間的唯一東西，就是你一直對自己說的那套「我為什麼做不到」的鬼話。",
+      "originalQuote": "The only thing standing between you and your goal is the bullshit story you keep telling yourself as to why you can't achieve it.",
+      "theme": "自己給自己的藉口",
+      "tags": [
+        "夢想與初心",
+        "自我認同",
+        "人性與現實"
+      ],
+      "source": "《華爾街之狼》喬丹・貝爾福的激勵演說",
+      "scene": "貝爾福站上講台，對業務團隊喊出他最有名的一段話。",
+      "reflection": "這句話本身沒錯，錯的是它出自一個最後靠詐騙達標的人。把「別找藉口」推到極致，就會變成「不要問手段」；動力可以拿走，那套倫理留在原地就好。",
+      "sourceUrls": [
+        "https://screenrant.com/the-wolf-of-wall-street-best-jordan-belfort-quotes/",
+        "https://www.shortform.com/blog/the-wolf-of-wall-street-quotes/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "wolf-sell-me-this-pen",
+      "speaker": "喬丹・貝爾福",
+      "adaptedQuote": "把這支筆賣給我。",
+      "originalQuote": "Sell me this pen.",
+      "theme": "先創造需求",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "source": "《華爾街之狼》貝爾福測試業務員的經典題目",
+      "scene": "貝爾福把筆遞出去，看對方是介紹產品，還是先製造出「你需要它」的情境。",
+      "reflection": "會回答的人不講筆的規格，而是先請你簽個名——需求多半不是被發現的，是被設計出來的。這在銷售上很有用，也正是它需要一條底線的原因。",
+      "sourceUrls": [
+        "https://screenrant.com/the-wolf-of-wall-street-best-jordan-belfort-quotes/",
+        "https://www.shortform.com/blog/the-wolf-of-wall-street-quotes/"
+      ]
+    }
+  ]
+}

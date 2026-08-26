@@ -1,0 +1,147 @@
+{
+  "work": {
+    "slug": "steve-jobs",
+    "title": "史丹佛大學畢業演講",
+    "aliases": ["Stay Hungry, Stay Foolish", "賈伯斯史丹佛演講"],
+    "type": "person",
+    "year": 2005,
+    "originalLang": "en",
+    "series": "史蒂夫・賈伯斯"
+  },
+  "quotes": [
+    {
+      "id": "jobs-stanford-connect-the-dots",
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "人生的點，往前看永遠連不起來；只有回頭看才會成線。所以你能做的，是先相信它們日後會連上。",
+      "originalQuote": "You can't connect the dots looking forward; you can only connect them looking backwards. So you have to trust that the dots will somehow connect in your future.",
+      "theme": "回頭才看得見的那條線",
+      "tags": ["夢想與初心", "希望", "選擇與代價"],
+      "source": "《史丹佛大學 2005 畢業演講》第一個故事：連點成線",
+      "scene": "賈伯斯談自己從大學輟學後去旁聽書法課，十年後那段看似無用的經驗成了麥金塔字型設計的基礎。",
+      "reflection": "現在做的事看不出用處，不代表它沒有位置；與其逼自己當下就證明價值，不如把它做到足夠深，讓未來有東西可以接。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish",
+        "https://www.youtube.com/watch?v=UF8uR6Z6KLc"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-getting-fired",
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "當時完全看不出來，但被自己創的公司開除，後來成了發生在我身上最好的事。",
+      "originalQuote": "I didn't see it then, but it turned out that getting fired from Apple was the best thing that could have ever happened to me.",
+      "theme": "被推開之後的自由",
+      "tags": ["面對挫折", "重新開始", "職場與專業"],
+      "source": "《史丹佛大學 2005 畢業演講》第二個故事：愛與失去",
+      "scene": "賈伯斯回顧 30 歲那年被逐出蘋果，之後創辦 NeXT 與皮克斯，也遇見了妻子。",
+      "reflection": "失去頭銜的當下很難不把它讀成否定，但被移出原本位置，有時才有空間做原本不敢做的事；轉機不會在被開除那天出現，它出現在你重新開始動手的那天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-love-what-you-do",
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "做出好東西的唯一方法，是真心喜歡你做的事。還沒找到就繼續找，別將就。",
+      "originalQuote": "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle.",
+      "theme": "別太早將就",
+      "tags": ["職場與專業", "夢想與初心", "自我認同"],
+      "source": "《史丹佛大學 2005 畢業演講》第二個故事：愛與失去",
+      "scene": "賈伯斯談工作會佔掉人生一大塊，唯一讓人滿意的方式是做自己認為偉大的事。",
+      "reflection": "「別將就」不是叫人隨便離職，而是提醒自己別把暫時的安排默默過成永久的答案；可以先待著，但心裡要一直留著在找的那條線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-death-best-invention",
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "死亡很可能是生命最好的發明——它負責清掉舊的，好讓新的長出來。",
+      "originalQuote": "Death is very likely the single best invention of Life.",
+      "theme": "有限才逼出取捨",
+      "tags": ["活在當下", "選擇與代價", "人性與現實"],
+      "source": "《史丹佛大學 2005 畢業演講》第三個故事：關於死亡",
+      "scene": "賈伯斯在被診斷出胰臟癌、以為只剩幾個月可活之後，談死亡對他的意義。",
+      "reflection": "時間有限這件事最實際的用處，是讓排序變簡單：真正重要的事一旦被放到有限的容器裡，那些原本難以割捨的就自己掉出去了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-someone-elses-life",
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "你的時間有限，別拿它去過別人的人生。",
+      "originalQuote": "Your time is limited, so don't waste it living someone else's life.",
+      "theme": "不要活成別人的版本",
+      "tags": ["自我認同", "選擇與代價", "活在當下"],
+      "source": "《史丹佛大學 2005 畢業演講》結語",
+      "scene": "賈伯斯提醒畢業生別被教條困住，也別讓別人的意見蓋過自己心裡的聲音。",
+      "reflection": "多數人不是被逼著過別人的人生，是一路配合期待、久了忘記自己原本要什麼；定期問一次「這是我要的，還是我在達成誰的標準」，比一次大轉彎更有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-heart-and-intuition",
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "拿出勇氣跟著直覺走——它其實早就知道你真正想成為什麼樣的人。",
+      "originalQuote": "Have the courage to follow your heart and intuition. They somehow already know what you truly want to become.",
+      "theme": "直覺早就知道答案",
+      "tags": ["勇氣與恐懼", "自我認同", "夢想與初心"],
+      "source": "《史丹佛大學 2005 畢業演講》結語",
+      "scene": "賈伯斯談在雜訊與他人期待之中，最該保護的是自己心裡那個已有答案的聲音。",
+      "reflection": "直覺不是叫你別分析，是提醒你注意那個分析完仍然不安的地方；真正卡住的通常不是資訊不足，是不敢承認自己早就選好了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-stay-hungry-stay-foolish",
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "保持飢餓，保持愚昧——別太快覺得自己夠了，也別太快覺得自己懂了。",
+      "originalQuote": "Stay hungry. Stay foolish.",
+      "theme": "不要太早覺得自己夠了",
+      "tags": ["努力與成長", "夢想與初心", "希望"],
+      "source": "《史丹佛大學 2005 畢業演講》結語，引自《全球型錄》停刊號封底",
+      "scene": "賈伯斯以《全球型錄》最後一期封底的那句話作結，說自己一直如此期許自己，也如此期許畢業生。",
+      "reflection": "飢餓是不讓成績變成天花板，愚昧是願意在懂得多之後還敢問笨問題；資深最大的風險不是能力退步，是慢慢不好意思承認自己不會。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    }
+  ]
+}

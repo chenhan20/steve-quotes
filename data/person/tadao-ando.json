@@ -1,0 +1,108 @@
+{
+  "work": {
+    "slug": "tadao-ando",
+    "title": "安藤忠雄 訪談與提言選",
+    "aliases": ["Tadao Ando", "青いりんご", "青蘋果"],
+    "type": "person",
+    "year": 2017,
+    "originalLang": "ja",
+    "series": "安藤忠雄"
+  },
+  "quotes": [
+    {
+      "id": "ando-stay-a-green-apple",
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "我還是想當一顆青蘋果。人隨著年紀會越來越圓融、越來越好說話，但那樣就不好玩了。",
+      "originalQuote": "私はまだまだ青いリンゴでありたいと思っています。",
+      "theme": "永遠當青蘋果",
+      "tags": ["自我認同", "夢想與初心", "努力與成長"],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "安藤忠雄以青蘋果作為自己的象徵，說明他刻意不讓自己「成熟」。",
+      "reflection": "所謂成熟，有時只是不再為任何事不平；保留一點沒被磨平的部分，是讓自己還願意動手改變現狀的條件。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-heart-stays-green-for-life",
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "我想要一輩子，心都保持青澀。",
+      "originalQuote": "一生涯、心が青いままでいたい。",
+      "theme": "一生的青澀",
+      "tags": ["自我認同", "希望", "夢想與初心"],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "安藤忠雄談自己即使年過七十、動過大手術，仍不打算讓心境「熟成」。",
+      "reflection": "青澀的意思不是幼稚，是還在對世界有意見；一旦什麼都能理解、什麼都能接受，人就停止提出自己的版本了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-apples-must-stay-green",
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "蘋果必須一直保持青色。大家都嫌一個人「怎麼還這麼青」，但我寧可青著，不想熟成。",
+      "originalQuote": "りんごはいつまでも青くなければならない。",
+      "theme": "拒絕熟成",
+      "tags": ["自我認同", "人性與現實", "夢想與初心"],
+      "source": "安藤忠雄〈未來への提言：青いりんごであれ〉日本經濟新聞 2017",
+      "scene": "安藤忠雄向日本社會提出建言，批評整體氛圍只顧著守成與內部積累，失去了創造的活力。",
+      "reflection": "組織的老化通常不是能力退化，是每個人都太快進入「不要惹事」模式；一個團隊裡若沒人還是青的，就沒人會提出下一個版本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.nikkei.com/article/DGXMZO21770600S7A001C1000000/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-one-step-forward",
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "既然要做，就不能重複跟以前一樣的東西；沒有往前一步就不有趣了——這是我的信念。",
+      "originalQuote": "やるからには昔と同じことを繰り返すのではなく、一歩前に進まないと面白くない。それが私の信念です。",
+      "theme": "每次都要往前一步",
+      "tags": ["努力與成長", "職場與專業", "夢想與初心"],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "安藤忠雄談自己接下每個新案子時的標準。",
+      "reflection": "熟練最大的風險是拿舊解法交差，交出去也不會被抓到；替每件重複的工作留一個「這次哪裡不一樣」，是讓經驗繼續增值而不只是重播的方法。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-hope-grasps-possibility",
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "不管處境如何，只要心裡還有希望，可能性就一定抓得住。",
+      "originalQuote": "どんな状況でも心に希望があれば、可能性は必ずつかむことができるものなのです。",
+      "theme": "希望是抓住機會的前提",
+      "tags": ["希望", "面對挫折", "勇氣與恐懼"],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "沒有科班背景、靠自學成為建築師的安藤忠雄，談他一路面對落選與否定時憑什麼繼續。",
+      "reflection": "希望的實際作用不是預測結果，是讓人願意繼續留在牌桌上；機會來的時候，只有還在場上的人接得到。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    }
+  ]
+}

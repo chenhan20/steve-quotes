@@ -1,0 +1,87 @@
+{
+  "work": {
+    "slug": "march-comes-in-like-a-lion",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "三月的獅子",
+    "aliases": [
+      "3月のライオン",
+      "March Comes in Like a Lion"
+    ],
+    "year": 2016
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "march-lion-rely-on-someone",
+      "speaker": "林田高志",
+      "adaptedQuote": "當你一個人真的撐不住的時候，就去依靠別人。不然的話，其實也沒有人能依靠你。",
+      "originalQuote": "一人じゃどうにもならなくなったら　誰かに頼れ　でないと実は　誰もお前にも頼れないんだ",
+      "theme": "先學會依靠別人",
+      "tags": [
+        "友情與信任",
+        "面對挫折",
+        "領導與責任"
+      ],
+      "source": "《三月的獅子》班導林田對桐山零所說",
+      "scene": "面對什麼都獨自吞下去的桐山零，林田點出這種獨立其實切斷了雙向的關係。",
+      "reflection": "不求助的人常以為自己是在減少別人的麻煩，實際上是關掉了關係的通道；肯示弱一次，別人才敢對你示弱。",
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "march-lion-the-reverse-also-happens",
+      "speaker": "桐山零",
+      "adaptedQuote": "人生是估不準的。大家只記得「前方一寸是黑暗」，但反過來的情況，其實也完全可能發生。",
+      "originalQuote": "人生は計り知れない ｢一寸先は闇」って言葉だけがメジャーだけど その逆もまた　充分起こりうるのだ",
+      "theme": "反過來也可能發生",
+      "tags": [
+        "希望",
+        "重新開始",
+        "人性與現實"
+      ],
+      "source": "《三月的獅子》桐山零的獨白",
+      "scene": "在一連串意外的好事之後，長期活在陰暗裡的桐山零修正了自己的預設。",
+      "reflection": "習慣做最壞打算的人，往往連好事發生時也接不住；把「意外」這個詞的兩面都算進去，日子才不會只剩防守。",
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "march-lion-i-didnt-run-away",
+      "speaker": "桐山零",
+      "adaptedQuote": "我想，我大概只是想要一段「我沒有逃走」的記憶吧。",
+      "originalQuote": "多分「逃げなかった」って記憶が欲しかったんだと思います",
+      "theme": "沒有逃走的記憶",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "source": "《三月的獅子》桐山零說明自己為何硬撐",
+      "scene": "被問到為什麼要留在那個對他不好的地方，桐山零給出這個理由。",
+      "reflection": "有些事撐下去不是為了結果，是為了日後回想時不必迴避那一段；那份記憶會在下一次更難的時候被拿出來用。",
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "work": {
+    "slug": "soul",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "靈魂急轉彎",
+    "aliases": [
+      "Soul"
+    ],
+    "year": 2020,
+    "series": "皮克斯"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "soul-fish-and-the-ocean",
+      "speaker": "桃樂絲・威廉斯",
+      "adaptedQuote": "小魚說牠在找一個叫「海洋」的東西。老魚說：你現在就在海洋裡啊。小魚說：這裡？這裡是水，我要的是海洋。",
+      "originalQuote": "I heard this story about a fish. He swims up to this older fish and says, 'I'm trying to find this thing they call the ocean.' 'The ocean?' says the older fish. 'That's what you're in right now.' 'This?' says the young fish. 'This is water. What I want is the ocean.'",
+      "theme": "你已經在海裡了",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "source": "《靈魂急轉彎》桃樂絲在演出結束後對喬所說",
+      "scene": "喬終於站上夢寐以求的舞台，卻在散場後感到空虛，前輩用這個故事回應他。",
+      "reflection": "把「真正的人生」設定在某個還沒到達的地方，會讓已經在過的日子全部降格成準備期；很多空虛不是因為得不到，是因為得到了才發現自己一直沒在場。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2948372/quotes/",
+        "https://en.wikipedia.org/wiki/Soul_(2020_film)"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "soul-we-dont-assign-purposes",
+      "speaker": "傑瑞",
+      "adaptedQuote": "我們不分配人生目的。你這個想法是哪來的？",
+      "originalQuote": "We don't assign purposes. Where did you get that idea?",
+      "theme": "沒有人發給你目的",
+      "tags": [
+        "自我認同",
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "source": "《靈魂急轉彎》生之來處的輔導員傑瑞回答喬",
+      "scene": "喬堅信每個靈魂的火花就是他注定要做的事，傑瑞糾正了他。",
+      "reflection": "「找到天命」的說法把人生變成一道有標準答案的題目，找不到就等於失敗；但火花可能只是讓你想活下去的東西，不必然是你的職業。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2948372/quotes/",
+        "https://en.wikipedia.org/wiki/Soul_(2020_film)"
+      ]
+    }
+  ]
+}

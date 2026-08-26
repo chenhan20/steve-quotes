@@ -1,0 +1,111 @@
+{
+  "work": {
+    "slug": "kaze-ga-tsuyoku-fuiteiru",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "強風吹拂",
+    "aliases": [
+      "風が強く吹いている",
+      "Run with the Wind"
+    ],
+    "year": 2018
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "kaze-strong-not-fast",
+      "speaker": "清瀨灰二",
+      "adaptedQuote": "對長跑選手來說最高的讚美是什麼，你知道嗎？不是「快」——是「強」。",
+      "originalQuote": "いいや。『強い』だよ",
+      "theme": "強不等於快",
+      "tags": [
+        "自我認同",
+        "努力與成長",
+        "職場與專業"
+      ],
+      "source": "《強風吹拂》灰二對藏原走的提問與回答",
+      "scene": "灰二問走，對長跑選手最好的稱讚是什麼；走答「快」，灰二否定了他。",
+      "reflection": "快是單一指標，強包含了穩定、恢復、判斷和撐過壞天氣的能力；在任何長期的事情上，值得盯的都是後者。",
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "kaze-your-past-doesnt-run",
+      "speaker": "清瀨灰二",
+      "adaptedQuote": "聽好，跑的不是你的過去或名聲，是現在的你自己在跑。別被迷惑，別回頭，變得更強。",
+      "originalQuote": "いいか、過去や評判が走るんじゃない。いまのきみ自身が走るんだ。惑わされるな。振り向くな。もっと強くなれ",
+      "theme": "跑的是現在的你",
+      "tags": [
+        "自我認同",
+        "重新開始",
+        "面對挫折"
+      ],
+      "source": "《強風吹拂》灰二對背負著過去的隊友所說",
+      "scene": "隊員因為過往的紀錄與名聲而動搖，灰二把他拉回當下。",
+      "reflection": "過去的成績會變成期待，過去的失敗會變成陰影，兩種都會讓人跑不動；上場的永遠只有現在這個版本的自己。",
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "kaze-cant-run-unless-you-win",
+      "speaker": "清瀨灰二",
+      "adaptedQuote": "不能奪冠就不能跑嗎？那照這個邏輯，你們反正都會死，是不是乾脆別活了？",
+      "originalQuote": "優勝できなきゃ走れないのか？じゃあおまえら いずれ死ぬからって生きるのやめんのかよ",
+      "theme": "不會贏也值得跑",
+      "tags": [
+        "希望",
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "source": "《強風吹拂》灰二回應「反正贏不了」的隊員",
+      "scene": "隊員以實力差距為由想放棄，灰二用一個更大的類比堵住這個邏輯。",
+      "reflection": "把「值得做」綁在「一定會贏」上，最後會什麼都不敢開始；能不能贏是結果，要不要投入是自己的事，兩件事本來就該分開判斷。",
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "kaze-not-alone-even-running-alone",
+      "speaker": "穆薩",
+      "adaptedQuote": "就算一個人跑，也不是一個人。",
+      "originalQuote": "一人で走っても、一人では無いですから",
+      "theme": "獨自跑，但不孤單",
+      "tags": [
+        "友情與信任",
+        "希望",
+        "愛與陪伴"
+      ],
+      "source": "《強風吹拂》留學生隊員穆薩所說",
+      "scene": "驛傳是一人跑一段的接力，穆薩說出這種孤獨與連結並存的感覺。",
+      "reflection": "很多事情最後都得自己一個人做完，但「有人在下一棒等」跟「沒有人在等」是完全不同的兩種獨自；能撐住的差別常常就在這裡。",
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ]
+    }
+  ]
+}

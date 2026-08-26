@@ -1,0 +1,87 @@
+{
+  "work": {
+    "slug": "yi-yi",
+    "type": "movie",
+    "originalLang": "zh",
+    "title": "一一",
+    "aliases": [
+      "Yi Yi: A One and a Two"
+    ],
+    "year": 2000,
+    "series": "楊德昌"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "yiyi-only-half-the-truth",
+      "speaker": "洋洋",
+      "adaptedQuote": "爸比，我們是不是只能知道一半的事情呢？",
+      "originalQuote": "爸比，我們是不是只能知道一半的事情呢？",
+      "theme": "我們只知道一半",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "家人"
+      ],
+      "source": "《一一》洋洋向父親 NJ 提問",
+      "scene": "八歲的洋洋在飯桌上，問出全片最核心的問題。",
+      "reflection": "多數爭執不是誰對誰錯，是兩個人各拿著一半在對帳；先承認自己只看得到一半，比爭贏有用得多。",
+      "sourceUrls": [
+        "https://www.readformore.com/%E7%94%9F%E6%B4%BB%EF%BC%8E%E6%97%A5%E5%B8%B8/%E9%9B%BB%E5%BD%B1%E9%96%B1%E8%AE%80%EF%BD%9C%E4%BA%BA%E7%94%9F%E5%8F%AA%E8%83%BD%E7%9C%8B%E5%88%B0%E4%B8%80%E5%8D%8A%EF%BC%9F%E6%A5%8A%E5%BE%B7%E6%98%8C%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%95%9F%E7%A4%BA%EF%BC%9A%E6%8F%9B%E5%80%8B%E8%A7%92%E5%BA%A6%E7%9C%8B%E4%B8%96%E7%95%8C-8427",
+        "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "yiyi-cant-see-behind",
+      "speaker": "洋洋",
+      "adaptedQuote": "我只能看到前面，看不到後面，這樣不是就有一半的事情看不到了嗎？",
+      "originalQuote": "我只能看到前面，看不到後面，這樣不是就有一半的事情看不到了嗎？",
+      "theme": "看不到的那一半",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "愛與陪伴"
+      ],
+      "source": "《一一》洋洋解釋他為什麼拍別人的後腦杓",
+      "scene": "洋洋開始用相機拍下所有人的後腦杓，然後把照片送給他們。",
+      "reflection": "每個人都有自己看不到的那一面，而那一面通常只有旁人看得見；願意告訴你的人不多，願意聽的人更少。",
+      "sourceUrls": [
+        "https://www.readformore.com/%E7%94%9F%E6%B4%BB%EF%BC%8E%E6%97%A5%E5%B8%B8/%E9%9B%BB%E5%BD%B1%E9%96%B1%E8%AE%80%EF%BD%9C%E4%BA%BA%E7%94%9F%E5%8F%AA%E8%83%BD%E7%9C%8B%E5%88%B0%E4%B8%80%E5%8D%8A%EF%BC%9F%E6%A5%8A%E5%BE%B7%E6%98%8C%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%95%9F%E7%A4%BA%EF%BC%9A%E6%8F%9B%E5%80%8B%E8%A7%92%E5%BA%A6%E7%9C%8B%E4%B8%96%E7%95%8C-8427",
+        "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "日本段落",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-08-26",
+      "id": "yiyi-live-it-again",
+      "speaker": "NJ",
+      "adaptedQuote": "本來以為，我要是再活一次的話，也許會有什麼不一樣。結果，還是差不多，沒什麼不同。",
+      "originalQuote": "",
+      "theme": "重來一次也差不多",
+      "tags": [
+        "放下與告別",
+        "人性與現實",
+        "重新開始"
+      ],
+      "source": "《一一》NJ 在日本重逢初戀之後",
+      "scene": "NJ 與三十年前分手的初戀情人在東京重走一遍當年的路，回來之後這樣總結。",
+      "reflection": "把遺憾寄託在「如果當初」上，其實是把現在的責任外包給過去；發現重來也一樣，反而是能開始好好過現在的起點。",
+      "sourceUrls": [
+        "https://www.readformore.com/%E7%94%9F%E6%B4%BB%EF%BC%8E%E6%97%A5%E5%B8%B8/%E9%9B%BB%E5%BD%B1%E9%96%B1%E8%AE%80%EF%BD%9C%E4%BA%BA%E7%94%9F%E5%8F%AA%E8%83%BD%E7%9C%8B%E5%88%B0%E4%B8%80%E5%8D%8A%EF%BC%9F%E6%A5%8A%E5%BE%B7%E6%98%8C%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%95%9F%E7%A4%BA%EF%BC%9A%E6%8F%9B%E5%80%8B%E8%A7%92%E5%BA%A6%E7%9C%8B%E4%B8%96%E7%95%8C-8427",
+        "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
+      ]
+    }
+  ]
+}

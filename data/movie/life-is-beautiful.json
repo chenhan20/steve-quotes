@@ -1,0 +1,39 @@
+{
+  "work": {
+    "slug": "life-is-beautiful",
+    "type": "movie",
+    "originalLang": "it",
+    "title": "美麗人生",
+    "aliases": [
+      "La vita è bella",
+      "Life Is Beautiful"
+    ],
+    "year": 1997
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "片尾",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "life-is-beautiful-my-fathers-gift",
+      "speaker": "喬舒亞",
+      "adaptedQuote": "這是我的故事。這是我父親做出的犧牲。這是他留給我的禮物。",
+      "originalQuote": "This is my story. This is the sacrifice my father made. This was his gift to me.",
+      "theme": "父親留下的禮物",
+      "tags": [
+        "家人",
+        "愛與陪伴",
+        "希望"
+      ],
+      "source": "《美麗人生》成年喬舒亞的片尾旁白",
+      "scene": "長大後的喬舒亞回望父親在集中營裡替他編造的那場遊戲。",
+      "reflection": "保護不是把現實蓋起來，是在現實裡替對方留一個還能長大的空間；父母能給的東西裡，「你曾經被好好保護過」的記憶大概是最耐用的一項。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0118799/quotes/",
+        "https://www.shmoop.com/study-guides/life-is-beautiful/ending.html"
+      ]
+    }
+  ]
+}

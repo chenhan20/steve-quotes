@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-08-13",
-  "count": 46,
+  "updatedAt": "2026-08-26",
+  "count": 70,
   "byType": {
-    "anime": 6,
-    "movie": 23,
+    "anime": 14,
+    "movie": 34,
     "drama": 17,
-    "person": 0
+    "person": 5
   },
   "works": [
     {
@@ -23,6 +23,48 @@
       "count": 12
     },
     {
+      "slug": "demon-slayer",
+      "title": "鬼滅之刃",
+      "type": "anime",
+      "aliases": [
+        "鬼滅の刃",
+        "Demon Slayer",
+        "無限列車篇"
+      ],
+      "series": null,
+      "year": 2019,
+      "originalLang": "ja",
+      "count": 7
+    },
+    {
+      "slug": "frieren",
+      "title": "葬送的芙莉蓮",
+      "type": "anime",
+      "aliases": [
+        "葬送のフリーレン",
+        "Frieren: Beyond Journey's End",
+        "芙莉蓮"
+      ],
+      "series": null,
+      "year": 2023,
+      "originalLang": "ja",
+      "count": 9
+    },
+    {
+      "slug": "fullmetal-alchemist-brotherhood",
+      "title": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "type": "anime",
+      "aliases": [
+        "鋼の錬金術師 FULLMETAL ALCHEMIST",
+        "Fullmetal Alchemist: Brotherhood",
+        "鋼鍊"
+      ],
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "originalLang": "ja",
+      "count": 7
+    },
+    {
       "slug": "hunter-x-hunter",
       "title": "獵人 HUNTER×HUNTER",
       "type": "anime",
@@ -35,6 +77,45 @@
       "year": 2011,
       "originalLang": "ja",
       "count": 11
+    },
+    {
+      "slug": "jujutsu-kaisen",
+      "title": "咒術迴戰",
+      "type": "anime",
+      "aliases": [
+        "呪術廻戦",
+        "Jujutsu Kaisen"
+      ],
+      "series": null,
+      "year": 2020,
+      "originalLang": "ja",
+      "count": 5
+    },
+    {
+      "slug": "kaze-ga-tsuyoku-fuiteiru",
+      "title": "強風吹拂",
+      "type": "anime",
+      "aliases": [
+        "風が強く吹いている",
+        "Run with the Wind"
+      ],
+      "series": null,
+      "year": 2018,
+      "originalLang": "ja",
+      "count": 4
+    },
+    {
+      "slug": "march-comes-in-like-a-lion",
+      "title": "三月的獅子",
+      "type": "anime",
+      "aliases": [
+        "3月のライオン",
+        "March Comes in Like a Lion"
+      ],
+      "series": null,
+      "year": 2016,
+      "originalLang": "ja",
+      "count": 3
     },
     {
       "slug": "mushoku-tensei",
@@ -80,6 +161,19 @@
       "count": 11
     },
     {
+      "slug": "shirobako",
+      "title": "白箱 SHIROBAKO",
+      "type": "anime",
+      "aliases": [
+        "SHIROBAKO",
+        "白箱"
+      ],
+      "series": null,
+      "year": 2014,
+      "originalLang": "ja",
+      "count": 6
+    },
+    {
       "slug": "the-first-slam-dunk",
       "title": "灌籃高手 THE FIRST SLAM DUNK",
       "type": "anime",
@@ -93,6 +187,18 @@
       "count": 8
     },
     {
+      "slug": "uchuu-kyoudai",
+      "title": "宇宙兄弟",
+      "type": "anime",
+      "aliases": [
+        "Space Brothers"
+      ],
+      "series": null,
+      "year": 2012,
+      "originalLang": "ja",
+      "count": 3
+    },
+    {
       "slug": "3-idiots",
       "title": "三個傻瓜",
       "type": "movie",
@@ -101,6 +207,18 @@
       "year": 2009,
       "originalLang": "hi",
       "count": 1
+    },
+    {
+      "slug": "about-time",
+      "title": "真愛每一天",
+      "type": "movie",
+      "aliases": [
+        "About Time"
+      ],
+      "series": null,
+      "year": 2013,
+      "originalLang": "en",
+      "count": 2
     },
     {
       "slug": "avengers-endgame",
@@ -121,6 +239,19 @@
       "year": 2005,
       "originalLang": "en",
       "count": 5
+    },
+    {
+      "slug": "coco",
+      "title": "可可夜總會",
+      "type": "movie",
+      "aliases": [
+        "Coco",
+        "尋夢環遊記"
+      ],
+      "series": "皮克斯",
+      "year": 2017,
+      "originalLang": "en",
+      "count": 2
     },
     {
       "slug": "dune-part-two",
@@ -148,6 +279,18 @@
       "count": 2
     },
     {
+      "slug": "farewell-my-concubine",
+      "title": "霸王別姬",
+      "type": "movie",
+      "aliases": [
+        "Farewell My Concubine"
+      ],
+      "series": "陳凱歌",
+      "year": 1993,
+      "originalLang": "zh",
+      "count": 4
+    },
+    {
       "slug": "forrest-gump",
       "title": "阿甘正傳",
       "type": "movie",
@@ -155,7 +298,7 @@
       "series": null,
       "year": 1994,
       "originalLang": "en",
-      "count": 1
+      "count": 5
     },
     {
       "slug": "good-will-hunting",
@@ -165,7 +308,7 @@
       "series": null,
       "year": 1997,
       "originalLang": "en",
-      "count": 1
+      "count": 4
     },
     {
       "slug": "inception",
@@ -176,6 +319,18 @@
       "year": 2010,
       "originalLang": "en",
       "count": 17
+    },
+    {
+      "slug": "infernal-affairs",
+      "title": "無間道",
+      "type": "movie",
+      "aliases": [
+        "Infernal Affairs"
+      ],
+      "series": "無間道系列",
+      "year": 2002,
+      "originalLang": "zh",
+      "count": 4
     },
     {
       "slug": "interstellar",
@@ -198,6 +353,19 @@
       "count": 1
     },
     {
+      "slug": "life-is-beautiful",
+      "title": "美麗人生",
+      "type": "movie",
+      "aliases": [
+        "La vita è bella",
+        "Life Is Beautiful"
+      ],
+      "series": null,
+      "year": 1997,
+      "originalLang": "it",
+      "count": 1
+    },
+    {
       "slug": "oppenheimer",
       "title": "奧本海默",
       "type": "movie",
@@ -208,6 +376,32 @@
       "year": 2023,
       "originalLang": "en",
       "count": 10
+    },
+    {
+      "slug": "parasite",
+      "title": "寄生上流",
+      "type": "movie",
+      "aliases": [
+        "기생충",
+        "Parasite",
+        "上流寄生族"
+      ],
+      "series": null,
+      "year": 2019,
+      "originalLang": "ko",
+      "count": 3
+    },
+    {
+      "slug": "soul",
+      "title": "靈魂急轉彎",
+      "type": "movie",
+      "aliases": [
+        "Soul"
+      ],
+      "series": "皮克斯",
+      "year": 2020,
+      "originalLang": "en",
+      "count": 2
     },
     {
       "slug": "the-dark-knight-rises",
@@ -300,6 +494,19 @@
       "series": null,
       "year": 1994,
       "originalLang": "en",
+      "count": 5
+    },
+    {
+      "slug": "the-social-network",
+      "title": "社群網戰",
+      "type": "movie",
+      "aliases": [
+        "The Social Network",
+        "社交網絡"
+      ],
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "originalLang": "en",
       "count": 2
     },
     {
@@ -310,7 +517,19 @@
       "series": null,
       "year": 1998,
       "originalLang": "en",
-      "count": 1
+      "count": 3
+    },
+    {
+      "slug": "the-wolf-of-wall-street",
+      "title": "華爾街之狼",
+      "type": "movie",
+      "aliases": [
+        "The Wolf of Wall Street"
+      ],
+      "series": "馬丁・史柯西斯",
+      "year": 2013,
+      "originalLang": "en",
+      "count": 2
     },
     {
       "slug": "toy-story-3",
@@ -331,6 +550,30 @@
       "year": 1995,
       "originalLang": "en",
       "count": 2
+    },
+    {
+      "slug": "whiplash",
+      "title": "爆裂鼓手",
+      "type": "movie",
+      "aliases": [
+        "Whiplash"
+      ],
+      "series": null,
+      "year": 2014,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "yi-yi",
+      "title": "一一",
+      "type": "movie",
+      "aliases": [
+        "Yi Yi: A One and a Two"
+      ],
+      "series": "楊德昌",
+      "year": 2000,
+      "originalLang": "zh",
+      "count": 3
     },
     {
       "slug": "billions",
@@ -504,6 +747,74 @@
       "year": 2021,
       "originalLang": "ko",
       "count": 1
+    },
+    {
+      "slug": "jensen-huang",
+      "title": "黃仁勳 公開演講選",
+      "type": "person",
+      "aliases": [
+        "Jensen Huang",
+        "台大 2023 畢業演講",
+        "史丹佛 2024 對談"
+      ],
+      "series": "黃仁勳",
+      "year": 2023,
+      "originalLang": "en",
+      "count": 7
+    },
+    {
+      "slug": "jeremy-lin",
+      "title": "林書豪 演講與分享選",
+      "type": "person",
+      "aliases": [
+        "Jeremy Lin",
+        "等待的藝術",
+        "政大畢業演講"
+      ],
+      "series": "林書豪",
+      "year": 2018,
+      "originalLang": "zh",
+      "count": 7
+    },
+    {
+      "slug": "oprah-winfrey",
+      "title": "哈佛大學畢業演講",
+      "type": "person",
+      "aliases": [
+        "Oprah Winfrey Harvard Commencement",
+        "歐普拉哈佛演講"
+      ],
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "originalLang": "en",
+      "count": 5
+    },
+    {
+      "slug": "steve-jobs",
+      "title": "史丹佛大學畢業演講",
+      "type": "person",
+      "aliases": [
+        "Stay Hungry, Stay Foolish",
+        "賈伯斯史丹佛演講"
+      ],
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "originalLang": "en",
+      "count": 7
+    },
+    {
+      "slug": "tadao-ando",
+      "title": "安藤忠雄 訪談與提言選",
+      "type": "person",
+      "aliases": [
+        "Tadao Ando",
+        "青いりんご",
+        "青蘋果"
+      ],
+      "series": "安藤忠雄",
+      "year": 2017,
+      "originalLang": "ja",
+      "count": 5
     }
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "work": {
+    "slug": "whiplash",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "爆裂鼓手",
+    "aliases": [
+      "Whiplash"
+    ],
+    "year": 2014
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "whiplash-good-job-is-harmful",
+      "speaker": "佛萊契",
+      "adaptedQuote": "英文裡沒有比「做得好」更有害的兩個字了。",
+      "originalQuote": "There are no two words in the English language more harmful than 'good job'.",
+      "theme": "稱讚的副作用",
+      "tags": [
+        "職場與專業",
+        "努力與成長",
+        "人性與現實"
+      ],
+      "source": "《爆裂鼓手》佛萊契解釋自己的教學信條",
+      "scene": "被質疑教法太過火的佛萊契，說出他為什麼從不稱讚學生。",
+      "reflection": "他有一半是對的：太早蓋章確實會讓人停下來。但整部片也證明了另一半——用羞辱換來的高標，會連帶把人對這件事的愛一起拆掉。要標準，不必要恐懼。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2582802/quotes/",
+        "https://tvtropes.org/pmwiki/pmwiki.php/Quotes/Whiplash2014"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "whiplash-next-charlie-parker",
+      "speaker": "佛萊契",
+      "adaptedQuote": "不會的。因為下一個查理・帕克，是絕對不會被打擊到放棄的。",
+      "originalQuote": "No, man, no. Because the next Charlie Parker would never be discouraged.",
+      "theme": "倖存者偏誤的信條",
+      "tags": [
+        "人性與現實",
+        "領導與責任",
+        "面對挫折"
+      ],
+      "source": "《爆裂鼓手》佛萊契回應「你會不會逼走下一個天才」",
+      "scene": "安德魯質疑這種教法可能扼殺天才，佛萊契用這句話當作免責聲明。",
+      "reflection": "這是一句完美的自我豁免——撐下來的證明他對，被壓垮的自動不算數。帶人的時候值得警惕：任何無法被反證的信條，通常是在保護說的人，不是在保護被帶的人。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2582802/quotes/",
+        "https://tvtropes.org/pmwiki/pmwiki.php/Quotes/Whiplash2014"
+      ]
+    }
+  ]
+}

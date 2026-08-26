@@ -1,0 +1,86 @@
+{
+  "work": {
+    "slug": "uchuu-kyoudai",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "宇宙兄弟",
+    "aliases": [
+      "Space Brothers"
+    ],
+    "year": 2012
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "uchuu-real-failure-has-value",
+      "speaker": "南波六太",
+      "adaptedQuote": "但只限於你是認真做的時候喔——認真過的失敗，是有價值的。",
+      "originalQuote": "本気でやった場合に限るよ。本気の失敗には価値がある",
+      "theme": "認真過的失敗才算數",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "source": "《宇宙兄弟》第 58 話 封閉環境訓練",
+      "scene": "同伴因為怕失敗而不敢挑戰極限，六太提醒他們失敗也有分等級。",
+      "reflection": "他加的那個前提很重要：沒有投入的失敗只是資料不足，投入過的失敗才會留下可用的東西。所以怕失敗的解法不是少做，是把每次都做滿。",
+      "sourceUrls": [
+        "https://mangalines.com/2020/09/13/2335/",
+        "https://renote.net/articles/2707"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "uchuu-good-material-isnt-enough",
+      "speaker": "南波六太",
+      "adaptedQuote": "用好材料做的東西，不一定就是好東西。但如果是嘗過失敗又跨過去的東西，那就是好東西了。",
+      "originalQuote": "いい素材使ってるモノが いいモノとは限らねえんだ だけど… 失敗を知って乗り越えたモノなら それはいいモノだ",
+      "theme": "跨過失敗才叫好東西",
+      "tags": [
+        "面對挫折",
+        "自我認同",
+        "努力與成長"
+      ],
+      "source": "《宇宙兄弟》六太談挑選與判斷",
+      "scene": "六太用材料與成品的關係，說明他怎麼看待條件與結果。",
+      "reflection": "履歷漂亮跟做得出東西是兩件事；能拿出來說的通常不是起點多好，是中間壞掉過又修好的那一段。",
+      "sourceUrls": [
+        "https://mangalines.com/2020/09/13/2335/",
+        "https://renote.net/articles/2707"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "uchuu-rocket-road",
+      "speaker": "南波六太",
+      "adaptedQuote": "火箭之路不繞道，也不回頭。它就是一條筆直往宇宙延伸的路。",
+      "originalQuote": "ロケットロードは寄り道をしない 後戻りもしない ただ一直線に 宇宙へ伸びる道",
+      "theme": "一條不繞道的路",
+      "tags": [
+        "夢想與初心",
+        "選擇與代價",
+        "希望"
+      ],
+      "source": "《宇宙兄弟》六太談自己選的方向",
+      "scene": "三十幾歲被裁員、重新報考太空人的六太，重新確認自己要走的路。",
+      "reflection": "不繞道不是指沒有低潮，是指方向不因為低潮而改；人生大部分的迷路，其實是換方向換得太頻繁造成的。",
+      "sourceUrls": [
+        "https://mangalines.com/2020/09/13/2335/",
+        "https://renote.net/articles/2707"
+      ]
+    }
+  ]
+}

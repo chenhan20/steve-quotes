@@ -25,6 +25,100 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "fg-stupid-is-as-stupid-does",
+      "speaker": "阿甘",
+      "adaptedQuote": "笨不笨要看做了什麼——別人怎麼定義你不重要，你做出來的事才是你。",
+      "originalQuote": "Stupid is as stupid does.",
+      "theme": "行為定義你是誰",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "source": "《阿甘正傳》阿甘回應別人問他是不是笨蛋",
+      "scene": "被問「你是笨蛋嗎」，阿甘用母親教他的這句話回答。",
+      "reflection": "被貼標籤時最有力的回應不是辯解，是把事情做完；長期來看，紀錄比評價可信得多。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "fg-know-what-love-is",
+      "speaker": "阿甘",
+      "adaptedQuote": "我不是個聰明人，但我知道什麼是愛。",
+      "originalQuote": "I'm not a smart man, but I know what love is.",
+      "theme": "不聰明也懂愛",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "source": "《阿甘正傳》阿甘對珍妮所說",
+      "scene": "阿甘向珍妮求婚被婉拒後，說出他唯一確定的事。",
+      "reflection": "愛不是需要理解力才能執行的能力；很多把關係搞砸的人都很聰明，只是把聰明用在計算而不是在場。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "fg-put-the-past-behind-you",
+      "speaker": "阿甘",
+      "adaptedQuote": "媽媽總說，你得先把過去放到身後，才有辦法往前走。",
+      "originalQuote": "My Mama always said you've got to put the past behind you before you can move on.",
+      "theme": "先放下才走得動",
+      "tags": [
+        "放下與告別",
+        "重新開始",
+        "家人"
+      ],
+      "source": "《阿甘正傳》阿甘的旁白",
+      "scene": "阿甘解釋自己為什麼開始漫無目的地一直跑。",
+      "reflection": "「放到身後」不是忘記，是不再讓它決定你今天往哪走；帶著它走跟被它牽著走，差別在誰在決定方向。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "fg-jenny-just-run",
+      "speaker": "珍妮",
+      "adaptedQuote": "答應我，如果哪天你有麻煩，別逞強。你就跑，聽到沒有？就跑掉。",
+      "originalQuote": "Just if you're ever in trouble, don't be brave. You just run, OK? Just run away.",
+      "theme": "別逞強，跑就對了",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價",
+        "愛與陪伴"
+      ],
+      "source": "《阿甘正傳》珍妮在阿甘出發前的叮嚀",
+      "scene": "珍妮知道阿甘要去越南，特地要他答應這件事。",
+      "reflection": "把「勇敢」當成唯一正解，會讓人把撤退讀成失敗；真正在乎你的人叮嚀的往往不是加油，是不要硬撐。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ]
     }
   ]
 }

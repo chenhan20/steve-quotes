@@ -1,6 +1,1067 @@
 {
-  "updatedAt": "2026-08-13",
+  "updatedAt": "2026-08-26",
   "type": "person",
-  "count": 0,
-  "quotes": []
+  "count": 31,
+  "quotes": [
+    {
+      "id": "jensen-run-dont-walk",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "記住，你要嘛是為了獵食而奔跑，要嘛是為了不被獵食而奔跑——分不清楚的人，才會用走的。",
+      "originalQuote": "Remember, either you're running for food, or you are running from being food.",
+      "originalLang": "en",
+      "theme": "跑起來的兩種理由",
+      "tags": [
+        "職場與專業",
+        "努力與成長",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth",
+        "reality"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》",
+      "scene": "黃仁勳以「Run, don't walk」作為給畢業生的最後叮嚀，說明無論身處哪個位置，都得跑起來。",
+      "reflection": "把危機感當唯一燃料會燒壞自己，但完全沒有也很危險；比較健康的版本是知道自己現在是哪一種奔跑，然後承認兩種都需要休息。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230",
+        "https://www.youtube.com/watch?v=_sftvrqIfIU"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-humility-ask-for-help",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "面對自己犯的錯，並且謙卑地開口求助——救了 NVIDIA 的是這兩件事，而它們對聰明又成功的人最難。",
+      "originalQuote": "Confronting our mistake and with humility asking for help, save NVIDIA. These traits are the hardest for the brightest and most successful like yourself.",
+      "originalLang": "en",
+      "theme": "承認錯誤與開口求助",
+      "tags": [
+        "領導與責任",
+        "職場與專業",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "work",
+        "identity"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》第二個故事",
+      "scene": "黃仁勳回顧 NVIDIA 早期在繪圖架構上走錯路、幾乎倒閉，最後靠承認錯誤並向外求援活下來。",
+      "reflection": "越被當成能解決問題的人，越容易把求助讀成失格；但求助真正的成本只是面子，硬撐的成本是整件事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-strategic-retreat",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "有策略地撤退、犧牲、決定什麼不要做——這難道不正是成功的核心嗎？",
+      "originalQuote": "Yet, strategic retreat, sacrifice, deciding what to give up, is that a core, the very core of success?",
+      "originalLang": "en",
+      "theme": "決定不做什麼",
+      "tags": [
+        "選擇與代價",
+        "領導與責任",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership",
+        "work"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》第三個故事",
+      "scene": "黃仁勳談 NVIDIA 主動退出當時獲利豐厚的手機晶片市場，把資源集中到還沒有市場的 CUDA 與 AI 運算。",
+      "reflection": "放棄之所以難，是因為它要你當著所有人的面承認先前的投入不會回來了；但策略之所以是策略，正是因為它包含不做的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-endure-pain-for-dreams",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "為了讓夢想成真，你會需要承受那些必要的痛苦與磨難。",
+      "originalQuote": "You will endure pain and suffering needed to realize your dreams.",
+      "originalLang": "en",
+      "theme": "夢想的必要成本",
+      "tags": [
+        "夢想與初心",
+        "面對挫折",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "dream",
+        "resilience",
+        "choice"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》",
+      "scene": "黃仁勳提醒畢業生，追求願景的路上不會只有榮耀，一定會伴隨代價。",
+      "reflection": "先把痛苦算進預算，遇到的時候才不會誤判成走錯路；很多人放棄不是因為太苦，是因為以為苦代表選錯了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-greatness-from-character",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "偉大不是聰明，偉大來自品格；而品格不是從聰明人身上長出來的，是從吃過苦的人身上長出來的。",
+      "originalQuote": "Greatness is not intelligence. Greatness comes from character. And character isn't formed out of smart people, it's formed out of people who suffered.",
+      "originalLang": "en",
+      "theme": "品格由吃苦煉成",
+      "tags": [
+        "努力與成長",
+        "面對挫折",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience",
+        "identity"
+      ],
+      "source": "《史丹佛大學經濟政策研究所對談》2024",
+      "scene": "黃仁勳被問到成功的關鍵時，回答他更看重一個人吃過的苦，而不是履歷上的聰明。",
+      "reflection": "面試看得出誰聰明，看不太出誰扛得住；真正該問的不是解過什麼難題，而是撐過什麼難堪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html",
+        "https://www.startuparchive.org/p/jensen-huang-greatness-comes-from-character"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-wish-pain-and-suffering",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "我真心祝福你們——經歷足夠份量的痛苦與磨難。",
+      "originalQuote": "So for all you Stanford students, I wish upon you ample doses of pain and suffering.",
+      "originalLang": "en",
+      "theme": "祝你吃夠苦",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth",
+        "hope"
+      ],
+      "source": "《史丹佛大學經濟政策研究所對談》2024",
+      "scene": "黃仁勳在史丹佛學生面前，把「祝你順利」換成了「祝你吃到足夠的苦」。",
+      "reflection": "這不是歌頌受苦，是提醒被保護得太好的人：從沒被難倒過的人，第一次被難倒時最容易碎。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-high-expectations-low-resilience",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "期待值很高的人，韌性通常很低；而決定結果的，偏偏是韌性。",
+      "originalQuote": "People with very high expectations have very low resilience.",
+      "originalLang": "en",
+      "theme": "期待值與韌性",
+      "tags": [
+        "面對挫折",
+        "人性與現實",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "reality",
+        "work"
+      ],
+      "source": "《史丹佛大學經濟政策研究所對談》2024",
+      "scene": "黃仁勳談到一路順遂、對自己期待極高的名校學生，反而最缺乏面對挫折的能力。",
+      "reflection": "降低期待不是認輸，是把「事情應該照我想的走」這個前提拿掉；前提拿掉之後，意外就只是意外，不再附帶一份自我否定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-rock-bottom-keeps-deeper",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "都說跌到谷底就只剩往上，但我的谷底一年比一年更深——有些低潮不會照勵志句的劇本走。",
+      "originalQuote": "有一句話說當你跌到谷底的時候你只有往上爬，但對我來講每年的谷底是愈來愈深",
+      "originalLang": "zh",
+      "theme": "沒有盡頭的低谷",
+      "tags": [
+        "面對挫折",
+        "希望",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope",
+        "reality"
+      ],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪在拿下 NBA 總冠軍後卻遲遲等不到球隊簽約，返台分享時談自由球員市場那段日子。",
+      "reflection": "承認低潮還沒到底，其實比硬喊「快過去了」更能撐；把期限拿掉之後，人反而不用每天檢查自己是不是還沒好起來。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191",
+        "https://www.youtube.com/watch?v=hWHFUHp_JZM"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-they-will-doubt-me",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我一直知道，只要別人有任何機會可以懷疑我，他們就會懷疑我。",
+      "originalQuote": "我一直都認為當有任何機會別人可以懷疑我時，他們就會懷疑我。",
+      "originalLang": "zh",
+      "theme": "被預設懷疑的位置",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality",
+        "work"
+      ],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪談從高中、哈佛到 NBA 一路被低估，即使拿過冠軍，市場仍優先懷疑他。",
+      "reflection": "有些懷疑不會因為你做出成績就消失，只會換一個理由回來；與其等它結束，不如先決定自己還要不要打。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-life-is-so-hard",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "人生好難——說出這句話不代表放棄，只代表你終於不再假裝輕鬆。",
+      "originalQuote": "人生好難！",
+      "originalLang": "zh",
+      "theme": "承認難的那一刻",
+      "tags": [
+        "面對挫折",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "identity",
+        "courage"
+      ],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪在三千人面前一度哽咽，說出這句話。",
+      "reflection": "多數人撐不住不是因為事情太難，是因為得一邊難、一邊維持沒事的樣子；能對某個人說一次真話，難度就少掉一半。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-why-give-me-all-this",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我心裡最深的問題是：既然給了我這一切，為什麼又讓我活在這麼難的處境裡？",
+      "originalQuote": "我最深的問題就是想問神，祢為什麼要給這一切，給我這一切，卻又讓我活在這麼艱難的狀況裡面？",
+      "originalLang": "zh",
+      "theme": "擁有與艱難並存",
+      "tags": [
+        "面對挫折",
+        "人性與現實",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "reality",
+        "hope"
+      ],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪談信仰與現實的落差，說出自己最難回答的那個問題。",
+      "reflection": "擁有很多和過得很難可以同時成立，這不是不知足；先接受兩者並存，才不會因為「我明明該滿足」而不敢求救。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-growth-from-biggest-failure",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我最大的成長，全部來自我最大的挫敗——舒適圈裡長不出那些東西。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "成長長在挫敗上",
+      "tags": [
+        "努力與成長",
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience",
+        "restart"
+      ],
+      "source": "《政治大學 2018 畢業典禮演講》第一課",
+      "scene": "林書豪對畢業生談把自己推出舒適圈，並回顧生涯裡幾次重大挫敗帶來的改變。",
+      "reflection": "順利的時期會累積成績，難堪的時期才會改寫方法；如果一段時間都沒有難堪過，通常代表也沒在長。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-normal-leads-to-average",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "正常只會帶你走進平庸；要走向偉大，得有那麼一點瘋。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "一點瘋才走得遠",
+      "tags": [
+        "夢想與初心",
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "dream",
+        "courage",
+        "choice"
+      ],
+      "source": "《政治大學 2018 畢業典禮演講》第二課",
+      "scene": "林書豪談追夢需要超出常規的投入，而不是選擇最安全的路。",
+      "reflection": "瘋不是不理性，是願意為一件事付出「以旁人標準來看不划算」的代價；差別只在那件事是不是你真的要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-enjoy-the-process",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "享受不了過程的人，也享受不了衝過終點線的那一刻。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "終點的快樂來自過程",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "work"
+      ],
+      "source": "《政治大學 2018 畢業典禮演講》第三課",
+      "scene": "林書豪坦言初入 NBA 那幾年只顧著證明自己，事後才發現錯過了整段經歷。",
+      "reflection": "把快樂全部押在結果上，等於把長長的那段路都當成成本；但人生大部分時間都在路上，不在終點線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-no-such-thing-as-failure",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "世上沒有失敗這種東西。失敗只是人生想把你推往另一個方向。",
+      "originalQuote": "There is no such thing as failure. Failure is just life trying to move us in another direction.",
+      "originalLang": "en",
+      "theme": "失敗只是換方向",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "hope"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉談自己的電視網 OWN 開台後被媒體形容為徹底失敗，那段時間她每天問自己該怎麼辦。",
+      "reflection": "把失敗讀成「我不行」會讓人停在原地，讀成「這條路不通」才有下一步；重點不是安慰自己，是把注意力從評價自己移回評估路線。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/",
+        "https://www.thecrimson.com/article/2013/5/31/oprah-commencement-2013-speech/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-was-that-okay",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "訪問過三萬五千個人之後我才發現，所有人問的其實是同一件事：你有沒有聽見我？你有沒有看見我？我說的話對你來說有意義嗎？",
+      "originalQuote": "Was that okay? Did you hear me? Do you see me? Did what I said mean anything to you?",
+      "originalLang": "en",
+      "theme": "每個人都想被看見",
+      "tags": [
+        "愛與陪伴",
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "love",
+        "reality",
+        "leadership"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉說鏡頭一關，從總統到表演者都會轉頭問她同一句「剛剛那樣可以嗎？」",
+      "reflection": "帶人、當家人、當朋友，多數時候對方要的不是判斷或建議，是確認自己被接收到了；先讓人被看見，話才進得去。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/",
+        "https://singjupost.com/oprah-winfrey-speech-at-harvard-commencement-2013-full-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-down-in-the-hole",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "人還在坑裡的時候，怎麼看都像失敗——那只是因為視角還在坑底。",
+      "originalQuote": "When you're down there in the hole, it looks like failure.",
+      "originalLang": "en",
+      "theme": "身在坑底的視角",
+      "tags": [
+        "面對挫折",
+        "希望",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope",
+        "reality"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉描述低潮當下的感受，並說明那時做的判斷往往不準。",
+      "reflection": "低潮時最不該做的事，就是相信自己當下對人生下的結論；先撐著別下判斷，等視角回來再決定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://singjupost.com/oprah-winfrey-speech-at-harvard-commencement-2013-full-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-internal-gps",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "替自己養一套內建的道德與情感導航，好讓你在沒有人給答案的時候，仍知道往哪走。",
+      "originalQuote": "Develop an internal moral, emotional GPS that can tell you which way to go.",
+      "originalLang": "en",
+      "theme": "內建的方向感",
+      "tags": [
+        "自我認同",
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice",
+        "leadership"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉談人生沒有標準答案，真正能長期依靠的是自己校準過的價值判斷。",
+      "reflection": "導航是平常校準的，不是迷路那天才裝的；日常那些沒人看見的小選擇，決定了關鍵時刻你有沒有方向感。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-max-out-your-humanity",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "把你的人性用到極限——用你的能量把自己、家人與身邊的人一起撐起來。",
+      "originalQuote": "You want to max out your humanity by using your energy to lift yourself up, your family, and the people around you.",
+      "originalLang": "en",
+      "theme": "把人性用到極限",
+      "tags": [
+        "家人",
+        "愛與陪伴",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "family",
+        "love",
+        "leadership"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉定義她心中的成功：活出身為人最真實、最高的樣子。",
+      "reflection": "衡量一份成就的方式之一，是看它有沒有讓身邊的人也往上一點；只把自己拉高的成功，撐不了太久也不太好玩。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-connect-the-dots",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "人生的點，往前看永遠連不起來；只有回頭看才會成線。所以你能做的，是先相信它們日後會連上。",
+      "originalQuote": "You can't connect the dots looking forward; you can only connect them looking backwards. So you have to trust that the dots will somehow connect in your future.",
+      "originalLang": "en",
+      "theme": "回頭才看得見的那條線",
+      "tags": [
+        "夢想與初心",
+        "希望",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "dream",
+        "hope",
+        "choice"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第一個故事：連點成線",
+      "scene": "賈伯斯談自己從大學輟學後去旁聽書法課，十年後那段看似無用的經驗成了麥金塔字型設計的基礎。",
+      "reflection": "現在做的事看不出用處，不代表它沒有位置；與其逼自己當下就證明價值，不如把它做到足夠深，讓未來有東西可以接。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish",
+        "https://www.youtube.com/watch?v=UF8uR6Z6KLc"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-getting-fired",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "當時完全看不出來，但被自己創的公司開除，後來成了發生在我身上最好的事。",
+      "originalQuote": "I didn't see it then, but it turned out that getting fired from Apple was the best thing that could have ever happened to me.",
+      "originalLang": "en",
+      "theme": "被推開之後的自由",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "work"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第二個故事：愛與失去",
+      "scene": "賈伯斯回顧 30 歲那年被逐出蘋果，之後創辦 NeXT 與皮克斯，也遇見了妻子。",
+      "reflection": "失去頭銜的當下很難不把它讀成否定，但被移出原本位置，有時才有空間做原本不敢做的事；轉機不會在被開除那天出現，它出現在你重新開始動手的那天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-love-what-you-do",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "做出好東西的唯一方法，是真心喜歡你做的事。還沒找到就繼續找，別將就。",
+      "originalQuote": "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle.",
+      "originalLang": "en",
+      "theme": "別太早將就",
+      "tags": [
+        "職場與專業",
+        "夢想與初心",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream",
+        "identity"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第二個故事：愛與失去",
+      "scene": "賈伯斯談工作會佔掉人生一大塊，唯一讓人滿意的方式是做自己認為偉大的事。",
+      "reflection": "「別將就」不是叫人隨便離職，而是提醒自己別把暫時的安排默默過成永久的答案；可以先待著，但心裡要一直留著在找的那條線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-death-best-invention",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "死亡很可能是生命最好的發明——它負責清掉舊的，好讓新的長出來。",
+      "originalQuote": "Death is very likely the single best invention of Life.",
+      "originalLang": "en",
+      "theme": "有限才逼出取捨",
+      "tags": [
+        "活在當下",
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "choice",
+        "reality"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第三個故事：關於死亡",
+      "scene": "賈伯斯在被診斷出胰臟癌、以為只剩幾個月可活之後，談死亡對他的意義。",
+      "reflection": "時間有限這件事最實際的用處，是讓排序變簡單：真正重要的事一旦被放到有限的容器裡，那些原本難以割捨的就自己掉出去了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-someone-elses-life",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "你的時間有限，別拿它去過別人的人生。",
+      "originalQuote": "Your time is limited, so don't waste it living someone else's life.",
+      "originalLang": "en",
+      "theme": "不要活成別人的版本",
+      "tags": [
+        "自我認同",
+        "選擇與代價",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice",
+        "present"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》結語",
+      "scene": "賈伯斯提醒畢業生別被教條困住，也別讓別人的意見蓋過自己心裡的聲音。",
+      "reflection": "多數人不是被逼著過別人的人生，是一路配合期待、久了忘記自己原本要什麼；定期問一次「這是我要的，還是我在達成誰的標準」，比一次大轉彎更有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-heart-and-intuition",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "拿出勇氣跟著直覺走——它其實早就知道你真正想成為什麼樣的人。",
+      "originalQuote": "Have the courage to follow your heart and intuition. They somehow already know what you truly want to become.",
+      "originalLang": "en",
+      "theme": "直覺早就知道答案",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity",
+        "dream"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》結語",
+      "scene": "賈伯斯談在雜訊與他人期待之中，最該保護的是自己心裡那個已有答案的聲音。",
+      "reflection": "直覺不是叫你別分析，是提醒你注意那個分析完仍然不安的地方；真正卡住的通常不是資訊不足，是不敢承認自己早就選好了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-stay-hungry-stay-foolish",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "保持飢餓，保持愚昧——別太快覺得自己夠了，也別太快覺得自己懂了。",
+      "originalQuote": "Stay hungry. Stay foolish.",
+      "originalLang": "en",
+      "theme": "不要太早覺得自己夠了",
+      "tags": [
+        "努力與成長",
+        "夢想與初心",
+        "希望"
+      ],
+      "tagSlugs": [
+        "growth",
+        "dream",
+        "hope"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》結語，引自《全球型錄》停刊號封底",
+      "scene": "賈伯斯以《全球型錄》最後一期封底的那句話作結，說自己一直如此期許自己，也如此期許畢業生。",
+      "reflection": "飢餓是不讓成績變成天花板，愚昧是願意在懂得多之後還敢問笨問題；資深最大的風險不是能力退步，是慢慢不好意思承認自己不會。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-stay-a-green-apple",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "我還是想當一顆青蘋果。人隨著年紀會越來越圓融、越來越好說話，但那樣就不好玩了。",
+      "originalQuote": "私はまだまだ青いリンゴでありたいと思っています。",
+      "originalLang": "ja",
+      "theme": "永遠當青蘋果",
+      "tags": [
+        "自我認同",
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream",
+        "growth"
+      ],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "安藤忠雄以青蘋果作為自己的象徵，說明他刻意不讓自己「成熟」。",
+      "reflection": "所謂成熟，有時只是不再為任何事不平；保留一點沒被磨平的部分，是讓自己還願意動手改變現狀的條件。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-heart-stays-green-for-life",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "我想要一輩子，心都保持青澀。",
+      "originalQuote": "一生涯、心が青いままでいたい。",
+      "originalLang": "ja",
+      "theme": "一生的青澀",
+      "tags": [
+        "自我認同",
+        "希望",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "hope",
+        "dream"
+      ],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "安藤忠雄談自己即使年過七十、動過大手術，仍不打算讓心境「熟成」。",
+      "reflection": "青澀的意思不是幼稚，是還在對世界有意見；一旦什麼都能理解、什麼都能接受，人就停止提出自己的版本了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-apples-must-stay-green",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "蘋果必須一直保持青色。大家都嫌一個人「怎麼還這麼青」，但我寧可青著，不想熟成。",
+      "originalQuote": "りんごはいつまでも青くなければならない。",
+      "originalLang": "ja",
+      "theme": "拒絕熟成",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality",
+        "dream"
+      ],
+      "source": "安藤忠雄〈未來への提言：青いりんごであれ〉日本經濟新聞 2017",
+      "scene": "安藤忠雄向日本社會提出建言，批評整體氛圍只顧著守成與內部積累，失去了創造的活力。",
+      "reflection": "組織的老化通常不是能力退化，是每個人都太快進入「不要惹事」模式；一個團隊裡若沒人還是青的，就沒人會提出下一個版本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.nikkei.com/article/DGXMZO21770600S7A001C1000000/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-one-step-forward",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "既然要做，就不能重複跟以前一樣的東西；沒有往前一步就不有趣了——這是我的信念。",
+      "originalQuote": "やるからには昔と同じことを繰り返すのではなく、一歩前に進まないと面白くない。それが私の信念です。",
+      "originalLang": "ja",
+      "theme": "每次都要往前一步",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work",
+        "dream"
+      ],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "安藤忠雄談自己接下每個新案子時的標準。",
+      "reflection": "熟練最大的風險是拿舊解法交差，交出去也不會被抓到；替每件重複的工作留一個「這次哪裡不一樣」，是讓經驗繼續增值而不只是重播的方法。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-hope-grasps-possibility",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "不管處境如何，只要心裡還有希望，可能性就一定抓得住。",
+      "originalQuote": "どんな状況でも心に希望があれば、可能性は必ずつかむことができるものなのです。",
+      "originalLang": "ja",
+      "theme": "希望是抓住機會的前提",
+      "tags": [
+        "希望",
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "hope",
+        "resilience",
+        "courage"
+      ],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "沒有科班背景、靠自學成為建築師的安藤忠雄，談他一路面對落選與否定時憑什麼繼續。",
+      "reflection": "希望的實際作用不是預測結果，是讓人願意繼續留在牌桌上；機會來的時候，只有還在場上的人接得到。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    }
+  ]
 }

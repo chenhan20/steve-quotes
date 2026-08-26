@@ -1,0 +1,91 @@
+{
+  "work": {
+    "slug": "parasite",
+    "type": "movie",
+    "originalLang": "ko",
+    "title": "寄生上流",
+    "aliases": [
+      "기생충",
+      "Parasite",
+      "上流寄生族"
+    ],
+    "year": 2019
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "parasite-no-plan-never-fails",
+      "speaker": "金基澤",
+      "adaptedQuote": "你知道什麼樣的計畫絕對不會失敗嗎？就是沒有計畫。人生本來就沒辦法照著計畫走，那樣的話發生什麼事都無所謂了。",
+      "originalQuote": "你知道人生什麼計劃不會失敗嗎？就是沒有計劃。",
+      "theme": "不計畫就不會失望",
+      "tags": [
+        "人性與現實",
+        "選擇與代價",
+        "面對挫折"
+      ],
+      "source": "《寄生上流》基澤對兒子基宇所說",
+      "scene": "計畫全盤崩潰後，父親在避難的體育館裡對兒子說出他的人生哲學。",
+      "reflection": "這不是灑脫，是被現實打到不敢再期待；能繼續做計畫，其實是一種需要底氣支撐的奢侈。看見有人不再計畫，值得多問一句他經歷過什麼。",
+      "sourceUrls": [
+        "https://fashion.ettoday.net/news/1642103",
+        "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/432620/",
+        "https://arielhsu.tw/parasite-quotes-2019/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "parasite-money-is-an-iron",
+      "speaker": "忠淑",
+      "adaptedQuote": "錢就是熨斗，把一切都燙平了。",
+      "originalQuote": "錢就是熨斗，把一切都燙平了",
+      "theme": "錢燙平了皺褶",
+      "tags": [
+        "人性與現實",
+        "選擇與代價",
+        "職場與專業"
+      ],
+      "source": "《寄生上流》忠淑談有錢人為什麼看起來那麼好",
+      "scene": "一家人在豪宅裡放鬆時，母親忠淑對「他們人真好」這句話提出修正。",
+      "reflection": "很多被誇成人品的東西，其實是餘裕；不是有錢人比較善良，是善良在沒有餘裕的時候特別難維持。要求別人有教養前，先看他手上還剩多少。",
+      "sourceUrls": [
+        "https://fashion.ettoday.net/news/1642103",
+        "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/432620/",
+        "https://arielhsu.tw/parasite-quotes-2019/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "parasite-rich-therefore-nice",
+      "speaker": "忠淑",
+      "adaptedQuote": "不是有錢又善良，是有錢所以善良。我要是有錢，我也會很善良。",
+      "originalQuote": "有錢所以善良。有錢的話，我也會很善良。",
+      "theme": "善良的價格",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "選擇與代價"
+      ],
+      "source": "《寄生上流》忠淑對丈夫基澤所說",
+      "scene": "基澤稱讚朴社長太太人很好，忠淑立刻把因果關係倒過來說。",
+      "reflection": "把別人的從容當成修養來羨慕，會讓人默默責怪自己不夠好；先看清條件的差距，才不會把結構問題誤讀成人格問題。",
+      "sourceUrls": [
+        "https://fashion.ettoday.net/news/1642103",
+        "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/432620/",
+        "https://arielhsu.tw/parasite-quotes-2019/"
+      ]
+    }
+  ]
+}

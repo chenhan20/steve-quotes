@@ -1,0 +1,110 @@
+{
+  "work": {
+    "slug": "jujutsu-kaisen",
+    "title": "咒術迴戰",
+    "aliases": ["呪術廻戦", "Jujutsu Kaisen"],
+    "type": "anime",
+    "year": 2020,
+    "originalLang": "ja"
+  },
+  "quotes": [
+    {
+      "id": "jjk-labor-is-shit",
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "我在高專學到咒術師是坨屎，去一般企業上班後學到勞動也是坨屎——然後我還是回來了。",
+      "originalQuote": "高専で学び気づいたことは呪術師はクソということです。一般企業で働き気づいたことは労働はクソということです。",
+      "theme": "哪裡都是屎，然後呢",
+      "tags": ["職場與專業", "人性與現實", "自我認同"],
+      "source": "《咒術迴戰》七海建人自述轉職經歷",
+      "scene": "曾經離開咒術界進金融業、又再回頭的七海，向虎杖說明他為什麼選了現在這份工作。",
+      "reflection": "換跑道最常見的幻滅，是發現另一邊也一樣爛；真正的選擇不是找到不爛的地方，而是決定自己要為哪一種爛付出時間。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://taokasu.com/nanami-meigen/",
+        "https://bontoku.com/meigen-jyujyutunanamin"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-overtime-starts-now",
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "從這裡開始，算加班時間。",
+      "originalQuote": "ここからは時間外労働です",
+      "theme": "劃清界線再全力以赴",
+      "tags": ["職場與專業", "領導與責任", "選擇與代價"],
+      "source": "《咒術迴戰》七海解除自我限制時的宣告",
+      "scene": "堅持準時下班的七海，在必要時刻自己宣布進入加班模式，解除封印全力應戰。",
+      "reflection": "他不是不拚，是先把界線立好，才有辦法在該拚的時候拚到底；沒有界線的全力以赴，撐不過三個月。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/10129374?page=1"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-small-despairs-make-adults",
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "就是那些小小的絕望一層一層堆起來，把人變成大人的。",
+      "originalQuote": "そういう小さな絶望の積み重ねが人を大人にするのです",
+      "theme": "小絕望堆成大人",
+      "tags": ["人性與現實", "努力與成長", "面對挫折"],
+      "source": "《咒術迴戰》七海對虎杖談大人是怎麼形成的",
+      "scene": "七海用平淡的語氣，向年輕的虎杖解釋成年的實際過程。",
+      "reflection": "成熟很少來自某個轉捩點，多半是一連串「原來這樣也不會有人來救」的小失望累積出來的；認得出這個過程，至少能在其中留住自己想留的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-jyujyutunanamin",
+        "https://www.excite.co.jp/news/article/Numan_Rr4Pr/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-rest-is-up-to-you",
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "虎杖同學，接下來就拜託你了。",
+      "originalQuote": "虎杖君、後は頼みます",
+      "theme": "交棒的那一句",
+      "tags": ["領導與責任", "放下與告別", "友情與信任"],
+      "source": "《咒術迴戰 澀谷事變》七海的最後一句話",
+      "scene": "重傷的七海在最後一刻，把接下來的事交給趕到的虎杖。",
+      "reflection": "交棒最難的不是放手，是相信對方會用他自己的方式做完；能把「後面拜託你」講得這麼乾脆的人，通常早就準備了很久。",
+      "spoiler": "澀谷事變／角色結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/8642172"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-win-and-die-vs-win-even-if",
+      "speaker": "五條悟",
+      "speakerRole": "character",
+      "adaptedQuote": "「拚死也要贏」跟「就算死也要贏」是完全不同的兩件事。",
+      "originalQuote": "「死んで勝つ」と「死んでも勝つ」は全然違うよ",
+      "theme": "覺悟與送死的差別",
+      "tags": ["選擇與代價", "領導與責任", "勇氣與恐懼"],
+      "source": "《咒術迴戰》五條悟對伏黑惠所說",
+      "scene": "五條指出學生那種抱著必死決心的打法，其實是在偷懶。",
+      "reflection": "把自己燒掉最容易，也最不負責；真正難的是在還有退路的時候，仍然把事情做成——那需要更多計算，也更不浪漫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://meigenmeikan.com/gojyousatoru-meigen-death/",
+        "http://phoenix-wind.com/character/jujutukaisen_gojo_satoru.php"
+      ],
+      "addedAt": "2026-08-26"
+    }
+  ]
+}

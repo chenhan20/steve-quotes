@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-08-13",
-  "count": 210,
+  "updatedAt": "2026-08-26",
+  "count": 324,
   "quotes": [
     {
       "id": "aot-eren-outside-walls",
@@ -364,6 +364,787 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "demon-slayer-set-your-heart-ablaze",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "抬頭挺胸地活下去。無論被自己的軟弱與不中用打倒多少次，都要燃燒你的心，咬緊牙關向前看。",
+      "originalQuote": "胸を張って生きろ 己の弱さや不甲斐なさにどれだけ打ちのめされようと 心を燃やせ 歯を食いしばって前を向け",
+      "originalLang": "ja",
+      "theme": "燃燒你的心",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage",
+        "identity"
+      ],
+      "source": "《鬼滅之刃 無限列車篇》煉獄的最後一段話",
+      "scene": "與猗窩座一戰後自知將死的煉獄，對著哭泣的炭治郎留下最後的交代。",
+      "reflection": "他沒有說「你很強」，而是預設你一定會被自己的不中用打倒——把挫敗當成前提，接下來那句「向前看」才站得住。",
+      "spoiler": "無限列車篇結局",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://nlab.itmedia.co.jp/research/articles/97755/",
+        "http://phoenix-wind.com/word/32770.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-time-does-not-wait",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "就算你停下腳步蹲了下來，時間也不會為你停住，更不會陪在你身邊一起難過。",
+      "originalQuote": "君が足を止めて踞っても時間の流れは止まってくれない 共に寄り添って悲しんでくれない",
+      "originalLang": "ja",
+      "theme": "時間不會等你",
+      "tags": [
+        "面對挫折",
+        "活在當下",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present",
+        "reality"
+      ],
+      "source": "《鬼滅之刃 無限列車篇》煉獄的最後一段話",
+      "scene": "煉獄在同一段話裡，先講明現實的無情，才要求炭治郎抬頭挺胸。",
+      "reflection": "這不是催人快點好起來，是提醒難過本身不會替你完成任何事；允許自己蹲一下，但要知道那段時間是自己買單的。",
+      "spoiler": "無限列車篇結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/word/32770.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-why-you-were-born-strong",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄瑠火",
+      "speakerRole": "character",
+      "adaptedQuote": "你知道自己為什麼生來就比別人強嗎？是為了保護弱小的人。",
+      "originalQuote": "なぜ自分が人よりも強く生まれたのかわかりますか、弱き人を助けるためです。",
+      "originalLang": "ja",
+      "theme": "強者的用途",
+      "tags": [
+        "領導與責任",
+        "家人",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family",
+        "choice"
+      ],
+      "source": "《鬼滅之刃》煉獄杏壽郎的母親瑠火在病榻上的教導",
+      "scene": "病重的瑠火把年幼的杏壽郎叫到身邊，替他的天分定下用途。",
+      "reflection": "把天分講成禮物，人會拿去炫耀；講成用途，人才知道要放在哪。孩子問「我為什麼要讓」，答案不是「因為你比較乖」，而是「因為你做得到」。",
+      "spoiler": "煉獄回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magmix.jp/data/kimetsu/kimetsu-character/rengoku-ruka"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-gifted-must-serve",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄瑠火",
+      "speakerRole": "character",
+      "adaptedQuote": "天生就比別人擁有更多才能的人，必須把那份力量用在世間與他人身上。",
+      "originalQuote": "生まれついて人よりも多くの才に恵まれた者は、その力を世のため人のために使わねばなりません。",
+      "originalLang": "ja",
+      "theme": "多得到的人責任更重",
+      "tags": [
+        "領導與責任",
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "work",
+        "reality"
+      ],
+      "source": "《鬼滅之刃》煉獄杏壽郎的母親瑠火在病榻上的教導",
+      "scene": "瑠火接著說明，用天賦傷人或中飽私囊，是不被允許的。",
+      "reflection": "在團隊裡能力最強的人，往往最容易覺得自己有權挑事情做；但能力落差本身就會製造責任，這不是道德要求，是結構事實。",
+      "spoiler": "煉獄回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magmix.jp/data/kimetsu/kimetsu-character/rengoku-ruka"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-ganbare-tanjiro",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "竈門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "加油啊炭治郎，加油！我一路走來都做得很好！我是做得到的人！",
+      "originalQuote": "頑張れ炭治郎、頑張れ!! 俺は今までよくやってきた!! 俺はできる奴だ!!",
+      "originalLang": "ja",
+      "theme": "自己替自己打氣",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "resilience"
+      ],
+      "source": "《鬼滅之刃》炭治郎在絕境中的自我喊話",
+      "scene": "體力與意志都到極限的炭治郎，沒有等別人鼓勵，直接在心裡對自己喊話。",
+      "reflection": "在沒人看見的時候有能力肯定自己，是撐過長期戰的必要技能；把「我一路走來都做得很好」講出來不是自我陶醉，是把過去的證據調出來用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-keep-living-after-loss",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "竈門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "就算一再失去、一再被打倒，也只能繼續活下去。",
+      "originalQuote": "失っても失っても生きていくしかないです どんなに打ちのめされようと",
+      "originalLang": "ja",
+      "theme": "只能繼續活下去",
+      "tags": [
+        "放下與告別",
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "resilience",
+        "hope"
+      ],
+      "source": "《鬼滅之刃》炭治郎談失去",
+      "scene": "全家被殺、同伴接連死去之後，炭治郎說出他對失去的理解。",
+      "reflection": "「只能」兩個字沒有勵志感，卻比任何鼓勵誠實；很多時候人不是想通了才走下去，是走下去很久以後才慢慢想通。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-answer-the-trust",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "嘴平伊之助",
+      "speakerRole": "character",
+      "adaptedQuote": "別再講什麼做不做得到那種蠢話！有人說相信你，你就只要想著怎麼回應這份相信！",
+      "originalQuote": "なれるかなれねぇかなんてくだらねぇこと言うんじゃねぇ！！ 信じると言われたならそれに応えること以外考えんじゃねぇ！！",
+      "originalLang": "ja",
+      "theme": "回應那份相信",
+      "tags": [
+        "友情與信任",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity",
+        "courage"
+      ],
+      "source": "《鬼滅之刃》伊之助對陷入自我懷疑的同伴所說",
+      "scene": "同伴反覆說自己不夠格，伊之助粗暴地把問題從「我能不能」拉回「別人已經相信我了」。",
+      "reflection": "自我懷疑很容易偽裝成謙虛，實際上是把責任丟回給還在等你的人；被信任的時候，最實際的回報方式是先動起來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-should-have-known-him",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "明明早就知道人類的壽命很短，為什麼我當時沒有想過要多了解他一點呢。",
+      "originalQuote": "人間の寿命は短いってわかっていたのに……なんでもっと知ろうと思わなかったんだろう……",
+      "originalLang": "ja",
+      "theme": "來不及了解的那個人",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》第 1 話 辛美爾的葬禮",
+      "scene": "旅程結束五十年後，芙莉蓮站在勇者辛美爾的葬禮上，第一次為人類的短暫哭出來。",
+      "reflection": "「知道對方不會一直在」跟「因此改變相處方式」是兩件事；多數遺憾不是不知情，是知情卻沒有換一種活法。",
+      "spoiler": "第 1 話",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268",
+        "https://meigenmeikan.com/frieren-beyond-journeys-end/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-so-you-wont-be-alone",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的理由，大概是希望你在未來不會變成孤單一個人吧。",
+      "originalQuote": "君が未来で一人ぼっちにならないようにするためかな。",
+      "originalLang": "ja",
+      "theme": "替未來的人留下標記",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "letting-go",
+        "friendship"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾說明為何四處立銅像",
+      "scene": "芙莉蓮問辛美爾為什麼要在各地留下自己的銅像，他給出的真正理由不是虛榮。",
+      "reflection": "有些安排是為了自己不在場的那一天做的；真正的體貼常常沒有現場回饋，做的人也不會等到謝謝。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-to-live-is-to-be-remembered",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "所謂活著，就是被誰認識、被誰記得。",
+      "originalQuote": "生きているということは誰かに知ってもらって覚えていてもらうことだ。",
+      "originalLang": "ja",
+      "theme": "活著＝被記得",
+      "tags": [
+        "愛與陪伴",
+        "人性與現實",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "love",
+        "reality",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾對芙莉蓮所說",
+      "scene": "辛美爾向壽命漫長、對人類缺乏興趣的芙莉蓮解釋，他為何在乎與人建立關係。",
+      "reflection": "一個人的份量不是由他完成多少事決定，而是由多少人能具體說出他是什麼樣的人決定；把時間花在能記得你的人身上，不算浪費。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-wont-abandon-those-in-front-of-me",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "可是我不打算對眼前正在受困的人視而不見。",
+      "originalQuote": "でも僕は目の前で困っている人を見捨てるつもりはないよ。",
+      "originalLang": "ja",
+      "theme": "眼前的人優先",
+      "tags": [
+        "領導與責任",
+        "選擇與代價",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice",
+        "friendship"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾對艾冉所說",
+      "scene": "同伴提醒繞路救人會耽誤討伐魔王的正事，辛美爾仍選擇停下來。",
+      "reflection": "把「大局」當成不處理眼前的理由，久了會變成一種很體面的冷漠；效率之外總要留一點餘裕給不划算的事。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-feelings-need-words",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "明明心意這種東西，不說出口就傳不到啊。",
+      "originalQuote": "想いっていうのは言葉にしないと伝わらないのに。",
+      "originalLang": "ja",
+      "theme": "心意要說出口",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "family"
+      ],
+      "source": "《葬送的芙莉蓮》芙莉蓮對修塔爾克所說",
+      "scene": "芙莉蓮看著彆扭的年輕人，說出自己花了幾十年才學會的事。",
+      "reflection": "「他應該知道我的意思」是關係裡最貴的假設；說出口的成本是幾秒鐘的尷尬，不說的成本可能是幾年。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-searching-is-the-best-part",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "魔法這種東西啊，在尋找的過程中才是最快樂的。",
+      "originalQuote": "魔法は探し求めている時が一番楽しいんだよ。",
+      "originalLang": "ja",
+      "theme": "樂趣在尋找的途中",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "growth"
+      ],
+      "source": "《葬送的芙莉蓮》芙莉蓮對婕蕾所說",
+      "scene": "面對能給予任何魔法的大魔法使，芙莉蓮卻只要了一個微不足道的魔法。",
+      "reflection": "直接被給予答案的東西，通常不會變成自己的；願意慢慢找，一部分是因為找的過程本身就是報酬。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-glad-you-tried-to-know-me",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "菲倫",
+      "speakerRole": "character",
+      "adaptedQuote": "你願意試著去了解我這件事本身，就已經讓我開心得受不了了。",
+      "originalQuote": "あなたが私を知ろうとしてくれたことが、堪らなく嬉しいのです。",
+      "originalLang": "ja",
+      "theme": "被試著了解",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "identity"
+      ],
+      "source": "《葬送的芙莉蓮》菲倫對芙莉蓮所說",
+      "scene": "芙莉蓮笨拙地想弄清楚菲倫喜歡什麼，菲倫的回應不是禮物本身。",
+      "reflection": "被理解很難，但「有人正在努力理解我」的訊號很便宜也很有效；很多時候對方要的不是你懂了，是你有在試。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-bring-back-stories",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "修塔爾克",
+      "speakerRole": "character",
+      "adaptedQuote": "非得帶一大堆旅途上的故事回來不可。",
+      "originalQuote": "土産話をたっぷりと持って帰らないと駄目なんだ。",
+      "originalLang": "ja",
+      "theme": "為了說給誰聽而走",
+      "tags": [
+        "希望",
+        "友情與信任",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "hope",
+        "friendship",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》修塔爾克對菲倫所說",
+      "scene": "修塔爾克說明自己為什麼要把這趟旅程好好走完。",
+      "reflection": "有一個等著聽你講的人，會讓難走的路變得可以走完；動力不一定要來自目標，也可以來自回去之後要說給誰聽。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-fear-brought-me-here",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "艾冉",
+      "speakerRole": "character",
+      "adaptedQuote": "會害怕不是壞事。正是這份恐懼，把我一路帶到了這裡。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "恐懼帶你走到這裡",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity",
+        "growth"
+      ],
+      "source": "《葬送的芙莉蓮》艾冉談自己的膽小",
+      "scene": "被視為最強戰士的艾冉，坦承自己一直是個會怕的人，而那正是他變強的起點。",
+      "reflection": "不怕的人不需要準備，會怕的人才會反覆確認；恐懼如果不拿來癱瘓自己，就是最誠實的風險評估。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://meigenmeikan.com/frieren-beyond-journeys-end/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-equivalent-exchange",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "阿爾馮斯・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "人不付出犧牲，就得不到任何東西；想得到什麼，就必須付出同等的代價。",
+      "originalQuote": "人は何かの犠牲なしに何も得ることはできない。何かを得るためには、同等の代価が必要になる。それが錬金術における等価交換の原則だ。",
+      "originalLang": "ja",
+      "theme": "等價交換",
+      "tags": [
+        "選擇與代價",
+        "人性與現實",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality",
+        "growth"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》開場旁白",
+      "scene": "全作開場，愛力克兄弟說明鍊金術的第一原則——也是他們用整個童年學到的教訓。",
+      "reflection": "這句話真正難的部分不是「要付代價」，是「代價由不得你挑」；很多決定之所以卡住，是因為想要結果卻想指定要付哪一種。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877",
+        "https://ameblo.jp/mikoyuka/entry-11553130490.html"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-stand-up-and-walk",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "愛德華・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "站起來走。往前走。你明明就有一雙好好的腿啊。",
+      "originalQuote": "立って歩け 前へ進め あんたには立派な足がついているじゃないか",
+      "originalLang": "ja",
+      "theme": "先站起來再說",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "courage"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 1 卷",
+      "scene": "失去半身、只能靠義肢行動的愛德華，對一個放棄站起來的人說出這句話。",
+      "reflection": "說這句話的人自己失去了手腳，所以它不是廉價的鼓勵，是提醒：真正還能動的部分，往往比自憐時估計的多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-inconvenient-is-not-unhappy",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "阿爾馮斯・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "不方便和不幸福，並不是同一件事。",
+      "originalQuote": "だけど不自由である事と不幸である事はイコールじゃない",
+      "originalLang": "ja",
+      "theme": "不方便不等於不幸",
+      "tags": [
+        "自我認同",
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "identity",
+        "resilience",
+        "hope"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 12 卷",
+      "scene": "失去整具肉體、靈魂被固定在鎧甲裡的阿爾馮斯，回應別人對他處境的同情。",
+      "reflection": "把「條件不好」自動翻譯成「所以我不幸」，是最常見的一次跳躍；拆開來看，很多痛苦其實是那個翻譯造成的，不是條件造成的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-truth-is-cruel-but-right",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "伊茲米・卡提斯",
+      "speakerRole": "character",
+      "adaptedQuote": "真理很殘酷，但它是對的。",
+      "originalQuote": "真理は残酷だが正しい",
+      "originalLang": "ja",
+      "theme": "殘酷但正確",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 11 卷",
+      "scene": "同樣觸犯過禁忌、付出慘痛代價的師父伊茲米，對兄弟倆說出這句話。",
+      "reflection": "希望事實溫柔一點，是人之常情；但決策要用的是它正確的部分，安慰得另外找地方拿。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-knowledge-is-treasure",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "父親大人",
+      "speakerRole": "character",
+      "adaptedQuote": "知識會成為比什麼都珍貴的寶物——那是活下去用的力量。",
+      "originalQuote": "知識は何よりも宝になる…生きていくための力だ",
+      "originalLang": "ja",
+      "theme": "知識是活下去的力量",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work",
+        "reality"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 19 卷",
+      "scene": "回憶篇中，還是奴隸身分、沒有名字的少年被教導讀寫與鍊金術。",
+      "reflection": "能力和頭銜不同的地方在於，頭銜是別人給的、可以收回，能力進到身體裡就拿不走；在變動的環境裡，這是唯一算得上安全感的東西。",
+      "spoiler": "第 19 卷／回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-live-and-change-this-country",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "羅伊・馬斯坦古",
+      "speakerRole": "character",
+      "adaptedQuote": "活下來，然後大家一起把這個國家改變給你看。",
+      "originalQuote": "生きて皆でこの国を変えて見せよう",
+      "originalLang": "ja",
+      "theme": "先活下來再改變",
+      "tags": [
+        "領導與責任",
+        "希望",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "hope",
+        "friendship"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 15 卷",
+      "scene": "背負著戰爭罪責的馬斯坦古，對同樣走不出過去的部下說出他的打算。",
+      "reflection": "贖罪最沒有用的形式是自我懲罰；真正能抵銷一點的，是留在場上把事情改好，那需要先讓自己活著。",
+      "spoiler": "第 15 卷",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-one-is-all",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "伊茲米・卡提斯",
+      "speakerRole": "character",
+      "adaptedQuote": "一即是全，全即是一——你只是整體裡的一小塊，但整體也少不了你這一塊。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "一即是全，全即是一",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality",
+        "leadership"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》伊茲米給兄弟倆的課題",
+      "scene": "伊茲米把兄弟倆丟到無人島求生一個月，要他們自己想出這句話的意思。",
+      "reflection": "看清自己只是很小的一部分，可以讓人謙卑，也可以讓人放棄；差別在有沒有同時記住後半句——整體真的會因為少了你而不一樣。",
+      "spoiler": "修行篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "hxh-gon-simple-reason",
       "type": "anime",
       "work": "獵人 HUNTER×HUNTER",
@@ -691,6 +1472,424 @@
         "https://forum.gamer.com.tw/C.php?bsn=1272&snA=10821"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "jjk-labor-is-shit",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "我在高專學到咒術師是坨屎，去一般企業上班後學到勞動也是坨屎——然後我還是回來了。",
+      "originalQuote": "高専で学び気づいたことは呪術師はクソということです。一般企業で働き気づいたことは労働はクソということです。",
+      "originalLang": "ja",
+      "theme": "哪裡都是屎，然後呢",
+      "tags": [
+        "職場與專業",
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality",
+        "identity"
+      ],
+      "source": "《咒術迴戰》七海建人自述轉職經歷",
+      "scene": "曾經離開咒術界進金融業、又再回頭的七海，向虎杖說明他為什麼選了現在這份工作。",
+      "reflection": "換跑道最常見的幻滅，是發現另一邊也一樣爛；真正的選擇不是找到不爛的地方，而是決定自己要為哪一種爛付出時間。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://taokasu.com/nanami-meigen/",
+        "https://bontoku.com/meigen-jyujyutunanamin"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-overtime-starts-now",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "從這裡開始，算加班時間。",
+      "originalQuote": "ここからは時間外労働です",
+      "originalLang": "ja",
+      "theme": "劃清界線再全力以赴",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "choice"
+      ],
+      "source": "《咒術迴戰》七海解除自我限制時的宣告",
+      "scene": "堅持準時下班的七海，在必要時刻自己宣布進入加班模式，解除封印全力應戰。",
+      "reflection": "他不是不拚，是先把界線立好，才有辦法在該拚的時候拚到底；沒有界線的全力以赴，撐不過三個月。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/10129374?page=1"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-small-despairs-make-adults",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "就是那些小小的絕望一層一層堆起來，把人變成大人的。",
+      "originalQuote": "そういう小さな絶望の積み重ねが人を大人にするのです",
+      "originalLang": "ja",
+      "theme": "小絕望堆成大人",
+      "tags": [
+        "人性與現實",
+        "努力與成長",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "reality",
+        "growth",
+        "resilience"
+      ],
+      "source": "《咒術迴戰》七海對虎杖談大人是怎麼形成的",
+      "scene": "七海用平淡的語氣，向年輕的虎杖解釋成年的實際過程。",
+      "reflection": "成熟很少來自某個轉捩點，多半是一連串「原來這樣也不會有人來救」的小失望累積出來的；認得出這個過程，至少能在其中留住自己想留的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-jyujyutunanamin",
+        "https://www.excite.co.jp/news/article/Numan_Rr4Pr/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-rest-is-up-to-you",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "虎杖同學，接下來就拜託你了。",
+      "originalQuote": "虎杖君、後は頼みます",
+      "originalLang": "ja",
+      "theme": "交棒的那一句",
+      "tags": [
+        "領導與責任",
+        "放下與告別",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "letting-go",
+        "friendship"
+      ],
+      "source": "《咒術迴戰 澀谷事變》七海的最後一句話",
+      "scene": "重傷的七海在最後一刻，把接下來的事交給趕到的虎杖。",
+      "reflection": "交棒最難的不是放手，是相信對方會用他自己的方式做完；能把「後面拜託你」講得這麼乾脆的人，通常早就準備了很久。",
+      "spoiler": "澀谷事變／角色結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/8642172"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-win-and-die-vs-win-even-if",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "五條悟",
+      "speakerRole": "character",
+      "adaptedQuote": "「拚死也要贏」跟「就算死也要贏」是完全不同的兩件事。",
+      "originalQuote": "「死んで勝つ」と「死んでも勝つ」は全然違うよ",
+      "originalLang": "ja",
+      "theme": "覺悟與送死的差別",
+      "tags": [
+        "選擇與代價",
+        "領導與責任",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership",
+        "courage"
+      ],
+      "source": "《咒術迴戰》五條悟對伏黑惠所說",
+      "scene": "五條指出學生那種抱著必死決心的打法，其實是在偷懶。",
+      "reflection": "把自己燒掉最容易，也最不負責；真正難的是在還有退路的時候，仍然把事情做成——那需要更多計算，也更不浪漫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://meigenmeikan.com/gojyousatoru-meigen-death/",
+        "http://phoenix-wind.com/character/jujutukaisen_gojo_satoru.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-strong-not-fast",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "清瀨灰二",
+      "speakerRole": "character",
+      "adaptedQuote": "對長跑選手來說最高的讚美是什麼，你知道嗎？不是「快」——是「強」。",
+      "originalQuote": "いいや。『強い』だよ",
+      "originalLang": "ja",
+      "theme": "強不等於快",
+      "tags": [
+        "自我認同",
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "growth",
+        "work"
+      ],
+      "source": "《強風吹拂》灰二對藏原走的提問與回答",
+      "scene": "灰二問走，對長跑選手最好的稱讚是什麼；走答「快」，灰二否定了他。",
+      "reflection": "快是單一指標，強包含了穩定、恢復、判斷和撐過壞天氣的能力；在任何長期的事情上，值得盯的都是後者。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-your-past-doesnt-run",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "清瀨灰二",
+      "speakerRole": "character",
+      "adaptedQuote": "聽好，跑的不是你的過去或名聲，是現在的你自己在跑。別被迷惑，別回頭，變得更強。",
+      "originalQuote": "いいか、過去や評判が走るんじゃない。いまのきみ自身が走るんだ。惑わされるな。振り向くな。もっと強くなれ",
+      "originalLang": "ja",
+      "theme": "跑的是現在的你",
+      "tags": [
+        "自我認同",
+        "重新開始",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "restart",
+        "resilience"
+      ],
+      "source": "《強風吹拂》灰二對背負著過去的隊友所說",
+      "scene": "隊員因為過往的紀錄與名聲而動搖，灰二把他拉回當下。",
+      "reflection": "過去的成績會變成期待，過去的失敗會變成陰影，兩種都會讓人跑不動；上場的永遠只有現在這個版本的自己。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-cant-run-unless-you-win",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "清瀨灰二",
+      "speakerRole": "character",
+      "adaptedQuote": "不能奪冠就不能跑嗎？那照這個邏輯，你們反正都會死，是不是乾脆別活了？",
+      "originalQuote": "優勝できなきゃ走れないのか？じゃあおまえら いずれ死ぬからって生きるのやめんのかよ",
+      "originalLang": "ja",
+      "theme": "不會贏也值得跑",
+      "tags": [
+        "希望",
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "hope",
+        "dream",
+        "growth"
+      ],
+      "source": "《強風吹拂》灰二回應「反正贏不了」的隊員",
+      "scene": "隊員以實力差距為由想放棄，灰二用一個更大的類比堵住這個邏輯。",
+      "reflection": "把「值得做」綁在「一定會贏」上，最後會什麼都不敢開始；能不能贏是結果，要不要投入是自己的事，兩件事本來就該分開判斷。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-not-alone-even-running-alone",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "穆薩",
+      "speakerRole": "character",
+      "adaptedQuote": "就算一個人跑，也不是一個人。",
+      "originalQuote": "一人で走っても、一人では無いですから",
+      "originalLang": "ja",
+      "theme": "獨自跑，但不孤單",
+      "tags": [
+        "友情與信任",
+        "希望",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "hope",
+        "love"
+      ],
+      "source": "《強風吹拂》留學生隊員穆薩所說",
+      "scene": "驛傳是一人跑一段的接力，穆薩說出這種孤獨與連結並存的感覺。",
+      "reflection": "很多事情最後都得自己一個人做完，但「有人在下一棒等」跟「沒有人在等」是完全不同的兩種獨自；能撐住的差別常常就在這裡。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-rely-on-someone",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "林田高志",
+      "speakerRole": "character",
+      "adaptedQuote": "當你一個人真的撐不住的時候，就去依靠別人。不然的話，其實也沒有人能依靠你。",
+      "originalQuote": "一人じゃどうにもならなくなったら　誰かに頼れ　でないと実は　誰もお前にも頼れないんだ",
+      "originalLang": "ja",
+      "theme": "先學會依靠別人",
+      "tags": [
+        "友情與信任",
+        "面對挫折",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "resilience",
+        "leadership"
+      ],
+      "source": "《三月的獅子》班導林田對桐山零所說",
+      "scene": "面對什麼都獨自吞下去的桐山零，林田點出這種獨立其實切斷了雙向的關係。",
+      "reflection": "不求助的人常以為自己是在減少別人的麻煩，實際上是關掉了關係的通道；肯示弱一次，別人才敢對你示弱。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-the-reverse-also-happens",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "桐山零",
+      "speakerRole": "character",
+      "adaptedQuote": "人生是估不準的。大家只記得「前方一寸是黑暗」，但反過來的情況，其實也完全可能發生。",
+      "originalQuote": "人生は計り知れない ｢一寸先は闇」って言葉だけがメジャーだけど その逆もまた　充分起こりうるのだ",
+      "originalLang": "ja",
+      "theme": "反過來也可能發生",
+      "tags": [
+        "希望",
+        "重新開始",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "hope",
+        "restart",
+        "reality"
+      ],
+      "source": "《三月的獅子》桐山零的獨白",
+      "scene": "在一連串意外的好事之後，長期活在陰暗裡的桐山零修正了自己的預設。",
+      "reflection": "習慣做最壞打算的人，往往連好事發生時也接不住；把「意外」這個詞的兩面都算進去，日子才不會只剩防守。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-i-didnt-run-away",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "桐山零",
+      "speakerRole": "character",
+      "adaptedQuote": "我想，我大概只是想要一段「我沒有逃走」的記憶吧。",
+      "originalQuote": "多分「逃げなかった」って記憶が欲しかったんだと思います",
+      "originalLang": "ja",
+      "theme": "沒有逃走的記憶",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "restart"
+      ],
+      "source": "《三月的獅子》桐山零說明自己為何硬撐",
+      "scene": "被問到為什麼要留在那個對他不好的地方，桐山零給出這個理由。",
+      "reflection": "有些事撐下去不是為了結果，是為了日後回想時不必迴避那一段；那份記憶會在下一次更難的時候被拿出來用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "mt-s3e4-lucky-action",
@@ -2117,6 +3316,216 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "shirobako-i-can-support-yours",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮森葵",
+      "speakerRole": "character",
+      "adaptedQuote": "我沒有特別想做的事，也不知道以後找不找得到。但如果大家都有想做的事……那我可以做的，就是支援他們。",
+      "originalQuote": "やりたいことなんてない。これから見つけられるかどうかもわからない。でも、みんながやりたいことがあるなら・・・それを、援護することは出来る。",
+      "originalLang": "ja",
+      "theme": "沒有夢想的人的位置",
+      "tags": [
+        "職場與專業",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "work",
+        "identity",
+        "dream"
+      ],
+      "source": "《白箱 SHIROBAKO》宮森葵的自白",
+      "scene": "身邊的同事各有明確的創作志向，只有身為製作進行的宮森說不出自己想做什麼。",
+      "reflection": "「找到自己的熱情」的敘事會讓很多人覺得自己有缺陷；但把別人的熱情變得可執行，本身就是一種難度很高、也很值得的專業。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-dont-carry-it-alone",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "本田豐",
+      "speakerRole": "character",
+      "adaptedQuote": "有什麼儘管說，別一個人扛。我沒看過哪個製作是不失敗就長大的。",
+      "originalQuote": "もっとなんでも言ってくれていいから、一人で抱え込まないで。失敗しないで成長した制作なんて俺知らないもんね。",
+      "originalLang": "ja",
+      "theme": "別一個人扛",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "growth"
+      ],
+      "source": "《白箱 SHIROBAKO》前輩本田對宮森所說",
+      "scene": "看著新人硬撐的本田，先把「你會失敗」講成正常的事，再開口要她求援。",
+      "reflection": "要人「有事就說」通常沒有用，因為對方怕的是被判定不適任；先把失敗說成必經流程，求助的門檻才會真的降下來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-no-job-without-hard-times",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "小笠原綸子",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有哪一種職業是不會有難熬時期的。剩下的，就看你能把屈辱當成彈簧，撐出多少。",
+      "originalQuote": "辛い時期の無い職業なんてありません。ですから後は、屈辱をバネにどれだけ自分が頑張れるかです。",
+      "originalLang": "ja",
+      "theme": "每種工作都有難熬的時候",
+      "tags": [
+        "職場與專業",
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "resilience",
+        "growth"
+      ],
+      "source": "《白箱 SHIROBAKO》資深作畫監督小笠原對後輩所說",
+      "scene": "後輩因為作品被退、被否定而動搖，小笠原用自己的資歷回答。",
+      "reflection": "以為別的行業比較輕鬆，是撐不下去時最常見的幻覺；先接受難熬是常態，才不會每次遇到低潮就重新懷疑整個選擇。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-dont-let-sales-blur-it",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "高梨太郎",
+      "speakerRole": "character",
+      "adaptedQuote": "要是一直在意銷量，把想做的東西弄模糊了，還做得出好東西嗎？",
+      "originalQuote": "売上なんか気にしてやりたいことブレたら、良いもの作れませんよ？",
+      "originalLang": "ja",
+      "theme": "別讓數字模糊掉初衷",
+      "tags": [
+        "職場與專業",
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream",
+        "choice"
+      ],
+      "source": "《白箱 SHIROBAKO》高梨在製作會議上",
+      "scene": "面對商業考量壓過創作判斷的討論，平常最不可靠的高梨說出這句話。",
+      "reflection": "數字該進來的時機是「怎麼做」，不是「做什麼」；一旦順序倒過來，做出來的東西通常兩邊都不討好。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-dont-blame-others",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "北野三郎",
+      "speakerRole": "character",
+      "adaptedQuote": "把不順利都推給別人的傢伙，乾脆別做了。",
+      "originalQuote": "上手くいかないことを人のせいにしているようなヤツは辞めちまえよ！",
+      "originalLang": "ja",
+      "theme": "別把責任推出去",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "reality"
+      ],
+      "source": "《白箱 SHIROBAKO》老牌動畫人北野的斥責",
+      "scene": "業界老前輩對推卸責任的工作方式毫不留情。",
+      "reflection": "歸咎他人短期最省力，長期最貴——因為它同時也交出了改善的權力；認下自己那一份，至少換回能動的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-do-what-you-can-now",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮森葵",
+      "speakerRole": "character",
+      "adaptedQuote": "都說現場是活的嘛，隨時都會出事……所以現在做得到的事，得先做起來放。",
+      "originalQuote": "現場は生き物って言うからね。何時も何かが起きる・・・だから、今出来る事をやっておかないとね！",
+      "originalLang": "ja",
+      "theme": "先把現在能做的做完",
+      "tags": [
+        "職場與專業",
+        "活在當下",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "present",
+        "growth"
+      ],
+      "source": "《白箱 SHIROBAKO》宮森談製作現場",
+      "scene": "在隨時會出狀況的動畫製作現場，宮森說出她的應對方式。",
+      "reflection": "計畫一定會被打亂，所以真正有效的準備不是把未來排滿，是把當下能結掉的先結掉——意外來的時候，手上空著的人才有餘裕。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "the-first-slam-dunk-pretend-calm",
       "type": "anime",
       "work": "灌籃高手 THE FIRST SLAM DUNK",
@@ -2389,6 +3798,111 @@
       "addedAt": "2026-08-13"
     },
     {
+      "id": "uchuu-real-failure-has-value",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波六太",
+      "speakerRole": "character",
+      "adaptedQuote": "但只限於你是認真做的時候喔——認真過的失敗，是有價值的。",
+      "originalQuote": "本気でやった場合に限るよ。本気の失敗には価値がある",
+      "originalLang": "ja",
+      "theme": "認真過的失敗才算數",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth",
+        "dream"
+      ],
+      "source": "《宇宙兄弟》第 58 話 封閉環境訓練",
+      "scene": "同伴因為怕失敗而不敢挑戰極限，六太提醒他們失敗也有分等級。",
+      "reflection": "他加的那個前提很重要：沒有投入的失敗只是資料不足，投入過的失敗才會留下可用的東西。所以怕失敗的解法不是少做，是把每次都做滿。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://mangalines.com/2020/09/13/2335/",
+        "https://renote.net/articles/2707"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "uchuu-good-material-isnt-enough",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波六太",
+      "speakerRole": "character",
+      "adaptedQuote": "用好材料做的東西，不一定就是好東西。但如果是嘗過失敗又跨過去的東西，那就是好東西了。",
+      "originalQuote": "いい素材使ってるモノが いいモノとは限らねえんだ だけど… 失敗を知って乗り越えたモノなら それはいいモノだ",
+      "originalLang": "ja",
+      "theme": "跨過失敗才叫好東西",
+      "tags": [
+        "面對挫折",
+        "自我認同",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "identity",
+        "growth"
+      ],
+      "source": "《宇宙兄弟》六太談挑選與判斷",
+      "scene": "六太用材料與成品的關係，說明他怎麼看待條件與結果。",
+      "reflection": "履歷漂亮跟做得出東西是兩件事；能拿出來說的通常不是起點多好，是中間壞掉過又修好的那一段。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://mangalines.com/2020/09/13/2335/",
+        "https://renote.net/articles/2707"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "uchuu-rocket-road",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波六太",
+      "speakerRole": "character",
+      "adaptedQuote": "火箭之路不繞道，也不回頭。它就是一條筆直往宇宙延伸的路。",
+      "originalQuote": "ロケットロードは寄り道をしない 後戻りもしない ただ一直線に 宇宙へ伸びる道",
+      "originalLang": "ja",
+      "theme": "一條不繞道的路",
+      "tags": [
+        "夢想與初心",
+        "選擇與代價",
+        "希望"
+      ],
+      "tagSlugs": [
+        "dream",
+        "choice",
+        "hope"
+      ],
+      "source": "《宇宙兄弟》六太談自己選的方向",
+      "scene": "三十幾歲被裁員、重新報考太空人的六太，重新確認自己要走的路。",
+      "reflection": "不繞道不是指沒有低潮，是指方向不因為低潮而改；人生大部分的迷路，其實是換方向換得太頻繁造成的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://mangalines.com/2020/09/13/2335/",
+        "https://renote.net/articles/2707"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "ti-rancho-excellence",
       "type": "movie",
       "work": "三個傻瓜",
@@ -2417,6 +3931,76 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "about-time-live-every-day-again",
+      "type": "movie",
+      "work": "真愛每一天",
+      "workSlug": "about-time",
+      "series": null,
+      "year": 2013,
+      "speaker": "提姆的父親",
+      "speakerRole": "character",
+      "adaptedQuote": "第一次照常過，帶著所有讓你分心的緊張和煩惱；然後把同一天再過一次，這次去注意那些原本沒看見的甜美。",
+      "originalQuote": "He told me to live every day again almost exactly the same. The first time with all the tensions and worries that stop us noticing how sweet the world can be, but the second time noticing.",
+      "originalLang": "en",
+      "theme": "把同一天再過一次",
+      "tags": [
+        "活在當下",
+        "家人",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "present",
+        "family",
+        "love"
+      ],
+      "source": "《真愛每一天》父親傳授給提姆的第二個秘訣",
+      "scene": "父親把自己用時光旅行摸索出的幸福公式，交給兒子。",
+      "reflection": "同一天的內容不變，感受卻可以完全不同，差別只在注意力放在哪；不需要時光機也能做的版本是——睡前把今天重播一次，只找好的那部分。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/About_Time_(2013_film)",
+        "https://www.imdb.com/title/tt2194499/quotes/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "about-time-extraordinary-ordinary-life",
+      "type": "movie",
+      "work": "真愛每一天",
+      "workSlug": "about-time",
+      "series": null,
+      "year": 2013,
+      "speaker": "提姆",
+      "speakerRole": "character",
+      "adaptedQuote": "我現在完全不回到過去了。我只是試著把每一天都當成我特地回來重過的那一天，好好享受它，就像那是我平凡而不凡的一生中，最後一個完整的日子。",
+      "originalQuote": "I just try to live every day as if I've deliberately come back to this one day, to enjoy it, as if it was the full final day of my extraordinary, ordinary life.",
+      "originalLang": "en",
+      "theme": "平凡而不凡的一生",
+      "tags": [
+        "活在當下",
+        "希望",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "present",
+        "hope",
+        "identity"
+      ],
+      "source": "《真愛每一天》片尾提姆的旁白",
+      "scene": "擁有時光旅行能力的提姆，最後選擇不再使用它。",
+      "reflection": "能回頭修改的人最後放棄回頭，是因為發現重點從來不是修正錯誤，而是有沒有在場；「特地回來重過的一天」是個可以每天自己啟動的設定。",
+      "spoiler": "片尾旁白",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/About_Time_(2013_film)",
+        "https://www.imdb.com/title/tt2194499/quotes/"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "im-tony-end",
@@ -2713,6 +4297,76 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "coco-the-final-death",
+      "type": "movie",
+      "work": "可可夜總會",
+      "workSlug": "coco",
+      "series": "皮克斯",
+      "year": 2017,
+      "speaker": "赫克特",
+      "speakerRole": "character",
+      "adaptedQuote": "當活著的世界裡再也沒有人記得你，你就會從這裡消失。我們把那叫做終極死亡。",
+      "originalQuote": "When there's no one left in the living world who remembers you, you disappear from this world. We call it the Final Death.",
+      "originalLang": "en",
+      "theme": "被遺忘才是真的死",
+      "tags": [
+        "家人",
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "letting-go",
+        "love"
+      ],
+      "source": "《可可夜總會》赫克特向米格解釋亡靈的規則",
+      "scene": "赫克特看著即將徹底消失的老友，向米格說明這個世界的規則。",
+      "reflection": "把死亡的界線從呼吸移到記憶，家庭裡那些看似瑣碎的重述就有了重量——講一次舊事，就是把一個人再留住一點。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Coco_(2017_film)",
+        "https://www.imdb.com/title/tt2380307/quotes/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "coco-seize-your-moment",
+      "type": "movie",
+      "work": "可可夜總會",
+      "workSlug": "coco",
+      "series": "皮克斯",
+      "year": 2017,
+      "speaker": "德拉庫斯",
+      "speakerRole": "character",
+      "adaptedQuote": "成功不是免費的。你得願意不擇手段，去抓住屬於你的那一刻。",
+      "originalQuote": "Success doesn't come for free, Miguel. You have to be willing to do whatever it takes to seize your moment.",
+      "originalLang": "en",
+      "theme": "不擇手段的那一刻",
+      "tags": [
+        "選擇與代價",
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "dream",
+        "reality"
+      ],
+      "source": "《可可夜總會》偶像德拉庫斯對米格所說",
+      "scene": "米格心中的偶像說出他成功的信條——後來才知道那句「不擇手段」是字面意思。",
+      "reflection": "這句話單獨看很勵志，放回劇情裡就是警告：把「不擇手段」設成前提的人，終究會用掉某個不該用的人；值得偶爾檢查自己正在為結果讓渡什麼。",
+      "spoiler": "涉及角色真面目",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Coco_(2017_film)",
+        "https://www.imdb.com/title/tt2380307/quotes/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "dn-chani-freedom",
       "type": "movie",
       "work": "沙丘：第二部",
@@ -2827,6 +4481,146 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "fc-a-whole-lifetime",
+      "type": "movie",
+      "work": "霸王別姬",
+      "workSlug": "farewell-my-concubine",
+      "series": "陳凱歌",
+      "year": 1993,
+      "speaker": "程蝶衣",
+      "speakerRole": "character",
+      "adaptedQuote": "說的是一輩子！差一年，差一個月，差一天，差一個時辰，都不算一輩子！",
+      "originalQuote": "說的是一輩子！差一年，一個月，一天，一個時辰，都不算一輩子！",
+      "originalLang": "zh",
+      "theme": "一輩子就是一輩子",
+      "tags": [
+        "愛與陪伴",
+        "選擇與代價",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "choice",
+        "identity"
+      ],
+      "source": "《霸王別姬》程蝶衣對段小樓所說",
+      "scene": "師兄段小樓打算成家、退出兩人多年的約定，程蝶衣拒絕接受。",
+      "reflection": "把承諾當成有彈性的東西，關係才走得下去；但也有人正是靠著不打折的認真，才活成了自己。兩種都要付代價，只是帳單長得不一樣。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.bella.tw/articles/movies&culture/34450",
+        "https://fashion.ettoday.net/news/1337849"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fc-no-madness-no-life",
+      "type": "movie",
+      "work": "霸王別姬",
+      "workSlug": "farewell-my-concubine",
+      "series": "陳凱歌",
+      "year": 1993,
+      "speaker": "段小樓",
+      "speakerRole": "character",
+      "adaptedQuote": "你可真是不瘋魔不成活啊——把自己整個人押進去，才活得出那個角色。",
+      "originalQuote": "蝶衣，你可真是不瘋魔不成活呀",
+      "originalLang": "zh",
+      "theme": "不瘋魔不成活",
+      "tags": [
+        "職場與專業",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "work",
+        "identity",
+        "dream"
+      ],
+      "source": "《霸王別姬》段小樓評價程蝶衣",
+      "scene": "段小樓看著已經分不清戲與人生的師弟，說出這句評語。",
+      "reflection": "投入到極致會產生別人做不到的東西，也會讓人失去退出的能力；判斷自己是專注還是被吞掉，標準是還分不分得清「這是我做的事」和「這就是我」。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.bella.tw/articles/movies&culture/34450",
+        "https://fashion.ettoday.net/news/1337849"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fc-suffer-behind-the-scenes",
+      "type": "movie",
+      "work": "霸王別姬",
+      "workSlug": "farewell-my-concubine",
+      "series": "陳凱歌",
+      "year": 1993,
+      "speaker": "關師父",
+      "speakerRole": "character",
+      "adaptedQuote": "要想人前顯貴，必得人後受罪。",
+      "originalQuote": "要想人前顯貴，必得人後受罪",
+      "originalLang": "zh",
+      "theme": "台前與台後",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work",
+        "choice"
+      ],
+      "source": "《霸王別姬》科班師父的教訓",
+      "scene": "戲班師父對挨打的孩子們說明這一行的規矩。",
+      "reflection": "看得見的成果和看不見的累積之間，比例通常誇張到不合理；羨慕別人台上那幾分鐘之前，值得先問問那幾分鐘背後放了幾年。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.bella.tw/articles/movies&culture/34450",
+        "https://fashion.ettoday.net/news/1337849"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fc-i-am-by-nature-a-boy",
+      "type": "movie",
+      "work": "霸王別姬",
+      "workSlug": "farewell-my-concubine",
+      "series": "陳凱歌",
+      "year": 1993,
+      "speaker": "程蝶衣",
+      "speakerRole": "character",
+      "adaptedQuote": "我本是男兒郎，又不是女嬌娥。",
+      "originalQuote": "我本是男兒郎，又不是女嬌娥",
+      "originalLang": "zh",
+      "theme": "我到底是誰",
+      "tags": [
+        "自我認同",
+        "面對挫折",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "resilience",
+        "reality"
+      ],
+      "source": "《霸王別姬》小豆子背〈思凡〉唱詞時反覆唱錯",
+      "scene": "被要求唱出「我本是女嬌娥」的小豆子，一次又一次唱成原本的自己，因此挨打。",
+      "reflection": "被環境要求改口的時候，身體常常比意志誠實；一個人反覆「說錯」的地方，往往正是他還沒願意放棄的自己。",
+      "spoiler": "童年段落",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.bella.tw/articles/movies&culture/34450",
+        "https://fashion.ettoday.net/news/1337849"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "fg-forrest-chocolate",
       "type": "movie",
       "work": "阿甘正傳",
@@ -2857,6 +4651,142 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "fg-stupid-is-as-stupid-does",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "阿甘",
+      "speakerRole": "character",
+      "adaptedQuote": "笨不笨要看做了什麼——別人怎麼定義你不重要，你做出來的事才是你。",
+      "originalQuote": "Stupid is as stupid does.",
+      "originalLang": "en",
+      "theme": "行為定義你是誰",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality"
+      ],
+      "source": "《阿甘正傳》阿甘回應別人問他是不是笨蛋",
+      "scene": "被問「你是笨蛋嗎」，阿甘用母親教他的這句話回答。",
+      "reflection": "被貼標籤時最有力的回應不是辯解，是把事情做完；長期來看，紀錄比評價可信得多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fg-know-what-love-is",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "阿甘",
+      "speakerRole": "character",
+      "adaptedQuote": "我不是個聰明人，但我知道什麼是愛。",
+      "originalQuote": "I'm not a smart man, but I know what love is.",
+      "originalLang": "en",
+      "theme": "不聰明也懂愛",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "identity"
+      ],
+      "source": "《阿甘正傳》阿甘對珍妮所說",
+      "scene": "阿甘向珍妮求婚被婉拒後，說出他唯一確定的事。",
+      "reflection": "愛不是需要理解力才能執行的能力；很多把關係搞砸的人都很聰明，只是把聰明用在計算而不是在場。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fg-put-the-past-behind-you",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "阿甘",
+      "speakerRole": "character",
+      "adaptedQuote": "媽媽總說，你得先把過去放到身後，才有辦法往前走。",
+      "originalQuote": "My Mama always said you've got to put the past behind you before you can move on.",
+      "originalLang": "en",
+      "theme": "先放下才走得動",
+      "tags": [
+        "放下與告別",
+        "重新開始",
+        "家人"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "restart",
+        "family"
+      ],
+      "source": "《阿甘正傳》阿甘的旁白",
+      "scene": "阿甘解釋自己為什麼開始漫無目的地一直跑。",
+      "reflection": "「放到身後」不是忘記，是不再讓它決定你今天往哪走；帶著它走跟被它牽著走，差別在誰在決定方向。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fg-jenny-just-run",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "珍妮",
+      "speakerRole": "character",
+      "adaptedQuote": "答應我，如果哪天你有麻煩，別逞強。你就跑，聽到沒有？就跑掉。",
+      "originalQuote": "Just if you're ever in trouble, don't be brave. You just run, OK? Just run away.",
+      "originalLang": "en",
+      "theme": "別逞強，跑就對了",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "courage",
+        "choice",
+        "love"
+      ],
+      "source": "《阿甘正傳》珍妮在阿甘出發前的叮嚀",
+      "scene": "珍妮知道阿甘要去越南，特地要他答應這件事。",
+      "reflection": "把「勇敢」當成唯一正解，會讓人把撤退讀成失敗；真正在乎你的人叮嚀的往往不是加油，是不要硬撐。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "gh-sean-fault",
       "type": "movie",
       "work": "心靈捕手",
@@ -2885,6 +4815,111 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "gh-sean-bad-times",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・麥奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "你會遇到難熬的日子，但那些日子總會把你叫醒，讓你看見一直沒在注意的那些好東西。",
+      "originalQuote": "You'll have bad times, but it'll always wake you up to the good stuff you weren't paying attention to.",
+      "originalLang": "en",
+      "theme": "壞日子的用途",
+      "tags": [
+        "面對挫折",
+        "活在當下",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present",
+        "hope"
+      ],
+      "source": "《心靈捕手》尚恩對威爾談人生",
+      "scene": "尚恩談自己與亡妻的婚姻，並不美化其中的難熬。",
+      "reflection": "順的時候人不會盤點自己擁有什麼；難的時候被逼著盤點，才發現清單比想像中長。這不是安慰，是注意力的分配問題。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Good_Will_Hunting",
+        "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "gh-sean-imperfections",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・麥奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "大家把那些叫做缺點，其實不是——那才是好東西，那是你選擇了誰的證據。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "缺點才是好東西",
+      "tags": [
+        "愛與陪伴",
+        "自我認同",
+        "家人"
+      ],
+      "tagSlugs": [
+        "love",
+        "identity",
+        "family"
+      ],
+      "source": "《心靈捕手》尚恩談亡妻的怪癖",
+      "scene": "尚恩笑著回憶妻子放屁把自己吵醒的往事，說那才是他最想念的部分。",
+      "reflection": "被列在條件清單上的東西通常換得掉，記得的卻總是清單以外的細節；長期關係不是找到最符合條件的人，是不介意對方那幾個不符合的地方。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Good_Will_Hunting",
+        "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "gh-sean-had-to-see-about-a-girl",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・麥奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "我得去見一個女孩——有些場合你錯過就永遠沒了，而它值得。",
+      "originalQuote": "I had to see about a girl.",
+      "originalLang": "en",
+      "theme": "值得錯過的那場比賽",
+      "tags": [
+        "愛與陪伴",
+        "選擇與代價",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "love",
+        "choice",
+        "present"
+      ],
+      "source": "《心靈捕手》尚恩談 1975 年紅襪隊世界大賽第六戰",
+      "scene": "尚恩說自己有那場經典賽事的票卻沒去，因為那天他遇見了後來的妻子。",
+      "reflection": "人生真正的取捨很少發生在兩個大目標之間，多半是一個明確的機會對上一個說不清楚的直覺；事後會記得的往往是後者。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Good_Will_Hunting",
+        "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "ic-cobb-virus",
@@ -3381,6 +5416,144 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ia-i-want-to-be-a-good-person",
+      "type": "movie",
+      "work": "無間道",
+      "workSlug": "infernal-affairs",
+      "series": "無間道系列",
+      "year": 2002,
+      "speaker": "劉建明",
+      "speakerRole": "character",
+      "adaptedQuote": "我只想當好人——但想不想，跟還來不來得及，是兩件事。",
+      "originalQuote": "我只想當好人",
+      "originalLang": "zh",
+      "theme": "來不及回頭的人",
+      "tags": [
+        "自我認同",
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice",
+        "reality"
+      ],
+      "source": "《無間道》天台對峙",
+      "scene": "臥底在警隊多年的劉建明，在天台上對陳永仁說出自己真正的願望。",
+      "reflection": "身分不是某天決定的，是每天一點點累積成的；等到想換個活法時，攔住你的通常不是決心不夠，是前面那幾年已經替你決定好了。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E6%97%A0%E9%97%B4%E9%81%93",
+        "https://wireless80211.wordpress.com/2009/06/11/%E7%84%A1%E9%96%93%E9%81%93-%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ia-what-goes-around",
+      "type": "movie",
+      "work": "無間道",
+      "workSlug": "infernal-affairs",
+      "series": "無間道系列",
+      "year": 2002,
+      "speaker": "韓琛",
+      "speakerRole": "character",
+      "adaptedQuote": "出來混的，總是要還的。",
+      "originalQuote": "出來混的，總是要還的",
+      "originalLang": "zh",
+      "theme": "遲早要還",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "《無間道》韓琛的口頭禪",
+      "scene": "黑道大佬韓琛用這句話總結這一行的規矩。",
+      "reflection": "很多代價不是不用付，只是延後入帳；用「這次應該沒事」買來的方便，通常會在最不方便的時候一起結算。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E6%97%A0%E9%97%B4%E9%81%93",
+        "https://wireless80211.wordpress.com/2009/06/11/%E7%84%A1%E9%96%93%E9%81%93-%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ia-three-more-years",
+      "type": "movie",
+      "work": "無間道",
+      "workSlug": "infernal-affairs",
+      "series": "無間道系列",
+      "year": 2002,
+      "speaker": "陳永仁",
+      "speakerRole": "character",
+      "adaptedQuote": "明明說好三年，三年之後又三年，三年之後又三年，就快十年了，老大！",
+      "originalQuote": "明明說好三年，三年之後又三年，三年之後又三年，就快十年了，老大",
+      "originalLang": "zh",
+      "theme": "一直被延後的那一天",
+      "tags": [
+        "職場與專業",
+        "面對挫折",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "work",
+        "resilience",
+        "identity"
+      ],
+      "source": "《無間道》陳永仁向黃志誠抗議",
+      "scene": "臥底在黑道十年、身分無法歸位的陳永仁，終於在上司面前爆發。",
+      "reflection": "「再撐一下就好」是最常見的拖延話術，用在自己身上時特別有效；如果一個期限已經被延過兩次，第三次要問的不是還能不能撐，是這個期限到底存不存在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E6%97%A0%E9%97%B4%E9%81%93",
+        "https://wireless80211.wordpress.com/2009/06/11/%E7%84%A1%E9%96%93%E9%81%93-%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ia-sorry-im-a-cop",
+      "type": "movie",
+      "work": "無間道",
+      "workSlug": "infernal-affairs",
+      "series": "無間道系列",
+      "year": 2002,
+      "speaker": "陳永仁",
+      "speakerRole": "character",
+      "adaptedQuote": "對不起，我是警察。",
+      "originalQuote": "對不起，我是警察",
+      "originalLang": "zh",
+      "theme": "終於能說出自己是誰",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "choice"
+      ],
+      "source": "《無間道》電梯場",
+      "scene": "潛伏多年的陳永仁在電梯裡，第一次也是最後一次亮出真正的身分。",
+      "reflection": "能光明正大說出自己是誰，是一種被嚴重低估的自由；有些人一輩子的努力，只是為了讓那句話說出口的時候不用付代價。",
+      "spoiler": "片尾／角色結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E6%97%A0%E9%97%B4%E9%81%93",
+        "https://wireless80211.wordpress.com/2009/06/11/%E7%84%A1%E9%96%93%E9%81%93-%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD/"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "is-cooper-pioneer",
@@ -3939,6 +6112,41 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "life-is-beautiful-my-fathers-gift",
+      "type": "movie",
+      "work": "美麗人生",
+      "workSlug": "life-is-beautiful",
+      "series": null,
+      "year": 1997,
+      "speaker": "喬舒亞",
+      "speakerRole": "character",
+      "adaptedQuote": "這是我的故事。這是我父親做出的犧牲。這是他留給我的禮物。",
+      "originalQuote": "This is my story. This is the sacrifice my father made. This was his gift to me.",
+      "originalLang": "it",
+      "theme": "父親留下的禮物",
+      "tags": [
+        "家人",
+        "愛與陪伴",
+        "希望"
+      ],
+      "tagSlugs": [
+        "family",
+        "love",
+        "hope"
+      ],
+      "source": "《美麗人生》成年喬舒亞的片尾旁白",
+      "scene": "長大後的喬舒亞回望父親在集中營裡替他編造的那場遊戲。",
+      "reflection": "保護不是把現實蓋起來，是在現實裡替對方留一個還能長大的空間；父母能給的東西裡，「你曾經被好好保護過」的記憶大概是最耐用的一項。",
+      "spoiler": "片尾",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0118799/quotes/",
+        "https://www.shmoop.com/study-guides/life-is-beautiful/ending.html"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "oppenheimer-creator",
       "type": "movie",
       "work": "奧本海默",
@@ -4229,6 +6437,184 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "parasite-no-plan-never-fails",
+      "type": "movie",
+      "work": "寄生上流",
+      "workSlug": "parasite",
+      "series": null,
+      "year": 2019,
+      "speaker": "金基澤",
+      "speakerRole": "character",
+      "adaptedQuote": "你知道什麼樣的計畫絕對不會失敗嗎？就是沒有計畫。人生本來就沒辦法照著計畫走，那樣的話發生什麼事都無所謂了。",
+      "originalQuote": "你知道人生什麼計劃不會失敗嗎？就是沒有計劃。",
+      "originalLang": "ko",
+      "theme": "不計畫就不會失望",
+      "tags": [
+        "人性與現實",
+        "選擇與代價",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice",
+        "resilience"
+      ],
+      "source": "《寄生上流》基澤對兒子基宇所說",
+      "scene": "計畫全盤崩潰後，父親在避難的體育館裡對兒子說出他的人生哲學。",
+      "reflection": "這不是灑脫，是被現實打到不敢再期待；能繼續做計畫，其實是一種需要底氣支撐的奢侈。看見有人不再計畫，值得多問一句他經歷過什麼。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://fashion.ettoday.net/news/1642103",
+        "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/432620/",
+        "https://arielhsu.tw/parasite-quotes-2019/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "parasite-money-is-an-iron",
+      "type": "movie",
+      "work": "寄生上流",
+      "workSlug": "parasite",
+      "series": null,
+      "year": 2019,
+      "speaker": "忠淑",
+      "speakerRole": "character",
+      "adaptedQuote": "錢就是熨斗，把一切都燙平了。",
+      "originalQuote": "錢就是熨斗，把一切都燙平了",
+      "originalLang": "ko",
+      "theme": "錢燙平了皺褶",
+      "tags": [
+        "人性與現實",
+        "選擇與代價",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice",
+        "work"
+      ],
+      "source": "《寄生上流》忠淑談有錢人為什麼看起來那麼好",
+      "scene": "一家人在豪宅裡放鬆時，母親忠淑對「他們人真好」這句話提出修正。",
+      "reflection": "很多被誇成人品的東西，其實是餘裕；不是有錢人比較善良，是善良在沒有餘裕的時候特別難維持。要求別人有教養前，先看他手上還剩多少。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://fashion.ettoday.net/news/1642103",
+        "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/432620/",
+        "https://arielhsu.tw/parasite-quotes-2019/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "parasite-rich-therefore-nice",
+      "type": "movie",
+      "work": "寄生上流",
+      "workSlug": "parasite",
+      "series": null,
+      "year": 2019,
+      "speaker": "忠淑",
+      "speakerRole": "character",
+      "adaptedQuote": "不是有錢又善良，是有錢所以善良。我要是有錢，我也會很善良。",
+      "originalQuote": "有錢所以善良。有錢的話，我也會很善良。",
+      "originalLang": "ko",
+      "theme": "善良的價格",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity",
+        "choice"
+      ],
+      "source": "《寄生上流》忠淑對丈夫基澤所說",
+      "scene": "基澤稱讚朴社長太太人很好，忠淑立刻把因果關係倒過來說。",
+      "reflection": "把別人的從容當成修養來羨慕，會讓人默默責怪自己不夠好；先看清條件的差距，才不會把結構問題誤讀成人格問題。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://fashion.ettoday.net/news/1642103",
+        "https://www.hk01.com/%E9%9B%BB%E5%BD%B1/432620/",
+        "https://arielhsu.tw/parasite-quotes-2019/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "soul-fish-and-the-ocean",
+      "type": "movie",
+      "work": "靈魂急轉彎",
+      "workSlug": "soul",
+      "series": "皮克斯",
+      "year": 2020,
+      "speaker": "桃樂絲・威廉斯",
+      "speakerRole": "character",
+      "adaptedQuote": "小魚說牠在找一個叫「海洋」的東西。老魚說：你現在就在海洋裡啊。小魚說：這裡？這裡是水，我要的是海洋。",
+      "originalQuote": "I heard this story about a fish. He swims up to this older fish and says, 'I'm trying to find this thing they call the ocean.' 'The ocean?' says the older fish. 'That's what you're in right now.' 'This?' says the young fish. 'This is water. What I want is the ocean.'",
+      "originalLang": "en",
+      "theme": "你已經在海裡了",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "reality"
+      ],
+      "source": "《靈魂急轉彎》桃樂絲在演出結束後對喬所說",
+      "scene": "喬終於站上夢寐以求的舞台，卻在散場後感到空虛，前輩用這個故事回應他。",
+      "reflection": "把「真正的人生」設定在某個還沒到達的地方，會讓已經在過的日子全部降格成準備期；很多空虛不是因為得不到，是因為得到了才發現自己一直沒在場。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2948372/quotes/",
+        "https://en.wikipedia.org/wiki/Soul_(2020_film)"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "soul-we-dont-assign-purposes",
+      "type": "movie",
+      "work": "靈魂急轉彎",
+      "workSlug": "soul",
+      "series": "皮克斯",
+      "year": 2020,
+      "speaker": "傑瑞",
+      "speakerRole": "character",
+      "adaptedQuote": "我們不分配人生目的。你這個想法是哪來的？",
+      "originalQuote": "We don't assign purposes. Where did you get that idea?",
+      "originalLang": "en",
+      "theme": "沒有人發給你目的",
+      "tags": [
+        "自我認同",
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream",
+        "choice"
+      ],
+      "source": "《靈魂急轉彎》生之來處的輔導員傑瑞回答喬",
+      "scene": "喬堅信每個靈魂的火花就是他注定要做的事，傑瑞糾正了他。",
+      "reflection": "「找到天命」的說法把人生變成一道有標準答案的題目，找不到就等於失敗；但火花可能只是讓你想活下去的東西，不必然是你的職業。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2948372/quotes/",
+        "https://en.wikipedia.org/wiki/Soul_(2020_film)"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "dk-bane-darkness",
@@ -5493,6 +7879,181 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "sr-red-institutionalized",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "瑞德",
+      "speakerRole": "character",
+      "adaptedQuote": "這些牆很妙。一開始你恨它，後來你習慣它，時間夠久之後，你會變成依賴它。這就叫體制化。",
+      "originalQuote": "These walls are funny. First you hate 'em, then you get used to 'em. Enough time passes, you get so you depend on them. That's institutionalized.",
+      "originalLang": "en",
+      "theme": "被體制馴養",
+      "tags": [
+        "職場與專業",
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality",
+        "identity"
+      ],
+      "source": "《刺激1995》瑞德解釋布魯克斯為什麼出獄後活不下去",
+      "scene": "老布魯克斯在獄中待了五十年，假釋後反而無法適應外面的世界，瑞德向獄友說明原因。",
+      "reflection": "待久了會依賴的不只是監獄。抱怨一個地方很久卻始終沒走，有時不是因為走不了，是因為已經不知道牆外要怎麼站。",
+      "spoiler": "布魯克斯支線",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0111161/quotes/",
+        "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "sr-red-what-they-take",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "瑞德",
+      "speakerRole": "character",
+      "adaptedQuote": "他們判你在這裡過完一生，而他們拿走的正好就是那個——你人生裡真正算數的那部分。",
+      "originalQuote": "They send you here for life, and that's exactly what they take. The part that counts, anyway.",
+      "originalLang": "en",
+      "theme": "被拿走的那部分",
+      "tags": [
+        "選擇與代價",
+        "人性與現實",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality",
+        "resilience"
+      ],
+      "source": "《刺激1995》瑞德的旁白",
+      "scene": "瑞德說明長期監禁真正奪走的東西不是時間，而是人身上某種更根本的能力。",
+      "reflection": "長期消耗人的環境很少一次拿走什麼，它拿的是你對可能性的想像力；等你察覺的時候，會發現連想離開都想不太動了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0111161/quotes/",
+        "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "sr-red-birds-not-caged",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "瑞德",
+      "speakerRole": "character",
+      "adaptedQuote": "我得提醒自己，有些鳥是關不住的，牠們的羽毛太亮了。牠飛走的時候，你心裡明白關住牠本來就是罪過的那部分，是會為牠高興的。",
+      "originalQuote": "I have to remind myself that some birds aren't meant to be caged. Their feathers are just too bright.",
+      "originalLang": "en",
+      "theme": "關不住的鳥",
+      "tags": [
+        "放下與告別",
+        "友情與信任",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "friendship",
+        "hope"
+      ],
+      "source": "《刺激1995》瑞德在安迪越獄後的旁白",
+      "scene": "安迪離開之後，瑞德一邊想念他，一邊替他高興。",
+      "reflection": "真心為別人的離開高興，跟捨不得可以同時存在；成熟的關係不是留住對方，是能承受他往更亮的地方去。",
+      "spoiler": "安迪越獄後",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0111161/quotes/",
+        "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "social-network-not-because-youre-a-nerd",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "艾莉卡・阿爾布萊特",
+      "speakerRole": "character",
+      "adaptedQuote": "你大概會變成一個非常成功的電腦人。但你這輩子都會以為女生不喜歡你是因為你是書呆子。我要你知道，那不是真的——是因為你很機車。",
+      "originalQuote": "You are probably going to be a very successful computer person. But you're going to go through life thinking that girls don't like you because you're a nerd. And I want you to know, from the bottom of my heart, that that won't be true. It'll be because you're an asshole.",
+      "originalLang": "en",
+      "theme": "問題不在你以為的地方",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity",
+        "friendship"
+      ],
+      "source": "《社群網戰》開場酒吧分手場",
+      "scene": "全片第一場戲，艾莉卡在提分手時，替馬克把病因診斷清楚。",
+      "reflection": "把挫折歸因到一個改不了的特質上，其實是一種保護——那樣就不用檢討真正能改的部分。聽起來刺耳的診斷，通常比自己給的版本準。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt1285016/quotes/",
+        "https://www.gradesaver.com/the-social-network/study-guide/quotes"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "social-network-trying-so-hard-to-be",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "瑪莉蓮・戴普",
+      "speakerRole": "character",
+      "adaptedQuote": "你不是個機車的人。你只是很努力想變成那樣。",
+      "originalQuote": "You're not an asshole. You're just trying so hard to be.",
+      "originalLang": "en",
+      "theme": "把自己演成那種人",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality",
+        "friendship"
+      ],
+      "source": "《社群網戰》片尾律師對馬克所說",
+      "scene": "訴訟結束後，年輕律師在會議室裡對獨自留下的馬克說了這句話。",
+      "reflection": "為了在某個環境活下去而裝出來的樣子，裝久了會變成真的；偶爾值得問自己，現在這副樣子是哪一年、為了應付誰才開始的。",
+      "spoiler": "片尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt1285016/quotes/",
+        "https://www.gradesaver.com/the-social-network/study-guide/quotes"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "tm-truman-goodbye",
       "type": "movie",
       "work": "楚門的世界",
@@ -5519,6 +8080,144 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "tm-christof-accept-reality",
+      "type": "movie",
+      "work": "楚門的世界",
+      "workSlug": "the-truman-show",
+      "series": null,
+      "year": 1998,
+      "speaker": "克里斯多福",
+      "speakerRole": "character",
+      "adaptedQuote": "我們會接受眼前被呈現給我們的那個世界，就當它是真實。",
+      "originalQuote": "We accept the reality of the world with which we're presented.",
+      "originalLang": "en",
+      "theme": "被呈現的就當成真的",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity",
+        "choice"
+      ],
+      "source": "《楚門的世界》製作人克里斯多福接受訪問",
+      "scene": "被問到楚門為何從沒發現真相，節目製作人給出他的解釋。",
+      "reflection": "演算法、同溫層、公司內部說法都在做同一件事：先決定你看得到什麼。要跳出來，得先養成問「這是全部嗎」的習慣。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0120382/quotes/",
+        "https://screenrant.com/best-quotes-truman-show/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "tm-truman-no-camera-in-my-head",
+      "type": "movie",
+      "work": "楚門的世界",
+      "workSlug": "the-truman-show",
+      "series": null,
+      "year": 1998,
+      "speaker": "楚門・伯班克",
+      "speakerRole": "character",
+      "adaptedQuote": "你從來沒有在我腦袋裡裝過攝影機。",
+      "originalQuote": "You never had a camera in my head!",
+      "originalLang": "en",
+      "theme": "你不擁有我的內在",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "reality"
+      ],
+      "source": "《楚門的世界》楚門在片尾與克里斯多福對話",
+      "scene": "克里斯多福說自己比誰都了解楚門，楚門用這句話反駁。",
+      "reflection": "把你的一切都看在眼裡的人，還是不等於懂你；被觀察、被評分、被記錄的時候，唯一沒有交出去的是你怎麼理解自己。",
+      "spoiler": "片尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0120382/quotes/",
+        "https://screenrant.com/best-quotes-truman-show/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "wolf-bullshit-story",
+      "type": "movie",
+      "work": "華爾街之狼",
+      "workSlug": "the-wolf-of-wall-street",
+      "series": "馬丁・史柯西斯",
+      "year": 2013,
+      "speaker": "喬丹・貝爾福",
+      "speakerRole": "character",
+      "adaptedQuote": "擋在你和目標之間的唯一東西，就是你一直對自己說的那套「我為什麼做不到」的鬼話。",
+      "originalQuote": "The only thing standing between you and your goal is the bullshit story you keep telling yourself as to why you can't achieve it.",
+      "originalLang": "en",
+      "theme": "自己給自己的藉口",
+      "tags": [
+        "夢想與初心",
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "dream",
+        "identity",
+        "reality"
+      ],
+      "source": "《華爾街之狼》喬丹・貝爾福的激勵演說",
+      "scene": "貝爾福站上講台，對業務團隊喊出他最有名的一段話。",
+      "reflection": "這句話本身沒錯，錯的是它出自一個最後靠詐騙達標的人。把「別找藉口」推到極致，就會變成「不要問手段」；動力可以拿走，那套倫理留在原地就好。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://screenrant.com/the-wolf-of-wall-street-best-jordan-belfort-quotes/",
+        "https://www.shortform.com/blog/the-wolf-of-wall-street-quotes/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "wolf-sell-me-this-pen",
+      "type": "movie",
+      "work": "華爾街之狼",
+      "workSlug": "the-wolf-of-wall-street",
+      "series": "馬丁・史柯西斯",
+      "year": 2013,
+      "speaker": "喬丹・貝爾福",
+      "speakerRole": "character",
+      "adaptedQuote": "把這支筆賣給我。",
+      "originalQuote": "Sell me this pen.",
+      "originalLang": "en",
+      "theme": "先創造需求",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《華爾街之狼》貝爾福測試業務員的經典題目",
+      "scene": "貝爾福把筆遞出去，看對方是介紹產品，還是先製造出「你需要它」的情境。",
+      "reflection": "會回答的人不講筆的規格，而是先請你簽個名——需求多半不是被發現的，是被設計出來的。這在銷售上很有用，也正是它需要一條底線的原因。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://screenrant.com/the-wolf-of-wall-street-best-jordan-belfort-quotes/",
+        "https://www.shortform.com/blog/the-wolf-of-wall-street-quotes/"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "ts-andy-woody",
@@ -5663,6 +8362,181 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "whiplash-good-job-is-harmful",
+      "type": "movie",
+      "work": "爆裂鼓手",
+      "workSlug": "whiplash",
+      "series": null,
+      "year": 2014,
+      "speaker": "佛萊契",
+      "speakerRole": "character",
+      "adaptedQuote": "英文裡沒有比「做得好」更有害的兩個字了。",
+      "originalQuote": "There are no two words in the English language more harmful than 'good job'.",
+      "originalLang": "en",
+      "theme": "稱讚的副作用",
+      "tags": [
+        "職場與專業",
+        "努力與成長",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth",
+        "reality"
+      ],
+      "source": "《爆裂鼓手》佛萊契解釋自己的教學信條",
+      "scene": "被質疑教法太過火的佛萊契，說出他為什麼從不稱讚學生。",
+      "reflection": "他有一半是對的：太早蓋章確實會讓人停下來。但整部片也證明了另一半——用羞辱換來的高標，會連帶把人對這件事的愛一起拆掉。要標準，不必要恐懼。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2582802/quotes/",
+        "https://tvtropes.org/pmwiki/pmwiki.php/Quotes/Whiplash2014"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "whiplash-next-charlie-parker",
+      "type": "movie",
+      "work": "爆裂鼓手",
+      "workSlug": "whiplash",
+      "series": null,
+      "year": 2014,
+      "speaker": "佛萊契",
+      "speakerRole": "character",
+      "adaptedQuote": "不會的。因為下一個查理・帕克，是絕對不會被打擊到放棄的。",
+      "originalQuote": "No, man, no. Because the next Charlie Parker would never be discouraged.",
+      "originalLang": "en",
+      "theme": "倖存者偏誤的信條",
+      "tags": [
+        "人性與現實",
+        "領導與責任",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "reality",
+        "leadership",
+        "resilience"
+      ],
+      "source": "《爆裂鼓手》佛萊契回應「你會不會逼走下一個天才」",
+      "scene": "安德魯質疑這種教法可能扼殺天才，佛萊契用這句話當作免責聲明。",
+      "reflection": "這是一句完美的自我豁免——撐下來的證明他對，被壓垮的自動不算數。帶人的時候值得警惕：任何無法被反證的信條，通常是在保護說的人，不是在保護被帶的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2582802/quotes/",
+        "https://tvtropes.org/pmwiki/pmwiki.php/Quotes/Whiplash2014"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "yiyi-only-half-the-truth",
+      "type": "movie",
+      "work": "一一",
+      "workSlug": "yi-yi",
+      "series": "楊德昌",
+      "year": 2000,
+      "speaker": "洋洋",
+      "speakerRole": "character",
+      "adaptedQuote": "爸比，我們是不是只能知道一半的事情呢？",
+      "originalQuote": "爸比，我們是不是只能知道一半的事情呢？",
+      "originalLang": "zh",
+      "theme": "我們只知道一半",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "家人"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity",
+        "family"
+      ],
+      "source": "《一一》洋洋向父親 NJ 提問",
+      "scene": "八歲的洋洋在飯桌上，問出全片最核心的問題。",
+      "reflection": "多數爭執不是誰對誰錯，是兩個人各拿著一半在對帳；先承認自己只看得到一半，比爭贏有用得多。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.readformore.com/%E7%94%9F%E6%B4%BB%EF%BC%8E%E6%97%A5%E5%B8%B8/%E9%9B%BB%E5%BD%B1%E9%96%B1%E8%AE%80%EF%BD%9C%E4%BA%BA%E7%94%9F%E5%8F%AA%E8%83%BD%E7%9C%8B%E5%88%B0%E4%B8%80%E5%8D%8A%EF%BC%9F%E6%A5%8A%E5%BE%B7%E6%98%8C%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%95%9F%E7%A4%BA%EF%BC%9A%E6%8F%9B%E5%80%8B%E8%A7%92%E5%BA%A6%E7%9C%8B%E4%B8%96%E7%95%8C-8427",
+        "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "yiyi-cant-see-behind",
+      "type": "movie",
+      "work": "一一",
+      "workSlug": "yi-yi",
+      "series": "楊德昌",
+      "year": 2000,
+      "speaker": "洋洋",
+      "speakerRole": "character",
+      "adaptedQuote": "我只能看到前面，看不到後面，這樣不是就有一半的事情看不到了嗎？",
+      "originalQuote": "我只能看到前面，看不到後面，這樣不是就有一半的事情看不到了嗎？",
+      "originalLang": "zh",
+      "theme": "看不到的那一半",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity",
+        "love"
+      ],
+      "source": "《一一》洋洋解釋他為什麼拍別人的後腦杓",
+      "scene": "洋洋開始用相機拍下所有人的後腦杓，然後把照片送給他們。",
+      "reflection": "每個人都有自己看不到的那一面，而那一面通常只有旁人看得見；願意告訴你的人不多，願意聽的人更少。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.readformore.com/%E7%94%9F%E6%B4%BB%EF%BC%8E%E6%97%A5%E5%B8%B8/%E9%9B%BB%E5%BD%B1%E9%96%B1%E8%AE%80%EF%BD%9C%E4%BA%BA%E7%94%9F%E5%8F%AA%E8%83%BD%E7%9C%8B%E5%88%B0%E4%B8%80%E5%8D%8A%EF%BC%9F%E6%A5%8A%E5%BE%B7%E6%98%8C%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%95%9F%E7%A4%BA%EF%BC%9A%E6%8F%9B%E5%80%8B%E8%A7%92%E5%BA%A6%E7%9C%8B%E4%B8%96%E7%95%8C-8427",
+        "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "yiyi-live-it-again",
+      "type": "movie",
+      "work": "一一",
+      "workSlug": "yi-yi",
+      "series": "楊德昌",
+      "year": 2000,
+      "speaker": "NJ",
+      "speakerRole": "character",
+      "adaptedQuote": "本來以為，我要是再活一次的話，也許會有什麼不一樣。結果，還是差不多，沒什麼不同。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "重來一次也差不多",
+      "tags": [
+        "放下與告別",
+        "人性與現實",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "reality",
+        "restart"
+      ],
+      "source": "《一一》NJ 在日本重逢初戀之後",
+      "scene": "NJ 與三十年前分手的初戀情人在東京重走一遍當年的路，回來之後這樣總結。",
+      "reflection": "把遺憾寄託在「如果當初」上，其實是把現在的責任外包給過去；發現重來也一樣，反而是能開始好好過現在的起點。",
+      "spoiler": "日本段落",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.readformore.com/%E7%94%9F%E6%B4%BB%EF%BC%8E%E6%97%A5%E5%B8%B8/%E9%9B%BB%E5%BD%B1%E9%96%B1%E8%AE%80%EF%BD%9C%E4%BA%BA%E7%94%9F%E5%8F%AA%E8%83%BD%E7%9C%8B%E5%88%B0%E4%B8%80%E5%8D%8A%EF%BC%9F%E6%A5%8A%E5%BE%B7%E6%98%8C%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%95%9F%E7%A4%BA%EF%BC%9A%E6%8F%9B%E5%80%8B%E8%A7%92%E5%BA%A6%E7%9C%8B%E4%B8%96%E7%95%8C-8427",
+        "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "b-axe-negotiation",
@@ -6279,6 +9153,1066 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "jensen-run-dont-walk",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "記住，你要嘛是為了獵食而奔跑，要嘛是為了不被獵食而奔跑——分不清楚的人，才會用走的。",
+      "originalQuote": "Remember, either you're running for food, or you are running from being food.",
+      "originalLang": "en",
+      "theme": "跑起來的兩種理由",
+      "tags": [
+        "職場與專業",
+        "努力與成長",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth",
+        "reality"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》",
+      "scene": "黃仁勳以「Run, don't walk」作為給畢業生的最後叮嚀，說明無論身處哪個位置，都得跑起來。",
+      "reflection": "把危機感當唯一燃料會燒壞自己，但完全沒有也很危險；比較健康的版本是知道自己現在是哪一種奔跑，然後承認兩種都需要休息。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230",
+        "https://www.youtube.com/watch?v=_sftvrqIfIU"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-humility-ask-for-help",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "面對自己犯的錯，並且謙卑地開口求助——救了 NVIDIA 的是這兩件事，而它們對聰明又成功的人最難。",
+      "originalQuote": "Confronting our mistake and with humility asking for help, save NVIDIA. These traits are the hardest for the brightest and most successful like yourself.",
+      "originalLang": "en",
+      "theme": "承認錯誤與開口求助",
+      "tags": [
+        "領導與責任",
+        "職場與專業",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "work",
+        "identity"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》第二個故事",
+      "scene": "黃仁勳回顧 NVIDIA 早期在繪圖架構上走錯路、幾乎倒閉，最後靠承認錯誤並向外求援活下來。",
+      "reflection": "越被當成能解決問題的人，越容易把求助讀成失格；但求助真正的成本只是面子，硬撐的成本是整件事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-strategic-retreat",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "有策略地撤退、犧牲、決定什麼不要做——這難道不正是成功的核心嗎？",
+      "originalQuote": "Yet, strategic retreat, sacrifice, deciding what to give up, is that a core, the very core of success?",
+      "originalLang": "en",
+      "theme": "決定不做什麼",
+      "tags": [
+        "選擇與代價",
+        "領導與責任",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership",
+        "work"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》第三個故事",
+      "scene": "黃仁勳談 NVIDIA 主動退出當時獲利豐厚的手機晶片市場，把資源集中到還沒有市場的 CUDA 與 AI 運算。",
+      "reflection": "放棄之所以難，是因為它要你當著所有人的面承認先前的投入不會回來了；但策略之所以是策略，正是因為它包含不做的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-endure-pain-for-dreams",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "為了讓夢想成真，你會需要承受那些必要的痛苦與磨難。",
+      "originalQuote": "You will endure pain and suffering needed to realize your dreams.",
+      "originalLang": "en",
+      "theme": "夢想的必要成本",
+      "tags": [
+        "夢想與初心",
+        "面對挫折",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "dream",
+        "resilience",
+        "choice"
+      ],
+      "source": "《台灣大學 2023 畢業典禮演講》",
+      "scene": "黃仁勳提醒畢業生，追求願景的路上不會只有榮耀，一定會伴隨代價。",
+      "reflection": "先把痛苦算進預算，遇到的時候才不會誤判成走錯路；很多人放棄不是因為太苦，是因為以為苦代表選錯了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.businessinsider.tw/article/1230"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-greatness-from-character",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "偉大不是聰明，偉大來自品格；而品格不是從聰明人身上長出來的，是從吃過苦的人身上長出來的。",
+      "originalQuote": "Greatness is not intelligence. Greatness comes from character. And character isn't formed out of smart people, it's formed out of people who suffered.",
+      "originalLang": "en",
+      "theme": "品格由吃苦煉成",
+      "tags": [
+        "努力與成長",
+        "面對挫折",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience",
+        "identity"
+      ],
+      "source": "《史丹佛大學經濟政策研究所對談》2024",
+      "scene": "黃仁勳被問到成功的關鍵時，回答他更看重一個人吃過的苦，而不是履歷上的聰明。",
+      "reflection": "面試看得出誰聰明，看不太出誰扛得住；真正該問的不是解過什麼難題，而是撐過什麼難堪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html",
+        "https://www.startuparchive.org/p/jensen-huang-greatness-comes-from-character"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-wish-pain-and-suffering",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "我真心祝福你們——經歷足夠份量的痛苦與磨難。",
+      "originalQuote": "So for all you Stanford students, I wish upon you ample doses of pain and suffering.",
+      "originalLang": "en",
+      "theme": "祝你吃夠苦",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth",
+        "hope"
+      ],
+      "source": "《史丹佛大學經濟政策研究所對談》2024",
+      "scene": "黃仁勳在史丹佛學生面前，把「祝你順利」換成了「祝你吃到足夠的苦」。",
+      "reflection": "這不是歌頌受苦，是提醒被保護得太好的人：從沒被難倒過的人，第一次被難倒時最容易碎。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jensen-high-expectations-low-resilience",
+      "type": "person",
+      "work": "黃仁勳 公開演講選",
+      "workSlug": "jensen-huang",
+      "series": "黃仁勳",
+      "year": 2023,
+      "speaker": "黃仁勳",
+      "speakerRole": "self",
+      "adaptedQuote": "期待值很高的人，韌性通常很低；而決定結果的，偏偏是韌性。",
+      "originalQuote": "People with very high expectations have very low resilience.",
+      "originalLang": "en",
+      "theme": "期待值與韌性",
+      "tags": [
+        "面對挫折",
+        "人性與現實",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "reality",
+        "work"
+      ],
+      "source": "《史丹佛大學經濟政策研究所對談》2024",
+      "scene": "黃仁勳談到一路順遂、對自己期待極高的名校學生，反而最缺乏面對挫折的能力。",
+      "reflection": "降低期待不是認輸，是把「事情應該照我想的走」這個前提拿掉；前提拿掉之後，意外就只是意外，不再附帶一份自我否定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-rock-bottom-keeps-deeper",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "都說跌到谷底就只剩往上，但我的谷底一年比一年更深——有些低潮不會照勵志句的劇本走。",
+      "originalQuote": "有一句話說當你跌到谷底的時候你只有往上爬，但對我來講每年的谷底是愈來愈深",
+      "originalLang": "zh",
+      "theme": "沒有盡頭的低谷",
+      "tags": [
+        "面對挫折",
+        "希望",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope",
+        "reality"
+      ],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪在拿下 NBA 總冠軍後卻遲遲等不到球隊簽約，返台分享時談自由球員市場那段日子。",
+      "reflection": "承認低潮還沒到底，其實比硬喊「快過去了」更能撐；把期限拿掉之後，人反而不用每天檢查自己是不是還沒好起來。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191",
+        "https://www.youtube.com/watch?v=hWHFUHp_JZM"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-they-will-doubt-me",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我一直知道，只要別人有任何機會可以懷疑我，他們就會懷疑我。",
+      "originalQuote": "我一直都認為當有任何機會別人可以懷疑我時，他們就會懷疑我。",
+      "originalLang": "zh",
+      "theme": "被預設懷疑的位置",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality",
+        "work"
+      ],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪談從高中、哈佛到 NBA 一路被低估，即使拿過冠軍，市場仍優先懷疑他。",
+      "reflection": "有些懷疑不會因為你做出成績就消失，只會換一個理由回來；與其等它結束，不如先決定自己還要不要打。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-life-is-so-hard",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "人生好難——說出這句話不代表放棄，只代表你終於不再假裝輕鬆。",
+      "originalQuote": "人生好難！",
+      "originalLang": "zh",
+      "theme": "承認難的那一刻",
+      "tags": [
+        "面對挫折",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "identity",
+        "courage"
+      ],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪在三千人面前一度哽咽，說出這句話。",
+      "reflection": "多數人撐不住不是因為事情太難，是因為得一邊難、一邊維持沒事的樣子；能對某個人說一次真話，難度就少掉一半。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-why-give-me-all-this",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我心裡最深的問題是：既然給了我這一切，為什麼又讓我活在這麼難的處境裡？",
+      "originalQuote": "我最深的問題就是想問神，祢為什麼要給這一切，給我這一切，卻又讓我活在這麼艱難的狀況裡面？",
+      "originalLang": "zh",
+      "theme": "擁有與艱難並存",
+      "tags": [
+        "面對挫折",
+        "人性與現實",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "reality",
+        "hope"
+      ],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪談信仰與現實的落差，說出自己最難回答的那個問題。",
+      "reflection": "擁有很多和過得很難可以同時成立，這不是不知足；先接受兩者並存，才不會因為「我明明該滿足」而不敢求救。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-growth-from-biggest-failure",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "我最大的成長，全部來自我最大的挫敗——舒適圈裡長不出那些東西。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "成長長在挫敗上",
+      "tags": [
+        "努力與成長",
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience",
+        "restart"
+      ],
+      "source": "《政治大學 2018 畢業典禮演講》第一課",
+      "scene": "林書豪對畢業生談把自己推出舒適圈，並回顧生涯裡幾次重大挫敗帶來的改變。",
+      "reflection": "順利的時期會累積成績，難堪的時期才會改寫方法；如果一段時間都沒有難堪過，通常代表也沒在長。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-normal-leads-to-average",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "正常只會帶你走進平庸；要走向偉大，得有那麼一點瘋。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "一點瘋才走得遠",
+      "tags": [
+        "夢想與初心",
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "dream",
+        "courage",
+        "choice"
+      ],
+      "source": "《政治大學 2018 畢業典禮演講》第二課",
+      "scene": "林書豪談追夢需要超出常規的投入，而不是選擇最安全的路。",
+      "reflection": "瘋不是不理性，是願意為一件事付出「以旁人標準來看不划算」的代價；差別只在那件事是不是你真的要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-enjoy-the-process",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "享受不了過程的人，也享受不了衝過終點線的那一刻。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "終點的快樂來自過程",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "work"
+      ],
+      "source": "《政治大學 2018 畢業典禮演講》第三課",
+      "scene": "林書豪坦言初入 NBA 那幾年只顧著證明自己，事後才發現錯過了整段經歷。",
+      "reflection": "把快樂全部押在結果上，等於把長長的那段路都當成成本；但人生大部分時間都在路上，不在終點線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-no-such-thing-as-failure",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "世上沒有失敗這種東西。失敗只是人生想把你推往另一個方向。",
+      "originalQuote": "There is no such thing as failure. Failure is just life trying to move us in another direction.",
+      "originalLang": "en",
+      "theme": "失敗只是換方向",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "hope"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉談自己的電視網 OWN 開台後被媒體形容為徹底失敗，那段時間她每天問自己該怎麼辦。",
+      "reflection": "把失敗讀成「我不行」會讓人停在原地，讀成「這條路不通」才有下一步；重點不是安慰自己，是把注意力從評價自己移回評估路線。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/",
+        "https://www.thecrimson.com/article/2013/5/31/oprah-commencement-2013-speech/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-was-that-okay",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "訪問過三萬五千個人之後我才發現，所有人問的其實是同一件事：你有沒有聽見我？你有沒有看見我？我說的話對你來說有意義嗎？",
+      "originalQuote": "Was that okay? Did you hear me? Do you see me? Did what I said mean anything to you?",
+      "originalLang": "en",
+      "theme": "每個人都想被看見",
+      "tags": [
+        "愛與陪伴",
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "love",
+        "reality",
+        "leadership"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉說鏡頭一關，從總統到表演者都會轉頭問她同一句「剛剛那樣可以嗎？」",
+      "reflection": "帶人、當家人、當朋友，多數時候對方要的不是判斷或建議，是確認自己被接收到了；先讓人被看見，話才進得去。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/",
+        "https://singjupost.com/oprah-winfrey-speech-at-harvard-commencement-2013-full-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-down-in-the-hole",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "人還在坑裡的時候，怎麼看都像失敗——那只是因為視角還在坑底。",
+      "originalQuote": "When you're down there in the hole, it looks like failure.",
+      "originalLang": "en",
+      "theme": "身在坑底的視角",
+      "tags": [
+        "面對挫折",
+        "希望",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope",
+        "reality"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉描述低潮當下的感受，並說明那時做的判斷往往不準。",
+      "reflection": "低潮時最不該做的事，就是相信自己當下對人生下的結論；先撐著別下判斷，等視角回來再決定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://singjupost.com/oprah-winfrey-speech-at-harvard-commencement-2013-full-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-internal-gps",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "替自己養一套內建的道德與情感導航，好讓你在沒有人給答案的時候，仍知道往哪走。",
+      "originalQuote": "Develop an internal moral, emotional GPS that can tell you which way to go.",
+      "originalLang": "en",
+      "theme": "內建的方向感",
+      "tags": [
+        "自我認同",
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice",
+        "leadership"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉談人生沒有標準答案，真正能長期依靠的是自己校準過的價值判斷。",
+      "reflection": "導航是平常校準的，不是迷路那天才裝的；日常那些沒人看見的小選擇，決定了關鍵時刻你有沒有方向感。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-max-out-your-humanity",
+      "type": "person",
+      "work": "哈佛大學畢業演講",
+      "workSlug": "oprah-winfrey",
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "把你的人性用到極限——用你的能量把自己、家人與身邊的人一起撐起來。",
+      "originalQuote": "You want to max out your humanity by using your energy to lift yourself up, your family, and the people around you.",
+      "originalLang": "en",
+      "theme": "把人性用到極限",
+      "tags": [
+        "家人",
+        "愛與陪伴",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "family",
+        "love",
+        "leadership"
+      ],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉定義她心中的成功：活出身為人最真實、最高的樣子。",
+      "reflection": "衡量一份成就的方式之一，是看它有沒有讓身邊的人也往上一點；只把自己拉高的成功，撐不了太久也不太好玩。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-connect-the-dots",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "人生的點，往前看永遠連不起來；只有回頭看才會成線。所以你能做的，是先相信它們日後會連上。",
+      "originalQuote": "You can't connect the dots looking forward; you can only connect them looking backwards. So you have to trust that the dots will somehow connect in your future.",
+      "originalLang": "en",
+      "theme": "回頭才看得見的那條線",
+      "tags": [
+        "夢想與初心",
+        "希望",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "dream",
+        "hope",
+        "choice"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第一個故事：連點成線",
+      "scene": "賈伯斯談自己從大學輟學後去旁聽書法課，十年後那段看似無用的經驗成了麥金塔字型設計的基礎。",
+      "reflection": "現在做的事看不出用處，不代表它沒有位置；與其逼自己當下就證明價值，不如把它做到足夠深，讓未來有東西可以接。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish",
+        "https://www.youtube.com/watch?v=UF8uR6Z6KLc"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-getting-fired",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "當時完全看不出來，但被自己創的公司開除，後來成了發生在我身上最好的事。",
+      "originalQuote": "I didn't see it then, but it turned out that getting fired from Apple was the best thing that could have ever happened to me.",
+      "originalLang": "en",
+      "theme": "被推開之後的自由",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "work"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第二個故事：愛與失去",
+      "scene": "賈伯斯回顧 30 歲那年被逐出蘋果，之後創辦 NeXT 與皮克斯，也遇見了妻子。",
+      "reflection": "失去頭銜的當下很難不把它讀成否定，但被移出原本位置，有時才有空間做原本不敢做的事；轉機不會在被開除那天出現，它出現在你重新開始動手的那天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-love-what-you-do",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "做出好東西的唯一方法，是真心喜歡你做的事。還沒找到就繼續找，別將就。",
+      "originalQuote": "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle.",
+      "originalLang": "en",
+      "theme": "別太早將就",
+      "tags": [
+        "職場與專業",
+        "夢想與初心",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream",
+        "identity"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第二個故事：愛與失去",
+      "scene": "賈伯斯談工作會佔掉人生一大塊，唯一讓人滿意的方式是做自己認為偉大的事。",
+      "reflection": "「別將就」不是叫人隨便離職，而是提醒自己別把暫時的安排默默過成永久的答案；可以先待著，但心裡要一直留著在找的那條線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-death-best-invention",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "死亡很可能是生命最好的發明——它負責清掉舊的，好讓新的長出來。",
+      "originalQuote": "Death is very likely the single best invention of Life.",
+      "originalLang": "en",
+      "theme": "有限才逼出取捨",
+      "tags": [
+        "活在當下",
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "choice",
+        "reality"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第三個故事：關於死亡",
+      "scene": "賈伯斯在被診斷出胰臟癌、以為只剩幾個月可活之後，談死亡對他的意義。",
+      "reflection": "時間有限這件事最實際的用處，是讓排序變簡單：真正重要的事一旦被放到有限的容器裡，那些原本難以割捨的就自己掉出去了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-someone-elses-life",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "你的時間有限，別拿它去過別人的人生。",
+      "originalQuote": "Your time is limited, so don't waste it living someone else's life.",
+      "originalLang": "en",
+      "theme": "不要活成別人的版本",
+      "tags": [
+        "自我認同",
+        "選擇與代價",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice",
+        "present"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》結語",
+      "scene": "賈伯斯提醒畢業生別被教條困住，也別讓別人的意見蓋過自己心裡的聲音。",
+      "reflection": "多數人不是被逼著過別人的人生，是一路配合期待、久了忘記自己原本要什麼；定期問一次「這是我要的，還是我在達成誰的標準」，比一次大轉彎更有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-heart-and-intuition",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "拿出勇氣跟著直覺走——它其實早就知道你真正想成為什麼樣的人。",
+      "originalQuote": "Have the courage to follow your heart and intuition. They somehow already know what you truly want to become.",
+      "originalLang": "en",
+      "theme": "直覺早就知道答案",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity",
+        "dream"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》結語",
+      "scene": "賈伯斯談在雜訊與他人期待之中，最該保護的是自己心裡那個已有答案的聲音。",
+      "reflection": "直覺不是叫你別分析，是提醒你注意那個分析完仍然不安的地方；真正卡住的通常不是資訊不足，是不敢承認自己早就選好了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-stay-hungry-stay-foolish",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "保持飢餓，保持愚昧——別太快覺得自己夠了，也別太快覺得自己懂了。",
+      "originalQuote": "Stay hungry. Stay foolish.",
+      "originalLang": "en",
+      "theme": "不要太早覺得自己夠了",
+      "tags": [
+        "努力與成長",
+        "夢想與初心",
+        "希望"
+      ],
+      "tagSlugs": [
+        "growth",
+        "dream",
+        "hope"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》結語，引自《全球型錄》停刊號封底",
+      "scene": "賈伯斯以《全球型錄》最後一期封底的那句話作結，說自己一直如此期許自己，也如此期許畢業生。",
+      "reflection": "飢餓是不讓成績變成天花板，愚昧是願意在懂得多之後還敢問笨問題；資深最大的風險不是能力退步，是慢慢不好意思承認自己不會。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-stay-a-green-apple",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "我還是想當一顆青蘋果。人隨著年紀會越來越圓融、越來越好說話，但那樣就不好玩了。",
+      "originalQuote": "私はまだまだ青いリンゴでありたいと思っています。",
+      "originalLang": "ja",
+      "theme": "永遠當青蘋果",
+      "tags": [
+        "自我認同",
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream",
+        "growth"
+      ],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "安藤忠雄以青蘋果作為自己的象徵，說明他刻意不讓自己「成熟」。",
+      "reflection": "所謂成熟，有時只是不再為任何事不平；保留一點沒被磨平的部分，是讓自己還願意動手改變現狀的條件。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-heart-stays-green-for-life",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "我想要一輩子，心都保持青澀。",
+      "originalQuote": "一生涯、心が青いままでいたい。",
+      "originalLang": "ja",
+      "theme": "一生的青澀",
+      "tags": [
+        "自我認同",
+        "希望",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "hope",
+        "dream"
+      ],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "安藤忠雄談自己即使年過七十、動過大手術，仍不打算讓心境「熟成」。",
+      "reflection": "青澀的意思不是幼稚，是還在對世界有意見；一旦什麼都能理解、什麼都能接受，人就停止提出自己的版本了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-apples-must-stay-green",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "蘋果必須一直保持青色。大家都嫌一個人「怎麼還這麼青」，但我寧可青著，不想熟成。",
+      "originalQuote": "りんごはいつまでも青くなければならない。",
+      "originalLang": "ja",
+      "theme": "拒絕熟成",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality",
+        "dream"
+      ],
+      "source": "安藤忠雄〈未來への提言：青いりんごであれ〉日本經濟新聞 2017",
+      "scene": "安藤忠雄向日本社會提出建言，批評整體氛圍只顧著守成與內部積累，失去了創造的活力。",
+      "reflection": "組織的老化通常不是能力退化，是每個人都太快進入「不要惹事」模式；一個團隊裡若沒人還是青的，就沒人會提出下一個版本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.nikkei.com/article/DGXMZO21770600S7A001C1000000/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-one-step-forward",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "既然要做，就不能重複跟以前一樣的東西；沒有往前一步就不有趣了——這是我的信念。",
+      "originalQuote": "やるからには昔と同じことを繰り返すのではなく、一歩前に進まないと面白くない。それが私の信念です。",
+      "originalLang": "ja",
+      "theme": "每次都要往前一步",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work",
+        "dream"
+      ],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "安藤忠雄談自己接下每個新案子時的標準。",
+      "reflection": "熟練最大的風險是拿舊解法交差，交出去也不會被抓到；替每件重複的工作留一個「這次哪裡不一樣」，是讓經驗繼續增值而不只是重播的方法。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-hope-grasps-possibility",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "不管處境如何，只要心裡還有希望，可能性就一定抓得住。",
+      "originalQuote": "どんな状況でも心に希望があれば、可能性は必ずつかむことができるものなのです。",
+      "originalLang": "ja",
+      "theme": "希望是抓住機會的前提",
+      "tags": [
+        "希望",
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "hope",
+        "resilience",
+        "courage"
+      ],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "沒有科班背景、靠自學成為建築師的安藤忠雄，談他一路面對落選與否定時憑什麼繼續。",
+      "reflection": "希望的實際作用不是預測結果，是讓人願意繼續留在牌桌上；機會來的時候，只有還在場上的人接得到。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-13",
+  "updatedAt": "2026-08-26",
   "tag": "友情與信任",
   "slug": "friendship",
-  "count": 21,
+  "count": 34,
   "quotes": [
     {
       "id": "aot-marley-perspective",
@@ -66,6 +66,244 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "demon-slayer-answer-the-trust",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "嘴平伊之助",
+      "speakerRole": "character",
+      "adaptedQuote": "別再講什麼做不做得到那種蠢話！有人說相信你，你就只要想著怎麼回應這份相信！",
+      "originalQuote": "なれるかなれねぇかなんてくだらねぇこと言うんじゃねぇ！！ 信じると言われたならそれに応えること以外考えんじゃねぇ！！",
+      "originalLang": "ja",
+      "theme": "回應那份相信",
+      "tags": [
+        "友情與信任",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity",
+        "courage"
+      ],
+      "source": "《鬼滅之刃》伊之助對陷入自我懷疑的同伴所說",
+      "scene": "同伴反覆說自己不夠格，伊之助粗暴地把問題從「我能不能」拉回「別人已經相信我了」。",
+      "reflection": "自我懷疑很容易偽裝成謙虛，實際上是把責任丟回給還在等你的人；被信任的時候，最實際的回報方式是先動起來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-so-you-wont-be-alone",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的理由，大概是希望你在未來不會變成孤單一個人吧。",
+      "originalQuote": "君が未来で一人ぼっちにならないようにするためかな。",
+      "originalLang": "ja",
+      "theme": "替未來的人留下標記",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "letting-go",
+        "friendship"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾說明為何四處立銅像",
+      "scene": "芙莉蓮問辛美爾為什麼要在各地留下自己的銅像，他給出的真正理由不是虛榮。",
+      "reflection": "有些安排是為了自己不在場的那一天做的；真正的體貼常常沒有現場回饋，做的人也不會等到謝謝。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-wont-abandon-those-in-front-of-me",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "可是我不打算對眼前正在受困的人視而不見。",
+      "originalQuote": "でも僕は目の前で困っている人を見捨てるつもりはないよ。",
+      "originalLang": "ja",
+      "theme": "眼前的人優先",
+      "tags": [
+        "領導與責任",
+        "選擇與代價",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice",
+        "friendship"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾對艾冉所說",
+      "scene": "同伴提醒繞路救人會耽誤討伐魔王的正事，辛美爾仍選擇停下來。",
+      "reflection": "把「大局」當成不處理眼前的理由，久了會變成一種很體面的冷漠；效率之外總要留一點餘裕給不划算的事。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-feelings-need-words",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "明明心意這種東西，不說出口就傳不到啊。",
+      "originalQuote": "想いっていうのは言葉にしないと伝わらないのに。",
+      "originalLang": "ja",
+      "theme": "心意要說出口",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "family"
+      ],
+      "source": "《葬送的芙莉蓮》芙莉蓮對修塔爾克所說",
+      "scene": "芙莉蓮看著彆扭的年輕人，說出自己花了幾十年才學會的事。",
+      "reflection": "「他應該知道我的意思」是關係裡最貴的假設；說出口的成本是幾秒鐘的尷尬，不說的成本可能是幾年。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-glad-you-tried-to-know-me",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "菲倫",
+      "speakerRole": "character",
+      "adaptedQuote": "你願意試著去了解我這件事本身，就已經讓我開心得受不了了。",
+      "originalQuote": "あなたが私を知ろうとしてくれたことが、堪らなく嬉しいのです。",
+      "originalLang": "ja",
+      "theme": "被試著了解",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "identity"
+      ],
+      "source": "《葬送的芙莉蓮》菲倫對芙莉蓮所說",
+      "scene": "芙莉蓮笨拙地想弄清楚菲倫喜歡什麼，菲倫的回應不是禮物本身。",
+      "reflection": "被理解很難，但「有人正在努力理解我」的訊號很便宜也很有效；很多時候對方要的不是你懂了，是你有在試。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-bring-back-stories",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "修塔爾克",
+      "speakerRole": "character",
+      "adaptedQuote": "非得帶一大堆旅途上的故事回來不可。",
+      "originalQuote": "土産話をたっぷりと持って帰らないと駄目なんだ。",
+      "originalLang": "ja",
+      "theme": "為了說給誰聽而走",
+      "tags": [
+        "希望",
+        "友情與信任",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "hope",
+        "friendship",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》修塔爾克對菲倫所說",
+      "scene": "修塔爾克說明自己為什麼要把這趟旅程好好走完。",
+      "reflection": "有一個等著聽你講的人，會讓難走的路變得可以走完；動力不一定要來自目標，也可以來自回去之後要說給誰聽。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-live-and-change-this-country",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "羅伊・馬斯坦古",
+      "speakerRole": "character",
+      "adaptedQuote": "活下來，然後大家一起把這個國家改變給你看。",
+      "originalQuote": "生きて皆でこの国を変えて見せよう",
+      "originalLang": "ja",
+      "theme": "先活下來再改變",
+      "tags": [
+        "領導與責任",
+        "希望",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "hope",
+        "friendship"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 15 卷",
+      "scene": "背負著戰爭罪責的馬斯坦古，對同樣走不出過去的部下說出他的打算。",
+      "reflection": "贖罪最沒有用的形式是自我懲罰；真正能抵銷一點的，是留在場上把事情改好，那需要先讓自己活著。",
+      "spoiler": "第 15 卷",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "hxh-gon-respect-elders",
       "type": "anime",
       "work": "獵人 HUNTER×HUNTER",
@@ -127,6 +365,110 @@
         "https://home.gamer.com.tw/creationDetail.php?sn=1497206"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "jjk-rest-is-up-to-you",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "虎杖同學，接下來就拜託你了。",
+      "originalQuote": "虎杖君、後は頼みます",
+      "originalLang": "ja",
+      "theme": "交棒的那一句",
+      "tags": [
+        "領導與責任",
+        "放下與告別",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "letting-go",
+        "friendship"
+      ],
+      "source": "《咒術迴戰 澀谷事變》七海的最後一句話",
+      "scene": "重傷的七海在最後一刻，把接下來的事交給趕到的虎杖。",
+      "reflection": "交棒最難的不是放手，是相信對方會用他自己的方式做完；能把「後面拜託你」講得這麼乾脆的人，通常早就準備了很久。",
+      "spoiler": "澀谷事變／角色結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/8642172"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-not-alone-even-running-alone",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "穆薩",
+      "speakerRole": "character",
+      "adaptedQuote": "就算一個人跑，也不是一個人。",
+      "originalQuote": "一人で走っても、一人では無いですから",
+      "originalLang": "ja",
+      "theme": "獨自跑，但不孤單",
+      "tags": [
+        "友情與信任",
+        "希望",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "hope",
+        "love"
+      ],
+      "source": "《強風吹拂》留學生隊員穆薩所說",
+      "scene": "驛傳是一人跑一段的接力，穆薩說出這種孤獨與連結並存的感覺。",
+      "reflection": "很多事情最後都得自己一個人做完，但「有人在下一棒等」跟「沒有人在等」是完全不同的兩種獨自；能撐住的差別常常就在這裡。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-rely-on-someone",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "林田高志",
+      "speakerRole": "character",
+      "adaptedQuote": "當你一個人真的撐不住的時候，就去依靠別人。不然的話，其實也沒有人能依靠你。",
+      "originalQuote": "一人じゃどうにもならなくなったら　誰かに頼れ　でないと実は　誰もお前にも頼れないんだ",
+      "originalLang": "ja",
+      "theme": "先學會依靠別人",
+      "tags": [
+        "友情與信任",
+        "面對挫折",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "resilience",
+        "leadership"
+      ],
+      "source": "《三月的獅子》班導林田對桐山零所說",
+      "scene": "面對什麼都獨自吞下去的桐山零，林田點出這種獨立其實切斷了雙向的關係。",
+      "reflection": "不求助的人常以為自己是在減少別人的麻煩，實際上是關掉了關係的通道；肯示弱一次，別人才敢對你示弱。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "mt-s1e3-treasure-friend",
@@ -579,6 +921,111 @@
         "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
       ],
       "addedAt": "2026-08-13"
+    },
+    {
+      "id": "sr-red-birds-not-caged",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "瑞德",
+      "speakerRole": "character",
+      "adaptedQuote": "我得提醒自己，有些鳥是關不住的，牠們的羽毛太亮了。牠飛走的時候，你心裡明白關住牠本來就是罪過的那部分，是會為牠高興的。",
+      "originalQuote": "I have to remind myself that some birds aren't meant to be caged. Their feathers are just too bright.",
+      "originalLang": "en",
+      "theme": "關不住的鳥",
+      "tags": [
+        "放下與告別",
+        "友情與信任",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "friendship",
+        "hope"
+      ],
+      "source": "《刺激1995》瑞德在安迪越獄後的旁白",
+      "scene": "安迪離開之後，瑞德一邊想念他，一邊替他高興。",
+      "reflection": "真心為別人的離開高興，跟捨不得可以同時存在；成熟的關係不是留住對方，是能承受他往更亮的地方去。",
+      "spoiler": "安迪越獄後",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0111161/quotes/",
+        "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "social-network-not-because-youre-a-nerd",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "艾莉卡・阿爾布萊特",
+      "speakerRole": "character",
+      "adaptedQuote": "你大概會變成一個非常成功的電腦人。但你這輩子都會以為女生不喜歡你是因為你是書呆子。我要你知道，那不是真的——是因為你很機車。",
+      "originalQuote": "You are probably going to be a very successful computer person. But you're going to go through life thinking that girls don't like you because you're a nerd. And I want you to know, from the bottom of my heart, that that won't be true. It'll be because you're an asshole.",
+      "originalLang": "en",
+      "theme": "問題不在你以為的地方",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity",
+        "friendship"
+      ],
+      "source": "《社群網戰》開場酒吧分手場",
+      "scene": "全片第一場戲，艾莉卡在提分手時，替馬克把病因診斷清楚。",
+      "reflection": "把挫折歸因到一個改不了的特質上，其實是一種保護——那樣就不用檢討真正能改的部分。聽起來刺耳的診斷，通常比自己給的版本準。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt1285016/quotes/",
+        "https://www.gradesaver.com/the-social-network/study-guide/quotes"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "social-network-trying-so-hard-to-be",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "瑪莉蓮・戴普",
+      "speakerRole": "character",
+      "adaptedQuote": "你不是個機車的人。你只是很努力想變成那樣。",
+      "originalQuote": "You're not an asshole. You're just trying so hard to be.",
+      "originalLang": "en",
+      "theme": "把自己演成那種人",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality",
+        "friendship"
+      ],
+      "source": "《社群網戰》片尾律師對馬克所說",
+      "scene": "訴訟結束後，年輕律師在會議室裡對獨自留下的馬克說了這句話。",
+      "reflection": "為了在某個環境活下去而裝出來的樣子，裝久了會變成真的；偶爾值得問自己，現在這副樣子是哪一年、為了應付誰才開始的。",
+      "spoiler": "片尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt1285016/quotes/",
+        "https://www.gradesaver.com/the-social-network/study-guide/quotes"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "ts-andy-woody",

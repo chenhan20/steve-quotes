@@ -25,6 +25,78 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "gh-sean-bad-times",
+      "speaker": "尚恩・麥奎爾",
+      "adaptedQuote": "你會遇到難熬的日子，但那些日子總會把你叫醒，讓你看見一直沒在注意的那些好東西。",
+      "originalQuote": "You'll have bad times, but it'll always wake you up to the good stuff you weren't paying attention to.",
+      "theme": "壞日子的用途",
+      "tags": [
+        "面對挫折",
+        "活在當下",
+        "希望"
+      ],
+      "source": "《心靈捕手》尚恩對威爾談人生",
+      "scene": "尚恩談自己與亡妻的婚姻，並不美化其中的難熬。",
+      "reflection": "順的時候人不會盤點自己擁有什麼；難的時候被逼著盤點，才發現清單比想像中長。這不是安慰，是注意力的分配問題。",
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Good_Will_Hunting",
+        "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-08-26",
+      "id": "gh-sean-imperfections",
+      "speaker": "尚恩・麥奎爾",
+      "adaptedQuote": "大家把那些叫做缺點，其實不是——那才是好東西，那是你選擇了誰的證據。",
+      "originalQuote": "",
+      "theme": "缺點才是好東西",
+      "tags": [
+        "愛與陪伴",
+        "自我認同",
+        "家人"
+      ],
+      "source": "《心靈捕手》尚恩談亡妻的怪癖",
+      "scene": "尚恩笑著回憶妻子放屁把自己吵醒的往事，說那才是他最想念的部分。",
+      "reflection": "被列在條件清單上的東西通常換得掉，記得的卻總是清單以外的細節；長期關係不是找到最符合條件的人，是不介意對方那幾個不符合的地方。",
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Good_Will_Hunting",
+        "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "gh-sean-had-to-see-about-a-girl",
+      "speaker": "尚恩・麥奎爾",
+      "adaptedQuote": "我得去見一個女孩——有些場合你錯過就永遠沒了，而它值得。",
+      "originalQuote": "I had to see about a girl.",
+      "theme": "值得錯過的那場比賽",
+      "tags": [
+        "愛與陪伴",
+        "選擇與代價",
+        "活在當下"
+      ],
+      "source": "《心靈捕手》尚恩談 1975 年紅襪隊世界大賽第六戰",
+      "scene": "尚恩說自己有那場經典賽事的票卻沒去，因為那天他遇見了後來的妻子。",
+      "reflection": "人生真正的取捨很少發生在兩個大目標之間，多半是一個明確的機會對上一個說不清楚的直覺；事後會記得的往往是後者。",
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Good_Will_Hunting",
+        "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
+      ]
     }
   ]
 }

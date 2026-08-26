@@ -1,0 +1,64 @@
+{
+  "work": {
+    "slug": "the-social-network",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "社群網戰",
+    "aliases": [
+      "The Social Network",
+      "社交網絡"
+    ],
+    "year": 2010,
+    "series": "大衛・芬奇"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "social-network-not-because-youre-a-nerd",
+      "speaker": "艾莉卡・阿爾布萊特",
+      "adaptedQuote": "你大概會變成一個非常成功的電腦人。但你這輩子都會以為女生不喜歡你是因為你是書呆子。我要你知道，那不是真的——是因為你很機車。",
+      "originalQuote": "You are probably going to be a very successful computer person. But you're going to go through life thinking that girls don't like you because you're a nerd. And I want you to know, from the bottom of my heart, that that won't be true. It'll be because you're an asshole.",
+      "theme": "問題不在你以為的地方",
+      "tags": [
+        "人性與現實",
+        "自我認同",
+        "友情與信任"
+      ],
+      "source": "《社群網戰》開場酒吧分手場",
+      "scene": "全片第一場戲，艾莉卡在提分手時，替馬克把病因診斷清楚。",
+      "reflection": "把挫折歸因到一個改不了的特質上，其實是一種保護——那樣就不用檢討真正能改的部分。聽起來刺耳的診斷，通常比自己給的版本準。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt1285016/quotes/",
+        "https://www.gradesaver.com/the-social-network/study-guide/quotes"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "片尾",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "social-network-trying-so-hard-to-be",
+      "speaker": "瑪莉蓮・戴普",
+      "adaptedQuote": "你不是個機車的人。你只是很努力想變成那樣。",
+      "originalQuote": "You're not an asshole. You're just trying so hard to be.",
+      "theme": "把自己演成那種人",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "友情與信任"
+      ],
+      "source": "《社群網戰》片尾律師對馬克所說",
+      "scene": "訴訟結束後，年輕律師在會議室裡對獨自留下的馬克說了這句話。",
+      "reflection": "為了在某個環境活下去而裝出來的樣子，裝久了會變成真的；偶爾值得問自己，現在這副樣子是哪一年、為了應付誰才開始的。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt1285016/quotes/",
+        "https://www.gradesaver.com/the-social-network/study-guide/quotes"
+      ]
+    }
+  ]
+}

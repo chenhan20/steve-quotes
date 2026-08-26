@@ -1,0 +1,110 @@
+{
+  "work": {
+    "slug": "oprah-winfrey",
+    "title": "哈佛大學畢業演講",
+    "aliases": ["Oprah Winfrey Harvard Commencement", "歐普拉哈佛演講"],
+    "type": "person",
+    "year": 2013,
+    "originalLang": "en",
+    "series": "歐普拉・溫芙蕾"
+  },
+  "quotes": [
+    {
+      "id": "oprah-harvard-no-such-thing-as-failure",
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "世上沒有失敗這種東西。失敗只是人生想把你推往另一個方向。",
+      "originalQuote": "There is no such thing as failure. Failure is just life trying to move us in another direction.",
+      "theme": "失敗只是換方向",
+      "tags": ["面對挫折", "重新開始", "希望"],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉談自己的電視網 OWN 開台後被媒體形容為徹底失敗，那段時間她每天問自己該怎麼辦。",
+      "reflection": "把失敗讀成「我不行」會讓人停在原地，讀成「這條路不通」才有下一步；重點不是安慰自己，是把注意力從評價自己移回評估路線。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/",
+        "https://www.thecrimson.com/article/2013/5/31/oprah-commencement-2013-speech/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-was-that-okay",
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "訪問過三萬五千個人之後我才發現，所有人問的其實是同一件事：你有沒有聽見我？你有沒有看見我？我說的話對你來說有意義嗎？",
+      "originalQuote": "Was that okay? Did you hear me? Do you see me? Did what I said mean anything to you?",
+      "theme": "每個人都想被看見",
+      "tags": ["愛與陪伴", "人性與現實", "領導與責任"],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉說鏡頭一關，從總統到表演者都會轉頭問她同一句「剛剛那樣可以嗎？」",
+      "reflection": "帶人、當家人、當朋友，多數時候對方要的不是判斷或建議，是確認自己被接收到了；先讓人被看見，話才進得去。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/",
+        "https://singjupost.com/oprah-winfrey-speech-at-harvard-commencement-2013-full-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-down-in-the-hole",
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "人還在坑裡的時候，怎麼看都像失敗——那只是因為視角還在坑底。",
+      "originalQuote": "When you're down there in the hole, it looks like failure.",
+      "theme": "身在坑底的視角",
+      "tags": ["面對挫折", "希望", "人性與現實"],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉描述低潮當下的感受，並說明那時做的判斷往往不準。",
+      "reflection": "低潮時最不該做的事，就是相信自己當下對人生下的結論；先撐著別下判斷，等視角回來再決定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://singjupost.com/oprah-winfrey-speech-at-harvard-commencement-2013-full-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-internal-gps",
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "替自己養一套內建的道德與情感導航，好讓你在沒有人給答案的時候，仍知道往哪走。",
+      "originalQuote": "Develop an internal moral, emotional GPS that can tell you which way to go.",
+      "theme": "內建的方向感",
+      "tags": ["自我認同", "選擇與代價", "領導與責任"],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉談人生沒有標準答案，真正能長期依靠的是自己校準過的價值判斷。",
+      "reflection": "導航是平常校準的，不是迷路那天才裝的；日常那些沒人看見的小選擇，決定了關鍵時刻你有沒有方向感。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "oprah-harvard-max-out-your-humanity",
+      "speaker": "歐普拉・溫芙蕾",
+      "speakerRole": "self",
+      "adaptedQuote": "把你的人性用到極限——用你的能量把自己、家人與身邊的人一起撐起來。",
+      "originalQuote": "You want to max out your humanity by using your energy to lift yourself up, your family, and the people around you.",
+      "theme": "把人性用到極限",
+      "tags": ["家人", "愛與陪伴", "領導與責任"],
+      "source": "《哈佛大學 2013 畢業演講》",
+      "scene": "歐普拉定義她心中的成功：活出身為人最真實、最高的樣子。",
+      "reflection": "衡量一份成就的方式之一，是看它有沒有讓身邊的人也往上一點；只把自己拉高的成功，撐不了太久也不太好玩。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
+      ],
+      "addedAt": "2026-08-26"
+    }
+  ]
+}

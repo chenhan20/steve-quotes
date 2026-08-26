@@ -1,9 +1,180 @@
 {
-  "updatedAt": "2026-08-13",
+  "updatedAt": "2026-08-26",
   "tag": "勇氣與恐懼",
   "slug": "courage",
-  "count": 19,
+  "count": 33,
   "quotes": [
+    {
+      "id": "demon-slayer-set-your-heart-ablaze",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "抬頭挺胸地活下去。無論被自己的軟弱與不中用打倒多少次，都要燃燒你的心，咬緊牙關向前看。",
+      "originalQuote": "胸を張って生きろ 己の弱さや不甲斐なさにどれだけ打ちのめされようと 心を燃やせ 歯を食いしばって前を向け",
+      "originalLang": "ja",
+      "theme": "燃燒你的心",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage",
+        "identity"
+      ],
+      "source": "《鬼滅之刃 無限列車篇》煉獄的最後一段話",
+      "scene": "與猗窩座一戰後自知將死的煉獄，對著哭泣的炭治郎留下最後的交代。",
+      "reflection": "他沒有說「你很強」，而是預設你一定會被自己的不中用打倒——把挫敗當成前提，接下來那句「向前看」才站得住。",
+      "spoiler": "無限列車篇結局",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://nlab.itmedia.co.jp/research/articles/97755/",
+        "http://phoenix-wind.com/word/32770.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-ganbare-tanjiro",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "竈門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "加油啊炭治郎，加油！我一路走來都做得很好！我是做得到的人！",
+      "originalQuote": "頑張れ炭治郎、頑張れ!! 俺は今までよくやってきた!! 俺はできる奴だ!!",
+      "originalLang": "ja",
+      "theme": "自己替自己打氣",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "resilience"
+      ],
+      "source": "《鬼滅之刃》炭治郎在絕境中的自我喊話",
+      "scene": "體力與意志都到極限的炭治郎，沒有等別人鼓勵，直接在心裡對自己喊話。",
+      "reflection": "在沒人看見的時候有能力肯定自己，是撐過長期戰的必要技能；把「我一路走來都做得很好」講出來不是自我陶醉，是把過去的證據調出來用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-answer-the-trust",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "嘴平伊之助",
+      "speakerRole": "character",
+      "adaptedQuote": "別再講什麼做不做得到那種蠢話！有人說相信你，你就只要想著怎麼回應這份相信！",
+      "originalQuote": "なれるかなれねぇかなんてくだらねぇこと言うんじゃねぇ！！ 信じると言われたならそれに応えること以外考えんじゃねぇ！！",
+      "originalLang": "ja",
+      "theme": "回應那份相信",
+      "tags": [
+        "友情與信任",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity",
+        "courage"
+      ],
+      "source": "《鬼滅之刃》伊之助對陷入自我懷疑的同伴所說",
+      "scene": "同伴反覆說自己不夠格，伊之助粗暴地把問題從「我能不能」拉回「別人已經相信我了」。",
+      "reflection": "自我懷疑很容易偽裝成謙虛，實際上是把責任丟回給還在等你的人；被信任的時候，最實際的回報方式是先動起來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-fear-brought-me-here",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "艾冉",
+      "speakerRole": "character",
+      "adaptedQuote": "會害怕不是壞事。正是這份恐懼，把我一路帶到了這裡。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "恐懼帶你走到這裡",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity",
+        "growth"
+      ],
+      "source": "《葬送的芙莉蓮》艾冉談自己的膽小",
+      "scene": "被視為最強戰士的艾冉，坦承自己一直是個會怕的人，而那正是他變強的起點。",
+      "reflection": "不怕的人不需要準備，會怕的人才會反覆確認；恐懼如果不拿來癱瘓自己，就是最誠實的風險評估。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://meigenmeikan.com/frieren-beyond-journeys-end/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-stand-up-and-walk",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "愛德華・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "站起來走。往前走。你明明就有一雙好好的腿啊。",
+      "originalQuote": "立って歩け 前へ進め あんたには立派な足がついているじゃないか",
+      "originalLang": "ja",
+      "theme": "先站起來再說",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "courage"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 1 卷",
+      "scene": "失去半身、只能靠義肢行動的愛德華，對一個放棄站起來的人說出這句話。",
+      "reflection": "說這句話的人自己失去了手腳，所以它不是廉價的鼓勵，是提醒：真正還能動的部分，往往比自憐時估計的多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
     {
       "id": "hxh-killua-shadow",
       "type": "anime",
@@ -33,6 +204,76 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "jjk-win-and-die-vs-win-even-if",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "五條悟",
+      "speakerRole": "character",
+      "adaptedQuote": "「拚死也要贏」跟「就算死也要贏」是完全不同的兩件事。",
+      "originalQuote": "「死んで勝つ」と「死んでも勝つ」は全然違うよ",
+      "originalLang": "ja",
+      "theme": "覺悟與送死的差別",
+      "tags": [
+        "選擇與代價",
+        "領導與責任",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership",
+        "courage"
+      ],
+      "source": "《咒術迴戰》五條悟對伏黑惠所說",
+      "scene": "五條指出學生那種抱著必死決心的打法，其實是在偷懶。",
+      "reflection": "把自己燒掉最容易，也最不負責；真正難的是在還有退路的時候，仍然把事情做成——那需要更多計算，也更不浪漫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://meigenmeikan.com/gojyousatoru-meigen-death/",
+        "http://phoenix-wind.com/character/jujutukaisen_gojo_satoru.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-i-didnt-run-away",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "桐山零",
+      "speakerRole": "character",
+      "adaptedQuote": "我想，我大概只是想要一段「我沒有逃走」的記憶吧。",
+      "originalQuote": "多分「逃げなかった」って記憶が欲しかったんだと思います",
+      "originalLang": "ja",
+      "theme": "沒有逃走的記憶",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "restart"
+      ],
+      "source": "《三月的獅子》桐山零說明自己為何硬撐",
+      "scene": "被問到為什麼要留在那個對他不好的地方，桐山零給出這個理由。",
+      "reflection": "有些事撐下去不是為了結果，是為了日後回想時不必迴避那一段；那份記憶會在下一次更難的時候被拿出來用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "nrt-obito-mask",
@@ -217,6 +458,41 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "fg-jenny-just-run",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "珍妮",
+      "speakerRole": "character",
+      "adaptedQuote": "答應我，如果哪天你有麻煩，別逞強。你就跑，聽到沒有？就跑掉。",
+      "originalQuote": "Just if you're ever in trouble, don't be brave. You just run, OK? Just run away.",
+      "originalLang": "en",
+      "theme": "別逞強，跑就對了",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "courage",
+        "choice",
+        "love"
+      ],
+      "source": "《阿甘正傳》珍妮在阿甘出發前的叮嚀",
+      "scene": "珍妮知道阿甘要去越南，特地要他答應這件事。",
+      "reflection": "把「勇敢」當成唯一正解，會讓人把撤退讀成失敗；真正在乎你的人叮嚀的往往不是加油，是不要硬撐。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0109830/quotes/",
+        "https://www.biography.com/movies-tv/forrest-gump-quotes"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "ic-cobb-regret",
       "type": "movie",
       "work": "全面啟動",
@@ -275,6 +551,41 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ia-sorry-im-a-cop",
+      "type": "movie",
+      "work": "無間道",
+      "workSlug": "infernal-affairs",
+      "series": "無間道系列",
+      "year": 2002,
+      "speaker": "陳永仁",
+      "speakerRole": "character",
+      "adaptedQuote": "對不起，我是警察。",
+      "originalQuote": "對不起，我是警察",
+      "originalLang": "zh",
+      "theme": "終於能說出自己是誰",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "choice"
+      ],
+      "source": "《無間道》電梯場",
+      "scene": "潛伏多年的陳永仁在電梯裡，第一次也是最後一次亮出真正的身分。",
+      "reflection": "能光明正大說出自己是誰，是一種被嚴重低估的自由；有些人一輩子的努力，只是為了讓那句話說出口的時候不用付代價。",
+      "spoiler": "片尾／角色結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://zh.wikiquote.org/zh-tw/%E6%97%A0%E9%97%B4%E9%81%93",
+        "https://wireless80211.wordpress.com/2009/06/11/%E7%84%A1%E9%96%93%E9%81%93-%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD/"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "is-cooper-pioneer",
@@ -493,6 +804,41 @@
       "addedAt": "2026-08-13"
     },
     {
+      "id": "tm-truman-no-camera-in-my-head",
+      "type": "movie",
+      "work": "楚門的世界",
+      "workSlug": "the-truman-show",
+      "series": null,
+      "year": 1998,
+      "speaker": "楚門・伯班克",
+      "speakerRole": "character",
+      "adaptedQuote": "你從來沒有在我腦袋裡裝過攝影機。",
+      "originalQuote": "You never had a camera in my head!",
+      "originalLang": "en",
+      "theme": "你不擁有我的內在",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "reality"
+      ],
+      "source": "《楚門的世界》楚門在片尾與克里斯多福對話",
+      "scene": "克里斯多福說自己比誰都了解楚門，楚門用這句話反駁。",
+      "reflection": "把你的一切都看在眼裡的人，還是不等於懂你；被觀察、被評分、被記錄的時候，唯一沒有交出去的是你怎麼理解自己。",
+      "spoiler": "片尾",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0120382/quotes/",
+        "https://screenrant.com/best-quotes-truman-show/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "ts-buzz-infinity",
       "type": "movie",
       "work": "玩具總動員",
@@ -581,6 +927,142 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lin-life-is-so-hard",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "人生好難——說出這句話不代表放棄，只代表你終於不再假裝輕鬆。",
+      "originalQuote": "人生好難！",
+      "originalLang": "zh",
+      "theme": "承認難的那一刻",
+      "tags": [
+        "面對挫折",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "identity",
+        "courage"
+      ],
+      "source": "《等待的藝術》2019 台北分享會",
+      "scene": "林書豪在三千人面前一度哽咽，說出這句話。",
+      "reflection": "多數人撐不住不是因為事情太難，是因為得一邊難、一邊維持沒事的樣子；能對某個人說一次真話，難度就少掉一半。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://sports.ltn.com.tw/news/breakingnews/2866191"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "lin-normal-leads-to-average",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "正常只會帶你走進平庸；要走向偉大，得有那麼一點瘋。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "一點瘋才走得遠",
+      "tags": [
+        "夢想與初心",
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "dream",
+        "courage",
+        "choice"
+      ],
+      "source": "《政治大學 2018 畢業典禮演講》第二課",
+      "scene": "林書豪談追夢需要超出常規的投入，而不是選擇最安全的路。",
+      "reflection": "瘋不是不理性，是願意為一件事付出「以旁人標準來看不划算」的代價；差別只在那件事是不是你真的要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-heart-and-intuition",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "拿出勇氣跟著直覺走——它其實早就知道你真正想成為什麼樣的人。",
+      "originalQuote": "Have the courage to follow your heart and intuition. They somehow already know what you truly want to become.",
+      "originalLang": "en",
+      "theme": "直覺早就知道答案",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity",
+        "dream"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》結語",
+      "scene": "賈伯斯談在雜訊與他人期待之中，最該保護的是自己心裡那個已有答案的聲音。",
+      "reflection": "直覺不是叫你別分析，是提醒你注意那個分析完仍然不安的地方；真正卡住的通常不是資訊不足，是不敢承認自己早就選好了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ando-hope-grasps-possibility",
+      "type": "person",
+      "work": "安藤忠雄 訪談與提言選",
+      "workSlug": "tadao-ando",
+      "series": "安藤忠雄",
+      "year": 2017,
+      "speaker": "安藤忠雄",
+      "speakerRole": "self",
+      "adaptedQuote": "不管處境如何，只要心裡還有希望，可能性就一定抓得住。",
+      "originalQuote": "どんな状況でも心に希望があれば、可能性は必ずつかむことができるものなのです。",
+      "originalLang": "ja",
+      "theme": "希望是抓住機會的前提",
+      "tags": [
+        "希望",
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "hope",
+        "resilience",
+        "courage"
+      ],
+      "source": "安藤忠雄專訪〈生涯“青いまま”の挑戦者宣言〉Numero TOKYO",
+      "scene": "沒有科班背景、靠自學成為建築師的安藤忠雄，談他一路面對落選與否定時憑什麼繼續。",
+      "reflection": "希望的實際作用不是預測結果，是讓人願意繼續留在牌桌上；機會來的時候，只有還在場上的人接得到。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://numero.jp/interview56/"
+      ],
+      "addedAt": "2026-08-26"
     }
   ]
 }

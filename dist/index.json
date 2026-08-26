@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-08-13",
+  "updatedAt": "2026-08-26",
   "stats": {
-    "total": 210,
-    "verified": 174,
-    "unverified": 36,
+    "total": 324,
+    "verified": 281,
+    "unverified": 43,
     "byType": {
-      "anime": 78,
-      "movie": 111,
+      "anime": 122,
+      "movie": 150,
       "drama": 21,
-      "person": 0
+      "person": 31
     }
   },
   "tags": [
@@ -16,97 +16,97 @@
       "slug": "resilience",
       "name": "面對挫折",
       "description": "跌倒、失敗、低潮當下怎麼撐住",
-      "count": 20
+      "count": 50
     },
     {
       "slug": "restart",
       "name": "重新開始",
       "description": "重來一次、重生、翻篇",
-      "count": 7
+      "count": 16
     },
     {
       "slug": "courage",
       "name": "勇氣與恐懼",
       "description": "害怕但還是往前走",
-      "count": 19
+      "count": 33
     },
     {
       "slug": "growth",
       "name": "努力與成長",
       "description": "練習、累積、突破極限",
-      "count": 22
+      "count": 43
     },
     {
       "slug": "identity",
       "name": "自我認同",
       "description": "我是誰、為自己而活、接納自己",
-      "count": 27
+      "count": 71
     },
     {
       "slug": "family",
       "name": "家人",
       "description": "親情、家庭、傳承",
-      "count": 16
+      "count": 25
     },
     {
       "slug": "friendship",
       "name": "友情與信任",
       "description": "夥伴、team、信任與理解",
-      "count": 21
+      "count": 34
     },
     {
       "slug": "love",
       "name": "愛與陪伴",
       "description": "愛、陪伴、連結、同理",
-      "count": 23
+      "count": 40
     },
     {
       "slug": "work",
       "name": "職場與專業",
       "description": "工作、專業、競爭、經營",
-      "count": 16
+      "count": 43
     },
     {
       "slug": "leadership",
       "name": "領導與責任",
       "description": "帶人、扛責任、使命",
-      "count": 27
+      "count": 44
     },
     {
       "slug": "choice",
       "name": "選擇與代價",
       "description": "取捨、犧牲、後果",
-      "count": 39
+      "count": 68
     },
     {
       "slug": "dream",
       "name": "夢想與初心",
       "description": "信念、理想、不忘為什麼開始",
-      "count": 24
+      "count": 46
     },
     {
       "slug": "letting-go",
       "name": "放下與告別",
       "description": "放手、和解、道別、遺憾",
-      "count": 20
+      "count": 28
     },
     {
       "slug": "present",
       "name": "活在當下",
       "description": "時間、當下、平凡的幸福",
-      "count": 13
+      "count": 27
     },
     {
       "slug": "reality",
       "name": "人性與現實",
       "description": "看清現實、人性、真相",
-      "count": 33
+      "count": 75
     },
     {
       "slug": "hope",
       "name": "希望",
       "description": "還有明天、光、相信會更好",
-      "count": 11
+      "count": 32
     }
   ],
   "works": [
@@ -182,6 +182,20 @@
       "count": 11
     },
     {
+      "slug": "frieren",
+      "title": "葬送的芙莉蓮",
+      "type": "anime",
+      "aliases": [
+        "葬送のフリーレン",
+        "Frieren: Beyond Journey's End",
+        "芙莉蓮"
+      ],
+      "series": null,
+      "year": 2023,
+      "originalLang": "ja",
+      "count": 9
+    },
+    {
       "slug": "the-first-slam-dunk",
       "title": "灌籃高手 THE FIRST SLAM DUNK",
       "type": "anime",
@@ -193,6 +207,98 @@
       "year": 2022,
       "originalLang": "ja",
       "count": 8
+    },
+    {
+      "slug": "demon-slayer",
+      "title": "鬼滅之刃",
+      "type": "anime",
+      "aliases": [
+        "鬼滅の刃",
+        "Demon Slayer",
+        "無限列車篇"
+      ],
+      "series": null,
+      "year": 2019,
+      "originalLang": "ja",
+      "count": 7
+    },
+    {
+      "slug": "fullmetal-alchemist-brotherhood",
+      "title": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "type": "anime",
+      "aliases": [
+        "鋼の錬金術師 FULLMETAL ALCHEMIST",
+        "Fullmetal Alchemist: Brotherhood",
+        "鋼鍊"
+      ],
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "originalLang": "ja",
+      "count": 7
+    },
+    {
+      "slug": "shirobako",
+      "title": "白箱 SHIROBAKO",
+      "type": "anime",
+      "aliases": [
+        "SHIROBAKO",
+        "白箱"
+      ],
+      "series": null,
+      "year": 2014,
+      "originalLang": "ja",
+      "count": 6
+    },
+    {
+      "slug": "jujutsu-kaisen",
+      "title": "咒術迴戰",
+      "type": "anime",
+      "aliases": [
+        "呪術廻戦",
+        "Jujutsu Kaisen"
+      ],
+      "series": null,
+      "year": 2020,
+      "originalLang": "ja",
+      "count": 5
+    },
+    {
+      "slug": "kaze-ga-tsuyoku-fuiteiru",
+      "title": "強風吹拂",
+      "type": "anime",
+      "aliases": [
+        "風が強く吹いている",
+        "Run with the Wind"
+      ],
+      "series": null,
+      "year": 2018,
+      "originalLang": "ja",
+      "count": 4
+    },
+    {
+      "slug": "march-comes-in-like-a-lion",
+      "title": "三月的獅子",
+      "type": "anime",
+      "aliases": [
+        "3月のライオン",
+        "March Comes in Like a Lion"
+      ],
+      "series": null,
+      "year": 2016,
+      "originalLang": "ja",
+      "count": 3
+    },
+    {
+      "slug": "uchuu-kyoudai",
+      "title": "宇宙兄弟",
+      "type": "anime",
+      "aliases": [
+        "Space Brothers"
+      ],
+      "series": null,
+      "year": 2012,
+      "originalLang": "ja",
+      "count": 3
     },
     {
       "slug": "billions",
@@ -463,6 +569,84 @@
       "count": 5
     },
     {
+      "slug": "forrest-gump",
+      "title": "阿甘正傳",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1994,
+      "originalLang": "en",
+      "count": 5
+    },
+    {
+      "slug": "the-shawshank-redemption",
+      "title": "刺激1995",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1994,
+      "originalLang": "en",
+      "count": 5
+    },
+    {
+      "slug": "farewell-my-concubine",
+      "title": "霸王別姬",
+      "type": "movie",
+      "aliases": [
+        "Farewell My Concubine"
+      ],
+      "series": "陳凱歌",
+      "year": 1993,
+      "originalLang": "zh",
+      "count": 4
+    },
+    {
+      "slug": "good-will-hunting",
+      "title": "心靈捕手",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1997,
+      "originalLang": "en",
+      "count": 4
+    },
+    {
+      "slug": "infernal-affairs",
+      "title": "無間道",
+      "type": "movie",
+      "aliases": [
+        "Infernal Affairs"
+      ],
+      "series": "無間道系列",
+      "year": 2002,
+      "originalLang": "zh",
+      "count": 4
+    },
+    {
+      "slug": "parasite",
+      "title": "寄生上流",
+      "type": "movie",
+      "aliases": [
+        "기생충",
+        "Parasite",
+        "上流寄生族"
+      ],
+      "series": null,
+      "year": 2019,
+      "originalLang": "ko",
+      "count": 3
+    },
+    {
+      "slug": "the-truman-show",
+      "title": "楚門的世界",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1998,
+      "originalLang": "en",
+      "count": 3
+    },
+    {
       "slug": "toy-story-3",
       "title": "玩具總動員3",
       "type": "movie",
@@ -471,6 +655,43 @@
       "year": 2010,
       "originalLang": "en",
       "count": 3
+    },
+    {
+      "slug": "yi-yi",
+      "title": "一一",
+      "type": "movie",
+      "aliases": [
+        "Yi Yi: A One and a Two"
+      ],
+      "series": "楊德昌",
+      "year": 2000,
+      "originalLang": "zh",
+      "count": 3
+    },
+    {
+      "slug": "about-time",
+      "title": "真愛每一天",
+      "type": "movie",
+      "aliases": [
+        "About Time"
+      ],
+      "series": null,
+      "year": 2013,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "coco",
+      "title": "可可夜總會",
+      "type": "movie",
+      "aliases": [
+        "Coco",
+        "尋夢環遊記"
+      ],
+      "series": "皮克斯",
+      "year": 2017,
+      "originalLang": "en",
+      "count": 2
     },
     {
       "slug": "dune-part-two",
@@ -498,6 +719,18 @@
       "count": 2
     },
     {
+      "slug": "soul",
+      "title": "靈魂急轉彎",
+      "type": "movie",
+      "aliases": [
+        "Soul"
+      ],
+      "series": "皮克斯",
+      "year": 2020,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
       "slug": "the-hunger-games",
       "title": "飢餓遊戲",
       "type": "movie",
@@ -508,12 +741,27 @@
       "count": 2
     },
     {
-      "slug": "the-shawshank-redemption",
-      "title": "刺激1995",
+      "slug": "the-social-network",
+      "title": "社群網戰",
       "type": "movie",
-      "aliases": [],
-      "series": null,
-      "year": 1994,
+      "aliases": [
+        "The Social Network",
+        "社交網絡"
+      ],
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "the-wolf-of-wall-street",
+      "title": "華爾街之狼",
+      "type": "movie",
+      "aliases": [
+        "The Wolf of Wall Street"
+      ],
+      "series": "馬丁・史柯西斯",
+      "year": 2013,
       "originalLang": "en",
       "count": 2
     },
@@ -528,6 +776,18 @@
       "count": 2
     },
     {
+      "slug": "whiplash",
+      "title": "爆裂鼓手",
+      "type": "movie",
+      "aliases": [
+        "Whiplash"
+      ],
+      "series": null,
+      "year": 2014,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
       "slug": "3-idiots",
       "title": "三個傻瓜",
       "type": "movie",
@@ -538,26 +798,6 @@
       "count": 1
     },
     {
-      "slug": "forrest-gump",
-      "title": "阿甘正傳",
-      "type": "movie",
-      "aliases": [],
-      "series": null,
-      "year": 1994,
-      "originalLang": "en",
-      "count": 1
-    },
-    {
-      "slug": "good-will-hunting",
-      "title": "心靈捕手",
-      "type": "movie",
-      "aliases": [],
-      "series": null,
-      "year": 1997,
-      "originalLang": "en",
-      "count": 1
-    },
-    {
       "slug": "iron-man",
       "title": "鋼鐵人",
       "type": "movie",
@@ -565,6 +805,19 @@
       "series": "漫威電影宇宙",
       "year": 2008,
       "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "life-is-beautiful",
+      "title": "美麗人生",
+      "type": "movie",
+      "aliases": [
+        "La vita è bella",
+        "Life Is Beautiful"
+      ],
+      "series": null,
+      "year": 1997,
+      "originalLang": "it",
       "count": 1
     },
     {
@@ -598,14 +851,72 @@
       "count": 1
     },
     {
-      "slug": "the-truman-show",
-      "title": "楚門的世界",
-      "type": "movie",
-      "aliases": [],
-      "series": null,
-      "year": 1998,
+      "slug": "jensen-huang",
+      "title": "黃仁勳 公開演講選",
+      "type": "person",
+      "aliases": [
+        "Jensen Huang",
+        "台大 2023 畢業演講",
+        "史丹佛 2024 對談"
+      ],
+      "series": "黃仁勳",
+      "year": 2023,
       "originalLang": "en",
-      "count": 1
+      "count": 7
+    },
+    {
+      "slug": "jeremy-lin",
+      "title": "林書豪 演講與分享選",
+      "type": "person",
+      "aliases": [
+        "Jeremy Lin",
+        "等待的藝術",
+        "政大畢業演講"
+      ],
+      "series": "林書豪",
+      "year": 2018,
+      "originalLang": "zh",
+      "count": 7
+    },
+    {
+      "slug": "steve-jobs",
+      "title": "史丹佛大學畢業演講",
+      "type": "person",
+      "aliases": [
+        "Stay Hungry, Stay Foolish",
+        "賈伯斯史丹佛演講"
+      ],
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "originalLang": "en",
+      "count": 7
+    },
+    {
+      "slug": "oprah-winfrey",
+      "title": "哈佛大學畢業演講",
+      "type": "person",
+      "aliases": [
+        "Oprah Winfrey Harvard Commencement",
+        "歐普拉哈佛演講"
+      ],
+      "series": "歐普拉・溫芙蕾",
+      "year": 2013,
+      "originalLang": "en",
+      "count": 5
+    },
+    {
+      "slug": "tadao-ando",
+      "title": "安藤忠雄 訪談與提言選",
+      "type": "person",
+      "aliases": [
+        "Tadao Ando",
+        "青いりんご",
+        "青蘋果"
+      ],
+      "series": "安藤忠雄",
+      "year": 2017,
+      "originalLang": "ja",
+      "count": 5
     }
   ]
 }

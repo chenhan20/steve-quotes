@@ -1,0 +1,62 @@
+{
+  "work": {
+    "slug": "about-time",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "真愛每一天",
+    "aliases": [
+      "About Time"
+    ],
+    "year": 2013
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "about-time-live-every-day-again",
+      "speaker": "提姆的父親",
+      "adaptedQuote": "第一次照常過，帶著所有讓你分心的緊張和煩惱；然後把同一天再過一次，這次去注意那些原本沒看見的甜美。",
+      "originalQuote": "He told me to live every day again almost exactly the same. The first time with all the tensions and worries that stop us noticing how sweet the world can be, but the second time noticing.",
+      "theme": "把同一天再過一次",
+      "tags": [
+        "活在當下",
+        "家人",
+        "愛與陪伴"
+      ],
+      "source": "《真愛每一天》父親傳授給提姆的第二個秘訣",
+      "scene": "父親把自己用時光旅行摸索出的幸福公式，交給兒子。",
+      "reflection": "同一天的內容不變，感受卻可以完全不同，差別只在注意力放在哪；不需要時光機也能做的版本是——睡前把今天重播一次，只找好的那部分。",
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/About_Time_(2013_film)",
+        "https://www.imdb.com/title/tt2194499/quotes/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "片尾旁白",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "about-time-extraordinary-ordinary-life",
+      "speaker": "提姆",
+      "adaptedQuote": "我現在完全不回到過去了。我只是試著把每一天都當成我特地回來重過的那一天，好好享受它，就像那是我平凡而不凡的一生中，最後一個完整的日子。",
+      "originalQuote": "I just try to live every day as if I've deliberately come back to this one day, to enjoy it, as if it was the full final day of my extraordinary, ordinary life.",
+      "theme": "平凡而不凡的一生",
+      "tags": [
+        "活在當下",
+        "希望",
+        "自我認同"
+      ],
+      "source": "《真愛每一天》片尾提姆的旁白",
+      "scene": "擁有時光旅行能力的提姆，最後選擇不再使用它。",
+      "reflection": "能回頭修改的人最後放棄回頭，是因為發現重點從來不是修正錯誤，而是有沒有在場；「特地回來重過的一天」是個可以每天自己啟動的設定。",
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/About_Time_(2013_film)",
+        "https://www.imdb.com/title/tt2194499/quotes/"
+      ]
+    }
+  ]
+}

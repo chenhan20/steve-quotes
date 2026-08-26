@@ -1,0 +1,64 @@
+{
+  "work": {
+    "slug": "coco",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "可可夜總會",
+    "aliases": [
+      "Coco",
+      "尋夢環遊記"
+    ],
+    "year": 2017,
+    "series": "皮克斯"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "coco-the-final-death",
+      "speaker": "赫克特",
+      "adaptedQuote": "當活著的世界裡再也沒有人記得你，你就會從這裡消失。我們把那叫做終極死亡。",
+      "originalQuote": "When there's no one left in the living world who remembers you, you disappear from this world. We call it the Final Death.",
+      "theme": "被遺忘才是真的死",
+      "tags": [
+        "家人",
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "source": "《可可夜總會》赫克特向米格解釋亡靈的規則",
+      "scene": "赫克特看著即將徹底消失的老友，向米格說明這個世界的規則。",
+      "reflection": "把死亡的界線從呼吸移到記憶，家庭裡那些看似瑣碎的重述就有了重量——講一次舊事，就是把一個人再留住一點。",
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Coco_(2017_film)",
+        "https://www.imdb.com/title/tt2380307/quotes/"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "涉及角色真面目",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "coco-seize-your-moment",
+      "speaker": "德拉庫斯",
+      "adaptedQuote": "成功不是免費的。你得願意不擇手段，去抓住屬於你的那一刻。",
+      "originalQuote": "Success doesn't come for free, Miguel. You have to be willing to do whatever it takes to seize your moment.",
+      "theme": "不擇手段的那一刻",
+      "tags": [
+        "選擇與代價",
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "source": "《可可夜總會》偶像德拉庫斯對米格所說",
+      "scene": "米格心中的偶像說出他成功的信條——後來才知道那句「不擇手段」是字面意思。",
+      "reflection": "這句話單獨看很勵志，放回劇情裡就是警告：把「不擇手段」設成前提的人，終究會用掉某個不該用的人；值得偶爾檢查自己正在為結果讓渡什麼。",
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Coco_(2017_film)",
+        "https://www.imdb.com/title/tt2380307/quotes/"
+      ]
+    }
+  ]
+}

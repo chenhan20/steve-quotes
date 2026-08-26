@@ -1,0 +1,145 @@
+{
+  "work": {
+    "slug": "fullmetal-alchemist-brotherhood",
+    "title": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+    "aliases": ["鋼の錬金術師 FULLMETAL ALCHEMIST", "Fullmetal Alchemist: Brotherhood", "鋼鍊"],
+    "type": "anime",
+    "year": 2009,
+    "originalLang": "ja",
+    "series": "鋼之鍊金術師"
+  },
+  "quotes": [
+    {
+      "id": "fma-equivalent-exchange",
+      "speaker": "阿爾馮斯・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "人不付出犧牲，就得不到任何東西；想得到什麼，就必須付出同等的代價。",
+      "originalQuote": "人は何かの犠牲なしに何も得ることはできない。何かを得るためには、同等の代価が必要になる。それが錬金術における等価交換の原則だ。",
+      "theme": "等價交換",
+      "tags": ["選擇與代價", "人性與現實", "努力與成長"],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》開場旁白",
+      "scene": "全作開場，愛力克兄弟說明鍊金術的第一原則——也是他們用整個童年學到的教訓。",
+      "reflection": "這句話真正難的部分不是「要付代價」，是「代價由不得你挑」；很多決定之所以卡住，是因為想要結果卻想指定要付哪一種。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877",
+        "https://ameblo.jp/mikoyuka/entry-11553130490.html"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-stand-up-and-walk",
+      "speaker": "愛德華・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "站起來走。往前走。你明明就有一雙好好的腿啊。",
+      "originalQuote": "立って歩け 前へ進め あんたには立派な足がついているじゃないか",
+      "theme": "先站起來再說",
+      "tags": ["面對挫折", "重新開始", "勇氣與恐懼"],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 1 卷",
+      "scene": "失去半身、只能靠義肢行動的愛德華，對一個放棄站起來的人說出這句話。",
+      "reflection": "說這句話的人自己失去了手腳，所以它不是廉價的鼓勵，是提醒：真正還能動的部分，往往比自憐時估計的多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-inconvenient-is-not-unhappy",
+      "speaker": "阿爾馮斯・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "不方便和不幸福，並不是同一件事。",
+      "originalQuote": "だけど不自由である事と不幸である事はイコールじゃない",
+      "theme": "不方便不等於不幸",
+      "tags": ["自我認同", "面對挫折", "希望"],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 12 卷",
+      "scene": "失去整具肉體、靈魂被固定在鎧甲裡的阿爾馮斯，回應別人對他處境的同情。",
+      "reflection": "把「條件不好」自動翻譯成「所以我不幸」，是最常見的一次跳躍；拆開來看，很多痛苦其實是那個翻譯造成的，不是條件造成的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-truth-is-cruel-but-right",
+      "speaker": "伊茲米・卡提斯",
+      "speakerRole": "character",
+      "adaptedQuote": "真理很殘酷，但它是對的。",
+      "originalQuote": "真理は残酷だが正しい",
+      "theme": "殘酷但正確",
+      "tags": ["人性與現實", "選擇與代價"],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 11 卷",
+      "scene": "同樣觸犯過禁忌、付出慘痛代價的師父伊茲米，對兄弟倆說出這句話。",
+      "reflection": "希望事實溫柔一點，是人之常情；但決策要用的是它正確的部分，安慰得另外找地方拿。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-knowledge-is-treasure",
+      "speaker": "父親大人",
+      "speakerRole": "character",
+      "adaptedQuote": "知識會成為比什麼都珍貴的寶物——那是活下去用的力量。",
+      "originalQuote": "知識は何よりも宝になる…生きていくための力だ",
+      "theme": "知識是活下去的力量",
+      "tags": ["努力與成長", "職場與專業", "人性與現實"],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 19 卷",
+      "scene": "回憶篇中，還是奴隸身分、沒有名字的少年被教導讀寫與鍊金術。",
+      "reflection": "能力和頭銜不同的地方在於，頭銜是別人給的、可以收回，能力進到身體裡就拿不走；在變動的環境裡，這是唯一算得上安全感的東西。",
+      "spoiler": "第 19 卷／回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-live-and-change-this-country",
+      "speaker": "羅伊・馬斯坦古",
+      "speakerRole": "character",
+      "adaptedQuote": "活下來，然後大家一起把這個國家改變給你看。",
+      "originalQuote": "生きて皆でこの国を変えて見せよう",
+      "theme": "先活下來再改變",
+      "tags": ["領導與責任", "希望", "友情與信任"],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 15 卷",
+      "scene": "背負著戰爭罪責的馬斯坦古，對同樣走不出過去的部下說出他的打算。",
+      "reflection": "贖罪最沒有用的形式是自我懲罰；真正能抵銷一點的，是留在場上把事情改好，那需要先讓自己活著。",
+      "spoiler": "第 15 卷",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-one-is-all",
+      "speaker": "伊茲米・卡提斯",
+      "speakerRole": "character",
+      "adaptedQuote": "一即是全，全即是一——你只是整體裡的一小塊，但整體也少不了你這一塊。",
+      "originalQuote": "",
+      "theme": "一即是全，全即是一",
+      "tags": ["自我認同", "人性與現實", "領導與責任"],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》伊茲米給兄弟倆的課題",
+      "scene": "伊茲米把兄弟倆丟到無人島求生一個月，要他們自己想出這句話的意思。",
+      "reflection": "看清自己只是很小的一部分，可以讓人謙卑，也可以讓人放棄；差別在有沒有同時記住後半句——整體真的會因為少了你而不一樣。",
+      "spoiler": "修行篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-08-26"
+    }
+  ]
+}

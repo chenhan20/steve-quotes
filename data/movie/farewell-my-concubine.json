@@ -1,0 +1,111 @@
+{
+  "work": {
+    "slug": "farewell-my-concubine",
+    "type": "movie",
+    "originalLang": "zh",
+    "title": "霸王別姬",
+    "aliases": [
+      "Farewell My Concubine"
+    ],
+    "year": 1993,
+    "series": "陳凱歌"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "fc-a-whole-lifetime",
+      "speaker": "程蝶衣",
+      "adaptedQuote": "說的是一輩子！差一年，差一個月，差一天，差一個時辰，都不算一輩子！",
+      "originalQuote": "說的是一輩子！差一年，一個月，一天，一個時辰，都不算一輩子！",
+      "theme": "一輩子就是一輩子",
+      "tags": [
+        "愛與陪伴",
+        "選擇與代價",
+        "自我認同"
+      ],
+      "source": "《霸王別姬》程蝶衣對段小樓所說",
+      "scene": "師兄段小樓打算成家、退出兩人多年的約定，程蝶衣拒絕接受。",
+      "reflection": "把承諾當成有彈性的東西，關係才走得下去；但也有人正是靠著不打折的認真，才活成了自己。兩種都要付代價，只是帳單長得不一樣。",
+      "sourceUrls": [
+        "https://www.bella.tw/articles/movies&culture/34450",
+        "https://fashion.ettoday.net/news/1337849"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "fc-no-madness-no-life",
+      "speaker": "段小樓",
+      "adaptedQuote": "你可真是不瘋魔不成活啊——把自己整個人押進去，才活得出那個角色。",
+      "originalQuote": "蝶衣，你可真是不瘋魔不成活呀",
+      "theme": "不瘋魔不成活",
+      "tags": [
+        "職場與專業",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "source": "《霸王別姬》段小樓評價程蝶衣",
+      "scene": "段小樓看著已經分不清戲與人生的師弟，說出這句評語。",
+      "reflection": "投入到極致會產生別人做不到的東西，也會讓人失去退出的能力；判斷自己是專注還是被吞掉，標準是還分不分得清「這是我做的事」和「這就是我」。",
+      "sourceUrls": [
+        "https://www.bella.tw/articles/movies&culture/34450",
+        "https://fashion.ettoday.net/news/1337849"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "fc-suffer-behind-the-scenes",
+      "speaker": "關師父",
+      "adaptedQuote": "要想人前顯貴，必得人後受罪。",
+      "originalQuote": "要想人前顯貴，必得人後受罪",
+      "theme": "台前與台後",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "source": "《霸王別姬》科班師父的教訓",
+      "scene": "戲班師父對挨打的孩子們說明這一行的規矩。",
+      "reflection": "看得見的成果和看不見的累積之間，比例通常誇張到不合理；羨慕別人台上那幾分鐘之前，值得先問問那幾分鐘背後放了幾年。",
+      "sourceUrls": [
+        "https://www.bella.tw/articles/movies&culture/34450",
+        "https://fashion.ettoday.net/news/1337849"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "童年段落",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "fc-i-am-by-nature-a-boy",
+      "speaker": "程蝶衣",
+      "adaptedQuote": "我本是男兒郎，又不是女嬌娥。",
+      "originalQuote": "我本是男兒郎，又不是女嬌娥",
+      "theme": "我到底是誰",
+      "tags": [
+        "自我認同",
+        "面對挫折",
+        "人性與現實"
+      ],
+      "source": "《霸王別姬》小豆子背〈思凡〉唱詞時反覆唱錯",
+      "scene": "被要求唱出「我本是女嬌娥」的小豆子，一次又一次唱成原本的自己，因此挨打。",
+      "reflection": "被環境要求改口的時候，身體常常比意志誠實；一個人反覆「說錯」的地方，往往正是他還沒願意放棄的自己。",
+      "sourceUrls": [
+        "https://www.bella.tw/articles/movies&culture/34450",
+        "https://fashion.ettoday.net/news/1337849"
+      ]
+    }
+  ]
+}

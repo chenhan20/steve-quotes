@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-08-13",
+  "updatedAt": "2026-08-26",
   "type": "anime",
-  "count": 78,
+  "count": 122,
   "quotes": [
     {
       "id": "aot-eren-outside-walls",
@@ -365,6 +365,787 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "demon-slayer-set-your-heart-ablaze",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "抬頭挺胸地活下去。無論被自己的軟弱與不中用打倒多少次，都要燃燒你的心，咬緊牙關向前看。",
+      "originalQuote": "胸を張って生きろ 己の弱さや不甲斐なさにどれだけ打ちのめされようと 心を燃やせ 歯を食いしばって前を向け",
+      "originalLang": "ja",
+      "theme": "燃燒你的心",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage",
+        "identity"
+      ],
+      "source": "《鬼滅之刃 無限列車篇》煉獄的最後一段話",
+      "scene": "與猗窩座一戰後自知將死的煉獄，對著哭泣的炭治郎留下最後的交代。",
+      "reflection": "他沒有說「你很強」，而是預設你一定會被自己的不中用打倒——把挫敗當成前提，接下來那句「向前看」才站得住。",
+      "spoiler": "無限列車篇結局",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://nlab.itmedia.co.jp/research/articles/97755/",
+        "http://phoenix-wind.com/word/32770.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-time-does-not-wait",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "就算你停下腳步蹲了下來，時間也不會為你停住，更不會陪在你身邊一起難過。",
+      "originalQuote": "君が足を止めて踞っても時間の流れは止まってくれない 共に寄り添って悲しんでくれない",
+      "originalLang": "ja",
+      "theme": "時間不會等你",
+      "tags": [
+        "面對挫折",
+        "活在當下",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present",
+        "reality"
+      ],
+      "source": "《鬼滅之刃 無限列車篇》煉獄的最後一段話",
+      "scene": "煉獄在同一段話裡，先講明現實的無情，才要求炭治郎抬頭挺胸。",
+      "reflection": "這不是催人快點好起來，是提醒難過本身不會替你完成任何事；允許自己蹲一下，但要知道那段時間是自己買單的。",
+      "spoiler": "無限列車篇結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/word/32770.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-why-you-were-born-strong",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄瑠火",
+      "speakerRole": "character",
+      "adaptedQuote": "你知道自己為什麼生來就比別人強嗎？是為了保護弱小的人。",
+      "originalQuote": "なぜ自分が人よりも強く生まれたのかわかりますか、弱き人を助けるためです。",
+      "originalLang": "ja",
+      "theme": "強者的用途",
+      "tags": [
+        "領導與責任",
+        "家人",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family",
+        "choice"
+      ],
+      "source": "《鬼滅之刃》煉獄杏壽郎的母親瑠火在病榻上的教導",
+      "scene": "病重的瑠火把年幼的杏壽郎叫到身邊，替他的天分定下用途。",
+      "reflection": "把天分講成禮物，人會拿去炫耀；講成用途，人才知道要放在哪。孩子問「我為什麼要讓」，答案不是「因為你比較乖」，而是「因為你做得到」。",
+      "spoiler": "煉獄回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magmix.jp/data/kimetsu/kimetsu-character/rengoku-ruka"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-gifted-must-serve",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄瑠火",
+      "speakerRole": "character",
+      "adaptedQuote": "天生就比別人擁有更多才能的人，必須把那份力量用在世間與他人身上。",
+      "originalQuote": "生まれついて人よりも多くの才に恵まれた者は、その力を世のため人のために使わねばなりません。",
+      "originalLang": "ja",
+      "theme": "多得到的人責任更重",
+      "tags": [
+        "領導與責任",
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "work",
+        "reality"
+      ],
+      "source": "《鬼滅之刃》煉獄杏壽郎的母親瑠火在病榻上的教導",
+      "scene": "瑠火接著說明，用天賦傷人或中飽私囊，是不被允許的。",
+      "reflection": "在團隊裡能力最強的人，往往最容易覺得自己有權挑事情做；但能力落差本身就會製造責任，這不是道德要求，是結構事實。",
+      "spoiler": "煉獄回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://magmix.jp/data/kimetsu/kimetsu-character/rengoku-ruka"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-ganbare-tanjiro",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "竈門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "加油啊炭治郎，加油！我一路走來都做得很好！我是做得到的人！",
+      "originalQuote": "頑張れ炭治郎、頑張れ!! 俺は今までよくやってきた!! 俺はできる奴だ!!",
+      "originalLang": "ja",
+      "theme": "自己替自己打氣",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "resilience"
+      ],
+      "source": "《鬼滅之刃》炭治郎在絕境中的自我喊話",
+      "scene": "體力與意志都到極限的炭治郎，沒有等別人鼓勵，直接在心裡對自己喊話。",
+      "reflection": "在沒人看見的時候有能力肯定自己，是撐過長期戰的必要技能；把「我一路走來都做得很好」講出來不是自我陶醉，是把過去的證據調出來用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-keep-living-after-loss",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "竈門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "就算一再失去、一再被打倒，也只能繼續活下去。",
+      "originalQuote": "失っても失っても生きていくしかないです どんなに打ちのめされようと",
+      "originalLang": "ja",
+      "theme": "只能繼續活下去",
+      "tags": [
+        "放下與告別",
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "resilience",
+        "hope"
+      ],
+      "source": "《鬼滅之刃》炭治郎談失去",
+      "scene": "全家被殺、同伴接連死去之後，炭治郎說出他對失去的理解。",
+      "reflection": "「只能」兩個字沒有勵志感，卻比任何鼓勵誠實；很多時候人不是想通了才走下去，是走下去很久以後才慢慢想通。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "demon-slayer-answer-the-trust",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "嘴平伊之助",
+      "speakerRole": "character",
+      "adaptedQuote": "別再講什麼做不做得到那種蠢話！有人說相信你，你就只要想著怎麼回應這份相信！",
+      "originalQuote": "なれるかなれねぇかなんてくだらねぇこと言うんじゃねぇ！！ 信じると言われたならそれに応えること以外考えんじゃねぇ！！",
+      "originalLang": "ja",
+      "theme": "回應那份相信",
+      "tags": [
+        "友情與信任",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity",
+        "courage"
+      ],
+      "source": "《鬼滅之刃》伊之助對陷入自我懷疑的同伴所說",
+      "scene": "同伴反覆說自己不夠格，伊之助粗暴地把問題從「我能不能」拉回「別人已經相信我了」。",
+      "reflection": "自我懷疑很容易偽裝成謙虛，實際上是把責任丟回給還在等你的人；被信任的時候，最實際的回報方式是先動起來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.mynavi.jp/article/20220526-2349788/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-should-have-known-him",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "明明早就知道人類的壽命很短，為什麼我當時沒有想過要多了解他一點呢。",
+      "originalQuote": "人間の寿命は短いってわかっていたのに……なんでもっと知ろうと思わなかったんだろう……",
+      "originalLang": "ja",
+      "theme": "來不及了解的那個人",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》第 1 話 辛美爾的葬禮",
+      "scene": "旅程結束五十年後，芙莉蓮站在勇者辛美爾的葬禮上，第一次為人類的短暫哭出來。",
+      "reflection": "「知道對方不會一直在」跟「因此改變相處方式」是兩件事；多數遺憾不是不知情，是知情卻沒有換一種活法。",
+      "spoiler": "第 1 話",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268",
+        "https://meigenmeikan.com/frieren-beyond-journeys-end/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-so-you-wont-be-alone",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "最大的理由，大概是希望你在未來不會變成孤單一個人吧。",
+      "originalQuote": "君が未来で一人ぼっちにならないようにするためかな。",
+      "originalLang": "ja",
+      "theme": "替未來的人留下標記",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "letting-go",
+        "friendship"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾說明為何四處立銅像",
+      "scene": "芙莉蓮問辛美爾為什麼要在各地留下自己的銅像，他給出的真正理由不是虛榮。",
+      "reflection": "有些安排是為了自己不在場的那一天做的；真正的體貼常常沒有現場回饋，做的人也不會等到謝謝。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-to-live-is-to-be-remembered",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "所謂活著，就是被誰認識、被誰記得。",
+      "originalQuote": "生きているということは誰かに知ってもらって覚えていてもらうことだ。",
+      "originalLang": "ja",
+      "theme": "活著＝被記得",
+      "tags": [
+        "愛與陪伴",
+        "人性與現實",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "love",
+        "reality",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾對芙莉蓮所說",
+      "scene": "辛美爾向壽命漫長、對人類缺乏興趣的芙莉蓮解釋，他為何在乎與人建立關係。",
+      "reflection": "一個人的份量不是由他完成多少事決定，而是由多少人能具體說出他是什麼樣的人決定；把時間花在能記得你的人身上，不算浪費。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-wont-abandon-those-in-front-of-me",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "可是我不打算對眼前正在受困的人視而不見。",
+      "originalQuote": "でも僕は目の前で困っている人を見捨てるつもりはないよ。",
+      "originalLang": "ja",
+      "theme": "眼前的人優先",
+      "tags": [
+        "領導與責任",
+        "選擇與代價",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "choice",
+        "friendship"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾對艾冉所說",
+      "scene": "同伴提醒繞路救人會耽誤討伐魔王的正事，辛美爾仍選擇停下來。",
+      "reflection": "把「大局」當成不處理眼前的理由，久了會變成一種很體面的冷漠；效率之外總要留一點餘裕給不划算的事。",
+      "spoiler": "旅程回憶",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-feelings-need-words",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "明明心意這種東西，不說出口就傳不到啊。",
+      "originalQuote": "想いっていうのは言葉にしないと伝わらないのに。",
+      "originalLang": "ja",
+      "theme": "心意要說出口",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "family"
+      ],
+      "source": "《葬送的芙莉蓮》芙莉蓮對修塔爾克所說",
+      "scene": "芙莉蓮看著彆扭的年輕人，說出自己花了幾十年才學會的事。",
+      "reflection": "「他應該知道我的意思」是關係裡最貴的假設；說出口的成本是幾秒鐘的尷尬，不說的成本可能是幾年。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-searching-is-the-best-part",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "魔法這種東西啊，在尋找的過程中才是最快樂的。",
+      "originalQuote": "魔法は探し求めている時が一番楽しいんだよ。",
+      "originalLang": "ja",
+      "theme": "樂趣在尋找的途中",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "growth"
+      ],
+      "source": "《葬送的芙莉蓮》芙莉蓮對婕蕾所說",
+      "scene": "面對能給予任何魔法的大魔法使，芙莉蓮卻只要了一個微不足道的魔法。",
+      "reflection": "直接被給予答案的東西，通常不會變成自己的；願意慢慢找，一部分是因為找的過程本身就是報酬。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-glad-you-tried-to-know-me",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "菲倫",
+      "speakerRole": "character",
+      "adaptedQuote": "你願意試著去了解我這件事本身，就已經讓我開心得受不了了。",
+      "originalQuote": "あなたが私を知ろうとしてくれたことが、堪らなく嬉しいのです。",
+      "originalLang": "ja",
+      "theme": "被試著了解",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "identity"
+      ],
+      "source": "《葬送的芙莉蓮》菲倫對芙莉蓮所說",
+      "scene": "芙莉蓮笨拙地想弄清楚菲倫喜歡什麼，菲倫的回應不是禮物本身。",
+      "reflection": "被理解很難，但「有人正在努力理解我」的訊號很便宜也很有效；很多時候對方要的不是你懂了，是你有在試。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-bring-back-stories",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "修塔爾克",
+      "speakerRole": "character",
+      "adaptedQuote": "非得帶一大堆旅途上的故事回來不可。",
+      "originalQuote": "土産話をたっぷりと持って帰らないと駄目なんだ。",
+      "originalLang": "ja",
+      "theme": "為了說給誰聽而走",
+      "tags": [
+        "希望",
+        "友情與信任",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "hope",
+        "friendship",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》修塔爾克對菲倫所說",
+      "scene": "修塔爾克說明自己為什麼要把這趟旅程好好走完。",
+      "reflection": "有一個等著聽你講的人，會讓難走的路變得可以走完；動力不一定要來自目標，也可以來自回去之後要說給誰聽。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-fear-brought-me-here",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "艾冉",
+      "speakerRole": "character",
+      "adaptedQuote": "會害怕不是壞事。正是這份恐懼，把我一路帶到了這裡。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "恐懼帶你走到這裡",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity",
+        "growth"
+      ],
+      "source": "《葬送的芙莉蓮》艾冉談自己的膽小",
+      "scene": "被視為最強戰士的艾冉，坦承自己一直是個會怕的人，而那正是他變強的起點。",
+      "reflection": "不怕的人不需要準備，會怕的人才會反覆確認；恐懼如果不拿來癱瘓自己，就是最誠實的風險評估。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://meigenmeikan.com/frieren-beyond-journeys-end/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-equivalent-exchange",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "阿爾馮斯・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "人不付出犧牲，就得不到任何東西；想得到什麼，就必須付出同等的代價。",
+      "originalQuote": "人は何かの犠牲なしに何も得ることはできない。何かを得るためには、同等の代価が必要になる。それが錬金術における等価交換の原則だ。",
+      "originalLang": "ja",
+      "theme": "等價交換",
+      "tags": [
+        "選擇與代價",
+        "人性與現實",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality",
+        "growth"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》開場旁白",
+      "scene": "全作開場，愛力克兄弟說明鍊金術的第一原則——也是他們用整個童年學到的教訓。",
+      "reflection": "這句話真正難的部分不是「要付代價」，是「代價由不得你挑」；很多決定之所以卡住，是因為想要結果卻想指定要付哪一種。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877",
+        "https://ameblo.jp/mikoyuka/entry-11553130490.html"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-stand-up-and-walk",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "愛德華・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "站起來走。往前走。你明明就有一雙好好的腿啊。",
+      "originalQuote": "立って歩け 前へ進め あんたには立派な足がついているじゃないか",
+      "originalLang": "ja",
+      "theme": "先站起來再說",
+      "tags": [
+        "面對挫折",
+        "重新開始",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart",
+        "courage"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 1 卷",
+      "scene": "失去半身、只能靠義肢行動的愛德華，對一個放棄站起來的人說出這句話。",
+      "reflection": "說這句話的人自己失去了手腳，所以它不是廉價的鼓勵，是提醒：真正還能動的部分，往往比自憐時估計的多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-inconvenient-is-not-unhappy",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "阿爾馮斯・愛力克",
+      "speakerRole": "character",
+      "adaptedQuote": "不方便和不幸福，並不是同一件事。",
+      "originalQuote": "だけど不自由である事と不幸である事はイコールじゃない",
+      "originalLang": "ja",
+      "theme": "不方便不等於不幸",
+      "tags": [
+        "自我認同",
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "identity",
+        "resilience",
+        "hope"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 12 卷",
+      "scene": "失去整具肉體、靈魂被固定在鎧甲裡的阿爾馮斯，回應別人對他處境的同情。",
+      "reflection": "把「條件不好」自動翻譯成「所以我不幸」，是最常見的一次跳躍；拆開來看，很多痛苦其實是那個翻譯造成的，不是條件造成的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-truth-is-cruel-but-right",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "伊茲米・卡提斯",
+      "speakerRole": "character",
+      "adaptedQuote": "真理很殘酷，但它是對的。",
+      "originalQuote": "真理は残酷だが正しい",
+      "originalLang": "ja",
+      "theme": "殘酷但正確",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 11 卷",
+      "scene": "同樣觸犯過禁忌、付出慘痛代價的師父伊茲米，對兄弟倆說出這句話。",
+      "reflection": "希望事實溫柔一點，是人之常情；但決策要用的是它正確的部分，安慰得另外找地方拿。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-knowledge-is-treasure",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "父親大人",
+      "speakerRole": "character",
+      "adaptedQuote": "知識會成為比什麼都珍貴的寶物——那是活下去用的力量。",
+      "originalQuote": "知識は何よりも宝になる…生きていくための力だ",
+      "originalLang": "ja",
+      "theme": "知識是活下去的力量",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work",
+        "reality"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 19 卷",
+      "scene": "回憶篇中，還是奴隸身分、沒有名字的少年被教導讀寫與鍊金術。",
+      "reflection": "能力和頭銜不同的地方在於，頭銜是別人給的、可以收回，能力進到身體裡就拿不走；在變動的環境裡，這是唯一算得上安全感的東西。",
+      "spoiler": "第 19 卷／回憶篇",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-live-and-change-this-country",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "羅伊・馬斯坦古",
+      "speakerRole": "character",
+      "adaptedQuote": "活下來，然後大家一起把這個國家改變給你看。",
+      "originalQuote": "生きて皆でこの国を変えて見せよう",
+      "originalLang": "ja",
+      "theme": "先活下來再改變",
+      "tags": [
+        "領導與責任",
+        "希望",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "hope",
+        "friendship"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》單行本第 15 卷",
+      "scene": "背負著戰爭罪責的馬斯坦古，對同樣走不出過去的部下說出他的打算。",
+      "reflection": "贖罪最沒有用的形式是自我懲罰；真正能抵銷一點的，是留在場上把事情改好，那需要先讓自己活著。",
+      "spoiler": "第 15 卷",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.animatetimes.com/news/details.php?id=1629828877"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-one-is-all",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "伊茲米・卡提斯",
+      "speakerRole": "character",
+      "adaptedQuote": "一即是全，全即是一——你只是整體裡的一小塊，但整體也少不了你這一塊。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "一即是全，全即是一",
+      "tags": [
+        "自我認同",
+        "人性與現實",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality",
+        "leadership"
+      ],
+      "source": "《鋼之鍊金術師 FULLMETAL ALCHEMIST》伊茲米給兄弟倆的課題",
+      "scene": "伊茲米把兄弟倆丟到無人島求生一個月，要他們自己想出這句話的意思。",
+      "reflection": "看清自己只是很小的一部分，可以讓人謙卑，也可以讓人放棄；差別在有沒有同時記住後半句——整體真的會因為少了你而不一樣。",
+      "spoiler": "修行篇",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "hxh-gon-simple-reason",
       "type": "anime",
       "work": "獵人 HUNTER×HUNTER",
@@ -692,6 +1473,424 @@
         "https://forum.gamer.com.tw/C.php?bsn=1272&snA=10821"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "jjk-labor-is-shit",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "我在高專學到咒術師是坨屎，去一般企業上班後學到勞動也是坨屎——然後我還是回來了。",
+      "originalQuote": "高専で学び気づいたことは呪術師はクソということです。一般企業で働き気づいたことは労働はクソということです。",
+      "originalLang": "ja",
+      "theme": "哪裡都是屎，然後呢",
+      "tags": [
+        "職場與專業",
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality",
+        "identity"
+      ],
+      "source": "《咒術迴戰》七海建人自述轉職經歷",
+      "scene": "曾經離開咒術界進金融業、又再回頭的七海，向虎杖說明他為什麼選了現在這份工作。",
+      "reflection": "換跑道最常見的幻滅，是發現另一邊也一樣爛；真正的選擇不是找到不爛的地方，而是決定自己要為哪一種爛付出時間。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://taokasu.com/nanami-meigen/",
+        "https://bontoku.com/meigen-jyujyutunanamin"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-overtime-starts-now",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "從這裡開始，算加班時間。",
+      "originalQuote": "ここからは時間外労働です",
+      "originalLang": "ja",
+      "theme": "劃清界線再全力以赴",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "choice"
+      ],
+      "source": "《咒術迴戰》七海解除自我限制時的宣告",
+      "scene": "堅持準時下班的七海，在必要時刻自己宣布進入加班模式，解除封印全力應戰。",
+      "reflection": "他不是不拚，是先把界線立好，才有辦法在該拚的時候拚到底；沒有界線的全力以赴，撐不過三個月。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/10129374?page=1"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-small-despairs-make-adults",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "就是那些小小的絕望一層一層堆起來，把人變成大人的。",
+      "originalQuote": "そういう小さな絶望の積み重ねが人を大人にするのです",
+      "originalLang": "ja",
+      "theme": "小絕望堆成大人",
+      "tags": [
+        "人性與現實",
+        "努力與成長",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "reality",
+        "growth",
+        "resilience"
+      ],
+      "source": "《咒術迴戰》七海對虎杖談大人是怎麼形成的",
+      "scene": "七海用平淡的語氣，向年輕的虎杖解釋成年的實際過程。",
+      "reflection": "成熟很少來自某個轉捩點，多半是一連串「原來這樣也不會有人來救」的小失望累積出來的；認得出這個過程，至少能在其中留住自己想留的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://bontoku.com/meigen-jyujyutunanamin",
+        "https://www.excite.co.jp/news/article/Numan_Rr4Pr/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-rest-is-up-to-you",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "虎杖同學，接下來就拜託你了。",
+      "originalQuote": "虎杖君、後は頼みます",
+      "originalLang": "ja",
+      "theme": "交棒的那一句",
+      "tags": [
+        "領導與責任",
+        "放下與告別",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "letting-go",
+        "friendship"
+      ],
+      "source": "《咒術迴戰 澀谷事變》七海的最後一句話",
+      "scene": "重傷的七海在最後一刻，把接下來的事交給趕到的虎杖。",
+      "reflection": "交棒最難的不是放手，是相信對方會用他自己的方式做完；能把「後面拜託你」講得這麼乾脆的人，通常早就準備了很久。",
+      "spoiler": "澀谷事變／角色結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://times.abema.tv/articles/-/8642172"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-win-and-die-vs-win-even-if",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "五條悟",
+      "speakerRole": "character",
+      "adaptedQuote": "「拚死也要贏」跟「就算死也要贏」是完全不同的兩件事。",
+      "originalQuote": "「死んで勝つ」と「死んでも勝つ」は全然違うよ",
+      "originalLang": "ja",
+      "theme": "覺悟與送死的差別",
+      "tags": [
+        "選擇與代價",
+        "領導與責任",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership",
+        "courage"
+      ],
+      "source": "《咒術迴戰》五條悟對伏黑惠所說",
+      "scene": "五條指出學生那種抱著必死決心的打法，其實是在偷懶。",
+      "reflection": "把自己燒掉最容易，也最不負責；真正難的是在還有退路的時候，仍然把事情做成——那需要更多計算，也更不浪漫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://meigenmeikan.com/gojyousatoru-meigen-death/",
+        "http://phoenix-wind.com/character/jujutukaisen_gojo_satoru.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-strong-not-fast",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "清瀨灰二",
+      "speakerRole": "character",
+      "adaptedQuote": "對長跑選手來說最高的讚美是什麼，你知道嗎？不是「快」——是「強」。",
+      "originalQuote": "いいや。『強い』だよ",
+      "originalLang": "ja",
+      "theme": "強不等於快",
+      "tags": [
+        "自我認同",
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "growth",
+        "work"
+      ],
+      "source": "《強風吹拂》灰二對藏原走的提問與回答",
+      "scene": "灰二問走，對長跑選手最好的稱讚是什麼；走答「快」，灰二否定了他。",
+      "reflection": "快是單一指標，強包含了穩定、恢復、判斷和撐過壞天氣的能力；在任何長期的事情上，值得盯的都是後者。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-your-past-doesnt-run",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "清瀨灰二",
+      "speakerRole": "character",
+      "adaptedQuote": "聽好，跑的不是你的過去或名聲，是現在的你自己在跑。別被迷惑，別回頭，變得更強。",
+      "originalQuote": "いいか、過去や評判が走るんじゃない。いまのきみ自身が走るんだ。惑わされるな。振り向くな。もっと強くなれ",
+      "originalLang": "ja",
+      "theme": "跑的是現在的你",
+      "tags": [
+        "自我認同",
+        "重新開始",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "restart",
+        "resilience"
+      ],
+      "source": "《強風吹拂》灰二對背負著過去的隊友所說",
+      "scene": "隊員因為過往的紀錄與名聲而動搖，灰二把他拉回當下。",
+      "reflection": "過去的成績會變成期待，過去的失敗會變成陰影，兩種都會讓人跑不動；上場的永遠只有現在這個版本的自己。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-cant-run-unless-you-win",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "清瀨灰二",
+      "speakerRole": "character",
+      "adaptedQuote": "不能奪冠就不能跑嗎？那照這個邏輯，你們反正都會死，是不是乾脆別活了？",
+      "originalQuote": "優勝できなきゃ走れないのか？じゃあおまえら いずれ死ぬからって生きるのやめんのかよ",
+      "originalLang": "ja",
+      "theme": "不會贏也值得跑",
+      "tags": [
+        "希望",
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "hope",
+        "dream",
+        "growth"
+      ],
+      "source": "《強風吹拂》灰二回應「反正贏不了」的隊員",
+      "scene": "隊員以實力差距為由想放棄，灰二用一個更大的類比堵住這個邏輯。",
+      "reflection": "把「值得做」綁在「一定會贏」上，最後會什麼都不敢開始；能不能贏是結果，要不要投入是自己的事，兩件事本來就該分開判斷。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kaze-not-alone-even-running-alone",
+      "type": "anime",
+      "work": "強風吹拂",
+      "workSlug": "kaze-ga-tsuyoku-fuiteiru",
+      "series": null,
+      "year": 2018,
+      "speaker": "穆薩",
+      "speakerRole": "character",
+      "adaptedQuote": "就算一個人跑，也不是一個人。",
+      "originalQuote": "一人で走っても、一人では無いですから",
+      "originalLang": "ja",
+      "theme": "獨自跑，但不孤單",
+      "tags": [
+        "友情與信任",
+        "希望",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "hope",
+        "love"
+      ],
+      "source": "《強風吹拂》留學生隊員穆薩所說",
+      "scene": "驛傳是一人跑一段的接力，穆薩說出這種孤獨與連結並存的感覺。",
+      "reflection": "很多事情最後都得自己一個人做完，但「有人在下一棒等」跟「沒有人在等」是完全不同的兩種獨自；能撐住的差別常常就在這裡。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/maxim/anime/kazetsuyo.php",
+        "https://honcierge.jp/articles/shelf_story/6591"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-rely-on-someone",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "林田高志",
+      "speakerRole": "character",
+      "adaptedQuote": "當你一個人真的撐不住的時候，就去依靠別人。不然的話，其實也沒有人能依靠你。",
+      "originalQuote": "一人じゃどうにもならなくなったら　誰かに頼れ　でないと実は　誰もお前にも頼れないんだ",
+      "originalLang": "ja",
+      "theme": "先學會依靠別人",
+      "tags": [
+        "友情與信任",
+        "面對挫折",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "resilience",
+        "leadership"
+      ],
+      "source": "《三月的獅子》班導林田對桐山零所說",
+      "scene": "面對什麼都獨自吞下去的桐山零，林田點出這種獨立其實切斷了雙向的關係。",
+      "reflection": "不求助的人常以為自己是在減少別人的麻煩，實際上是關掉了關係的通道；肯示弱一次，別人才敢對你示弱。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-the-reverse-also-happens",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "桐山零",
+      "speakerRole": "character",
+      "adaptedQuote": "人生是估不準的。大家只記得「前方一寸是黑暗」，但反過來的情況，其實也完全可能發生。",
+      "originalQuote": "人生は計り知れない ｢一寸先は闇」って言葉だけがメジャーだけど その逆もまた　充分起こりうるのだ",
+      "originalLang": "ja",
+      "theme": "反過來也可能發生",
+      "tags": [
+        "希望",
+        "重新開始",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "hope",
+        "restart",
+        "reality"
+      ],
+      "source": "《三月的獅子》桐山零的獨白",
+      "scene": "在一連串意外的好事之後，長期活在陰暗裡的桐山零修正了自己的預設。",
+      "reflection": "習慣做最壞打算的人，往往連好事發生時也接不住；把「意外」這個詞的兩面都算進去，日子才不會只剩防守。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "march-lion-i-didnt-run-away",
+      "type": "anime",
+      "work": "三月的獅子",
+      "workSlug": "march-comes-in-like-a-lion",
+      "series": null,
+      "year": 2016,
+      "speaker": "桐山零",
+      "speakerRole": "character",
+      "adaptedQuote": "我想，我大概只是想要一段「我沒有逃走」的記憶吧。",
+      "originalQuote": "多分「逃げなかった」って記憶が欲しかったんだと思います",
+      "originalLang": "ja",
+      "theme": "沒有逃走的記憶",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage",
+        "restart"
+      ],
+      "source": "《三月的獅子》桐山零說明自己為何硬撐",
+      "scene": "被問到為什麼要留在那個對他不好的地方，桐山零給出這個理由。",
+      "reflection": "有些事撐下去不是為了結果，是為了日後回想時不必迴避那一段；那份記憶會在下一次更難的時候被拿出來用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://reviewne.jp/contents/3001/quotes",
+        "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "mt-s3e4-lucky-action",
@@ -2118,6 +3317,216 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "shirobako-i-can-support-yours",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮森葵",
+      "speakerRole": "character",
+      "adaptedQuote": "我沒有特別想做的事，也不知道以後找不找得到。但如果大家都有想做的事……那我可以做的，就是支援他們。",
+      "originalQuote": "やりたいことなんてない。これから見つけられるかどうかもわからない。でも、みんながやりたいことがあるなら・・・それを、援護することは出来る。",
+      "originalLang": "ja",
+      "theme": "沒有夢想的人的位置",
+      "tags": [
+        "職場與專業",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "work",
+        "identity",
+        "dream"
+      ],
+      "source": "《白箱 SHIROBAKO》宮森葵的自白",
+      "scene": "身邊的同事各有明確的創作志向，只有身為製作進行的宮森說不出自己想做什麼。",
+      "reflection": "「找到自己的熱情」的敘事會讓很多人覺得自己有缺陷；但把別人的熱情變得可執行，本身就是一種難度很高、也很值得的專業。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-dont-carry-it-alone",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "本田豐",
+      "speakerRole": "character",
+      "adaptedQuote": "有什麼儘管說，別一個人扛。我沒看過哪個製作是不失敗就長大的。",
+      "originalQuote": "もっとなんでも言ってくれていいから、一人で抱え込まないで。失敗しないで成長した制作なんて俺知らないもんね。",
+      "originalLang": "ja",
+      "theme": "別一個人扛",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "growth"
+      ],
+      "source": "《白箱 SHIROBAKO》前輩本田對宮森所說",
+      "scene": "看著新人硬撐的本田，先把「你會失敗」講成正常的事，再開口要她求援。",
+      "reflection": "要人「有事就說」通常沒有用，因為對方怕的是被判定不適任；先把失敗說成必經流程，求助的門檻才會真的降下來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-no-job-without-hard-times",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "小笠原綸子",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有哪一種職業是不會有難熬時期的。剩下的，就看你能把屈辱當成彈簧，撐出多少。",
+      "originalQuote": "辛い時期の無い職業なんてありません。ですから後は、屈辱をバネにどれだけ自分が頑張れるかです。",
+      "originalLang": "ja",
+      "theme": "每種工作都有難熬的時候",
+      "tags": [
+        "職場與專業",
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "resilience",
+        "growth"
+      ],
+      "source": "《白箱 SHIROBAKO》資深作畫監督小笠原對後輩所說",
+      "scene": "後輩因為作品被退、被否定而動搖，小笠原用自己的資歷回答。",
+      "reflection": "以為別的行業比較輕鬆，是撐不下去時最常見的幻覺；先接受難熬是常態，才不會每次遇到低潮就重新懷疑整個選擇。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-dont-let-sales-blur-it",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "高梨太郎",
+      "speakerRole": "character",
+      "adaptedQuote": "要是一直在意銷量，把想做的東西弄模糊了，還做得出好東西嗎？",
+      "originalQuote": "売上なんか気にしてやりたいことブレたら、良いもの作れませんよ？",
+      "originalLang": "ja",
+      "theme": "別讓數字模糊掉初衷",
+      "tags": [
+        "職場與專業",
+        "夢想與初心",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream",
+        "choice"
+      ],
+      "source": "《白箱 SHIROBAKO》高梨在製作會議上",
+      "scene": "面對商業考量壓過創作判斷的討論，平常最不可靠的高梨說出這句話。",
+      "reflection": "數字該進來的時機是「怎麼做」，不是「做什麼」；一旦順序倒過來，做出來的東西通常兩邊都不討好。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-dont-blame-others",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "北野三郎",
+      "speakerRole": "character",
+      "adaptedQuote": "把不順利都推給別人的傢伙，乾脆別做了。",
+      "originalQuote": "上手くいかないことを人のせいにしているようなヤツは辞めちまえよ！",
+      "originalLang": "ja",
+      "theme": "別把責任推出去",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "reality"
+      ],
+      "source": "《白箱 SHIROBAKO》老牌動畫人北野的斥責",
+      "scene": "業界老前輩對推卸責任的工作方式毫不留情。",
+      "reflection": "歸咎他人短期最省力，長期最貴——因為它同時也交出了改善的權力；認下自己那一份，至少換回能動的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "shirobako-do-what-you-can-now",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮森葵",
+      "speakerRole": "character",
+      "adaptedQuote": "都說現場是活的嘛，隨時都會出事……所以現在做得到的事，得先做起來放。",
+      "originalQuote": "現場は生き物って言うからね。何時も何かが起きる・・・だから、今出来る事をやっておかないとね！",
+      "originalLang": "ja",
+      "theme": "先把現在能做的做完",
+      "tags": [
+        "職場與專業",
+        "活在當下",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "present",
+        "growth"
+      ],
+      "source": "《白箱 SHIROBAKO》宮森談製作現場",
+      "scene": "在隨時會出狀況的動畫製作現場，宮森說出她的應對方式。",
+      "reflection": "計畫一定會被打亂，所以真正有效的準備不是把未來排滿，是把當下能結掉的先結掉——意外來的時候，手上空著的人才有餘裕。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "the-first-slam-dunk-pretend-calm",
       "type": "anime",
       "work": "灌籃高手 THE FIRST SLAM DUNK",
@@ -2388,6 +3797,111 @@
         "https://slamdunk-movie.jp/"
       ],
       "addedAt": "2026-08-13"
+    },
+    {
+      "id": "uchuu-real-failure-has-value",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波六太",
+      "speakerRole": "character",
+      "adaptedQuote": "但只限於你是認真做的時候喔——認真過的失敗，是有價值的。",
+      "originalQuote": "本気でやった場合に限るよ。本気の失敗には価値がある",
+      "originalLang": "ja",
+      "theme": "認真過的失敗才算數",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth",
+        "dream"
+      ],
+      "source": "《宇宙兄弟》第 58 話 封閉環境訓練",
+      "scene": "同伴因為怕失敗而不敢挑戰極限，六太提醒他們失敗也有分等級。",
+      "reflection": "他加的那個前提很重要：沒有投入的失敗只是資料不足，投入過的失敗才會留下可用的東西。所以怕失敗的解法不是少做，是把每次都做滿。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://mangalines.com/2020/09/13/2335/",
+        "https://renote.net/articles/2707"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "uchuu-good-material-isnt-enough",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波六太",
+      "speakerRole": "character",
+      "adaptedQuote": "用好材料做的東西，不一定就是好東西。但如果是嘗過失敗又跨過去的東西，那就是好東西了。",
+      "originalQuote": "いい素材使ってるモノが いいモノとは限らねえんだ だけど… 失敗を知って乗り越えたモノなら それはいいモノだ",
+      "originalLang": "ja",
+      "theme": "跨過失敗才叫好東西",
+      "tags": [
+        "面對挫折",
+        "自我認同",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "identity",
+        "growth"
+      ],
+      "source": "《宇宙兄弟》六太談挑選與判斷",
+      "scene": "六太用材料與成品的關係，說明他怎麼看待條件與結果。",
+      "reflection": "履歷漂亮跟做得出東西是兩件事；能拿出來說的通常不是起點多好，是中間壞掉過又修好的那一段。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://mangalines.com/2020/09/13/2335/",
+        "https://renote.net/articles/2707"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "uchuu-rocket-road",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波六太",
+      "speakerRole": "character",
+      "adaptedQuote": "火箭之路不繞道，也不回頭。它就是一條筆直往宇宙延伸的路。",
+      "originalQuote": "ロケットロードは寄り道をしない 後戻りもしない ただ一直線に 宇宙へ伸びる道",
+      "originalLang": "ja",
+      "theme": "一條不繞道的路",
+      "tags": [
+        "夢想與初心",
+        "選擇與代價",
+        "希望"
+      ],
+      "tagSlugs": [
+        "dream",
+        "choice",
+        "hope"
+      ],
+      "source": "《宇宙兄弟》六太談自己選的方向",
+      "scene": "三十幾歲被裁員、重新報考太空人的六太，重新確認自己要走的路。",
+      "reflection": "不繞道不是指沒有低潮，是指方向不因為低潮而改；人生大部分的迷路，其實是換方向換得太頻繁造成的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://mangalines.com/2020/09/13/2335/",
+        "https://renote.net/articles/2707"
+      ],
+      "addedAt": "2026-08-26"
     }
   ]
 }

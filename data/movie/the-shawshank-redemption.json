@@ -43,6 +43,78 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "布魯克斯支線",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "sr-red-institutionalized",
+      "speaker": "瑞德",
+      "adaptedQuote": "這些牆很妙。一開始你恨它，後來你習慣它，時間夠久之後，你會變成依賴它。這就叫體制化。",
+      "originalQuote": "These walls are funny. First you hate 'em, then you get used to 'em. Enough time passes, you get so you depend on them. That's institutionalized.",
+      "theme": "被體制馴養",
+      "tags": [
+        "職場與專業",
+        "人性與現實",
+        "自我認同"
+      ],
+      "source": "《刺激1995》瑞德解釋布魯克斯為什麼出獄後活不下去",
+      "scene": "老布魯克斯在獄中待了五十年，假釋後反而無法適應外面的世界，瑞德向獄友說明原因。",
+      "reflection": "待久了會依賴的不只是監獄。抱怨一個地方很久卻始終沒走，有時不是因為走不了，是因為已經不知道牆外要怎麼站。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0111161/quotes/",
+        "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "sr-red-what-they-take",
+      "speaker": "瑞德",
+      "adaptedQuote": "他們判你在這裡過完一生，而他們拿走的正好就是那個——你人生裡真正算數的那部分。",
+      "originalQuote": "They send you here for life, and that's exactly what they take. The part that counts, anyway.",
+      "theme": "被拿走的那部分",
+      "tags": [
+        "選擇與代價",
+        "人性與現實",
+        "面對挫折"
+      ],
+      "source": "《刺激1995》瑞德的旁白",
+      "scene": "瑞德說明長期監禁真正奪走的東西不是時間，而是人身上某種更根本的能力。",
+      "reflection": "長期消耗人的環境很少一次拿走什麼，它拿的是你對可能性的想像力；等你察覺的時候，會發現連想離開都想不太動了。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0111161/quotes/",
+        "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
+      ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "安迪越獄後",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-08-26",
+      "id": "sr-red-birds-not-caged",
+      "speaker": "瑞德",
+      "adaptedQuote": "我得提醒自己，有些鳥是關不住的，牠們的羽毛太亮了。牠飛走的時候，你心裡明白關住牠本來就是罪過的那部分，是會為牠高興的。",
+      "originalQuote": "I have to remind myself that some birds aren't meant to be caged. Their feathers are just too bright.",
+      "theme": "關不住的鳥",
+      "tags": [
+        "放下與告別",
+        "友情與信任",
+        "希望"
+      ],
+      "source": "《刺激1995》瑞德在安迪越獄後的旁白",
+      "scene": "安迪離開之後，瑞德一邊想念他，一邊替他高興。",
+      "reflection": "真心為別人的離開高興，跟捨不得可以同時存在；成熟的關係不是留住對方，是能承受他往更亮的地方去。",
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt0111161/quotes/",
+        "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
+      ]
     }
   ]
 }

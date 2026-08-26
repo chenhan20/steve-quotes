@@ -1,9 +1,180 @@
 {
-  "updatedAt": "2026-08-13",
+  "updatedAt": "2026-08-26",
   "tag": "活在當下",
   "slug": "present",
-  "count": 13,
+  "count": 27,
   "quotes": [
+    {
+      "id": "demon-slayer-time-does-not-wait",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "就算你停下腳步蹲了下來，時間也不會為你停住，更不會陪在你身邊一起難過。",
+      "originalQuote": "君が足を止めて踞っても時間の流れは止まってくれない 共に寄り添って悲しんでくれない",
+      "originalLang": "ja",
+      "theme": "時間不會等你",
+      "tags": [
+        "面對挫折",
+        "活在當下",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present",
+        "reality"
+      ],
+      "source": "《鬼滅之刃 無限列車篇》煉獄的最後一段話",
+      "scene": "煉獄在同一段話裡，先講明現實的無情，才要求炭治郎抬頭挺胸。",
+      "reflection": "這不是催人快點好起來，是提醒難過本身不會替你完成任何事；允許自己蹲一下，但要知道那段時間是自己買單的。",
+      "spoiler": "無限列車篇結局",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "http://phoenix-wind.com/word/32770.php"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-should-have-known-him",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "明明早就知道人類的壽命很短，為什麼我當時沒有想過要多了解他一點呢。",
+      "originalQuote": "人間の寿命は短いってわかっていたのに……なんでもっと知ろうと思わなかったんだろう……",
+      "originalLang": "ja",
+      "theme": "來不及了解的那個人",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》第 1 話 辛美爾的葬禮",
+      "scene": "旅程結束五十年後，芙莉蓮站在勇者辛美爾的葬禮上，第一次為人類的短暫哭出來。",
+      "reflection": "「知道對方不會一直在」跟「因此改變相處方式」是兩件事；多數遺憾不是不知情，是知情卻沒有換一種活法。",
+      "spoiler": "第 1 話",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268",
+        "https://meigenmeikan.com/frieren-beyond-journeys-end/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-to-live-is-to-be-remembered",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "辛美爾",
+      "speakerRole": "character",
+      "adaptedQuote": "所謂活著，就是被誰認識、被誰記得。",
+      "originalQuote": "生きているということは誰かに知ってもらって覚えていてもらうことだ。",
+      "originalLang": "ja",
+      "theme": "活著＝被記得",
+      "tags": [
+        "愛與陪伴",
+        "人性與現實",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "love",
+        "reality",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》辛美爾對芙莉蓮所說",
+      "scene": "辛美爾向壽命漫長、對人類缺乏興趣的芙莉蓮解釋，他為何在乎與人建立關係。",
+      "reflection": "一個人的份量不是由他完成多少事決定，而是由多少人能具體說出他是什麼樣的人決定；把時間花在能記得你的人身上，不算浪費。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-searching-is-the-best-part",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "芙莉蓮",
+      "speakerRole": "character",
+      "adaptedQuote": "魔法這種東西啊，在尋找的過程中才是最快樂的。",
+      "originalQuote": "魔法は探し求めている時が一番楽しいんだよ。",
+      "originalLang": "ja",
+      "theme": "樂趣在尋找的途中",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "growth"
+      ],
+      "source": "《葬送的芙莉蓮》芙莉蓮對婕蕾所說",
+      "scene": "面對能給予任何魔法的大魔法使，芙莉蓮卻只要了一個微不足道的魔法。",
+      "reflection": "直接被給予答案的東西，通常不會變成自己的；願意慢慢找，一部分是因為找的過程本身就是報酬。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frieren-bring-back-stories",
+      "type": "anime",
+      "work": "葬送的芙莉蓮",
+      "workSlug": "frieren",
+      "series": null,
+      "year": 2023,
+      "speaker": "修塔爾克",
+      "speakerRole": "character",
+      "adaptedQuote": "非得帶一大堆旅途上的故事回來不可。",
+      "originalQuote": "土産話をたっぷりと持って帰らないと駄目なんだ。",
+      "originalLang": "ja",
+      "theme": "為了說給誰聽而走",
+      "tags": [
+        "希望",
+        "友情與信任",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "hope",
+        "friendship",
+        "present"
+      ],
+      "source": "《葬送的芙莉蓮》修塔爾克對菲倫所說",
+      "scene": "修塔爾克說明自己為什麼要把這趟旅程好好走完。",
+      "reflection": "有一個等著聽你講的人，會讓難走的路變得可以走完；動力不一定要來自目標，也可以來自回去之後要說給誰聽。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://ciatr.jp/topics/325268"
+      ],
+      "addedAt": "2026-08-26"
+    },
     {
       "id": "mt-s2e15-home-table",
       "type": "anime",
@@ -65,6 +236,41 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "shirobako-do-what-you-can-now",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮森葵",
+      "speakerRole": "character",
+      "adaptedQuote": "都說現場是活的嘛，隨時都會出事……所以現在做得到的事，得先做起來放。",
+      "originalQuote": "現場は生き物って言うからね。何時も何かが起きる・・・だから、今出来る事をやっておかないとね！",
+      "originalLang": "ja",
+      "theme": "先把現在能做的做完",
+      "tags": [
+        "職場與專業",
+        "活在當下",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "present",
+        "growth"
+      ],
+      "source": "《白箱 SHIROBAKO》宮森談製作現場",
+      "scene": "在隨時會出狀況的動畫製作現場，宮森說出她的應對方式。",
+      "reflection": "計畫一定會被打亂，所以真正有效的準備不是把未來排滿，是把當下能結掉的先結掉——意外來的時候，手上空著的人才有餘裕。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://note.com/tsubasano/n/na9d1c064e604",
+        "https://musyoku30.net/2023/07/06/shirobako-meigen/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "the-first-slam-dunk-right-now",
       "type": "anime",
       "work": "灌籃高手 THE FIRST SLAM DUNK",
@@ -100,6 +306,76 @@
       "addedAt": "2026-08-13"
     },
     {
+      "id": "about-time-live-every-day-again",
+      "type": "movie",
+      "work": "真愛每一天",
+      "workSlug": "about-time",
+      "series": null,
+      "year": 2013,
+      "speaker": "提姆的父親",
+      "speakerRole": "character",
+      "adaptedQuote": "第一次照常過，帶著所有讓你分心的緊張和煩惱；然後把同一天再過一次，這次去注意那些原本沒看見的甜美。",
+      "originalQuote": "He told me to live every day again almost exactly the same. The first time with all the tensions and worries that stop us noticing how sweet the world can be, but the second time noticing.",
+      "originalLang": "en",
+      "theme": "把同一天再過一次",
+      "tags": [
+        "活在當下",
+        "家人",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "present",
+        "family",
+        "love"
+      ],
+      "source": "《真愛每一天》父親傳授給提姆的第二個秘訣",
+      "scene": "父親把自己用時光旅行摸索出的幸福公式，交給兒子。",
+      "reflection": "同一天的內容不變，感受卻可以完全不同，差別只在注意力放在哪；不需要時光機也能做的版本是——睡前把今天重播一次，只找好的那部分。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/About_Time_(2013_film)",
+        "https://www.imdb.com/title/tt2194499/quotes/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "about-time-extraordinary-ordinary-life",
+      "type": "movie",
+      "work": "真愛每一天",
+      "workSlug": "about-time",
+      "series": null,
+      "year": 2013,
+      "speaker": "提姆",
+      "speakerRole": "character",
+      "adaptedQuote": "我現在完全不回到過去了。我只是試著把每一天都當成我特地回來重過的那一天，好好享受它，就像那是我平凡而不凡的一生中，最後一個完整的日子。",
+      "originalQuote": "I just try to live every day as if I've deliberately come back to this one day, to enjoy it, as if it was the full final day of my extraordinary, ordinary life.",
+      "originalLang": "en",
+      "theme": "平凡而不凡的一生",
+      "tags": [
+        "活在當下",
+        "希望",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "present",
+        "hope",
+        "identity"
+      ],
+      "source": "《真愛每一天》片尾提姆的旁白",
+      "scene": "擁有時光旅行能力的提姆，最後選擇不再使用它。",
+      "reflection": "能回頭修改的人最後放棄回頭，是因為發現重點從來不是修正錯誤，而是有沒有在場；「特地回來重過的一天」是個可以每天自己啟動的設定。",
+      "spoiler": "片尾旁白",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/About_Time_(2013_film)",
+        "https://www.imdb.com/title/tt2194499/quotes/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
       "id": "fg-forrest-chocolate",
       "type": "movie",
       "work": "阿甘正傳",
@@ -128,6 +404,76 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "gh-sean-bad-times",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・麥奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "你會遇到難熬的日子，但那些日子總會把你叫醒，讓你看見一直沒在注意的那些好東西。",
+      "originalQuote": "You'll have bad times, but it'll always wake you up to the good stuff you weren't paying attention to.",
+      "originalLang": "en",
+      "theme": "壞日子的用途",
+      "tags": [
+        "面對挫折",
+        "活在當下",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present",
+        "hope"
+      ],
+      "source": "《心靈捕手》尚恩對威爾談人生",
+      "scene": "尚恩談自己與亡妻的婚姻，並不美化其中的難熬。",
+      "reflection": "順的時候人不會盤點自己擁有什麼；難的時候被逼著盤點，才發現清單比想像中長。這不是安慰，是注意力的分配問題。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Good_Will_Hunting",
+        "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "gh-sean-had-to-see-about-a-girl",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・麥奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "我得去見一個女孩——有些場合你錯過就永遠沒了，而它值得。",
+      "originalQuote": "I had to see about a girl.",
+      "originalLang": "en",
+      "theme": "值得錯過的那場比賽",
+      "tags": [
+        "愛與陪伴",
+        "選擇與代價",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "love",
+        "choice",
+        "present"
+      ],
+      "source": "《心靈捕手》尚恩談 1975 年紅襪隊世界大賽第六戰",
+      "scene": "尚恩說自己有那場經典賽事的票卻沒去，因為那天他遇見了後來的妻子。",
+      "reflection": "人生真正的取捨很少發生在兩個大目標之間，多半是一個明確的機會對上一個說不清楚的直覺；事後會記得的往往是後者。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://en.wikiquote.org/wiki/Good_Will_Hunting",
+        "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "inception-time",
@@ -216,6 +562,41 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "soul-fish-and-the-ocean",
+      "type": "movie",
+      "work": "靈魂急轉彎",
+      "workSlug": "soul",
+      "series": "皮克斯",
+      "year": 2020,
+      "speaker": "桃樂絲・威廉斯",
+      "speakerRole": "character",
+      "adaptedQuote": "小魚說牠在找一個叫「海洋」的東西。老魚說：你現在就在海洋裡啊。小魚說：這裡？這裡是水，我要的是海洋。",
+      "originalQuote": "I heard this story about a fish. He swims up to this older fish and says, 'I'm trying to find this thing they call the ocean.' 'The ocean?' says the older fish. 'That's what you're in right now.' 'This?' says the young fish. 'This is water. What I want is the ocean.'",
+      "originalLang": "en",
+      "theme": "你已經在海裡了",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "reality"
+      ],
+      "source": "《靈魂急轉彎》桃樂絲在演出結束後對喬所說",
+      "scene": "喬終於站上夢寐以求的舞台，卻在散場後感到空虛，前輩用這個故事回應他。",
+      "reflection": "把「真正的人生」設定在某個還沒到達的地方，會讓已經在過的日子全部降格成準備期；很多空虛不是因為得不到，是因為得到了才發現自己一直沒在場。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.imdb.com/title/tt2948372/quotes/",
+        "https://en.wikipedia.org/wiki/Soul_(2020_film)"
+      ],
+      "addedAt": "2026-08-26"
     },
     {
       "id": "the-odyssey-language-of-gods",
@@ -395,6 +776,108 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "lin-enjoy-the-process",
+      "type": "person",
+      "work": "林書豪 演講與分享選",
+      "workSlug": "jeremy-lin",
+      "series": "林書豪",
+      "year": 2018,
+      "speaker": "林書豪",
+      "speakerRole": "self",
+      "adaptedQuote": "享受不了過程的人，也享受不了衝過終點線的那一刻。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "終點的快樂來自過程",
+      "tags": [
+        "活在當下",
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "present",
+        "dream",
+        "work"
+      ],
+      "source": "《政治大學 2018 畢業典禮演講》第三課",
+      "scene": "林書豪坦言初入 NBA 那幾年只顧著證明自己，事後才發現錯過了整段經歷。",
+      "reflection": "把快樂全部押在結果上，等於把長長的那段路都當成成本；但人生大部分時間都在路上，不在終點線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [
+        "https://www.managertoday.com.tw/articles/view/56217"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-death-best-invention",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "死亡很可能是生命最好的發明——它負責清掉舊的，好讓新的長出來。",
+      "originalQuote": "Death is very likely the single best invention of Life.",
+      "originalLang": "en",
+      "theme": "有限才逼出取捨",
+      "tags": [
+        "活在當下",
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "choice",
+        "reality"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》第三個故事：關於死亡",
+      "scene": "賈伯斯在被診斷出胰臟癌、以為只剩幾個月可活之後，談死亡對他的意義。",
+      "reflection": "時間有限這件事最實際的用處，是讓排序變簡單：真正重要的事一旦被放到有限的容器裡，那些原本難以割捨的就自己掉出去了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jobs-stanford-someone-elses-life",
+      "type": "person",
+      "work": "史丹佛大學畢業演講",
+      "workSlug": "steve-jobs",
+      "series": "史蒂夫・賈伯斯",
+      "year": 2005,
+      "speaker": "史蒂夫・賈伯斯",
+      "speakerRole": "self",
+      "adaptedQuote": "你的時間有限，別拿它去過別人的人生。",
+      "originalQuote": "Your time is limited, so don't waste it living someone else's life.",
+      "originalLang": "en",
+      "theme": "不要活成別人的版本",
+      "tags": [
+        "自我認同",
+        "選擇與代價",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice",
+        "present"
+      ],
+      "source": "《史丹佛大學 2005 畢業演講》結語",
+      "scene": "賈伯斯提醒畢業生別被教條困住，也別讓別人的意見蓋過自己心裡的聲音。",
+      "reflection": "多數人不是被逼著過別人的人生，是一路配合期待、久了忘記自己原本要什麼；定期問一次「這是我要的，還是我在達成誰的標準」，比一次大轉彎更有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+      ],
+      "addedAt": "2026-08-26"
     }
   ]
 }
