@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "活在當下",
   "slug": "present",
-  "count": 27,
+  "count": 30,
   "quotes": [
     {
       "id": "demon-slayer-time-does-not-wait",
@@ -878,6 +878,106 @@
         "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kusama-hands-move-first",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "早上坐下來時，心裡只有一個模模糊糊、想畫成這樣的影像；但真的動筆之後，手會跑在腦袋前面。",
+      "originalQuote": "朝、まずここに座って、こういう絵を描きたいとなんとなく思うイメージがあるのですが、実際描き出してみると手の方が先に動いていきます。",
+      "originalLang": "ja",
+      "theme": "手比腦袋先動",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work",
+        "present"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生描述自己每天早上進工作室之後的創作過程。",
+      "reflection": "很多事不是想清楚才開始，是開始了才想得清楚；把「還沒準備好」當成不動手的理由，通常只是把準備期無限延長。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-always-the-next-work",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "有那種時間的話，我永遠想做的是新的作品。",
+      "originalQuote": "そのような時間があったら、私は常に新しい作品を作りたいと思っています。",
+      "originalLang": "ja",
+      "theme": "不回頭看舊作",
+      "tags": [
+        "努力與成長",
+        "活在當下",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "growth",
+        "present",
+        "letting-go"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "被問到會不會回頭重看自己以前的作品時，草間彌生的回答。",
+      "reflection": "回顧代表作很舒服，卻很容易變成一種停在原地的方式；把回味的時間換成下一件事的第一步，是讓自己還在創作的人和曾經創作過的人之間的差別。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-five-or-six-canvases-ready",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "不快一點就來不及了，先幫我準備五、六張畫布擺著。",
+      "originalQuote": "早くしないと間に合わないからキャンバスを５、６枚用意しといて。",
+      "originalLang": "ja",
+      "theme": "跟時間搶",
+      "tags": [
+        "活在當下",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "present",
+        "growth"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生描述自己同時開好幾張畫、一張接一張畫下去的工作方式。",
+      "reflection": "急迫感不是焦慮，是知道自己剩下的時間有限而做的排程；把「還早」拿掉之後，很多一直排不進行程的事會自己浮上來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

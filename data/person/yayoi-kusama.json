@@ -1,0 +1,145 @@
+{
+  "work": {
+    "slug": "yayoi-kusama",
+    "title": "草間彌生 訪談選",
+    "aliases": ["Yayoi Kusama", "草間弥生", "圓點女王"],
+    "type": "person",
+    "originalLang": "ja",
+    "series": "草間彌生"
+  },
+  "quotes": [
+    {
+      "id": "kusama-lifelong-or-it-is-a-lie",
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "說真的，一件事一旦開始了，就要拿一輩子去拚；做不到的話，那都是騙人的。",
+      "originalQuote": "本当は、ひとつのことをはじめたら、生涯命がけでやらないと嘘だと思います。",
+      "theme": "開始了就做一輩子",
+      "tags": ["夢想與初心", "職場與專業", "努力與成長"],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談當代藝術這幾十年的來來去去，說到自己怎麼看待「投入一件事」。",
+      "reflection": "有些事三個月就能看出成果，有些事要十年才會長成樣子；決定要做哪一種之前，先誠實問自己願不願意用一輩子的尺度去量它。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-hands-move-first",
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "早上坐下來時，心裡只有一個模模糊糊、想畫成這樣的影像；但真的動筆之後，手會跑在腦袋前面。",
+      "originalQuote": "朝、まずここに座って、こういう絵を描きたいとなんとなく思うイメージがあるのですが、実際描き出してみると手の方が先に動いていきます。",
+      "theme": "手比腦袋先動",
+      "tags": ["努力與成長", "職場與專業", "活在當下"],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生描述自己每天早上進工作室之後的創作過程。",
+      "reflection": "很多事不是想清楚才開始，是開始了才想得清楚；把「還沒準備好」當成不動手的理由，通常只是把準備期無限延長。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-always-the-next-work",
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "有那種時間的話，我永遠想做的是新的作品。",
+      "originalQuote": "そのような時間があったら、私は常に新しい作品を作りたいと思っています。",
+      "theme": "不回頭看舊作",
+      "tags": ["努力與成長", "活在當下", "放下與告別"],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "被問到會不會回頭重看自己以前的作品時，草間彌生的回答。",
+      "reflection": "回顧代表作很舒服，卻很容易變成一種停在原地的方式；把回味的時間換成下一件事的第一步，是讓自己還在創作的人和曾經創作過的人之間的差別。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-message-changes-root-same",
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "每個時期想傳達的訊息會變，但根是同一個。",
+      "originalQuote": "そのときどきにメッセージは変わってきますけど、もとは同じです。",
+      "theme": "變的是說法，不變的是根",
+      "tags": ["自我認同", "夢想與初心"],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談自己數十年來作品主題的轉變。",
+      "reflection": "一直換題目不等於沒有立場；真正該守住的是那個「為什麼要做」，至於用什麼形式說，本來就該跟著時代換。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-joy-of-being-an-artist",
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "「還好我成了藝術家」——這份喜悅，到現在都還沒有用完。",
+      "originalQuote": "芸術家になってよかったという喜びは尽きない。",
+      "theme": "沒有用完的喜悅",
+      "tags": ["希望", "自我認同", "夢想與初心"],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "訪談尾聲，草間彌生回望自己一路走來的選擇。",
+      "reflection": "值不值得，不是看這條路給了多少回報，是看做了幾十年之後還會不會慶幸自己選了它；這個問題現在就可以先問自己一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-art-and-love-for-peace",
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "我想用藝術的力量、愛的力量，把和平與愛的美好送到世界每個角落。",
+      "originalQuote": "芸術の力、愛の力をもって、世界中に平和と愛の素晴らしさを届けたい。",
+      "theme": "藝術作為送出去的東西",
+      "tags": ["愛與陪伴", "希望"],
+      "source": "草間彌生專訪，Vogue Japan 2017（Benesse Art Site 直島引述）",
+      "scene": "草間彌生說明二〇〇四年之後作品轉向明亮色彩與幸福感的原因。",
+      "reflection": "把自己的痛苦做成作品是第一步，把它變成別人接得住的東西才是完成；工作也一樣，做完不等於交付，有人收到才算。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://benesse-artsite.jp/story/20220704-2371.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-five-or-six-canvases-ready",
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "不快一點就來不及了，先幫我準備五、六張畫布擺著。",
+      "originalQuote": "早くしないと間に合わないからキャンバスを５、６枚用意しといて。",
+      "theme": "跟時間搶",
+      "tags": ["活在當下", "努力與成長"],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生描述自己同時開好幾張畫、一張接一張畫下去的工作方式。",
+      "reflection": "急迫感不是焦慮，是知道自己剩下的時間有限而做的排程；把「還早」拿掉之後，很多一直排不進行程的事會自己浮上來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-08-26",
-  "count": 26,
+  "updatedAt": "2026-08-27",
+  "count": 31,
   "quotes": [
     {
       "id": "demon-slayer-set-your-heart-ablaze",
@@ -666,6 +666,40 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "frida-i-have-wings-to-fly",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "腳，我要你們做什麼？我有翅膀可以飛。",
+      "originalQuote": "Pies, ¿para qué los quiero si tengo alas para volar?",
+      "originalLang": "es",
+      "theme": "失去之後還剩下什麼",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage",
+        "identity"
+      ],
+      "source": "芙烈達・卡蘿日記，1953",
+      "scene": "一九五三年，右腿因病截肢的那一年，卡蘿在日記裡把這句話寫在一雙被切開的腳的素描旁邊。",
+      "reflection": "她不是假裝不痛，是在盤點自己還有什麼；重大失去之後最該做的不是評估損失有多慘，而是弄清楚剩下的東西能拿來做什麼。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.culturagenial.com/es/pies-para-que-los-quiero-si-tengo-alas-para-volar/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
       "id": "jensen-run-dont-walk",
       "type": "person",
       "work": "黃仁勳 公開演講選",
@@ -907,6 +941,141 @@
         "https://numero.jp/interview56/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "okamoto-art-must-not-be-skilful",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "今天的藝術，不可以畫得好、不可以漂亮、不可以讓人看了舒服。",
+      "originalQuote": "今日の芸術は、うまくあってはいけない。きれいであってはならない。ここちよくあってはならない。",
+      "originalLang": "ja",
+      "theme": "藝術的三個不可以",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage",
+        "work"
+      ],
+      "source": "岡本太郎《今日の芸術》1954",
+      "scene": "岡本太郎在戰後寫給一般讀者的藝術論裡，一口氣推翻了「好、美、舒服」這三個當時公認的評價標準。",
+      "reflection": "做得順、看起來體面、大家都沒意見，往往代表這東西沒有踩到任何人的神經；如果一份提案通過得毫無阻力，值得回頭確認它是不是也什麼都沒改變。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://artscape.jp/artword/5945/",
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-then-paint-by-all-means",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "如果你心裡有個聲音說「你不是畫畫的料」——那你更要畫，老弟。",
+      "originalQuote": "Als iets in U zelf zegt 'gij zijt geen schilder' – SCHILDER DAN JUIST kerel.",
+      "originalLang": "nl",
+      "theme": "那個聲音出現時更要動手",
+      "tags": [
+        "勇氣與恐懼",
+        "面對挫折",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "resilience",
+        "dream"
+      ],
+      "source": "梵谷書簡 400，致西奧，新阿姆斯特丹，1883 年 10 月 28 日",
+      "scene": "西奧當時在畫廊工作、猶豫著要不要也走上畫畫這條路，梵谷寫信勸他。原信裡這句是用大寫寫的。",
+      "reflection": "自我懷疑不會因為想通而消失，只會因為手上的東西越來越好而變小聲；覺得自己不夠格的那天，把作品往前推一格，比想通有用。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let400/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-lifelong-or-it-is-a-lie",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "說真的，一件事一旦開始了，就要拿一輩子去拚；做不到的話，那都是騙人的。",
+      "originalQuote": "本当は、ひとつのことをはじめたら、生涯命がけでやらないと嘘だと思います。",
+      "originalLang": "ja",
+      "theme": "開始了就做一輩子",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work",
+        "growth"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談當代藝術這幾十年的來來去去，說到自己怎麼看待「投入一件事」。",
+      "reflection": "有些事三個月就能看出成果，有些事要十年才會長成樣子；決定要做哪一種之前，先誠實問自己願不願意用一輩子的尺度去量它。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-i-want-to-be-a-free-person",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我不是藝術家啦。美術在我裡面佔不到一半，我最想成為的，是一個自由的人。",
+      "originalQuote": "俺は芸術家じゃないよ。美術をやっているのは自分の中の半分以下で、いちばんなりたいのは自由な人だもの。",
+      "originalLang": "ja",
+      "theme": "身分不是目的",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "被問到怎麼看待自己「藝術家」這個身分時，奈良美智的直接回答。",
+      "reflection": "頭銜做久了會反過來規定人該怎麼活，開始為了維持它而做選擇；先想清楚自己要的是哪一種狀態，職稱就只是達成它的其中一條路。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

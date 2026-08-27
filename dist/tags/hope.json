@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "希望",
   "slug": "hope",
-  "count": 32,
+  "count": 37,
   "quotes": [
     {
       "id": "demon-slayer-keep-living-after-loss",
@@ -761,6 +761,40 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "frida-broken-not-sick",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我不是生病，我是碎掉了；但只要還能畫畫，我就會活得開心。",
+      "originalQuote": "No estoy enferma, estoy rota pero viviré feliz mientras pueda pintar.",
+      "originalLang": "es",
+      "theme": "碎了，但還能畫",
+      "tags": [
+        "面對挫折",
+        "希望",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope",
+        "identity"
+      ],
+      "source": "芙烈達・卡蘿書信與談話",
+      "scene": "十八歲的一場車禍讓卡蘿一生反覆進出手術房，她拒絕用「病人」來定義自己。",
+      "reflection": "碎掉和生病的差別在於，前者承認損傷是永久的，卻沒有把自己交給它；找到一件就算在最壞狀態也還做得動的事，是撐過長期低潮的關鍵。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
       "id": "jensen-wish-pain-and-suffering",
       "type": "person",
       "work": "黃仁勳 公開演講選",
@@ -1068,6 +1102,136 @@
         "https://numero.jp/interview56/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "vangogh-feeling-ripens-through-work",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "藝術上的感受力，是後來才長出來的東西——它靠的是一直做，慢慢就熟成了。",
+      "originalQuote": "Vooral is het eerst later dat het artistieke gevoel zich ontwikkelt en rijpt door werken.",
+      "originalLang": "nl",
+      "theme": "感受力是做出來的",
+      "tags": [
+        "努力與成長",
+        "希望"
+      ],
+      "tagSlugs": [
+        "growth",
+        "hope"
+      ],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷告訴西奧，不必先確認自己有沒有天分才開始；那份感覺是動手之後才會長出來的。",
+      "reflection": "很多人卡在「我好像沒有那個 sense」而遲遲不開始，但 sense 本來就是產出的副產品；先讓自己做滿一定的量，再來判斷適不適合。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-joy-of-being-an-artist",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "「還好我成了藝術家」——這份喜悅，到現在都還沒有用完。",
+      "originalQuote": "芸術家になってよかったという喜びは尽きない。",
+      "originalLang": "ja",
+      "theme": "沒有用完的喜悅",
+      "tags": [
+        "希望",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "hope",
+        "identity",
+        "dream"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "訪談尾聲，草間彌生回望自己一路走來的選擇。",
+      "reflection": "值不值得，不是看這條路給了多少回報，是看做了幾十年之後還會不會慶幸自己選了它；這個問題現在就可以先問自己一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-art-and-love-for-peace",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "我想用藝術的力量、愛的力量，把和平與愛的美好送到世界每個角落。",
+      "originalQuote": "芸術の力、愛の力をもって、世界中に平和と愛の素晴らしさを届けたい。",
+      "originalLang": "ja",
+      "theme": "藝術作為送出去的東西",
+      "tags": [
+        "愛與陪伴",
+        "希望"
+      ],
+      "tagSlugs": [
+        "love",
+        "hope"
+      ],
+      "source": "草間彌生專訪，Vogue Japan 2017（Benesse Art Site 直島引述）",
+      "scene": "草間彌生說明二〇〇四年之後作品轉向明亮色彩與幸福感的原因。",
+      "reflection": "把自己的痛苦做成作品是第一步，把它變成別人接得住的東西才是完成；工作也一樣，做完不等於交付，有人收到才算。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://benesse-artsite.jp/story/20220704-2371.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-peace-rather-than-no-war",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "在我心裡，那與其說是「反戰」，不如說是「和平」的畫面。",
+      "originalQuote": "自分の中では、「No War」というより「Peace」というイメージなんだけどね。",
+      "originalLang": "ja",
+      "theme": "反對什麼，不如想要什麼",
+      "tags": [
+        "希望",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "hope",
+        "love"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "談展覽中那個被稱為「No War」的展間時，奈良美智說出自己真正的出發點。",
+      "reflection": "以反對什麼為名的行動，能量會被反對的對象牽著走；把訴求換成自己想要的那個畫面，做出來的東西才有人願意靠近。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

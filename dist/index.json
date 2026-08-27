@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "stats": {
-    "total": 324,
-    "verified": 281,
+    "total": 353,
+    "verified": 310,
     "unverified": 43,
     "byType": {
       "anime": 122,
       "movie": 150,
       "drama": 21,
-      "person": 31
+      "person": 60
     }
   },
   "tags": [
@@ -16,7 +16,7 @@
       "slug": "resilience",
       "name": "面對挫折",
       "description": "跌倒、失敗、低潮當下怎麼撐住",
-      "count": 50
+      "count": 57
     },
     {
       "slug": "restart",
@@ -28,25 +28,25 @@
       "slug": "courage",
       "name": "勇氣與恐懼",
       "description": "害怕但還是往前走",
-      "count": 33
+      "count": 39
     },
     {
       "slug": "growth",
       "name": "努力與成長",
       "description": "練習、累積、突破極限",
-      "count": 43
+      "count": 52
     },
     {
       "slug": "identity",
       "name": "自我認同",
       "description": "我是誰、為自己而活、接納自己",
-      "count": 71
+      "count": 82
     },
     {
       "slug": "family",
       "name": "家人",
       "description": "親情、家庭、傳承",
-      "count": 25
+      "count": 26
     },
     {
       "slug": "friendship",
@@ -58,13 +58,13 @@
       "slug": "love",
       "name": "愛與陪伴",
       "description": "愛、陪伴、連結、同理",
-      "count": 40
+      "count": 42
     },
     {
       "slug": "work",
       "name": "職場與專業",
       "description": "工作、專業、競爭、經營",
-      "count": 43
+      "count": 52
     },
     {
       "slug": "leadership",
@@ -76,37 +76,37 @@
       "slug": "choice",
       "name": "選擇與代價",
       "description": "取捨、犧牲、後果",
-      "count": 68
+      "count": 71
     },
     {
       "slug": "dream",
       "name": "夢想與初心",
       "description": "信念、理想、不忘為什麼開始",
-      "count": 46
+      "count": 54
     },
     {
       "slug": "letting-go",
       "name": "放下與告別",
       "description": "放手、和解、道別、遺憾",
-      "count": 28
+      "count": 30
     },
     {
       "slug": "present",
       "name": "活在當下",
       "description": "時間、當下、平凡的幸福",
-      "count": 27
+      "count": 30
     },
     {
       "slug": "reality",
       "name": "人性與現實",
       "description": "看清現實、人性、真相",
-      "count": 75
+      "count": 79
     },
     {
       "slug": "hope",
       "name": "希望",
       "description": "還有明天、光、相信會更好",
-      "count": 32
+      "count": 37
     }
   ],
   "works": [
@@ -892,6 +892,47 @@
       "count": 7
     },
     {
+      "slug": "yayoi-kusama",
+      "title": "草間彌生 訪談選",
+      "type": "person",
+      "aliases": [
+        "Yayoi Kusama",
+        "草間弥生",
+        "圓點女王"
+      ],
+      "series": "草間彌生",
+      "year": null,
+      "originalLang": "ja",
+      "count": 7
+    },
+    {
+      "slug": "frida-kahlo",
+      "title": "芙烈達・卡蘿 日記與談話選",
+      "type": "person",
+      "aliases": [
+        "Frida Kahlo",
+        "Magdalena Carmen Frida Kahlo"
+      ],
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "originalLang": "es",
+      "count": 6
+    },
+    {
+      "slug": "taro-okamoto",
+      "title": "岡本太郎 著作與發言選",
+      "type": "person",
+      "aliases": [
+        "Taro Okamoto",
+        "岡本太郎",
+        "太陽の塔"
+      ],
+      "series": "岡本太郎",
+      "year": 1954,
+      "originalLang": "ja",
+      "count": 6
+    },
+    {
       "slug": "oprah-winfrey",
       "title": "哈佛大學畢業演講",
       "type": "person",
@@ -915,6 +956,33 @@
       ],
       "series": "安藤忠雄",
       "year": 2017,
+      "originalLang": "ja",
+      "count": 5
+    },
+    {
+      "slug": "vincent-van-gogh",
+      "title": "梵谷書簡選（致弟弟西奧）",
+      "type": "person",
+      "aliases": [
+        "Vincent van Gogh",
+        "文森・梵谷",
+        "Brieven aan Theo"
+      ],
+      "series": "文森・梵谷",
+      "year": 1883,
+      "originalLang": "nl",
+      "count": 5
+    },
+    {
+      "slug": "yoshitomo-nara",
+      "title": "奈良美智 長篇專訪",
+      "type": "person",
+      "aliases": [
+        "Yoshitomo Nara",
+        "奈良美智"
+      ],
+      "series": "奈良美智",
+      "year": 2024,
       "originalLang": "ja",
       "count": 5
     }

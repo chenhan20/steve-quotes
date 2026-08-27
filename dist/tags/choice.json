@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "選擇與代價",
   "slug": "choice",
-  "count": 68,
+  "count": 71,
   "quotes": [
     {
       "id": "aot-levi-no-regret",
@@ -2189,6 +2189,102 @@
         "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "okamoto-bet-on-the-dangerous-road",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "猶豫的時候，就賭那條危險的路。",
+      "originalQuote": "迷ったら、危険な道に賭けるんだ。",
+      "originalLang": "ja",
+      "theme": "猶豫時選難的",
+      "tags": [
+        "選擇與代價",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "choice",
+        "courage"
+      ],
+      "source": "岡本太郎《自分の中に毒を持て》",
+      "scene": "岡本太郎談人面對岔路時的習慣：所有人都會自動往安全的那邊靠，而他刻意反過來。",
+      "reflection": "會讓人猶豫的通常不是哪條路比較好，是哪條路比較不用付代價；真的難以決定時，選會讓自己長出東西的那條，代價至少換得到東西。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.seishun.co.jp/book/8884/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-plant-yourself-in-the-ground",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "把自己種進土裡，你會發芽的。別站在人行道上把自己曬乾。",
+      "originalQuote": "Plant U in den grond van Drenthe – gij zult er kiemen. Verdroog niet op 't trottoir.",
+      "originalLang": "nl",
+      "theme": "種進土裡才會發芽",
+      "tags": [
+        "努力與成長",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "growth",
+        "choice"
+      ],
+      "source": "梵谷書簡 400，致西奧，新阿姆斯特丹，1883 年 10 月 28 日",
+      "scene": "梵谷邀西奧離開巴黎的畫廊，到他所在的德倫特荒野一起畫畫。",
+      "reflection": "站在旁邊看的人不會枯死，只會慢慢乾掉；長東西的條件是把自己整個埋進某件事裡，一開始一定看起來像倒退。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let400/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-a-different-purpose-for-living",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我活著的目的，大概跟其他創作者不太一樣吧。",
+      "originalQuote": "ほかの作家とは生きている目的が違うんじゃないかな。",
+      "originalLang": "ja",
+      "theme": "不用同一把尺",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "被問到為什麼把時間花在洞爺湖陪孩子玩、而不是拼作品時，奈良美智的回答。",
+      "reflection": "跟同行比較之所以難受，是因為預設大家在比同一件事；先確定自己這局在玩什麼，別人的分數就不會自動變成自己的落後。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

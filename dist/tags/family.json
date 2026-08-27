@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "家人",
   "slug": "family",
-  "count": 25,
+  "count": 26,
   "quotes": [
     {
       "id": "demon-slayer-why-you-were-born-strong",
@@ -802,6 +802,40 @@
         "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "nara-the-center-is-behind-me",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "世界的中心說不定不在遠方，而在自己背後那片背景裡。",
+      "originalQuote": "世界の中心は自分の背後のバックグラウンドにあるんじゃないかってね。",
+      "originalLang": "ja",
+      "theme": "中心在自己的來處",
+      "tags": [
+        "自我認同",
+        "家人",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "family",
+        "dream"
+      ],
+      "source": "奈良美智長篇專訪，Tokyo Art Beat 2024",
+      "scene": "奈良美智談自己如何從以西方藝術圈為中心的視角，轉回故鄉與成長經驗這個真正的原點。",
+      "reflection": "一直朝著別人定義的中心跑，會把自己最有話可說的那塊當成落後；養大自己的那些東西不夠潮，但只有它是別人抄不走的材料。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

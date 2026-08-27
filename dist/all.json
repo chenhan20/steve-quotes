@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-08-26",
-  "count": 324,
+  "updatedAt": "2026-08-27",
+  "count": 353,
   "quotes": [
     {
       "id": "aot-eren-outside-walls",
@@ -9155,6 +9155,202 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "frida-i-have-wings-to-fly",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "腳，我要你們做什麼？我有翅膀可以飛。",
+      "originalQuote": "Pies, ¿para qué los quiero si tengo alas para volar?",
+      "originalLang": "es",
+      "theme": "失去之後還剩下什麼",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage",
+        "identity"
+      ],
+      "source": "芙烈達・卡蘿日記，1953",
+      "scene": "一九五三年，右腿因病截肢的那一年，卡蘿在日記裡把這句話寫在一雙被切開的腳的素描旁邊。",
+      "reflection": "她不是假裝不痛，是在盤點自己還有什麼；重大失去之後最該做的不是評估損失有多慘，而是弄清楚剩下的東西能拿來做什麼。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.culturagenial.com/es/pies-para-que-los-quiero-si-tengo-alas-para-volar/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-i-paint-my-own-reality",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我從來不畫夢，也不畫惡夢。我畫的是我自己的現實。",
+      "originalQuote": "Nunca pinto sueños o pesadillas. Pinto mi propia realidad.",
+      "originalLang": "es",
+      "theme": "那不是超現實，是我的日常",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity"
+      ],
+      "source": "芙烈達・卡蘿談自己的作品",
+      "scene": "當時的評論把卡蘿歸類為超現實主義者，她並不接受這個標籤。",
+      "reflection": "別人覺得誇張的部分，可能只是你每天在過的日子；不必為了讓人比較好理解，就把自己的經驗說得比較輕。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-broken-not-sick",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我不是生病，我是碎掉了；但只要還能畫畫，我就會活得開心。",
+      "originalQuote": "No estoy enferma, estoy rota pero viviré feliz mientras pueda pintar.",
+      "originalLang": "es",
+      "theme": "碎了，但還能畫",
+      "tags": [
+        "面對挫折",
+        "希望",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope",
+        "identity"
+      ],
+      "source": "芙烈達・卡蘿書信與談話",
+      "scene": "十八歲的一場車禍讓卡蘿一生反覆進出手術房，她拒絕用「病人」來定義自己。",
+      "reflection": "碎掉和生病的差別在於，前者承認損傷是永久的，卻沒有把自己交給它；找到一件就算在最壞狀態也還做得動的事，是撐過長期低潮的關鍵。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-self-portraits-because-alone",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我畫自畫像，是因為我很多時候都是一個人。",
+      "originalQuote": "Pinto autorretratos porque estoy mucho tiempo sola.",
+      "originalLang": "es",
+      "theme": "把獨處變成題材",
+      "tags": [
+        "自我認同",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "resilience"
+      ],
+      "source": "芙烈達・卡蘿談自畫像",
+      "scene": "長期臥床的卡蘿在床頂裝了鏡子，最常在眼前、也最了解的模特兒就是自己。",
+      "reflection": "沒有人可以合作的時期，往往是最能把自己看清楚的時期；孤單不會自動變成作品，是有人決定把它畫下來才會。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-walling-in-your-suffering",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "把自己的痛苦砌牆圍起來，等於冒著被它從裡面吃掉的風險。",
+      "originalQuote": "Amurallar el propio sufrimiento es arriesgarte a que te devore desde el interior.",
+      "originalLang": "es",
+      "theme": "藏起來的痛會反咬",
+      "tags": [
+        "面對挫折",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "letting-go"
+      ],
+      "source": "芙烈達・卡蘿語錄",
+      "scene": "卡蘿一生的作品幾乎都在把身體與感情上的痛直接攤在畫布上，而不是藏起來。",
+      "reflection": "報喜不報憂維持得了體面，但沒說出口的部分會在裡面繼續發酵；讓一兩個人知道現在有多難，往往比撐住形象更能讓自己撐久一點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-message-of-pain",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我的畫裡帶著痛的訊息。",
+      "originalQuote": "Mi pintura contiene el mensaje del dolor.",
+      "originalLang": "es",
+      "theme": "痛也是要傳達的內容",
+      "tags": [
+        "人性與現實",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "reality",
+        "resilience"
+      ],
+      "source": "芙烈達・卡蘿談自己的繪畫",
+      "scene": "卡蘿說明自己的畫在傳達什麼。",
+      "reflection": "痛苦本身沒有意義，是被說出來、被別人接住之後才有；把自己受過的傷整理成別人用得上的東西，是它唯一的用途。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
       "id": "jensen-run-dont-walk",
       "type": "person",
       "work": "黃仁勳 公開演講選",
@@ -10213,6 +10409,763 @@
         "https://numero.jp/interview56/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "okamoto-art-must-not-be-skilful",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "今天的藝術，不可以畫得好、不可以漂亮、不可以讓人看了舒服。",
+      "originalQuote": "今日の芸術は、うまくあってはいけない。きれいであってはならない。ここちよくあってはならない。",
+      "originalLang": "ja",
+      "theme": "藝術的三個不可以",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage",
+        "work"
+      ],
+      "source": "岡本太郎《今日の芸術》1954",
+      "scene": "岡本太郎在戰後寫給一般讀者的藝術論裡，一口氣推翻了「好、美、舒服」這三個當時公認的評價標準。",
+      "reflection": "做得順、看起來體面、大家都沒意見，往往代表這東西沒有踩到任何人的神經；如果一份提案通過得毫無阻力，值得回頭確認它是不是也什麼都沒改變。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://artscape.jp/artword/5945/",
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-art-is-an-explosion",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "藝術就是爆炸。",
+      "originalQuote": "芸術は爆発だ。",
+      "originalLang": "ja",
+      "theme": "把生命一口氣打開",
+      "tags": [
+        "夢想與初心",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "dream",
+        "identity",
+        "courage"
+      ],
+      "source": "岡本太郎 1981 年電視廣告名句，1986 年獲新語・流行語大賞",
+      "scene": "這句話被當成搞笑口號流行了幾十年，但岡本太郎講的爆炸不是火藥，是把自己的生命毫不保留地一次打開。",
+      "reflection": "他說的爆炸沒有對象也沒有目的，就是全開；人多半不是輸在能力，是輸在永遠留三成，怕全力以赴之後還是不夠好。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-bet-on-the-dangerous-road",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "猶豫的時候，就賭那條危險的路。",
+      "originalQuote": "迷ったら、危険な道に賭けるんだ。",
+      "originalLang": "ja",
+      "theme": "猶豫時選難的",
+      "tags": [
+        "選擇與代價",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "choice",
+        "courage"
+      ],
+      "source": "岡本太郎《自分の中に毒を持て》",
+      "scene": "岡本太郎談人面對岔路時的習慣：所有人都會自動往安全的那邊靠，而他刻意反過來。",
+      "reflection": "會讓人猶豫的通常不是哪條路比較好，是哪條路比較不用付代價；真的難以決定時，選會讓自己長出東西的那條，代價至少換得到東西。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.seishun.co.jp/book/8884/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-price-is-not-value",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "畫的價錢，跟它的藝術價值完全沒有關係。",
+      "originalQuote": "絵の値段と、芸術的価値とは、まったく関係がない。",
+      "originalLang": "ja",
+      "theme": "價錢不是價值",
+      "tags": [
+        "人性與現實",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "work"
+      ],
+      "source": "岡本太郎談自己不賣畫的理由",
+      "scene": "岡本太郎一生堅持不把作品當商品賣，被問到市場行情時的回答。",
+      "reflection": "市場給的數字是別人此刻願意付多少，不是這件事本身值多少；被低估的時候記得這句，被高估的時候更該記得。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-amateurs-break-through",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "真正的創造不會被框架綁住。能撞破框架的，反而是那種滿不在乎的外行人。",
+      "originalQuote": "人間的創造は、そのわくにこだわらない。それを突きぬける平気なシロウトこそがひらくのである。",
+      "originalLang": "ja",
+      "theme": "外行人才撞得破框架",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth",
+        "work"
+      ],
+      "source": "岡本太郎 著作選錄",
+      "scene": "岡本太郎談專業訓練的副作用：越懂規矩的人，越知道哪些事「不能做」。",
+      "reflection": "資深的代價是預設值變多，很多路還沒走就先被自己刪掉；帶新人時值得聽他們那些「外行」的問題，那常常是框架外唯一還開著的門。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-not-a-painter-without-passion",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "在「我想畫這個、我該畫這個」的具體熱情湧上來以前，我不算是個畫畫的人。",
+      "originalQuote": "「こういうもの」を描きたい、描くべきだ、という具体的な情熱が起こるまでは、私は絵描きではない。",
+      "originalLang": "ja",
+      "theme": "熱情來之前不算數",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "岡本太郎 著作選錄",
+      "scene": "岡本太郎說明自己不為了維持產量而動筆的理由。",
+      "reflection": "有技術又有時間，就會忍不住為了交件而生產；把「我為什麼非做這個不可」當成開工的門檻，產出會變少，但每一件都還算數。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-then-paint-by-all-means",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "如果你心裡有個聲音說「你不是畫畫的料」——那你更要畫，老弟。",
+      "originalQuote": "Als iets in U zelf zegt 'gij zijt geen schilder' – SCHILDER DAN JUIST kerel.",
+      "originalLang": "nl",
+      "theme": "那個聲音出現時更要動手",
+      "tags": [
+        "勇氣與恐懼",
+        "面對挫折",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "resilience",
+        "dream"
+      ],
+      "source": "梵谷書簡 400，致西奧，新阿姆斯特丹，1883 年 10 月 28 日",
+      "scene": "西奧當時在畫廊工作、猶豫著要不要也走上畫畫這條路，梵谷寫信勸他。原信裡這句是用大寫寫的。",
+      "reflection": "自我懷疑不會因為想通而消失，只會因為手上的東西越來越好而變小聲；覺得自己不夠格的那天，把作品往前推一格，比想通有用。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let400/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-plant-yourself-in-the-ground",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "把自己種進土裡，你會發芽的。別站在人行道上把自己曬乾。",
+      "originalQuote": "Plant U in den grond van Drenthe – gij zult er kiemen. Verdroog niet op 't trottoir.",
+      "originalLang": "nl",
+      "theme": "種進土裡才會發芽",
+      "tags": [
+        "努力與成長",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "growth",
+        "choice"
+      ],
+      "source": "梵谷書簡 400，致西奧，新阿姆斯特丹，1883 年 10 月 28 日",
+      "scene": "梵谷邀西奧離開巴黎的畫廊，到他所在的德倫特荒野一起畫畫。",
+      "reflection": "站在旁邊看的人不會枯死，只會慢慢乾掉；長東西的條件是把自己整個埋進某件事裡，一開始一定看起來像倒退。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let400/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-great-things-are-small-things-joined",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "偉大的事不是靠一時衝動完成的，它是一連串小事被接在一起的結果。",
+      "originalQuote": "Want het groote geschiedt niet bij impulsie alleen en is een aaneenschakeling van kleine dingen die tot elkaar gebragt zijn.",
+      "originalLang": "nl",
+      "theme": "大事是小事串起來的",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work"
+      ],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷向西奧解釋，成為畫家靠的不是靈感突然降臨，而是日復一日把一件件小事做完並接起來。",
+      "reflection": "等一個夠大的契機，通常是拖延的高級說法；把目標拆成今天做得完的一件事，連續做完一年，回頭看就是別人口中的一步登天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-invisible-iron-wall",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "所謂畫畫，就是把自己往一道看不見的鐵牆上撞——那道牆，就立在你感受得到的和你做得出來的之間。",
+      "originalQuote": "'t Is een zich heenwerpen door een onzigtbaren ijzeren muur die schijnt te staan tusschen wat men voelt en wat men kan.",
+      "originalLang": "nl",
+      "theme": "感受得到與做得出來之間的牆",
+      "tags": [
+        "努力與成長",
+        "面對挫折",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience",
+        "work"
+      ],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷回答「畫畫到底是什麼」這個問題時，描述自己每天面對的那種撞牆感。",
+      "reflection": "眼光總是比手快，所以做得越久越容易嫌棄自己；那道牆不是天賦不足的證據，是品味先長出來的正常現象，撞就是了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-feeling-ripens-through-work",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "藝術上的感受力，是後來才長出來的東西——它靠的是一直做，慢慢就熟成了。",
+      "originalQuote": "Vooral is het eerst later dat het artistieke gevoel zich ontwikkelt en rijpt door werken.",
+      "originalLang": "nl",
+      "theme": "感受力是做出來的",
+      "tags": [
+        "努力與成長",
+        "希望"
+      ],
+      "tagSlugs": [
+        "growth",
+        "hope"
+      ],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷告訴西奧，不必先確認自己有沒有天分才開始；那份感覺是動手之後才會長出來的。",
+      "reflection": "很多人卡在「我好像沒有那個 sense」而遲遲不開始，但 sense 本來就是產出的副產品；先讓自己做滿一定的量，再來判斷適不適合。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-lifelong-or-it-is-a-lie",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "說真的，一件事一旦開始了，就要拿一輩子去拚；做不到的話，那都是騙人的。",
+      "originalQuote": "本当は、ひとつのことをはじめたら、生涯命がけでやらないと嘘だと思います。",
+      "originalLang": "ja",
+      "theme": "開始了就做一輩子",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work",
+        "growth"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談當代藝術這幾十年的來來去去，說到自己怎麼看待「投入一件事」。",
+      "reflection": "有些事三個月就能看出成果，有些事要十年才會長成樣子；決定要做哪一種之前，先誠實問自己願不願意用一輩子的尺度去量它。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-hands-move-first",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "早上坐下來時，心裡只有一個模模糊糊、想畫成這樣的影像；但真的動筆之後，手會跑在腦袋前面。",
+      "originalQuote": "朝、まずここに座って、こういう絵を描きたいとなんとなく思うイメージがあるのですが、実際描き出してみると手の方が先に動いていきます。",
+      "originalLang": "ja",
+      "theme": "手比腦袋先動",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work",
+        "present"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生描述自己每天早上進工作室之後的創作過程。",
+      "reflection": "很多事不是想清楚才開始，是開始了才想得清楚；把「還沒準備好」當成不動手的理由，通常只是把準備期無限延長。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-always-the-next-work",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "有那種時間的話，我永遠想做的是新的作品。",
+      "originalQuote": "そのような時間があったら、私は常に新しい作品を作りたいと思っています。",
+      "originalLang": "ja",
+      "theme": "不回頭看舊作",
+      "tags": [
+        "努力與成長",
+        "活在當下",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "growth",
+        "present",
+        "letting-go"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "被問到會不會回頭重看自己以前的作品時，草間彌生的回答。",
+      "reflection": "回顧代表作很舒服，卻很容易變成一種停在原地的方式；把回味的時間換成下一件事的第一步，是讓自己還在創作的人和曾經創作過的人之間的差別。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-message-changes-root-same",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "每個時期想傳達的訊息會變，但根是同一個。",
+      "originalQuote": "そのときどきにメッセージは変わってきますけど、もとは同じです。",
+      "originalLang": "ja",
+      "theme": "變的是說法，不變的是根",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談自己數十年來作品主題的轉變。",
+      "reflection": "一直換題目不等於沒有立場；真正該守住的是那個「為什麼要做」，至於用什麼形式說，本來就該跟著時代換。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-joy-of-being-an-artist",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "「還好我成了藝術家」——這份喜悅，到現在都還沒有用完。",
+      "originalQuote": "芸術家になってよかったという喜びは尽きない。",
+      "originalLang": "ja",
+      "theme": "沒有用完的喜悅",
+      "tags": [
+        "希望",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "hope",
+        "identity",
+        "dream"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "訪談尾聲，草間彌生回望自己一路走來的選擇。",
+      "reflection": "值不值得，不是看這條路給了多少回報，是看做了幾十年之後還會不會慶幸自己選了它；這個問題現在就可以先問自己一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-art-and-love-for-peace",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "我想用藝術的力量、愛的力量，把和平與愛的美好送到世界每個角落。",
+      "originalQuote": "芸術の力、愛の力をもって、世界中に平和と愛の素晴らしさを届けたい。",
+      "originalLang": "ja",
+      "theme": "藝術作為送出去的東西",
+      "tags": [
+        "愛與陪伴",
+        "希望"
+      ],
+      "tagSlugs": [
+        "love",
+        "hope"
+      ],
+      "source": "草間彌生專訪，Vogue Japan 2017（Benesse Art Site 直島引述）",
+      "scene": "草間彌生說明二〇〇四年之後作品轉向明亮色彩與幸福感的原因。",
+      "reflection": "把自己的痛苦做成作品是第一步，把它變成別人接得住的東西才是完成；工作也一樣，做完不等於交付，有人收到才算。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://benesse-artsite.jp/story/20220704-2371.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-five-or-six-canvases-ready",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "不快一點就來不及了，先幫我準備五、六張畫布擺著。",
+      "originalQuote": "早くしないと間に合わないからキャンバスを５、６枚用意しといて。",
+      "originalLang": "ja",
+      "theme": "跟時間搶",
+      "tags": [
+        "活在當下",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "present",
+        "growth"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生描述自己同時開好幾張畫、一張接一張畫下去的工作方式。",
+      "reflection": "急迫感不是焦慮，是知道自己剩下的時間有限而做的排程；把「還早」拿掉之後，很多一直排不進行程的事會自己浮上來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-i-want-to-be-a-free-person",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我不是藝術家啦。美術在我裡面佔不到一半，我最想成為的，是一個自由的人。",
+      "originalQuote": "俺は芸術家じゃないよ。美術をやっているのは自分の中の半分以下で、いちばんなりたいのは自由な人だもの。",
+      "originalLang": "ja",
+      "theme": "身分不是目的",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "被問到怎麼看待自己「藝術家」這個身分時，奈良美智的直接回答。",
+      "reflection": "頭銜做久了會反過來規定人該怎麼活，開始為了維持它而做選擇；先想清楚自己要的是哪一種狀態，職稱就只是達成它的其中一條路。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-not-for-showing-people",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我想那是因為，我不是做給別人看的，是為了自己在做。",
+      "originalQuote": "それは、人に見せるためじゃなくて、自分のためにやっているからだと思う。",
+      "originalLang": "ja",
+      "theme": "為自己做，不是做給人看",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "談到自己的作品為什麼不會變成口號式的宣言時，奈良美智的說明。",
+      "reflection": "一開始想著要給誰看，作品就會往「別人會怎麼評價」偏；先做出自己真的想要的版本，再來想怎麼讓人看懂，順序反過來就只剩表演。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-peace-rather-than-no-war",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "在我心裡，那與其說是「反戰」，不如說是「和平」的畫面。",
+      "originalQuote": "自分の中では、「No War」というより「Peace」というイメージなんだけどね。",
+      "originalLang": "ja",
+      "theme": "反對什麼，不如想要什麼",
+      "tags": [
+        "希望",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "hope",
+        "love"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "談展覽中那個被稱為「No War」的展間時，奈良美智說出自己真正的出發點。",
+      "reflection": "以反對什麼為名的行動，能量會被反對的對象牽著走；把訴求換成自己想要的那個畫面，做出來的東西才有人願意靠近。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-a-different-purpose-for-living",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我活著的目的，大概跟其他創作者不太一樣吧。",
+      "originalQuote": "ほかの作家とは生きている目的が違うんじゃないかな。",
+      "originalLang": "ja",
+      "theme": "不用同一把尺",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "被問到為什麼把時間花在洞爺湖陪孩子玩、而不是拼作品時，奈良美智的回答。",
+      "reflection": "跟同行比較之所以難受，是因為預設大家在比同一件事；先確定自己這局在玩什麼，別人的分數就不會自動變成自己的落後。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-the-center-is-behind-me",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "世界的中心說不定不在遠方，而在自己背後那片背景裡。",
+      "originalQuote": "世界の中心は自分の背後のバックグラウンドにあるんじゃないかってね。",
+      "originalLang": "ja",
+      "theme": "中心在自己的來處",
+      "tags": [
+        "自我認同",
+        "家人",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "family",
+        "dream"
+      ],
+      "source": "奈良美智長篇專訪，Tokyo Art Beat 2024",
+      "scene": "奈良美智談自己如何從以西方藝術圈為中心的視角，轉回故鄉與成長經驗這個真正的原點。",
+      "reflection": "一直朝著別人定義的中心跑，會把自己最有話可說的那塊當成落後；養大自己的那些東西不夠潮，但只有它是別人抄不走的材料。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

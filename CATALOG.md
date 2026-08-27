@@ -1,14 +1,14 @@
 # 收錄清單
 
-> 由 `node scripts/build.mjs` 自動產生，請勿手改。共 70 個作品、324 則語錄。
+> 由 `node scripts/build.mjs` 自動產生，請勿手改。共 75 個作品、353 則語錄。
 
 | 類型 | 作品數 | 語錄數 |
 | --- | ---: | ---: |
 | 動畫 | 14 | 122 |
 | 電影 | 34 | 150 |
 | 影集 | 17 | 21 |
-| 真人 | 5 | 31 |
-| **合計** | **70** | **324** |
+| 真人 | 10 | 60 |
+| **合計** | **75** | **353** |
 
 ## 動畫（14）
 
@@ -90,33 +90,38 @@
 | 二十五，二十一 | 2022 | — | 1 | — | [`twenty-five-twenty-one.json`](data/drama/twenty-five-twenty-one.json) |
 | 黑道律師文森佐 | 2021 | — | 1 | — | [`vincenzo.json`](data/drama/vincenzo.json) |
 
-## 真人（5）
+## 真人（10）
 
 | 作品 | 年份 | 系列 | 語錄 | 待查證 | 檔案 |
 | --- | ---: | --- | ---: | ---: | --- |
 | 黃仁勳 公開演講選 | 2023 | 黃仁勳 | 7 | — | [`jensen-huang.json`](data/person/jensen-huang.json) |
 | 林書豪 演講與分享選 | 2018 | 林書豪 | 7 | 3 | [`jeremy-lin.json`](data/person/jeremy-lin.json) |
 | 史丹佛大學畢業演講 | 2005 | 史蒂夫・賈伯斯 | 7 | — | [`steve-jobs.json`](data/person/steve-jobs.json) |
+| 草間彌生 訪談選 | — | 草間彌生 | 7 | — | [`yayoi-kusama.json`](data/person/yayoi-kusama.json) |
+| 芙烈達・卡蘿 日記與談話選 | 1953 | 芙烈達・卡蘿 | 6 | — | [`frida-kahlo.json`](data/person/frida-kahlo.json) |
+| 岡本太郎 著作與發言選 | 1954 | 岡本太郎 | 6 | — | [`taro-okamoto.json`](data/person/taro-okamoto.json) |
 | 哈佛大學畢業演講 | 2013 | 歐普拉・溫芙蕾 | 5 | — | [`oprah-winfrey.json`](data/person/oprah-winfrey.json) |
 | 安藤忠雄 訪談與提言選 | 2017 | 安藤忠雄 | 5 | — | [`tadao-ando.json`](data/person/tadao-ando.json) |
+| 梵谷書簡選（致弟弟西奧） | 1883 | 文森・梵谷 | 5 | — | [`vincent-van-gogh.json`](data/person/vincent-van-gogh.json) |
+| 奈良美智 長篇專訪 | 2024 | 奈良美智 | 5 | — | [`yoshitomo-nara.json`](data/person/yoshitomo-nara.json) |
 
 ## 標籤分佈
 
 | 標籤 | 語錄數 |
 | --- | ---: |
-| 面對挫折 | 50 |
+| 面對挫折 | 57 |
 | 重新開始 | 16 |
-| 勇氣與恐懼 | 33 |
-| 努力與成長 | 43 |
-| 自我認同 | 71 |
-| 家人 | 25 |
+| 勇氣與恐懼 | 39 |
+| 努力與成長 | 52 |
+| 自我認同 | 82 |
+| 家人 | 26 |
 | 友情與信任 | 34 |
-| 愛與陪伴 | 40 |
-| 職場與專業 | 43 |
+| 愛與陪伴 | 42 |
+| 職場與專業 | 52 |
 | 領導與責任 | 44 |
-| 選擇與代價 | 68 |
-| 夢想與初心 | 46 |
-| 放下與告別 | 28 |
-| 活在當下 | 27 |
-| 人性與現實 | 75 |
-| 希望 | 32 |
+| 選擇與代價 | 71 |
+| 夢想與初心 | 54 |
+| 放下與告別 | 30 |
+| 活在當下 | 30 |
+| 人性與現實 | 79 |
+| 希望 | 37 |

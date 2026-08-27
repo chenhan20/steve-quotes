@@ -1,0 +1,108 @@
+{
+  "work": {
+    "slug": "vincent-van-gogh",
+    "title": "梵谷書簡選（致弟弟西奧）",
+    "aliases": ["Vincent van Gogh", "文森・梵谷", "Brieven aan Theo"],
+    "type": "person",
+    "year": 1883,
+    "originalLang": "nl",
+    "series": "文森・梵谷"
+  },
+  "quotes": [
+    {
+      "id": "vangogh-then-paint-by-all-means",
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "如果你心裡有個聲音說「你不是畫畫的料」——那你更要畫，老弟。",
+      "originalQuote": "Als iets in U zelf zegt 'gij zijt geen schilder' – SCHILDER DAN JUIST kerel.",
+      "theme": "那個聲音出現時更要動手",
+      "tags": ["勇氣與恐懼", "面對挫折", "夢想與初心"],
+      "source": "梵谷書簡 400，致西奧，新阿姆斯特丹，1883 年 10 月 28 日",
+      "scene": "西奧當時在畫廊工作、猶豫著要不要也走上畫畫這條路，梵谷寫信勸他。原信裡這句是用大寫寫的。",
+      "reflection": "自我懷疑不會因為想通而消失，只會因為手上的東西越來越好而變小聲；覺得自己不夠格的那天，把作品往前推一格，比想通有用。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let400/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-plant-yourself-in-the-ground",
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "把自己種進土裡，你會發芽的。別站在人行道上把自己曬乾。",
+      "originalQuote": "Plant U in den grond van Drenthe – gij zult er kiemen. Verdroog niet op 't trottoir.",
+      "theme": "種進土裡才會發芽",
+      "tags": ["努力與成長", "選擇與代價"],
+      "source": "梵谷書簡 400，致西奧，新阿姆斯特丹，1883 年 10 月 28 日",
+      "scene": "梵谷邀西奧離開巴黎的畫廊，到他所在的德倫特荒野一起畫畫。",
+      "reflection": "站在旁邊看的人不會枯死，只會慢慢乾掉；長東西的條件是把自己整個埋進某件事裡，一開始一定看起來像倒退。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let400/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-great-things-are-small-things-joined",
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "偉大的事不是靠一時衝動完成的，它是一連串小事被接在一起的結果。",
+      "originalQuote": "Want het groote geschiedt niet bij impulsie alleen en is een aaneenschakeling van kleine dingen die tot elkaar gebragt zijn.",
+      "theme": "大事是小事串起來的",
+      "tags": ["努力與成長", "職場與專業"],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷向西奧解釋，成為畫家靠的不是靈感突然降臨，而是日復一日把一件件小事做完並接起來。",
+      "reflection": "等一個夠大的契機，通常是拖延的高級說法；把目標拆成今天做得完的一件事，連續做完一年，回頭看就是別人口中的一步登天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-invisible-iron-wall",
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "所謂畫畫，就是把自己往一道看不見的鐵牆上撞——那道牆，就立在你感受得到的和你做得出來的之間。",
+      "originalQuote": "'t Is een zich heenwerpen door een onzigtbaren ijzeren muur die schijnt te staan tusschen wat men voelt en wat men kan.",
+      "theme": "感受得到與做得出來之間的牆",
+      "tags": ["努力與成長", "面對挫折", "職場與專業"],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷回答「畫畫到底是什麼」這個問題時，描述自己每天面對的那種撞牆感。",
+      "reflection": "眼光總是比手快，所以做得越久越容易嫌棄自己；那道牆不是天賦不足的證據，是品味先長出來的正常現象，撞就是了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-feeling-ripens-through-work",
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "藝術上的感受力，是後來才長出來的東西——它靠的是一直做，慢慢就熟成了。",
+      "originalQuote": "Vooral is het eerst later dat het artistieke gevoel zich ontwikkelt en rijpt door werken.",
+      "theme": "感受力是做出來的",
+      "tags": ["努力與成長", "希望"],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷告訴西奧，不必先確認自己有沒有天分才開始；那份感覺是動手之後才會長出來的。",
+      "reflection": "很多人卡在「我好像沒有那個 sense」而遲遲不開始，但 sense 本來就是產出的副產品；先讓自己做滿一定的量，再來判斷適不適合。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    }
+  ]
+}

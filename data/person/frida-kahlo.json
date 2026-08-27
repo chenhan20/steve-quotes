@@ -1,0 +1,127 @@
+{
+  "work": {
+    "slug": "frida-kahlo",
+    "title": "芙烈達・卡蘿 日記與談話選",
+    "aliases": ["Frida Kahlo", "Magdalena Carmen Frida Kahlo"],
+    "type": "person",
+    "year": 1953,
+    "originalLang": "es",
+    "series": "芙烈達・卡蘿"
+  },
+  "quotes": [
+    {
+      "id": "frida-i-have-wings-to-fly",
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "腳，我要你們做什麼？我有翅膀可以飛。",
+      "originalQuote": "Pies, ¿para qué los quiero si tengo alas para volar?",
+      "theme": "失去之後還剩下什麼",
+      "tags": ["面對挫折", "勇氣與恐懼", "自我認同"],
+      "source": "芙烈達・卡蘿日記，1953",
+      "scene": "一九五三年，右腿因病截肢的那一年，卡蘿在日記裡把這句話寫在一雙被切開的腳的素描旁邊。",
+      "reflection": "她不是假裝不痛，是在盤點自己還有什麼；重大失去之後最該做的不是評估損失有多慘，而是弄清楚剩下的東西能拿來做什麼。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.culturagenial.com/es/pies-para-que-los-quiero-si-tengo-alas-para-volar/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-i-paint-my-own-reality",
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我從來不畫夢，也不畫惡夢。我畫的是我自己的現實。",
+      "originalQuote": "Nunca pinto sueños o pesadillas. Pinto mi propia realidad.",
+      "theme": "那不是超現實，是我的日常",
+      "tags": ["人性與現實", "自我認同"],
+      "source": "芙烈達・卡蘿談自己的作品",
+      "scene": "當時的評論把卡蘿歸類為超現實主義者，她並不接受這個標籤。",
+      "reflection": "別人覺得誇張的部分，可能只是你每天在過的日子；不必為了讓人比較好理解，就把自己的經驗說得比較輕。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-broken-not-sick",
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我不是生病，我是碎掉了；但只要還能畫畫，我就會活得開心。",
+      "originalQuote": "No estoy enferma, estoy rota pero viviré feliz mientras pueda pintar.",
+      "theme": "碎了，但還能畫",
+      "tags": ["面對挫折", "希望", "自我認同"],
+      "source": "芙烈達・卡蘿書信與談話",
+      "scene": "十八歲的一場車禍讓卡蘿一生反覆進出手術房，她拒絕用「病人」來定義自己。",
+      "reflection": "碎掉和生病的差別在於，前者承認損傷是永久的，卻沒有把自己交給它；找到一件就算在最壞狀態也還做得動的事，是撐過長期低潮的關鍵。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-self-portraits-because-alone",
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我畫自畫像，是因為我很多時候都是一個人。",
+      "originalQuote": "Pinto autorretratos porque estoy mucho tiempo sola.",
+      "theme": "把獨處變成題材",
+      "tags": ["自我認同", "面對挫折"],
+      "source": "芙烈達・卡蘿談自畫像",
+      "scene": "長期臥床的卡蘿在床頂裝了鏡子，最常在眼前、也最了解的模特兒就是自己。",
+      "reflection": "沒有人可以合作的時期，往往是最能把自己看清楚的時期；孤單不會自動變成作品，是有人決定把它畫下來才會。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-walling-in-your-suffering",
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "把自己的痛苦砌牆圍起來，等於冒著被它從裡面吃掉的風險。",
+      "originalQuote": "Amurallar el propio sufrimiento es arriesgarte a que te devore desde el interior.",
+      "theme": "藏起來的痛會反咬",
+      "tags": ["面對挫折", "放下與告別"],
+      "source": "芙烈達・卡蘿語錄",
+      "scene": "卡蘿一生的作品幾乎都在把身體與感情上的痛直接攤在畫布上，而不是藏起來。",
+      "reflection": "報喜不報憂維持得了體面，但沒說出口的部分會在裡面繼續發酵；讓一兩個人知道現在有多難，往往比撐住形象更能讓自己撐久一點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-message-of-pain",
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我的畫裡帶著痛的訊息。",
+      "originalQuote": "Mi pintura contiene el mensaje del dolor.",
+      "theme": "痛也是要傳達的內容",
+      "tags": ["人性與現實", "面對挫折"],
+      "source": "芙烈達・卡蘿談自己的繪畫",
+      "scene": "卡蘿說明自己的畫在傳達什麼。",
+      "reflection": "痛苦本身沒有意義，是被說出來、被別人接住之後才有；把自己受過的傷整理成別人用得上的東西，是它唯一的用途。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    }
+  ]
+}

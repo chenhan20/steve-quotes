@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "自我認同",
   "slug": "identity",
-  "count": 71,
+  "count": 82,
   "quotes": [
     {
       "id": "aot-eren-outside-walls",
@@ -1953,6 +1953,138 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "frida-i-have-wings-to-fly",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "腳，我要你們做什麼？我有翅膀可以飛。",
+      "originalQuote": "Pies, ¿para qué los quiero si tengo alas para volar?",
+      "originalLang": "es",
+      "theme": "失去之後還剩下什麼",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage",
+        "identity"
+      ],
+      "source": "芙烈達・卡蘿日記，1953",
+      "scene": "一九五三年，右腿因病截肢的那一年，卡蘿在日記裡把這句話寫在一雙被切開的腳的素描旁邊。",
+      "reflection": "她不是假裝不痛，是在盤點自己還有什麼；重大失去之後最該做的不是評估損失有多慘，而是弄清楚剩下的東西能拿來做什麼。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.culturagenial.com/es/pies-para-que-los-quiero-si-tengo-alas-para-volar/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-i-paint-my-own-reality",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我從來不畫夢，也不畫惡夢。我畫的是我自己的現實。",
+      "originalQuote": "Nunca pinto sueños o pesadillas. Pinto mi propia realidad.",
+      "originalLang": "es",
+      "theme": "那不是超現實，是我的日常",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity"
+      ],
+      "source": "芙烈達・卡蘿談自己的作品",
+      "scene": "當時的評論把卡蘿歸類為超現實主義者，她並不接受這個標籤。",
+      "reflection": "別人覺得誇張的部分，可能只是你每天在過的日子；不必為了讓人比較好理解，就把自己的經驗說得比較輕。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-broken-not-sick",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我不是生病，我是碎掉了；但只要還能畫畫，我就會活得開心。",
+      "originalQuote": "No estoy enferma, estoy rota pero viviré feliz mientras pueda pintar.",
+      "originalLang": "es",
+      "theme": "碎了，但還能畫",
+      "tags": [
+        "面對挫折",
+        "希望",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope",
+        "identity"
+      ],
+      "source": "芙烈達・卡蘿書信與談話",
+      "scene": "十八歲的一場車禍讓卡蘿一生反覆進出手術房，她拒絕用「病人」來定義自己。",
+      "reflection": "碎掉和生病的差別在於，前者承認損傷是永久的，卻沒有把自己交給它；找到一件就算在最壞狀態也還做得動的事，是撐過長期低潮的關鍵。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-self-portraits-because-alone",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我畫自畫像，是因為我很多時候都是一個人。",
+      "originalQuote": "Pinto autorretratos porque estoy mucho tiempo sola.",
+      "originalLang": "es",
+      "theme": "把獨處變成題材",
+      "tags": [
+        "自我認同",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "identity",
+        "resilience"
+      ],
+      "source": "芙烈達・卡蘿談自畫像",
+      "scene": "長期臥床的卡蘿在床頂裝了鏡子，最常在眼前、也最了解的模特兒就是自己。",
+      "reflection": "沒有人可以合作的時期，往往是最能把自己看清楚的時期；孤單不會自動變成作品，是有人決定把它畫下來才會。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
       "id": "jensen-humility-ask-for-help",
       "type": "person",
       "work": "黃仁勳 公開演講選",
@@ -2326,6 +2458,236 @@
         "https://www.nikkei.com/article/DGXMZO21770600S7A001C1000000/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "okamoto-art-is-an-explosion",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "藝術就是爆炸。",
+      "originalQuote": "芸術は爆発だ。",
+      "originalLang": "ja",
+      "theme": "把生命一口氣打開",
+      "tags": [
+        "夢想與初心",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "dream",
+        "identity",
+        "courage"
+      ],
+      "source": "岡本太郎 1981 年電視廣告名句，1986 年獲新語・流行語大賞",
+      "scene": "這句話被當成搞笑口號流行了幾十年，但岡本太郎講的爆炸不是火藥，是把自己的生命毫不保留地一次打開。",
+      "reflection": "他說的爆炸沒有對象也沒有目的，就是全開；人多半不是輸在能力，是輸在永遠留三成，怕全力以赴之後還是不夠好。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-message-changes-root-same",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "每個時期想傳達的訊息會變，但根是同一個。",
+      "originalQuote": "そのときどきにメッセージは変わってきますけど、もとは同じです。",
+      "originalLang": "ja",
+      "theme": "變的是說法，不變的是根",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談自己數十年來作品主題的轉變。",
+      "reflection": "一直換題目不等於沒有立場；真正該守住的是那個「為什麼要做」，至於用什麼形式說，本來就該跟著時代換。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-joy-of-being-an-artist",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "「還好我成了藝術家」——這份喜悅，到現在都還沒有用完。",
+      "originalQuote": "芸術家になってよかったという喜びは尽きない。",
+      "originalLang": "ja",
+      "theme": "沒有用完的喜悅",
+      "tags": [
+        "希望",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "hope",
+        "identity",
+        "dream"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "訪談尾聲，草間彌生回望自己一路走來的選擇。",
+      "reflection": "值不值得，不是看這條路給了多少回報，是看做了幾十年之後還會不會慶幸自己選了它；這個問題現在就可以先問自己一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-i-want-to-be-a-free-person",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我不是藝術家啦。美術在我裡面佔不到一半，我最想成為的，是一個自由的人。",
+      "originalQuote": "俺は芸術家じゃないよ。美術をやっているのは自分の中の半分以下で、いちばんなりたいのは自由な人だもの。",
+      "originalLang": "ja",
+      "theme": "身分不是目的",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "被問到怎麼看待自己「藝術家」這個身分時，奈良美智的直接回答。",
+      "reflection": "頭銜做久了會反過來規定人該怎麼活，開始為了維持它而做選擇；先想清楚自己要的是哪一種狀態，職稱就只是達成它的其中一條路。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-not-for-showing-people",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我想那是因為，我不是做給別人看的，是為了自己在做。",
+      "originalQuote": "それは、人に見せるためじゃなくて、自分のためにやっているからだと思う。",
+      "originalLang": "ja",
+      "theme": "為自己做，不是做給人看",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "談到自己的作品為什麼不會變成口號式的宣言時，奈良美智的說明。",
+      "reflection": "一開始想著要給誰看，作品就會往「別人會怎麼評價」偏；先做出自己真的想要的版本，再來想怎麼讓人看懂，順序反過來就只剩表演。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-a-different-purpose-for-living",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我活著的目的，大概跟其他創作者不太一樣吧。",
+      "originalQuote": "ほかの作家とは生きている目的が違うんじゃないかな。",
+      "originalLang": "ja",
+      "theme": "不用同一把尺",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "被問到為什麼把時間花在洞爺湖陪孩子玩、而不是拼作品時，奈良美智的回答。",
+      "reflection": "跟同行比較之所以難受，是因為預設大家在比同一件事；先確定自己這局在玩什麼，別人的分數就不會自動變成自己的落後。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-the-center-is-behind-me",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "世界的中心說不定不在遠方，而在自己背後那片背景裡。",
+      "originalQuote": "世界の中心は自分の背後のバックグラウンドにあるんじゃないかってね。",
+      "originalLang": "ja",
+      "theme": "中心在自己的來處",
+      "tags": [
+        "自我認同",
+        "家人",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "family",
+        "dream"
+      ],
+      "source": "奈良美智長篇專訪，Tokyo Art Beat 2024",
+      "scene": "奈良美智談自己如何從以西方藝術圈為中心的視角，轉回故鄉與成長經驗這個真正的原點。",
+      "reflection": "一直朝著別人定義的中心跑，會把自己最有話可說的那塊當成落後；養大自己的那些東西不夠潮，但只有它是別人抄不走的材料。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

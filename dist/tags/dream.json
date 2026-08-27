@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "夢想與初心",
   "slug": "dream",
-  "count": 46,
+  "count": 54,
   "quotes": [
     {
       "id": "aot-eren-outside-walls",
@@ -1478,6 +1478,272 @@
         "https://numero.jp/interview56/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "okamoto-art-is-an-explosion",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "藝術就是爆炸。",
+      "originalQuote": "芸術は爆発だ。",
+      "originalLang": "ja",
+      "theme": "把生命一口氣打開",
+      "tags": [
+        "夢想與初心",
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "dream",
+        "identity",
+        "courage"
+      ],
+      "source": "岡本太郎 1981 年電視廣告名句，1986 年獲新語・流行語大賞",
+      "scene": "這句話被當成搞笑口號流行了幾十年，但岡本太郎講的爆炸不是火藥，是把自己的生命毫不保留地一次打開。",
+      "reflection": "他說的爆炸沒有對象也沒有目的，就是全開；人多半不是輸在能力，是輸在永遠留三成，怕全力以赴之後還是不夠好。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-not-a-painter-without-passion",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "在「我想畫這個、我該畫這個」的具體熱情湧上來以前，我不算是個畫畫的人。",
+      "originalQuote": "「こういうもの」を描きたい、描くべきだ、という具体的な情熱が起こるまでは、私は絵描きではない。",
+      "originalLang": "ja",
+      "theme": "熱情來之前不算數",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "岡本太郎 著作選錄",
+      "scene": "岡本太郎說明自己不為了維持產量而動筆的理由。",
+      "reflection": "有技術又有時間，就會忍不住為了交件而生產；把「我為什麼非做這個不可」當成開工的門檻，產出會變少，但每一件都還算數。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-then-paint-by-all-means",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "如果你心裡有個聲音說「你不是畫畫的料」——那你更要畫，老弟。",
+      "originalQuote": "Als iets in U zelf zegt 'gij zijt geen schilder' – SCHILDER DAN JUIST kerel.",
+      "originalLang": "nl",
+      "theme": "那個聲音出現時更要動手",
+      "tags": [
+        "勇氣與恐懼",
+        "面對挫折",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "resilience",
+        "dream"
+      ],
+      "source": "梵谷書簡 400，致西奧，新阿姆斯特丹，1883 年 10 月 28 日",
+      "scene": "西奧當時在畫廊工作、猶豫著要不要也走上畫畫這條路，梵谷寫信勸他。原信裡這句是用大寫寫的。",
+      "reflection": "自我懷疑不會因為想通而消失，只會因為手上的東西越來越好而變小聲；覺得自己不夠格的那天，把作品往前推一格，比想通有用。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let400/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-lifelong-or-it-is-a-lie",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "說真的，一件事一旦開始了，就要拿一輩子去拚；做不到的話，那都是騙人的。",
+      "originalQuote": "本当は、ひとつのことをはじめたら、生涯命がけでやらないと嘘だと思います。",
+      "originalLang": "ja",
+      "theme": "開始了就做一輩子",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work",
+        "growth"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談當代藝術這幾十年的來來去去，說到自己怎麼看待「投入一件事」。",
+      "reflection": "有些事三個月就能看出成果，有些事要十年才會長成樣子；決定要做哪一種之前，先誠實問自己願不願意用一輩子的尺度去量它。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-message-changes-root-same",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "每個時期想傳達的訊息會變，但根是同一個。",
+      "originalQuote": "そのときどきにメッセージは変わってきますけど、もとは同じです。",
+      "originalLang": "ja",
+      "theme": "變的是說法，不變的是根",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談自己數十年來作品主題的轉變。",
+      "reflection": "一直換題目不等於沒有立場；真正該守住的是那個「為什麼要做」，至於用什麼形式說，本來就該跟著時代換。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-joy-of-being-an-artist",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "「還好我成了藝術家」——這份喜悅，到現在都還沒有用完。",
+      "originalQuote": "芸術家になってよかったという喜びは尽きない。",
+      "originalLang": "ja",
+      "theme": "沒有用完的喜悅",
+      "tags": [
+        "希望",
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "hope",
+        "identity",
+        "dream"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "訪談尾聲，草間彌生回望自己一路走來的選擇。",
+      "reflection": "值不值得，不是看這條路給了多少回報，是看做了幾十年之後還會不會慶幸自己選了它；這個問題現在就可以先問自己一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-i-want-to-be-a-free-person",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我不是藝術家啦。美術在我裡面佔不到一半，我最想成為的，是一個自由的人。",
+      "originalQuote": "俺は芸術家じゃないよ。美術をやっているのは自分の中の半分以下で、いちばんなりたいのは自由な人だもの。",
+      "originalLang": "ja",
+      "theme": "身分不是目的",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "被問到怎麼看待自己「藝術家」這個身分時，奈良美智的直接回答。",
+      "reflection": "頭銜做久了會反過來規定人該怎麼活，開始為了維持它而做選擇；先想清楚自己要的是哪一種狀態，職稱就只是達成它的其中一條路。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-the-center-is-behind-me",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "世界的中心說不定不在遠方，而在自己背後那片背景裡。",
+      "originalQuote": "世界の中心は自分の背後のバックグラウンドにあるんじゃないかってね。",
+      "originalLang": "ja",
+      "theme": "中心在自己的來處",
+      "tags": [
+        "自我認同",
+        "家人",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "family",
+        "dream"
+      ],
+      "source": "奈良美智長篇專訪，Tokyo Art Beat 2024",
+      "scene": "奈良美智談自己如何從以西方藝術圈為中心的視角，轉回故鄉與成長經驗這個真正的原點。",
+      "reflection": "一直朝著別人定義的中心跑，會把自己最有話可說的那塊當成落後；養大自己的那些東西不夠潮，但只有它是別人抄不走的材料。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

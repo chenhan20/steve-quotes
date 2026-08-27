@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "愛與陪伴",
   "slug": "love",
-  "count": 40,
+  "count": 42,
   "quotes": [
     {
       "id": "aot-mikasa-devotion",
@@ -1285,6 +1285,70 @@
         "https://news.harvard.edu/gazette/story/2013/05/winfrey-failure-is-just-movement/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kusama-art-and-love-for-peace",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "我想用藝術的力量、愛的力量，把和平與愛的美好送到世界每個角落。",
+      "originalQuote": "芸術の力、愛の力をもって、世界中に平和と愛の素晴らしさを届けたい。",
+      "originalLang": "ja",
+      "theme": "藝術作為送出去的東西",
+      "tags": [
+        "愛與陪伴",
+        "希望"
+      ],
+      "tagSlugs": [
+        "love",
+        "hope"
+      ],
+      "source": "草間彌生專訪，Vogue Japan 2017（Benesse Art Site 直島引述）",
+      "scene": "草間彌生說明二〇〇四年之後作品轉向明亮色彩與幸福感的原因。",
+      "reflection": "把自己的痛苦做成作品是第一步，把它變成別人接得住的東西才是完成；工作也一樣，做完不等於交付，有人收到才算。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://benesse-artsite.jp/story/20220704-2371.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-peace-rather-than-no-war",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "在我心裡，那與其說是「反戰」，不如說是「和平」的畫面。",
+      "originalQuote": "自分の中では、「No War」というより「Peace」というイメージなんだけどね。",
+      "originalLang": "ja",
+      "theme": "反對什麼，不如想要什麼",
+      "tags": [
+        "希望",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "hope",
+        "love"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "談展覽中那個被稱為「No War」的展間時，奈良美智說出自己真正的出發點。",
+      "reflection": "以反對什麼為名的行動，能量會被反對的對象牽著走；把訴求換成自己想要的那個畫面，做出來的東西才有人願意靠近。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

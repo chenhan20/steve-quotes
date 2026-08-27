@@ -1,0 +1,128 @@
+{
+  "work": {
+    "slug": "taro-okamoto",
+    "title": "岡本太郎 著作與發言選",
+    "aliases": ["Taro Okamoto", "岡本太郎", "太陽の塔"],
+    "type": "person",
+    "year": 1954,
+    "originalLang": "ja",
+    "series": "岡本太郎"
+  },
+  "quotes": [
+    {
+      "id": "okamoto-art-must-not-be-skilful",
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "今天的藝術，不可以畫得好、不可以漂亮、不可以讓人看了舒服。",
+      "originalQuote": "今日の芸術は、うまくあってはいけない。きれいであってはならない。ここちよくあってはならない。",
+      "theme": "藝術的三個不可以",
+      "tags": ["人性與現實", "勇氣與恐懼", "職場與專業"],
+      "source": "岡本太郎《今日の芸術》1954",
+      "scene": "岡本太郎在戰後寫給一般讀者的藝術論裡，一口氣推翻了「好、美、舒服」這三個當時公認的評價標準。",
+      "reflection": "做得順、看起來體面、大家都沒意見，往往代表這東西沒有踩到任何人的神經；如果一份提案通過得毫無阻力，值得回頭確認它是不是也什麼都沒改變。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://artscape.jp/artword/5945/",
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-art-is-an-explosion",
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "藝術就是爆炸。",
+      "originalQuote": "芸術は爆発だ。",
+      "theme": "把生命一口氣打開",
+      "tags": ["夢想與初心", "自我認同", "勇氣與恐懼"],
+      "source": "岡本太郎 1981 年電視廣告名句，1986 年獲新語・流行語大賞",
+      "scene": "這句話被當成搞笑口號流行了幾十年，但岡本太郎講的爆炸不是火藥，是把自己的生命毫不保留地一次打開。",
+      "reflection": "他說的爆炸沒有對象也沒有目的，就是全開；人多半不是輸在能力，是輸在永遠留三成，怕全力以赴之後還是不夠好。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-bet-on-the-dangerous-road",
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "猶豫的時候，就賭那條危險的路。",
+      "originalQuote": "迷ったら、危険な道に賭けるんだ。",
+      "theme": "猶豫時選難的",
+      "tags": ["選擇與代價", "勇氣與恐懼"],
+      "source": "岡本太郎《自分の中に毒を持て》",
+      "scene": "岡本太郎談人面對岔路時的習慣：所有人都會自動往安全的那邊靠，而他刻意反過來。",
+      "reflection": "會讓人猶豫的通常不是哪條路比較好，是哪條路比較不用付代價；真的難以決定時，選會讓自己長出東西的那條，代價至少換得到東西。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.seishun.co.jp/book/8884/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-price-is-not-value",
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "畫的價錢，跟它的藝術價值完全沒有關係。",
+      "originalQuote": "絵の値段と、芸術的価値とは、まったく関係がない。",
+      "theme": "價錢不是價值",
+      "tags": ["人性與現實", "職場與專業"],
+      "source": "岡本太郎談自己不賣畫的理由",
+      "scene": "岡本太郎一生堅持不把作品當商品賣，被問到市場行情時的回答。",
+      "reflection": "市場給的數字是別人此刻願意付多少，不是這件事本身值多少；被低估的時候記得這句，被高估的時候更該記得。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-amateurs-break-through",
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "真正的創造不會被框架綁住。能撞破框架的，反而是那種滿不在乎的外行人。",
+      "originalQuote": "人間的創造は、そのわくにこだわらない。それを突きぬける平気なシロウトこそがひらくのである。",
+      "theme": "外行人才撞得破框架",
+      "tags": ["勇氣與恐懼", "努力與成長", "職場與專業"],
+      "source": "岡本太郎 著作選錄",
+      "scene": "岡本太郎談專業訓練的副作用：越懂規矩的人，越知道哪些事「不能做」。",
+      "reflection": "資深的代價是預設值變多，很多路還沒走就先被自己刪掉；帶新人時值得聽他們那些「外行」的問題，那常常是框架外唯一還開著的門。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-not-a-painter-without-passion",
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "在「我想畫這個、我該畫這個」的具體熱情湧上來以前，我不算是個畫畫的人。",
+      "originalQuote": "「こういうもの」を描きたい、描くべきだ、という具体的な情熱が起こるまでは、私は絵描きではない。",
+      "theme": "熱情來之前不算數",
+      "tags": ["夢想與初心", "職場與專業"],
+      "source": "岡本太郎 著作選錄",
+      "scene": "岡本太郎說明自己不為了維持產量而動筆的理由。",
+      "reflection": "有技術又有時間，就會忍不住為了交件而生產；把「我為什麼非做這個不可」當成開工的門檻，產出會變少，但每一件都還算數。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    }
+  ]
+}

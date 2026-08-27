@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "人性與現實",
   "slug": "reality",
-  "count": 75,
+  "count": 79,
   "quotes": [
     {
       "id": "aot-marley-perspective",
@@ -2139,6 +2139,70 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "frida-i-paint-my-own-reality",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我從來不畫夢，也不畫惡夢。我畫的是我自己的現實。",
+      "originalQuote": "Nunca pinto sueños o pesadillas. Pinto mi propia realidad.",
+      "originalLang": "es",
+      "theme": "那不是超現實，是我的日常",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity"
+      ],
+      "source": "芙烈達・卡蘿談自己的作品",
+      "scene": "當時的評論把卡蘿歸類為超現實主義者，她並不接受這個標籤。",
+      "reflection": "別人覺得誇張的部分，可能只是你每天在過的日子；不必為了讓人比較好理解，就把自己的經驗說得比較輕。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "frida-message-of-pain",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "我的畫裡帶著痛的訊息。",
+      "originalQuote": "Mi pintura contiene el mensaje del dolor.",
+      "originalLang": "es",
+      "theme": "痛也是要傳達的內容",
+      "tags": [
+        "人性與現實",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "reality",
+        "resilience"
+      ],
+      "source": "芙烈達・卡蘿談自己的繪畫",
+      "scene": "卡蘿說明自己的畫在傳達什麼。",
+      "reflection": "痛苦本身沒有意義，是被說出來、被別人接住之後才有；把自己受過的傷整理成別人用得上的東西，是它唯一的用途。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
       "id": "jensen-run-dont-walk",
       "type": "person",
       "work": "黃仁勳 公開演講選",
@@ -2446,6 +2510,73 @@
         "https://www.nikkei.com/article/DGXMZO21770600S7A001C1000000/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "okamoto-art-must-not-be-skilful",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "今天的藝術，不可以畫得好、不可以漂亮、不可以讓人看了舒服。",
+      "originalQuote": "今日の芸術は、うまくあってはいけない。きれいであってはならない。ここちよくあってはならない。",
+      "originalLang": "ja",
+      "theme": "藝術的三個不可以",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage",
+        "work"
+      ],
+      "source": "岡本太郎《今日の芸術》1954",
+      "scene": "岡本太郎在戰後寫給一般讀者的藝術論裡，一口氣推翻了「好、美、舒服」這三個當時公認的評價標準。",
+      "reflection": "做得順、看起來體面、大家都沒意見，往往代表這東西沒有踩到任何人的神經；如果一份提案通過得毫無阻力，值得回頭確認它是不是也什麼都沒改變。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://artscape.jp/artword/5945/",
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-price-is-not-value",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "畫的價錢，跟它的藝術價值完全沒有關係。",
+      "originalQuote": "絵の値段と、芸術的価値とは、まったく関係がない。",
+      "originalLang": "ja",
+      "theme": "價錢不是價值",
+      "tags": [
+        "人性與現實",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "work"
+      ],
+      "source": "岡本太郎談自己不賣畫的理由",
+      "scene": "岡本太郎一生堅持不把作品當商品賣，被問到市場行情時的回答。",
+      "reflection": "市場給的數字是別人此刻願意付多少，不是這件事本身值多少；被低估的時候記得這句，被高估的時候更該記得。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

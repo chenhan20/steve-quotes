@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-08-26",
-  "count": 70,
+  "updatedAt": "2026-08-27",
+  "count": 75,
   "byType": {
     "anime": 14,
     "movie": 34,
     "drama": 17,
-    "person": 5
+    "person": 10
   },
   "works": [
     {
@@ -749,6 +749,19 @@
       "count": 1
     },
     {
+      "slug": "frida-kahlo",
+      "title": "芙烈達・卡蘿 日記與談話選",
+      "type": "person",
+      "aliases": [
+        "Frida Kahlo",
+        "Magdalena Carmen Frida Kahlo"
+      ],
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "originalLang": "es",
+      "count": 6
+    },
+    {
       "slug": "jensen-huang",
       "title": "黃仁勳 公開演講選",
       "type": "person",
@@ -813,6 +826,61 @@
       ],
       "series": "安藤忠雄",
       "year": 2017,
+      "originalLang": "ja",
+      "count": 5
+    },
+    {
+      "slug": "taro-okamoto",
+      "title": "岡本太郎 著作與發言選",
+      "type": "person",
+      "aliases": [
+        "Taro Okamoto",
+        "岡本太郎",
+        "太陽の塔"
+      ],
+      "series": "岡本太郎",
+      "year": 1954,
+      "originalLang": "ja",
+      "count": 6
+    },
+    {
+      "slug": "vincent-van-gogh",
+      "title": "梵谷書簡選（致弟弟西奧）",
+      "type": "person",
+      "aliases": [
+        "Vincent van Gogh",
+        "文森・梵谷",
+        "Brieven aan Theo"
+      ],
+      "series": "文森・梵谷",
+      "year": 1883,
+      "originalLang": "nl",
+      "count": 5
+    },
+    {
+      "slug": "yayoi-kusama",
+      "title": "草間彌生 訪談選",
+      "type": "person",
+      "aliases": [
+        "Yayoi Kusama",
+        "草間弥生",
+        "圓點女王"
+      ],
+      "series": "草間彌生",
+      "year": null,
+      "originalLang": "ja",
+      "count": 7
+    },
+    {
+      "slug": "yoshitomo-nara",
+      "title": "奈良美智 長篇專訪",
+      "type": "person",
+      "aliases": [
+        "Yoshitomo Nara",
+        "奈良美智"
+      ],
+      "series": "奈良美智",
+      "year": 2024,
       "originalLang": "ja",
       "count": 5
     }

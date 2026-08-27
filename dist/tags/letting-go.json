@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "放下與告別",
   "slug": "letting-go",
-  "count": 28,
+  "count": 30,
   "quotes": [
     {
       "id": "demon-slayer-keep-living-after-loss",
@@ -885,6 +885,72 @@
         "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "frida-walling-in-your-suffering",
+      "type": "person",
+      "work": "芙烈達・卡蘿 日記與談話選",
+      "workSlug": "frida-kahlo",
+      "series": "芙烈達・卡蘿",
+      "year": 1953,
+      "speaker": "芙烈達・卡蘿",
+      "speakerRole": "self",
+      "adaptedQuote": "把自己的痛苦砌牆圍起來，等於冒著被它從裡面吃掉的風險。",
+      "originalQuote": "Amurallar el propio sufrimiento es arriesgarte a que te devore desde el interior.",
+      "originalLang": "es",
+      "theme": "藏起來的痛會反咬",
+      "tags": [
+        "面對挫折",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "letting-go"
+      ],
+      "source": "芙烈達・卡蘿語錄",
+      "scene": "卡蘿一生的作品幾乎都在把身體與感情上的痛直接攤在畫布上，而不是藏起來。",
+      "reflection": "報喜不報憂維持得了體面，但沒說出口的部分會在裡面繼續發酵；讓一兩個人知道現在有多難，往往比撐住形象更能讓自己撐久一點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://es.wikiquote.org/wiki/Frida_Kahlo"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-always-the-next-work",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "有那種時間的話，我永遠想做的是新的作品。",
+      "originalQuote": "そのような時間があったら、私は常に新しい作品を作りたいと思っています。",
+      "originalLang": "ja",
+      "theme": "不回頭看舊作",
+      "tags": [
+        "努力與成長",
+        "活在當下",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "growth",
+        "present",
+        "letting-go"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "被問到會不會回頭重看自己以前的作品時，草間彌生的回答。",
+      "reflection": "回顧代表作很舒服，卻很容易變成一種停在原地的方式；把回味的時間換成下一件事的第一步，是讓自己還在創作的人和曾經創作過的人之間的差別。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

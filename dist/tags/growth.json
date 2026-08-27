@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "努力與成長",
   "slug": "growth",
-  "count": 43,
+  "count": 52,
   "quotes": [
     {
       "id": "aot-armin-curiosity",
@@ -1398,6 +1398,304 @@
         "https://numero.jp/interview56/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "okamoto-amateurs-break-through",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "真正的創造不會被框架綁住。能撞破框架的，反而是那種滿不在乎的外行人。",
+      "originalQuote": "人間的創造は、そのわくにこだわらない。それを突きぬける平気なシロウトこそがひらくのである。",
+      "originalLang": "ja",
+      "theme": "外行人才撞得破框架",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth",
+        "work"
+      ],
+      "source": "岡本太郎 著作選錄",
+      "scene": "岡本太郎談專業訓練的副作用：越懂規矩的人，越知道哪些事「不能做」。",
+      "reflection": "資深的代價是預設值變多，很多路還沒走就先被自己刪掉；帶新人時值得聽他們那些「外行」的問題，那常常是框架外唯一還開著的門。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-plant-yourself-in-the-ground",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "把自己種進土裡，你會發芽的。別站在人行道上把自己曬乾。",
+      "originalQuote": "Plant U in den grond van Drenthe – gij zult er kiemen. Verdroog niet op 't trottoir.",
+      "originalLang": "nl",
+      "theme": "種進土裡才會發芽",
+      "tags": [
+        "努力與成長",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "growth",
+        "choice"
+      ],
+      "source": "梵谷書簡 400，致西奧，新阿姆斯特丹，1883 年 10 月 28 日",
+      "scene": "梵谷邀西奧離開巴黎的畫廊，到他所在的德倫特荒野一起畫畫。",
+      "reflection": "站在旁邊看的人不會枯死，只會慢慢乾掉；長東西的條件是把自己整個埋進某件事裡，一開始一定看起來像倒退。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let400/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-great-things-are-small-things-joined",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "偉大的事不是靠一時衝動完成的，它是一連串小事被接在一起的結果。",
+      "originalQuote": "Want het groote geschiedt niet bij impulsie alleen en is een aaneenschakeling van kleine dingen die tot elkaar gebragt zijn.",
+      "originalLang": "nl",
+      "theme": "大事是小事串起來的",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work"
+      ],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷向西奧解釋，成為畫家靠的不是靈感突然降臨，而是日復一日把一件件小事做完並接起來。",
+      "reflection": "等一個夠大的契機，通常是拖延的高級說法；把目標拆成今天做得完的一件事，連續做完一年，回頭看就是別人口中的一步登天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-invisible-iron-wall",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "所謂畫畫，就是把自己往一道看不見的鐵牆上撞——那道牆，就立在你感受得到的和你做得出來的之間。",
+      "originalQuote": "'t Is een zich heenwerpen door een onzigtbaren ijzeren muur die schijnt te staan tusschen wat men voelt en wat men kan.",
+      "originalLang": "nl",
+      "theme": "感受得到與做得出來之間的牆",
+      "tags": [
+        "努力與成長",
+        "面對挫折",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience",
+        "work"
+      ],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷回答「畫畫到底是什麼」這個問題時，描述自己每天面對的那種撞牆感。",
+      "reflection": "眼光總是比手快，所以做得越久越容易嫌棄自己；那道牆不是天賦不足的證據，是品味先長出來的正常現象，撞就是了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-feeling-ripens-through-work",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "藝術上的感受力，是後來才長出來的東西——它靠的是一直做，慢慢就熟成了。",
+      "originalQuote": "Vooral is het eerst later dat het artistieke gevoel zich ontwikkelt en rijpt door werken.",
+      "originalLang": "nl",
+      "theme": "感受力是做出來的",
+      "tags": [
+        "努力與成長",
+        "希望"
+      ],
+      "tagSlugs": [
+        "growth",
+        "hope"
+      ],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷告訴西奧，不必先確認自己有沒有天分才開始；那份感覺是動手之後才會長出來的。",
+      "reflection": "很多人卡在「我好像沒有那個 sense」而遲遲不開始，但 sense 本來就是產出的副產品；先讓自己做滿一定的量，再來判斷適不適合。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-lifelong-or-it-is-a-lie",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "說真的，一件事一旦開始了，就要拿一輩子去拚；做不到的話，那都是騙人的。",
+      "originalQuote": "本当は、ひとつのことをはじめたら、生涯命がけでやらないと嘘だと思います。",
+      "originalLang": "ja",
+      "theme": "開始了就做一輩子",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work",
+        "growth"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談當代藝術這幾十年的來來去去，說到自己怎麼看待「投入一件事」。",
+      "reflection": "有些事三個月就能看出成果，有些事要十年才會長成樣子；決定要做哪一種之前，先誠實問自己願不願意用一輩子的尺度去量它。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-hands-move-first",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "早上坐下來時，心裡只有一個模模糊糊、想畫成這樣的影像；但真的動筆之後，手會跑在腦袋前面。",
+      "originalQuote": "朝、まずここに座って、こういう絵を描きたいとなんとなく思うイメージがあるのですが、実際描き出してみると手の方が先に動いていきます。",
+      "originalLang": "ja",
+      "theme": "手比腦袋先動",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work",
+        "present"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生描述自己每天早上進工作室之後的創作過程。",
+      "reflection": "很多事不是想清楚才開始，是開始了才想得清楚；把「還沒準備好」當成不動手的理由，通常只是把準備期無限延長。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-always-the-next-work",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "有那種時間的話，我永遠想做的是新的作品。",
+      "originalQuote": "そのような時間があったら、私は常に新しい作品を作りたいと思っています。",
+      "originalLang": "ja",
+      "theme": "不回頭看舊作",
+      "tags": [
+        "努力與成長",
+        "活在當下",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "growth",
+        "present",
+        "letting-go"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "被問到會不會回頭重看自己以前的作品時，草間彌生的回答。",
+      "reflection": "回顧代表作很舒服，卻很容易變成一種停在原地的方式；把回味的時間換成下一件事的第一步，是讓自己還在創作的人和曾經創作過的人之間的差別。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-five-or-six-canvases-ready",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "不快一點就來不及了，先幫我準備五、六張畫布擺著。",
+      "originalQuote": "早くしないと間に合わないからキャンバスを５、６枚用意しといて。",
+      "originalLang": "ja",
+      "theme": "跟時間搶",
+      "tags": [
+        "活在當下",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "present",
+        "growth"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生描述自己同時開好幾張畫、一張接一張畫下去的工作方式。",
+      "reflection": "急迫感不是焦慮，是知道自己剩下的時間有限而做的排程；把「還早」拿掉之後，很多一直排不進行程的事會自己浮上來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_interviews/ujhblqis2e7hmn8fwzua/"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-26",
+  "updatedAt": "2026-08-27",
   "tag": "職場與專業",
   "slug": "work",
-  "count": 43,
+  "count": 52,
   "quotes": [
     {
       "id": "demon-slayer-gifted-must-serve",
@@ -1412,6 +1412,305 @@
         "https://numero.jp/interview56/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "okamoto-art-must-not-be-skilful",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "今天的藝術，不可以畫得好、不可以漂亮、不可以讓人看了舒服。",
+      "originalQuote": "今日の芸術は、うまくあってはいけない。きれいであってはならない。ここちよくあってはならない。",
+      "originalLang": "ja",
+      "theme": "藝術的三個不可以",
+      "tags": [
+        "人性與現實",
+        "勇氣與恐懼",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "courage",
+        "work"
+      ],
+      "source": "岡本太郎《今日の芸術》1954",
+      "scene": "岡本太郎在戰後寫給一般讀者的藝術論裡，一口氣推翻了「好、美、舒服」這三個當時公認的評價標準。",
+      "reflection": "做得順、看起來體面、大家都沒意見，往往代表這東西沒有踩到任何人的神經；如果一份提案通過得毫無阻力，值得回頭確認它是不是也什麼都沒改變。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://artscape.jp/artword/5945/",
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-price-is-not-value",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "畫的價錢，跟它的藝術價值完全沒有關係。",
+      "originalQuote": "絵の値段と、芸術的価値とは、まったく関係がない。",
+      "originalLang": "ja",
+      "theme": "價錢不是價值",
+      "tags": [
+        "人性與現實",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "work"
+      ],
+      "source": "岡本太郎談自己不賣畫的理由",
+      "scene": "岡本太郎一生堅持不把作品當商品賣，被問到市場行情時的回答。",
+      "reflection": "市場給的數字是別人此刻願意付多少，不是這件事本身值多少；被低估的時候記得這句，被高估的時候更該記得。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-amateurs-break-through",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "真正的創造不會被框架綁住。能撞破框架的，反而是那種滿不在乎的外行人。",
+      "originalQuote": "人間的創造は、そのわくにこだわらない。それを突きぬける平気なシロウトこそがひらくのである。",
+      "originalLang": "ja",
+      "theme": "外行人才撞得破框架",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth",
+        "work"
+      ],
+      "source": "岡本太郎 著作選錄",
+      "scene": "岡本太郎談專業訓練的副作用：越懂規矩的人，越知道哪些事「不能做」。",
+      "reflection": "資深的代價是預設值變多，很多路還沒走就先被自己刪掉；帶新人時值得聽他們那些「外行」的問題，那常常是框架外唯一還開著的門。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "okamoto-not-a-painter-without-passion",
+      "type": "person",
+      "work": "岡本太郎 著作與發言選",
+      "workSlug": "taro-okamoto",
+      "series": "岡本太郎",
+      "year": 1954,
+      "speaker": "岡本太郎",
+      "speakerRole": "self",
+      "adaptedQuote": "在「我想畫這個、我該畫這個」的具體熱情湧上來以前，我不算是個畫畫的人。",
+      "originalQuote": "「こういうもの」を描きたい、描くべきだ、という具体的な情熱が起こるまでは、私は絵描きではない。",
+      "originalLang": "ja",
+      "theme": "熱情來之前不算數",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "岡本太郎 著作選錄",
+      "scene": "岡本太郎說明自己不為了維持產量而動筆的理由。",
+      "reflection": "有技術又有時間，就會忍不住為了交件而生產；把「我為什麼非做這個不可」當成開工的門檻，產出會變少，但每一件都還算數。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://goetheweb.jp/lifestyle/more/20240322-taro-okamoto-4"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-great-things-are-small-things-joined",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "偉大的事不是靠一時衝動完成的，它是一連串小事被接在一起的結果。",
+      "originalQuote": "Want het groote geschiedt niet bij impulsie alleen en is een aaneenschakeling van kleine dingen die tot elkaar gebragt zijn.",
+      "originalLang": "nl",
+      "theme": "大事是小事串起來的",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work"
+      ],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷向西奧解釋，成為畫家靠的不是靈感突然降臨，而是日復一日把一件件小事做完並接起來。",
+      "reflection": "等一個夠大的契機，通常是拖延的高級說法；把目標拆成今天做得完的一件事，連續做完一年，回頭看就是別人口中的一步登天。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "vangogh-invisible-iron-wall",
+      "type": "person",
+      "work": "梵谷書簡選（致弟弟西奧）",
+      "workSlug": "vincent-van-gogh",
+      "series": "文森・梵谷",
+      "year": 1883,
+      "speaker": "文森・梵谷",
+      "speakerRole": "self",
+      "adaptedQuote": "所謂畫畫，就是把自己往一道看不見的鐵牆上撞——那道牆，就立在你感受得到的和你做得出來的之間。",
+      "originalQuote": "'t Is een zich heenwerpen door een onzigtbaren ijzeren muur die schijnt te staan tusschen wat men voelt en wat men kan.",
+      "originalLang": "nl",
+      "theme": "感受得到與做得出來之間的牆",
+      "tags": [
+        "努力與成長",
+        "面對挫折",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience",
+        "work"
+      ],
+      "source": "梵谷書簡 274，致西奧，海牙",
+      "scene": "梵谷回答「畫畫到底是什麼」這個問題時，描述自己每天面對的那種撞牆感。",
+      "reflection": "眼光總是比手快，所以做得越久越容易嫌棄自己；那道牆不是天賦不足的證據，是品味先長出來的正常現象，撞就是了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://vangoghletters.org/vg/letters/let274/original_text.html"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-lifelong-or-it-is-a-lie",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "說真的，一件事一旦開始了，就要拿一輩子去拚；做不到的話，那都是騙人的。",
+      "originalQuote": "本当は、ひとつのことをはじめたら、生涯命がけでやらないと嘘だと思います。",
+      "originalLang": "ja",
+      "theme": "開始了就做一輩子",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work",
+        "growth"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生談當代藝術這幾十年的來來去去，說到自己怎麼看待「投入一件事」。",
+      "reflection": "有些事三個月就能看出成果，有些事要十年才會長成樣子；決定要做哪一種之前，先誠實問自己願不願意用一輩子的尺度去量它。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "kusama-hands-move-first",
+      "type": "person",
+      "work": "草間彌生 訪談選",
+      "workSlug": "yayoi-kusama",
+      "series": "草間彌生",
+      "year": null,
+      "speaker": "草間彌生",
+      "speakerRole": "self",
+      "adaptedQuote": "早上坐下來時，心裡只有一個模模糊糊、想畫成這樣的影像；但真的動筆之後，手會跑在腦袋前面。",
+      "originalQuote": "朝、まずここに座って、こういう絵を描きたいとなんとなく思うイメージがあるのですが、実際描き出してみると手の方が先に動いていきます。",
+      "originalLang": "ja",
+      "theme": "手比腦袋先動",
+      "tags": [
+        "努力與成長",
+        "職場與專業",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work",
+        "present"
+      ],
+      "source": "草間彌生專訪，ART iT",
+      "scene": "草間彌生描述自己每天早上進工作室之後的創作過程。",
+      "reflection": "很多事不是想清楚才開始，是開始了才想得清楚；把「還沒準備好」當成不動手的理由，通常只是把準備期無限延長。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.art-it.asia/u/admin_ed_feature/ivjzuhqdly57eoqsfsyt/"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-not-for-showing-people",
+      "type": "person",
+      "work": "奈良美智 長篇專訪",
+      "workSlug": "yoshitomo-nara",
+      "series": "奈良美智",
+      "year": 2024,
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我想那是因為，我不是做給別人看的，是為了自己在做。",
+      "originalQuote": "それは、人に見せるためじゃなくて、自分のためにやっているからだと思う。",
+      "originalLang": "ja",
+      "theme": "為自己做，不是做給人看",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work"
+      ],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "談到自己的作品為什麼不會變成口號式的宣言時，奈良美智的說明。",
+      "reflection": "一開始想著要給誰看，作品就會往「別人會怎麼評價」偏；先做出自己真的想要的版本，再來想怎麼讓人看懂，順序反過來就只剩表演。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
     }
   ]
 }

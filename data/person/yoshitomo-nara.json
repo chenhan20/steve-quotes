@@ -1,0 +1,108 @@
+{
+  "work": {
+    "slug": "yoshitomo-nara",
+    "title": "奈良美智 長篇專訪",
+    "aliases": ["Yoshitomo Nara", "奈良美智"],
+    "type": "person",
+    "year": 2024,
+    "originalLang": "ja",
+    "series": "奈良美智"
+  },
+  "quotes": [
+    {
+      "id": "nara-i-want-to-be-a-free-person",
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我不是藝術家啦。美術在我裡面佔不到一半，我最想成為的，是一個自由的人。",
+      "originalQuote": "俺は芸術家じゃないよ。美術をやっているのは自分の中の半分以下で、いちばんなりたいのは自由な人だもの。",
+      "theme": "身分不是目的",
+      "tags": ["自我認同", "夢想與初心"],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "被問到怎麼看待自己「藝術家」這個身分時，奈良美智的直接回答。",
+      "reflection": "頭銜做久了會反過來規定人該怎麼活，開始為了維持它而做選擇；先想清楚自己要的是哪一種狀態，職稱就只是達成它的其中一條路。",
+      "spoiler": "無",
+      "featured": true,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-not-for-showing-people",
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我想那是因為，我不是做給別人看的，是為了自己在做。",
+      "originalQuote": "それは、人に見せるためじゃなくて、自分のためにやっているからだと思う。",
+      "theme": "為自己做，不是做給人看",
+      "tags": ["自我認同", "職場與專業"],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "談到自己的作品為什麼不會變成口號式的宣言時，奈良美智的說明。",
+      "reflection": "一開始想著要給誰看，作品就會往「別人會怎麼評價」偏；先做出自己真的想要的版本，再來想怎麼讓人看懂，順序反過來就只剩表演。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-peace-rather-than-no-war",
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "在我心裡，那與其說是「反戰」，不如說是「和平」的畫面。",
+      "originalQuote": "自分の中では、「No War」というより「Peace」というイメージなんだけどね。",
+      "theme": "反對什麼，不如想要什麼",
+      "tags": ["希望", "愛與陪伴"],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "談展覽中那個被稱為「No War」的展間時，奈良美智說出自己真正的出發點。",
+      "reflection": "以反對什麼為名的行動，能量會被反對的對象牽著走；把訴求換成自己想要的那個畫面，做出來的東西才有人願意靠近。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-a-different-purpose-for-living",
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "我活著的目的，大概跟其他創作者不太一樣吧。",
+      "originalQuote": "ほかの作家とは生きている目的が違うんじゃないかな。",
+      "theme": "不用同一把尺",
+      "tags": ["自我認同", "選擇與代價"],
+      "source": "奈良美智長篇專訪（後篇），Tokyo Art Beat 2024",
+      "scene": "被問到為什麼把時間花在洞爺湖陪孩子玩、而不是拼作品時，奈良美智的回答。",
+      "reflection": "跟同行比較之所以難受，是因為預設大家在比同一件事；先確定自己這局在玩什麼，別人的分數就不會自動變成自己的落後。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    },
+    {
+      "id": "nara-the-center-is-behind-me",
+      "speaker": "奈良美智",
+      "speakerRole": "self",
+      "adaptedQuote": "世界的中心說不定不在遠方，而在自己背後那片背景裡。",
+      "originalQuote": "世界の中心は自分の背後のバックグラウンドにあるんじゃないかってね。",
+      "theme": "中心在自己的來處",
+      "tags": ["自我認同", "家人", "夢想與初心"],
+      "source": "奈良美智長篇專訪，Tokyo Art Beat 2024",
+      "scene": "奈良美智談自己如何從以西方藝術圈為中心的視角，轉回故鄉與成長經驗這個真正的原點。",
+      "reflection": "一直朝著別人定義的中心跑，會把自己最有話可說的那塊當成落後；養大自己的那些東西不夠潮，但只有它是別人抄不走的材料。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [
+        "https://www.tokyoartbeat.com/articles/-/yoshitomo-nara-interview-2-202401"
+      ],
+      "addedAt": "2026-08-27"
+    }
+  ]
+}
