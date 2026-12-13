@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "愛與陪伴",
   "slug": "love",
-  "count": 42,
+  "count": 62,
   "quotes": [
     {
       "id": "aot-mikasa-devotion",
@@ -33,6 +33,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "clannad-be-there",
+      "type": "anime",
+      "work": "CLANNAD",
+      "workSlug": "clannad",
+      "series": null,
+      "year": 2007,
+      "speaker": "古河早苗",
+      "speakerRole": "character",
+      "adaptedQuote": "都是家人了，在一起就好。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "家人的定義",
+      "tags": [
+        "家人",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "love"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有血緣的一家人，用最簡單的方式接納了新成員。",
+      "reflection": "家人不是靠條件成立的。承認彼此是一夥的，很多事就好談了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frieren-should-have-known-him",
@@ -206,6 +236,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "gh-howl-heart",
+      "type": "anime",
+      "work": "霍爾的移動城堡",
+      "workSlug": "howls-moving-castle",
+      "series": "吉卜力工作室",
+      "year": 2004,
+      "speaker": "霍爾",
+      "speakerRole": "character",
+      "adaptedQuote": "我已經逃夠了。我終於有了非守護不可的東西——就是你。",
+      "originalQuote": "僕はもう十分逃げた。ようやく守らなければならないものができたんだ。君だ。",
+      "originalLang": "ja",
+      "theme": "有了要守的東西",
+      "tags": [
+        "愛與陪伴",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "love",
+        "courage"
+      ],
+      "source": "《霍爾的移動城堡》",
+      "scene": "一個逃了一輩子的人，因為多了一個要保護的人而站住了。",
+      "reflection": "扛責任這件事，很多人是在有了家人之後才真正開始。那不是失去自由，是換了方向。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "hxh-leorio-warmth",
       "type": "anime",
       "work": "獵人 HUNTER×HUNTER",
@@ -295,6 +355,36 @@
         "https://home.gamer.com.tw/creationDetail.php?sn=1497206"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "jjk-no-regret",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "五條悟",
+      "speakerRole": "character",
+      "adaptedQuote": "你不是一個人。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "有人在後面",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "love"
+      ],
+      "source": "第 1 季",
+      "scene": "五條對學生說得最多的不是戰術，是這句。",
+      "reflection": "扛家計的人最需要聽到的也是這句。分擔不一定是分錢，有時候只是有人知道你在扛。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kaze-not-alone-even-running-alone",
@@ -460,6 +550,66 @@
         "https://note.com/kashiwa1969/n/n1b785995e443"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-sylphie-not-hate",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "希露菲",
+      "speakerRole": "character",
+      "adaptedQuote": "對不起。可是我，並沒有因此就討厭魯迪喔。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "關係的修復",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "動畫第 1 季",
+      "scene": "在誤會與距離之後，希露菲先把最重要的那件事講清楚。",
+      "reflection": "吵架時最該先確認的不是誰對，是「我們還是一夥的」。這句話先說，後面才談得下去。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mt-eris-thanks",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "艾莉絲",
+      "speakerRole": "character",
+      "adaptedQuote": "謝謝你，魯迪烏斯。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "說出口的感謝",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "love",
+        "letting-go"
+      ],
+      "source": "動畫第 2 季",
+      "scene": "從來只會動手的艾莉絲，最後留下的是一句好好說完的道謝。",
+      "reflection": "家人之間最省的往往是這兩個字。省下來沒有比較好，只是讓對方不確定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "nrt-naruto-gaara-lonely",
@@ -639,6 +789,124 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "kimiuso-spring",
+      "type": "anime",
+      "work": "四月是你的謊言",
+      "workSlug": "your-lie-in-april",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮園薰",
+      "speakerRole": "character",
+      "adaptedQuote": "希望我們還能再見面。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "好好道別",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love"
+      ],
+      "source": "最終話",
+      "scene": "知道自己時間不多的薰，把最想說的話寫進了一封等很久才被拆開的信。",
+      "reflection": "有些話沒有下一次機會說。想到的時候就說，比留到適當時機好。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kimiuso-see-color",
+      "type": "anime",
+      "work": "四月是你的謊言",
+      "workSlug": "your-lie-in-april",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮園薰",
+      "speakerRole": "character",
+      "adaptedQuote": "為了能一直住在你的心裡，我會拚命地演奏。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "留下什麼",
+      "tags": [
+        "愛與陪伴",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "love",
+        "dream"
+      ],
+      "source": "第 1 季",
+      "scene": "她要的不是被記住的名聲，是在某一個人的生命裡留下痕跡。",
+      "reflection": "人最後留下的不是資產，是別人想起你時的那個畫面。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-your-name-thread",
+      "type": "anime",
+      "work": "你的名字。",
+      "workSlug": "your-name",
+      "series": "新海誠",
+      "year": 2016,
+      "speaker": "宮水一葉",
+      "speakerRole": "character",
+      "adaptedQuote": "所謂的結——那是繩結，是時間，也是人與人之間的連結。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "連結",
+      "tags": [
+        "愛與陪伴",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "love",
+        "present"
+      ],
+      "source": "《你的名字》",
+      "scene": "外婆一邊編繩一邊解釋：所有的東西都會纏、會斷、會再接起來。",
+      "reflection": "關係跟財務都不是一次做好就結束。斷了再接、亂了再理，本來就是常態。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-your-name-search",
+      "type": "anime",
+      "work": "你的名字。",
+      "workSlug": "your-name",
+      "series": "新海誠",
+      "year": 2016,
+      "speaker": "立花瀧",
+      "speakerRole": "character",
+      "adaptedQuote": "我一直在尋找著什麼，尋找著某個人。",
+      "originalQuote": "ずっと何かを、誰かを探している。",
+      "originalLang": "ja",
+      "theme": "說不清的空缺",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "《你的名字》",
+      "scene": "忘記了一切之後，只剩下一種找不到東西的感覺。",
+      "reflection": "有時候的不安不是因為缺錢，是因為缺一個方向。錢解決不了那一塊。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "about-time-live-every-day-again",
@@ -974,6 +1242,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "gw-perfect",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・馬奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "人們把這些叫做缺陷，但它們不是。那才是最好的部分。",
+      "originalQuote": "People call these things imperfections, but they're not. That's the good stuff.",
+      "originalLang": "en",
+      "theme": "接納自我",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "identity"
+      ],
+      "source": "電影《心靈捕手》",
+      "scene": "尚恩談起亡妻放屁的習慣——他最想念的正是這些不完美。",
+      "reflection": "一個家不會因為帳算得漂亮而幸福。那些不划算的小事才是後來記得的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "is-brand-love",
       "type": "movie",
       "work": "星際效應",
@@ -1125,6 +1423,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "bl-joy",
+      "type": "movie",
+      "work": "一路玩到掛",
+      "workSlug": "the-bucket-list",
+      "series": null,
+      "year": 2007,
+      "speaker": "卡特・錢伯斯",
+      "speakerRole": "character",
+      "adaptedQuote": "你在人生裡找到快樂了嗎？你的人生有帶給別人快樂嗎？",
+      "originalQuote": "Have you found joy in your life? Has your life brought joy to others?",
+      "originalLang": "en",
+      "theme": "生命的價值",
+      "tags": [
+        "活在當下",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "present",
+        "love"
+      ],
+      "source": "電影《一路玩到掛》",
+      "scene": "古埃及人在死後被問的兩個問題，成了兩個老人的清單。",
+      "reflection": "財務規劃到最後要回答的也是這兩題。數字達標但兩題都答不出來，就要重新看一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "dk-gordon-hero",
       "type": "movie",
       "work": "黑暗騎士",
@@ -1153,6 +1481,94 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "intern-handkerchief",
+      "type": "movie",
+      "work": "高年級實習生",
+      "workSlug": "the-intern",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・惠塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "帶手帕的理由，是為了借給別人。",
+      "originalQuote": "The reason for carrying a handkerchief is to lend it.",
+      "originalLang": "en",
+      "theme": "為別人準備",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "老派紳士的小習慣，準備的從來不是給自己用的。",
+      "reflection": "緊急預備金也是這個道理——多準備的那一份，是為了有人需要的時候拿得出來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-carry-you",
+      "type": "movie",
+      "work": "魔戒三部曲：王者再臨",
+      "workSlug": "the-return-of-the-king",
+      "series": "魔戒三部曲",
+      "year": 2003,
+      "speaker": "山姆",
+      "speakerRole": "character",
+      "adaptedQuote": "我沒辦法替你背它，但我可以背你！",
+      "originalQuote": "I can't carry it for you, but I can carry you!",
+      "originalLang": "en",
+      "theme": "陪伴的形狀",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "love"
+      ],
+      "source": "電影《魔戒：王者再臨》",
+      "scene": "在末日火山的斜坡上，山姆把佛羅多扛了起來。",
+      "reflection": "有些擔子沒辦法替人扛，但可以扛住那個人。這通常就夠了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "uita-moments",
+      "type": "movie",
+      "work": "型男飛行日誌",
+      "workSlug": "up-in-the-air",
+      "series": null,
+      "year": 2009,
+      "speaker": "萊恩・賓漢",
+      "speakerRole": "character",
+      "adaptedQuote": "有人陪，日子會比較好過。",
+      "originalQuote": "Life's better with company.",
+      "originalLang": "en",
+      "theme": "關係的價值",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "電影《型男飛行日誌》",
+      "scene": "一個以「不建立關係」為信條的人，最後承認自己弄錯了。",
+      "reflection": "極度精簡的人生看起來很自由，但撐住一個人的從來不是行李少，是有人在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "yiyi-cant-see-behind",
@@ -1190,6 +1606,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "mlr-adore-me",
+      "type": "drama",
+      "work": "我的出走日記",
+      "workSlug": "my-liberation-notes",
+      "series": null,
+      "year": 2022,
+      "speaker": "廉美貞",
+      "speakerRole": "character",
+      "adaptedQuote": "崇拜我吧。",
+      "originalQuote": "날 추앙해요.",
+      "originalLang": "ko",
+      "theme": "被全然接受",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "identity"
+      ],
+      "source": "《我的出走日記》",
+      "scene": "美貞提出的不是愛，是一個更奇怪也更誠實的要求：請無條件地看重我。",
+      "reflection": "人真正缺的常常不是被喜歡，是被當一回事。這件事在家裡最容易給，也最容易忘。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-mymister-endure",
       "type": "drama",
       "work": "我的大叔",
@@ -1216,6 +1662,160 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "mua-nothing-happened",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "朴東勳",
+      "speakerRole": "character",
+      "adaptedQuote": "沒什麼大不了的。",
+      "originalQuote": "아무것도 아니야.",
+      "originalLang": "ko",
+      "theme": "把事情變小",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "resilience"
+      ],
+      "source": "《我的大叔》",
+      "scene": "東勳反覆對李知安說這句話。不是輕描淡寫，是要她知道：這件事壓不垮你，因為有人陪你一起扛。",
+      "reflection": "在家人面前把難關說得可以承受，不是隱瞞，是不讓恐懼比事情本身更大。前提是你真的在處理它。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mua-you-are-good",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "李知安",
+      "speakerRole": "character",
+      "adaptedQuote": "你是個好人。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "被好好看待一次",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "《我的大叔》",
+      "scene": "一個從沒被溫柔對待過的人，第一次認真地對別人說出這句話。",
+      "reflection": "被肯定過的人才有力氣撐下去。這件事在家裡幾乎不用成本，卻常常是最缺的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "r88-family-hurt",
+      "type": "drama",
+      "work": "請回答1988",
+      "workSlug": "reply-1988",
+      "series": null,
+      "year": 2015,
+      "speaker": "成德善的爸爸",
+      "speakerRole": "character",
+      "adaptedQuote": "爸爸也是第一次當爸爸啊。",
+      "originalQuote": "아빠도 아빠가 처음이니까.",
+      "originalLang": "ko",
+      "theme": "父母也在學",
+      "tags": [
+        "家人",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "love"
+      ],
+      "source": "《請回答1988》",
+      "scene": "被女兒抱怨偏心之後，父親在巷口遞出蛋糕，說了這句幾乎讓所有觀眾破防的話。",
+      "reflection": "父母不是天生就會，就像我們現在也是第一次當爸媽。允許自己犯錯，也允許上一代犯過錯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tw-no-quick-answer",
+      "type": "drama",
+      "work": "我們與惡的距離",
+      "workSlug": "the-world-between-us",
+      "series": null,
+      "year": 2019,
+      "speaker": "宋喬安",
+      "speakerRole": "character",
+      "adaptedQuote": "全天下沒有一個爸爸媽媽，要花二十年，去養一個殺人犯。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "人性",
+      "tags": [
+        "家人",
+        "人性與現實",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "reality",
+        "love"
+      ],
+      "source": "《我們與惡的距離》",
+      "scene": "失去兒子的母親，在最深的恨意裡說出了對另一位母親的理解。",
+      "reflection": "承認對方也是受害者，不會削弱自己的痛。能同時裝下兩種真實，是很難但很重要的能力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ts-cheer-me",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "白易辰",
+      "speakerRole": "character",
+      "adaptedQuote": "只要你替我加油，我什麼都做得到。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "陪伴與信任",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "resilience"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "兩個人在各自最狼狽的時期，成為對方唯一的觀眾。",
+      "reflection": "家人的支持不會直接解決問題，但它決定你有沒有力氣去解決。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "oprah-harvard-was-that-okay",

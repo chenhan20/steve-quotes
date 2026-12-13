@@ -238,6 +238,81 @@
         "https://m.sohu.com/a/879688815_121814834/"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "nrt-jiraiya-gutsy",
+      "speaker": "自來也",
+      "adaptedQuote": "不放棄——那才是真正的忍道。",
+      "originalQuote": "",
+      "theme": "堅持與希望",
+      "tags": [
+        "面對挫折",
+        "夢想與初心"
+      ],
+      "source": "疾風傳",
+      "scene": "自來也一生沒有實現多少目標，卻把這件事教給了兩代人。",
+      "reflection": "做得到的人不一定最聰明，但幾乎都是沒有中途離場的那些。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "nrt-minato-next",
+      "speaker": "波風水門",
+      "adaptedQuote": "我相信你。",
+      "originalQuote": "",
+      "theme": "被信任的力量",
+      "tags": [
+        "家人",
+        "希望"
+      ],
+      "source": "疾風傳",
+      "scene": "封印九尾的那一夜，父親留給兒子的只有這句話。",
+      "reflection": "被信任的人會自己長出責任感。這是家庭裡最便宜也最有效的投資。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "nrt-obito-abandon",
+      "speaker": "宇智波帶土",
+      "adaptedQuote": "拋下同伴的人，是比垃圾還不如的東西。",
+      "originalQuote": "仲間を見捨てる奴は、それ以上のクズだ。",
+      "theme": "夥伴的定義",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "第一部",
+      "scene": "帶土用命換來的這句話，卡卡西記了一輩子。",
+      "reflection": "有些原則是別人用代價換給你的。守住它，也是替那個人守著。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "nrt-tsunade-gamble",
+      "speaker": "綱手",
+      "adaptedQuote": "我賭博從來沒贏過。所以這一次，我要贏。",
+      "originalQuote": "",
+      "theme": "翻轉自己的紀錄",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "source": "第一部",
+      "scene": "綱手用最壞的紀錄，替自己下了一個最大的注。",
+      "reflection": "過去的失敗不是預言。但要翻轉它，得換做法，不是換心情。"
     }
   ]
 }

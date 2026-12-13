@@ -1,0 +1,54 @@
+{
+  "work": {
+    "slug": "tears-on-fire",
+    "type": "drama",
+    "originalLang": "zh",
+    "title": "火神的眼淚",
+    "aliases": [
+      "Tears on Fire"
+    ],
+    "year": 2021
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "fs-cant-save-all",
+      "speaker": "邱漢成",
+      "adaptedQuote": "我們不是神，我們只是消防員。",
+      "originalQuote": "",
+      "theme": "承認極限",
+      "tags": [
+        "職場與專業",
+        "放下與告別",
+        "面對挫折"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "面對救不回來的人，隊員的自責幾乎壓垮自己。這句話不是推卸，是提醒自己不要被無限責任綁死。",
+      "reflection": "扛太多不屬於自己的責任，最後會連該扛的都扛不動。先劃清楚範圍，才走得久。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "fs-go-home",
+      "speaker": "張志遠",
+      "adaptedQuote": "每一次出勤，都要記得回家。",
+      "originalQuote": "",
+      "theme": "守住自己",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "家人"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "在最危險的職場裡，最基本的期待就是所有人都活著回來。",
+      "reflection": "拚事業的前提是人還在。體檢、保險、休息，這些看起來沒有報酬的支出，其實報酬率最高。"
+    }
+  ]
+}

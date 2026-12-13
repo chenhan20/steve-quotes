@@ -24,6 +24,44 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "dr-why-do-you-live",
+      "speaker": "金師傅",
+      "adaptedQuote": "你為什麼活著？",
+      "originalQuote": "",
+      "theme": "問清楚自己",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "他不斷用這個問題逼年輕醫生想清楚——不想清楚，撐不過這一行。",
+      "reflection": "工作到某個階段，撐住你的不是薪水而是理由。理由講不出來的時候，就是該重新盤點的時候。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "dr-do-not-lose",
+      "speaker": "金師傅",
+      "adaptedQuote": "不要放棄。輸了不算輸，放棄才算輸。",
+      "originalQuote": "",
+      "theme": "堅持與希望",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "在最沒有勝算的手術台上，他要求的不是成功，是不要先鬆手。",
+      "reflection": "很多長期的事沒有一次定生死。只要沒有停掉，帳戶、體重、關係都還有回轉的空間。"
     }
   ]
 }

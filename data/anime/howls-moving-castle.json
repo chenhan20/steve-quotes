@@ -1,0 +1,35 @@
+{
+  "work": {
+    "slug": "howls-moving-castle",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "霍爾的移動城堡",
+    "aliases": [
+      "ハウルの動く城",
+      "Howl's Moving Castle"
+    ],
+    "year": 2004,
+    "series": "吉卜力工作室"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gh-howl-heart",
+      "speaker": "霍爾",
+      "adaptedQuote": "我已經逃夠了。我終於有了非守護不可的東西——就是你。",
+      "originalQuote": "僕はもう十分逃げた。ようやく守らなければならないものができたんだ。君だ。",
+      "theme": "有了要守的東西",
+      "tags": [
+        "愛與陪伴",
+        "勇氣與恐懼"
+      ],
+      "source": "《霍爾的移動城堡》",
+      "scene": "一個逃了一輩子的人，因為多了一個要保護的人而站住了。",
+      "reflection": "扛責任這件事，很多人是在有了家人之後才真正開始。那不是失去自由，是換了方向。"
+    }
+  ]
+}

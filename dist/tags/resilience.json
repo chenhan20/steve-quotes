@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "面對挫折",
   "slug": "resilience",
-  "count": 57,
+  "count": 84,
   "quotes": [
     {
       "id": "aot-reiner-carry-the-guilt",
@@ -36,6 +36,36 @@
         "https://forum.gamer.com.tw/C.php?bsn=43473&snA=12190"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-eren-keep-moving",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "艾連・葉卡",
+      "speakerRole": "character",
+      "adaptedQuote": "戰鬥。戰鬥。不戰鬥就贏不了。",
+      "originalQuote": "戦え。戦え。戦わなければ勝てない。",
+      "originalLang": "ja",
+      "theme": "行動",
+      "tags": [
+        "勇氣與恐懼",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "courage",
+        "resilience"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有戰術也沒有勝算的時候，艾連只剩這句話推自己往前。",
+      "reflection": "情況最糟的時候，通常不需要更好的分析，需要的是先動起來的那一下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "demon-slayer-set-your-heart-ablaze",
@@ -175,6 +205,66 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "ds-tanjiro-strong",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "灶門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "因為我是長男，所以忍得下來。",
+      "originalQuote": "俺は長男だから我慢できた。",
+      "originalLang": "ja",
+      "theme": "位置帶來的責任",
+      "tags": [
+        "家人",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "family",
+        "resilience"
+      ],
+      "source": "第 1 季",
+      "scene": "炭治郎的忍耐不是天生的，是因為他是家裡年紀最大的那個。",
+      "reflection": "家裡總有人扛得多一點。那份責任要被看見，也要有人幫忙分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ds-nezuko-family",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "灶門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有任何保證會有誰替你去做。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "自己的責任",
+      "tags": [
+        "面對挫折",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "leadership"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有人會來救的時候，只剩下自己站起來這條路。",
+      "reflection": "沒有人會替你整理你家的帳。這件事沒有外包選項。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "fma-stand-up-and-walk",
       "type": "anime",
       "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
@@ -241,6 +331,126 @@
         "https://www.animatetimes.com/news/details.php?id=1629828877"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fma-hope-for-tomorrow",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "羅伊・馬斯坦古",
+      "speakerRole": "character",
+      "adaptedQuote": "現在絕望還太早了。什麼都還沒結束。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "還沒結束",
+      "tags": [
+        "希望",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "hope",
+        "resilience"
+      ],
+      "source": "劇中",
+      "scene": "在最壞的局面裡，馬斯坦古依然要求所有人站著。",
+      "reflection": "覺得完蛋的那一刻，通常只是資訊不足。先把數字算清楚，再決定要不要絕望。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gt-run-away",
+      "type": "anime",
+      "work": "銀魂",
+      "workSlug": "gintama",
+      "series": null,
+      "year": 2006,
+      "speaker": "坂田銀時",
+      "speakerRole": "character",
+      "adaptedQuote": "逃跑不可恥。重點是逃到之後你要做什麼。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "撤退之後",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "劇中",
+      "scene": "銀時從來不美化硬撐。",
+      "reflection": "止損、換工作、搬到房租低一點的地方，都不丟臉。丟臉的是逃到一半就停在那裡。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hq-loser-until",
+      "type": "anime",
+      "work": "排球少年!!",
+      "workSlug": "haikyu",
+      "series": null,
+      "year": 2014,
+      "speaker": "烏養繫心",
+      "speakerRole": "character",
+      "adaptedQuote": "輸了不算結束，放棄了才算。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "還在場上",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "第 2 季",
+      "scene": "教練在連敗之後對球員說的話。",
+      "reflection": "投資與存錢一樣：中途出場才是真的實現虧損。留在場上就還有下一輪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hq-next-match",
+      "type": "anime",
+      "work": "排球少年!!",
+      "workSlug": "haikyu",
+      "series": null,
+      "year": 2014,
+      "speaker": "日向翔陽",
+      "speakerRole": "character",
+      "adaptedQuote": "下一場。下一場，一定要贏。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "輸了之後",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "第 1 季",
+      "scene": "輸球之後，哭完的下一句話就是這個。",
+      "reflection": "輸掉之後最重要的是有沒有下一場。財務也一樣，重點是還在不在場上。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "hxh-killua-shadow",
@@ -341,6 +551,36 @@
         "https://honcierge.jp/articles/shelf_story/6591"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "gh-kiki-slump",
+      "type": "anime",
+      "work": "魔女宅急便",
+      "workSlug": "kikis-delivery-service",
+      "series": "吉卜力工作室",
+      "year": 1989,
+      "speaker": "娥蘇拉",
+      "speakerRole": "character",
+      "adaptedQuote": "就停下來不畫。去散步、去睡午覺，什麼都不做。",
+      "originalQuote": "描くのをやめる。散歩したり、昼寝したり、何もしない。",
+      "originalLang": "ja",
+      "theme": "低潮的解法",
+      "tags": [
+        "面對挫折",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present"
+      ],
+      "source": "《魔女宅急便》",
+      "scene": "琪琪失去了飛行的能力，畫家朋友給的建議不是更努力，是先停下來。",
+      "reflection": "撞牆的時候加倍努力通常沒用。休息不是放棄，是把狀態換回來的必要成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "march-lion-rely-on-someone",
@@ -503,6 +743,96 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-jiraiya-gutsy",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "自來也",
+      "speakerRole": "character",
+      "adaptedQuote": "不放棄——那才是真正的忍道。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "堅持與希望",
+      "tags": [
+        "面對挫折",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "dream"
+      ],
+      "source": "疾風傳",
+      "scene": "自來也一生沒有實現多少目標，卻把這件事教給了兩代人。",
+      "reflection": "做得到的人不一定最聰明，但幾乎都是沒有中途離場的那些。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gh-nausicaa-live",
+      "type": "anime",
+      "work": "風之谷",
+      "workSlug": "nausicaa",
+      "series": "吉卜力工作室",
+      "year": 1984,
+      "speaker": "娜烏西卡",
+      "speakerRole": "character",
+      "adaptedQuote": "得活下去。",
+      "originalQuote": "生きねば。",
+      "originalLang": "ja",
+      "theme": "先活下來",
+      "tags": [
+        "希望",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "hope",
+        "resilience"
+      ],
+      "source": "《風之谷》",
+      "scene": "在幾乎沒有希望的世界裡，這兩個字就是全部的答案。",
+      "reflection": "任何長期計畫的第一條都是：先活著、先撐住。其他都排在後面。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "op-nami-my-fight",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "娜美",
+      "speakerRole": "character",
+      "adaptedQuote": "我不想把我的仗，推到這些人身上。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "自己的責任",
+      "tags": [
+        "友情與信任",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "resilience"
+      ],
+      "source": "可可亞西村篇",
+      "scene": "娜美獨自扛了八年，一直到扛不動的那一刻才開口求救。",
+      "reflection": "撐到最後一刻才說，通常已經太晚。求助的時機也是一種能力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "shirobako-no-job-without-hard-times",
@@ -744,6 +1074,96 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "uk-can-i-do-it",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波六太",
+      "speakerRole": "character",
+      "adaptedQuote": "認真過後的失敗，是有價值的。",
+      "originalQuote": "本気の失敗には、価値がある。",
+      "originalLang": "ja",
+      "theme": "失敗的價值",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth"
+      ],
+      "source": "劇中",
+      "scene": "被裁員又落選的六太，把每一次失敗都當成資料留下來。",
+      "reflection": "沒賠過的人通常也沒學到。重點是把每次失誤變成下次的規則。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kimiuso-move-forward",
+      "type": "anime",
+      "work": "四月是你的謊言",
+      "workSlug": "your-lie-in-april",
+      "series": null,
+      "year": 2014,
+      "speaker": "有馬公生",
+      "speakerRole": "character",
+      "adaptedQuote": "往前走吧。已經邁出的腳，別停下來。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "restart",
+        "resilience"
+      ],
+      "source": "第 1 季",
+      "scene": "因為母親過世而聽不見琴聲的公生，重新坐回鋼琴前。",
+      "reflection": "走出低潮很少是一次性的頓悟，是每天決定不要停下來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "3idiots-all-is-well",
+      "type": "movie",
+      "work": "三個傻瓜",
+      "workSlug": "3-idiots",
+      "series": null,
+      "year": 2009,
+      "speaker": "藍丘",
+      "speakerRole": "character",
+      "adaptedQuote": "一切都好。",
+      "originalQuote": "All is well.",
+      "originalLang": "hi",
+      "theme": "先穩住自己",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope"
+      ],
+      "source": "電影《三個傻瓜》",
+      "scene": "藍丘承認這句話騙不了問題，但它能騙住心臟，讓人有勇氣去解決問題。",
+      "reflection": "焦慮的時候先把心跳穩下來，才做得出好決定。恐慌時做的決定通常最貴。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "dk-alfred-fall",
       "type": "movie",
       "work": "蝙蝠俠：開戰時刻",
@@ -802,6 +1222,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dunkirk-enough",
+      "type": "movie",
+      "work": "敦克爾克大行動",
+      "workSlug": "dunkirk",
+      "series": "克里斯多福・諾蘭",
+      "year": 2017,
+      "speaker": "碼頭上的盲眼老人",
+      "speakerRole": "character",
+      "adaptedQuote": "活著回來，就已經足夠了。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "先活下來",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope"
+      ],
+      "source": "電影《敦克爾克大行動》",
+      "scene": "士兵覺得撤退很丟臉，指揮官給了另一種定義。",
+      "reflection": "有些年份的目標就只是不要出大事。守成不算沒進度。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "fc-i-am-by-nature-a-boy",
@@ -909,6 +1359,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "mb-process-not-result",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "這是一個過程。是一個過程。是一個過程。",
+      "originalQuote": "It's a process. It's a process. It's a process.",
+      "originalLang": "en",
+      "theme": "看長不看短",
+      "tags": [
+        "努力與成長",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience"
+      ],
+      "source": "電影《魔球》",
+      "scene": "連敗的時候，比恩對自己重複這句話——短期的結果不能拿來驗證長期的方法。",
+      "reflection": "投資與存錢都一樣：三個月的波動說明不了什麼。要驗證方法，要用夠長的時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "oppenheimer-guilt",
       "type": "movie",
       "work": "奧本海默",
@@ -973,6 +1453,36 @@
         "https://arielhsu.tw/parasite-quotes-2019/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "bs-everyone-was-wrong",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "麥可・貝瑞",
+      "speakerRole": "character",
+      "adaptedQuote": "我可能太早了，但我沒有錯。",
+      "originalQuote": "I may have been early, but I'm not wrong.",
+      "originalLang": "en",
+      "theme": "對的時機",
+      "tags": [
+        "面對挫折",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "貝瑞的判斷正確，但市場遲遲不動，投資人天天要他認錯。對，而且撐得住，才算贏。",
+      "reflection": "看對方向不夠，還要撐到那天。撐得住的關鍵不是意志力，是現金流。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "dk-bane-darkness",
@@ -1165,6 +1675,68 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "dr-do-not-lose",
+      "type": "drama",
+      "work": "浪漫醫生金師傅",
+      "workSlug": "dr-romantic",
+      "series": null,
+      "year": 2016,
+      "speaker": "金師傅",
+      "speakerRole": "character",
+      "adaptedQuote": "不要放棄。輸了不算輸，放棄才算輸。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "堅持與希望",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "在最沒有勝算的手術台上，他要求的不是成功，是不要先鬆手。",
+      "reflection": "很多長期的事沒有一次定生死。只要沒有停掉，帳戶、體重、關係都還有回轉的空間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-double-payback",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "被整了就整回去。加倍奉還！",
+      "originalQuote": "やられたらやり返す。倍返しだ！",
+      "originalLang": "ja",
+      "theme": "不當忍氣吞聲的人",
+      "tags": [
+        "面對挫折",
+        "職場與專業",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work",
+        "courage"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "被上司推去扛五億的呆帳，半澤沒有默默認栽。這句話與其說是報復宣言，不如說是一個受夠了的人替自己劃線。",
+      "reflection": "職場上最傷的不是被為難，是自己覺得只能吞。先確認自己願意為哪些事翻臉，界線才立得住。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-itaewon-value",
       "type": "drama",
       "work": "梨泰院 Class",
@@ -1193,6 +1765,96 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "jh-not-talent",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "五百旗頭敬",
+      "speakerRole": "character",
+      "adaptedQuote": "不是有才能的人活下來，是活下來的人，才被說有才能。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "留在場上",
+      "tags": [
+        "努力與成長",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience"
+      ],
+      "source": "《重版出來》",
+      "scene": "面對懷疑自己沒天分的新人，資深編輯把因果調了個方向。",
+      "reflection": "很多領域比的不是爆發力，是還在不在。撐住現金流、撐住健康、撐到下一輪，本身就是能力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ms-today-work",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "張克萊",
+      "speakerRole": "character",
+      "adaptedQuote": "今天這一天，也撐過來了。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "撐住本身就是成果",
+      "tags": [
+        "面對挫折",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work"
+      ],
+      "source": "《未生》",
+      "scene": "沒有戲劇性的勝利，只有下班時對自己說的這一句。",
+      "reflection": "有些階段的目標就只是撐住。房貸還沒繳完、孩子還小的那幾年，能穩住就已經是進度。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mua-nothing-happened",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "朴東勳",
+      "speakerRole": "character",
+      "adaptedQuote": "沒什麼大不了的。",
+      "originalQuote": "아무것도 아니야.",
+      "originalLang": "ko",
+      "theme": "把事情變小",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "resilience"
+      ],
+      "source": "《我的大叔》",
+      "scene": "東勳反覆對李知安說這句話。不是輕描淡寫，是要她知道：這件事壓不垮你，因為有人陪你一起扛。",
+      "reflection": "在家人面前把難關說得可以承受，不是隱瞞，是不讓恐懼比事情本身更大。前提是你真的在處理它。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kd-ourblues-storm",
@@ -1225,6 +1887,98 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "su-failure",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "韓志平",
+      "speakerRole": "character",
+      "adaptedQuote": "失敗不是成功的反義詞，放棄才是。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "挫折與成長",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "在一連串挫敗之後，前輩給出的不是安慰，是重新定義。",
+      "reflection": "把「失敗」重新定義成資料，而不是判決，才有辦法繼續下一輪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "fs-cant-save-all",
+      "type": "drama",
+      "work": "火神的眼淚",
+      "workSlug": "tears-on-fire",
+      "series": null,
+      "year": 2021,
+      "speaker": "邱漢成",
+      "speakerRole": "character",
+      "adaptedQuote": "我們不是神，我們只是消防員。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "承認極限",
+      "tags": [
+        "職場與專業",
+        "放下與告別",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "work",
+        "letting-go",
+        "resilience"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "面對救不回來的人，隊員的自責幾乎壓垮自己。這句話不是推卸，是提醒自己不要被無限責任綁死。",
+      "reflection": "扛太多不屬於自己的責任，最後會連該扛的都扛不動。先劃清楚範圍，才走得久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gg-i-am-here",
+      "type": "drama",
+      "work": "黑暗榮耀",
+      "workSlug": "the-glory",
+      "series": null,
+      "year": 2022,
+      "speaker": "文同珢",
+      "speakerRole": "character",
+      "adaptedQuote": "我今天也沒有輸。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "撐住不等於贏",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "十幾年的準備裡，每一天她能做的只有一件事：不要垮掉。",
+      "reflection": "長期抗戰的日子，標準要從「有沒有進展」改成「有沒有守住」。守住才有下一輪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-2521-effort",
       "type": "drama",
       "work": "二十五，二十一",
@@ -1253,6 +2007,70 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ts-cheer-me",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "白易辰",
+      "speakerRole": "character",
+      "adaptedQuote": "只要你替我加油，我什麼都做得到。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "陪伴與信任",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "resilience"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "兩個人在各自最狼狽的時期，成為對方唯一的觀眾。",
+      "reflection": "家人的支持不會直接解決問題，但它決定你有沒有力氣去解決。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "vc-protect",
+      "type": "drama",
+      "work": "黑道律師文森佐",
+      "workSlug": "vincenzo",
+      "series": null,
+      "year": 2021,
+      "speaker": "洪車英",
+      "speakerRole": "character",
+      "adaptedQuote": "正義不是贏，而是撐住。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "撐住",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage",
+        "reality"
+      ],
+      "source": "《黑道律師文森佐》",
+      "scene": "面對資源碾壓的財團，能做的第一件事是不要先倒下。",
+      "reflection": "跟大到不對等的對手周旋，勝負常常取決於誰先撐不住。所以現金流比氣勢重要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frida-i-have-wings-to-fly",

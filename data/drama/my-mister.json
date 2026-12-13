@@ -24,6 +24,63 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "mua-nothing-happened",
+      "speaker": "朴東勳",
+      "adaptedQuote": "沒什麼大不了的。",
+      "originalQuote": "아무것도 아니야.",
+      "theme": "把事情變小",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "source": "《我的大叔》",
+      "scene": "東勳反覆對李知安說這句話。不是輕描淡寫，是要她知道：這件事壓不垮你，因為有人陪你一起扛。",
+      "reflection": "在家人面前把難關說得可以承受，不是隱瞞，是不讓恐懼比事情本身更大。前提是你真的在處理它。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mua-you-are-good",
+      "speaker": "李知安",
+      "adaptedQuote": "你是個好人。",
+      "originalQuote": "",
+      "theme": "被好好看待一次",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "source": "《我的大叔》",
+      "scene": "一個從沒被溫柔對待過的人，第一次認真地對別人說出這句話。",
+      "reflection": "被肯定過的人才有力氣撐下去。這件事在家裡幾乎不用成本，卻常常是最缺的。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mua-know-me",
+      "speaker": "朴東勳",
+      "adaptedQuote": "我的人生是什麼樣子沒有人知道，你又怎麼會知道？",
+      "originalQuote": "",
+      "theme": "別人的日子",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "source": "《我的大叔》",
+      "scene": "被隨口評價的東勳，難得地把話擋了回去。",
+      "reflection": "外人看到的永遠是結果那一面。別人的財務、婚姻、選擇，都不適合拿來當自己的標準。"
     }
   ]
 }

@@ -140,6 +140,63 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-08-26"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "fma-humans-are-strong",
+      "speaker": "愛德華・艾力克",
+      "adaptedQuote": "不伴隨痛楚的教訓沒有意義。因為人不犧牲些什麼，就得不到任何東西。",
+      "originalQuote": "痛みを伴わない教訓には意義がない。人は何かの犠牲なしに何も得ることはできないのだから。",
+      "theme": "代價",
+      "tags": [
+        "選擇與代價",
+        "努力與成長"
+      ],
+      "source": "最終話",
+      "scene": "兄弟倆用最慘痛的方式學到這件事，也因此再也不敢便宜行事。",
+      "reflection": "學費繳過的教訓才記得住。與其怕犯錯，不如把錯控制在賠得起的規模。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "fma-nothing-perfect",
+      "speaker": "愛德華・艾力克",
+      "adaptedQuote": "根本沒有完美的人。所以大家才要互相扶持著活下去。",
+      "originalQuote": "",
+      "theme": "互相扶持",
+      "tags": [
+        "友情與信任",
+        "自我認同"
+      ],
+      "source": "劇中",
+      "scene": "承認自己不完整，是兄弟倆最後真正成長的那一步。",
+      "reflection": "一個家不需要有人全能。分工、互補、坦承做不到，比硬撐一個完美角色實際得多。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "fma-hope-for-tomorrow",
+      "speaker": "羅伊・馬斯坦古",
+      "adaptedQuote": "現在絕望還太早了。什麼都還沒結束。",
+      "originalQuote": "",
+      "theme": "還沒結束",
+      "tags": [
+        "希望",
+        "面對挫折"
+      ],
+      "source": "劇中",
+      "scene": "在最壞的局面裡，馬斯坦古依然要求所有人站著。",
+      "reflection": "覺得完蛋的那一刻，通常只是資訊不足。先把數字算清楚，再決定要不要絕望。"
     }
   ]
 }

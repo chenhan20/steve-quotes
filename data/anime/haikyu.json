@@ -1,0 +1,126 @@
+{
+  "work": {
+    "slug": "haikyu",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "排球少年!!",
+    "aliases": [
+      "ハイキュー!!",
+      "Haikyu!!"
+    ],
+    "year": 2014
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hq-view-from-the-top",
+      "speaker": "日向翔陽",
+      "adaptedQuote": "站在球場上的，只有那些抬頭往上看的人。",
+      "originalQuote": "",
+      "theme": "先站上去",
+      "tags": [
+        "勇氣與恐懼",
+        "夢想與初心"
+      ],
+      "source": "第 1 季",
+      "scene": "身高不足的日向被說不可能打排球，他的回答是先站到場上再說。",
+      "reflection": "條件不夠不是不能開始的理由。很多資格是站上去之後才長出來的。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hq-someone-behind",
+      "speaker": "菅原孝支",
+      "adaptedQuote": "我們的背後，有人在。",
+      "originalQuote": "",
+      "theme": "團隊的意義",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "第 2 季",
+      "scene": "球場上唯一的規則：球不能落地，而你身後永遠有人補位。",
+      "reflection": "一個人扛所有事很悲壯，但不長久。讓家裡的人知道彼此在補什麼位，才撐得住。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hq-loser-until",
+      "speaker": "烏養繫心",
+      "adaptedQuote": "輸了不算結束，放棄了才算。",
+      "originalQuote": "",
+      "theme": "還在場上",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "source": "第 2 季",
+      "scene": "教練在連敗之後對球員說的話。",
+      "reflection": "投資與存錢一樣：中途出場才是真的實現虧損。留在場上就還有下一輪。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "hq-simple-reason",
+      "speaker": "及川徹",
+      "adaptedQuote": "才能是要讓它開花的，感覺是要靠磨的。",
+      "originalQuote": "才能は開花させるもの、センスは磨くもの。",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "source": "第 2 季",
+      "scene": "被稱為天才的對手，其實是全隊練最久的那一個。",
+      "reflection": "看起來輕鬆的人，通常只是把辛苦的部分藏在你沒看到的時間裡。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hq-six-people",
+      "speaker": "澤村大地",
+      "adaptedQuote": "排球，一個人打不了。",
+      "originalQuote": "",
+      "theme": "合作",
+      "tags": [
+        "友情與信任"
+      ],
+      "source": "第 1 季",
+      "scene": "隊長最常講的一句話，也是這部作品的核心。",
+      "reflection": "家庭的財務目標也是團體賽。一個人省得要死、另一個人不知情，怎麼樣都達不了標。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hq-next-match",
+      "speaker": "日向翔陽",
+      "adaptedQuote": "下一場。下一場，一定要贏。",
+      "originalQuote": "",
+      "theme": "輸了之後",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "source": "第 1 季",
+      "scene": "輸球之後，哭完的下一句話就是這個。",
+      "reflection": "輸掉之後最重要的是有沒有下一場。財務也一樣，重點是還在不在場上。"
+    }
+  ]
+}

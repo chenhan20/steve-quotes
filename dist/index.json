@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "stats": {
-    "total": 353,
-    "verified": 310,
-    "unverified": 43,
+    "total": 540,
+    "verified": 397,
+    "unverified": 143,
     "byType": {
-      "anime": 122,
-      "movie": 150,
-      "drama": 21,
+      "anime": 189,
+      "movie": 216,
+      "drama": 75,
       "person": 60
     }
   },
@@ -16,97 +16,97 @@
       "slug": "resilience",
       "name": "面對挫折",
       "description": "跌倒、失敗、低潮當下怎麼撐住",
-      "count": 57
+      "count": 84
     },
     {
       "slug": "restart",
       "name": "重新開始",
       "description": "重來一次、重生、翻篇",
-      "count": 16
+      "count": 29
     },
     {
       "slug": "courage",
       "name": "勇氣與恐懼",
       "description": "害怕但還是往前走",
-      "count": 39
+      "count": 63
     },
     {
       "slug": "growth",
       "name": "努力與成長",
       "description": "練習、累積、突破極限",
-      "count": 52
+      "count": 68
     },
     {
       "slug": "identity",
       "name": "自我認同",
       "description": "我是誰、為自己而活、接納自己",
-      "count": 82
+      "count": 111
     },
     {
       "slug": "family",
       "name": "家人",
       "description": "親情、家庭、傳承",
-      "count": 26
+      "count": 42
     },
     {
       "slug": "friendship",
       "name": "友情與信任",
       "description": "夥伴、team、信任與理解",
-      "count": 34
+      "count": 59
     },
     {
       "slug": "love",
       "name": "愛與陪伴",
       "description": "愛、陪伴、連結、同理",
-      "count": 42
+      "count": 62
     },
     {
       "slug": "work",
       "name": "職場與專業",
       "description": "工作、專業、競爭、經營",
-      "count": 52
+      "count": 85
     },
     {
       "slug": "leadership",
       "name": "領導與責任",
       "description": "帶人、扛責任、使命",
-      "count": 44
+      "count": 59
     },
     {
       "slug": "choice",
       "name": "選擇與代價",
       "description": "取捨、犧牲、後果",
-      "count": 71
+      "count": 99
     },
     {
       "slug": "dream",
       "name": "夢想與初心",
       "description": "信念、理想、不忘為什麼開始",
-      "count": 54
+      "count": 74
     },
     {
       "slug": "letting-go",
       "name": "放下與告別",
       "description": "放手、和解、道別、遺憾",
-      "count": 30
+      "count": 46
     },
     {
       "slug": "present",
       "name": "活在當下",
       "description": "時間、當下、平凡的幸福",
-      "count": 30
+      "count": 44
     },
     {
       "slug": "reality",
       "name": "人性與現實",
       "description": "看清現實、人性、真相",
-      "count": 79
+      "count": 122
     },
     {
       "slug": "hope",
       "name": "希望",
       "description": "還有明天、光、相信會更好",
-      "count": 37
+      "count": 52
     }
   ],
   "works": [
@@ -122,7 +122,7 @@
       "series": null,
       "year": 2021,
       "originalLang": "ja",
-      "count": 25
+      "count": 30
     },
     {
       "slug": "attack-on-titan",
@@ -136,7 +136,21 @@
       "series": null,
       "year": 2013,
       "originalLang": "ja",
-      "count": 12
+      "count": 16
+    },
+    {
+      "slug": "one-piece",
+      "title": "海賊王",
+      "type": "anime",
+      "aliases": [
+        "ONE PIECE",
+        "One Piece",
+        "航海王"
+      ],
+      "series": null,
+      "year": 1999,
+      "originalLang": "ja",
+      "count": 16
     },
     {
       "slug": "hunter-x-hunter",
@@ -150,7 +164,7 @@
       "series": null,
       "year": 2011,
       "originalLang": "ja",
-      "count": 11
+      "count": 15
     },
     {
       "slug": "naruto",
@@ -165,21 +179,48 @@
       "series": null,
       "year": 2002,
       "originalLang": "ja",
+      "count": 15
+    },
+    {
+      "slug": "demon-slayer",
+      "title": "鬼滅之刃",
+      "type": "anime",
+      "aliases": [
+        "鬼滅の刃",
+        "Demon Slayer",
+        "無限列車篇"
+      ],
+      "series": null,
+      "year": 2019,
+      "originalLang": "ja",
+      "count": 12
+    },
+    {
+      "slug": "jujutsu-kaisen",
+      "title": "咒術迴戰",
+      "type": "anime",
+      "aliases": [
+        "呪術廻戦",
+        "Jujutsu Kaisen"
+      ],
+      "series": null,
+      "year": 2020,
+      "originalLang": "ja",
       "count": 11
     },
     {
-      "slug": "one-piece",
-      "title": "海賊王",
+      "slug": "fullmetal-alchemist-brotherhood",
+      "title": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
       "type": "anime",
       "aliases": [
-        "ONE PIECE",
-        "One Piece",
-        "航海王"
+        "鋼の錬金術師 FULLMETAL ALCHEMIST",
+        "Fullmetal Alchemist: Brotherhood",
+        "鋼鍊"
       ],
-      "series": null,
-      "year": 1999,
+      "series": "鋼之鍊金術師",
+      "year": 2009,
       "originalLang": "ja",
-      "count": 11
+      "count": 10
     },
     {
       "slug": "frieren",
@@ -196,6 +237,19 @@
       "count": 9
     },
     {
+      "slug": "shirobako",
+      "title": "白箱 SHIROBAKO",
+      "type": "anime",
+      "aliases": [
+        "SHIROBAKO",
+        "白箱"
+      ],
+      "series": null,
+      "year": 2014,
+      "originalLang": "ja",
+      "count": 8
+    },
+    {
       "slug": "the-first-slam-dunk",
       "title": "灌籃高手 THE FIRST SLAM DUNK",
       "type": "anime",
@@ -209,40 +263,12 @@
       "count": 8
     },
     {
-      "slug": "demon-slayer",
-      "title": "鬼滅之刃",
+      "slug": "haikyu",
+      "title": "排球少年!!",
       "type": "anime",
       "aliases": [
-        "鬼滅の刃",
-        "Demon Slayer",
-        "無限列車篇"
-      ],
-      "series": null,
-      "year": 2019,
-      "originalLang": "ja",
-      "count": 7
-    },
-    {
-      "slug": "fullmetal-alchemist-brotherhood",
-      "title": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
-      "type": "anime",
-      "aliases": [
-        "鋼の錬金術師 FULLMETAL ALCHEMIST",
-        "Fullmetal Alchemist: Brotherhood",
-        "鋼鍊"
-      ],
-      "series": "鋼之鍊金術師",
-      "year": 2009,
-      "originalLang": "ja",
-      "count": 7
-    },
-    {
-      "slug": "shirobako",
-      "title": "白箱 SHIROBAKO",
-      "type": "anime",
-      "aliases": [
-        "SHIROBAKO",
-        "白箱"
+        "ハイキュー!!",
+        "Haikyu!!"
       ],
       "series": null,
       "year": 2014,
@@ -250,15 +276,14 @@
       "count": 6
     },
     {
-      "slug": "jujutsu-kaisen",
-      "title": "咒術迴戰",
+      "slug": "uchuu-kyoudai",
+      "title": "宇宙兄弟",
       "type": "anime",
       "aliases": [
-        "呪術廻戦",
-        "Jujutsu Kaisen"
+        "Space Brothers"
       ],
       "series": null,
-      "year": 2020,
+      "year": 2012,
       "originalLang": "ja",
       "count": 5
     },
@@ -276,6 +301,19 @@
       "count": 4
     },
     {
+      "slug": "gintama",
+      "title": "銀魂",
+      "type": "anime",
+      "aliases": [
+        "銀魂",
+        "Gintama"
+      ],
+      "series": null,
+      "year": 2006,
+      "originalLang": "ja",
+      "count": 3
+    },
+    {
       "slug": "march-comes-in-like-a-lion",
       "title": "三月的獅子",
       "type": "anime",
@@ -289,16 +327,219 @@
       "count": 3
     },
     {
-      "slug": "uchuu-kyoudai",
-      "title": "宇宙兄弟",
+      "slug": "your-lie-in-april",
+      "title": "四月是你的謊言",
       "type": "anime",
       "aliases": [
-        "Space Brothers"
+        "四月は君の嘘",
+        "Your Lie in April"
       ],
       "series": null,
-      "year": 2012,
+      "year": 2014,
       "originalLang": "ja",
       "count": 3
+    },
+    {
+      "slug": "clannad",
+      "title": "CLANNAD",
+      "type": "anime",
+      "aliases": [
+        "クラナド",
+        "CLANNAD ～AFTER STORY～"
+      ],
+      "series": null,
+      "year": 2007,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
+      "slug": "mushishi",
+      "title": "蟲師",
+      "type": "anime",
+      "aliases": [
+        "蟲師",
+        "Mushishi"
+      ],
+      "series": null,
+      "year": 2005,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
+      "slug": "spirited-away",
+      "title": "神隱少女",
+      "type": "anime",
+      "aliases": [
+        "千と千尋の神隠し",
+        "Spirited Away",
+        "千與千尋"
+      ],
+      "series": "吉卜力工作室",
+      "year": 2001,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
+      "slug": "your-name",
+      "title": "你的名字。",
+      "type": "anime",
+      "aliases": [
+        "君の名は。",
+        "Your Name."
+      ],
+      "series": "新海誠",
+      "year": 2016,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
+      "slug": "howls-moving-castle",
+      "title": "霍爾的移動城堡",
+      "type": "anime",
+      "aliases": [
+        "ハウルの動く城",
+        "Howl's Moving Castle"
+      ],
+      "series": "吉卜力工作室",
+      "year": 2004,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "kikis-delivery-service",
+      "title": "魔女宅急便",
+      "type": "anime",
+      "aliases": [
+        "魔女の宅急便",
+        "Kiki's Delivery Service"
+      ],
+      "series": "吉卜力工作室",
+      "year": 1989,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "my-neighbor-totoro",
+      "title": "龍貓",
+      "type": "anime",
+      "aliases": [
+        "となりのトトロ",
+        "My Neighbor Totoro"
+      ],
+      "series": "吉卜力工作室",
+      "year": 1988,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "nausicaa",
+      "title": "風之谷",
+      "type": "anime",
+      "aliases": [
+        "風の谷のナウシカ",
+        "Nausicaä of the Valley of the Wind"
+      ],
+      "series": "吉卜力工作室",
+      "year": 1984,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "princess-mononoke",
+      "title": "魔法公主",
+      "type": "anime",
+      "aliases": [
+        "もののけ姫",
+        "Princess Mononoke"
+      ],
+      "series": "吉卜力工作室",
+      "year": 1997,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "suzume",
+      "title": "鈴芽之旅",
+      "type": "anime",
+      "aliases": [
+        "すずめの戸締まり",
+        "Suzume"
+      ],
+      "series": "新海誠",
+      "year": 2022,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "weathering-with-you",
+      "title": "天氣之子",
+      "type": "anime",
+      "aliases": [
+        "天気の子",
+        "Weathering with You"
+      ],
+      "series": "新海誠",
+      "year": 2019,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "hanzawa-naoki",
+      "title": "半澤直樹",
+      "type": "drama",
+      "aliases": [
+        "半沢直樹",
+        "Hanzawa Naoki"
+      ],
+      "series": null,
+      "year": 2013,
+      "originalLang": "ja",
+      "count": 5
+    },
+    {
+      "slug": "juhan-shuttai",
+      "title": "重版出來！",
+      "type": "drama",
+      "aliases": [
+        "重版出来！",
+        "Sleepeeer Hit!"
+      ],
+      "series": null,
+      "year": 2016,
+      "originalLang": "ja",
+      "count": 4
+    },
+    {
+      "slug": "misaeng",
+      "title": "未生",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2014,
+      "originalLang": "ko",
+      "count": 4
+    },
+    {
+      "slug": "my-mister",
+      "title": "我的大叔",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2018,
+      "originalLang": "ko",
+      "count": 4
+    },
+    {
+      "slug": "the-making-of-an-ordinary-woman",
+      "title": "俗女養成記",
+      "type": "drama",
+      "aliases": [
+        "The Making of an Ordinary Woman"
+      ],
+      "series": null,
+      "year": 2019,
+      "originalLang": "zh",
+      "count": 4
     },
     {
       "slug": "billions",
@@ -308,6 +549,46 @@
       "series": null,
       "year": 2016,
       "originalLang": "en",
+      "count": 3
+    },
+    {
+      "slug": "dr-romantic",
+      "title": "浪漫醫生金師傅",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2016,
+      "originalLang": "ko",
+      "count": 3
+    },
+    {
+      "slug": "extraordinary-attorney-woo",
+      "title": "非常律師禹英禑",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ko",
+      "count": 3
+    },
+    {
+      "slug": "hospital-playlist",
+      "title": "機智醫生生活",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2020,
+      "originalLang": "ko",
+      "count": 3
+    },
+    {
+      "slug": "itaewon-class",
+      "title": "梨泰院 Class",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2020,
+      "originalLang": "ko",
       "count": 3
     },
     {
@@ -321,56 +602,6 @@
       "count": 3
     },
     {
-      "slug": "dr-romantic",
-      "title": "浪漫醫生金師傅",
-      "type": "drama",
-      "aliases": [],
-      "series": null,
-      "year": 2016,
-      "originalLang": "ko",
-      "count": 1
-    },
-    {
-      "slug": "extraordinary-attorney-woo",
-      "title": "非常律師禹英禑",
-      "type": "drama",
-      "aliases": [],
-      "series": null,
-      "year": 2022,
-      "originalLang": "ko",
-      "count": 1
-    },
-    {
-      "slug": "hospital-playlist",
-      "title": "機智醫生生活",
-      "type": "drama",
-      "aliases": [],
-      "series": null,
-      "year": 2020,
-      "originalLang": "ko",
-      "count": 1
-    },
-    {
-      "slug": "itaewon-class",
-      "title": "梨泰院 Class",
-      "type": "drama",
-      "aliases": [],
-      "series": null,
-      "year": 2020,
-      "originalLang": "ko",
-      "count": 1
-    },
-    {
-      "slug": "misaeng",
-      "title": "未生",
-      "type": "drama",
-      "aliases": [],
-      "series": null,
-      "year": 2014,
-      "originalLang": "ko",
-      "count": 1
-    },
-    {
       "slug": "my-liberation-notes",
       "title": "我的出走日記",
       "type": "drama",
@@ -378,17 +609,7 @@
       "series": null,
       "year": 2022,
       "originalLang": "ko",
-      "count": 1
-    },
-    {
-      "slug": "my-mister",
-      "title": "我的大叔",
-      "type": "drama",
-      "aliases": [],
-      "series": null,
-      "year": 2018,
-      "originalLang": "ko",
-      "count": 1
+      "count": 3
     },
     {
       "slug": "our-blues",
@@ -398,7 +619,7 @@
       "series": null,
       "year": 2022,
       "originalLang": "ko",
-      "count": 1
+      "count": 3
     },
     {
       "slug": "reborn-rich",
@@ -408,7 +629,7 @@
       "series": null,
       "year": 2022,
       "originalLang": "ko",
-      "count": 1
+      "count": 3
     },
     {
       "slug": "reply-1988",
@@ -418,17 +639,7 @@
       "series": null,
       "year": 2015,
       "originalLang": "ko",
-      "count": 1
-    },
-    {
-      "slug": "signal",
-      "title": "Signal 信號",
-      "type": "drama",
-      "aliases": [],
-      "series": null,
-      "year": 2016,
-      "originalLang": "ko",
-      "count": 1
+      "count": 3
     },
     {
       "slug": "start-up",
@@ -438,7 +649,7 @@
       "series": null,
       "year": 2020,
       "originalLang": "ko",
-      "count": 1
+      "count": 3
     },
     {
       "slug": "the-glory",
@@ -451,7 +662,32 @@
       "series": null,
       "year": 2022,
       "originalLang": "ko",
-      "count": 1
+      "count": 3
+    },
+    {
+      "slug": "the-world-between-us",
+      "title": "我們與惡的距離",
+      "type": "drama",
+      "aliases": [
+        "The World Between Us"
+      ],
+      "series": null,
+      "year": 2019,
+      "originalLang": "zh",
+      "count": 3
+    },
+    {
+      "slug": "tokyo-joshi-zukan",
+      "title": "東京女子圖鑑",
+      "type": "drama",
+      "aliases": [
+        "東京女子図鑑",
+        "Tokyo Girl"
+      ],
+      "series": null,
+      "year": 2016,
+      "originalLang": "ja",
+      "count": 3
     },
     {
       "slug": "twenty-five-twenty-one",
@@ -461,7 +697,43 @@
       "series": null,
       "year": 2022,
       "originalLang": "ko",
-      "count": 1
+      "count": 3
+    },
+    {
+      "slug": "nigehaji",
+      "title": "月薪嬌妻",
+      "type": "drama",
+      "aliases": [
+        "逃げるは恥だが役に立つ",
+        "逃避雖可恥但有用",
+        "We Married as Job!"
+      ],
+      "series": null,
+      "year": 2016,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
+      "slug": "signal",
+      "title": "Signal 信號",
+      "type": "drama",
+      "aliases": [],
+      "series": null,
+      "year": 2016,
+      "originalLang": "ko",
+      "count": 2
+    },
+    {
+      "slug": "tears-on-fire",
+      "title": "火神的眼淚",
+      "type": "drama",
+      "aliases": [
+        "Tears on Fire"
+      ],
+      "series": null,
+      "year": 2021,
+      "originalLang": "zh",
+      "count": 2
     },
     {
       "slug": "vincenzo",
@@ -471,6 +743,18 @@
       "series": null,
       "year": 2021,
       "originalLang": "ko",
+      "count": 2
+    },
+    {
+      "slug": "workers",
+      "title": "做工的人",
+      "type": "drama",
+      "aliases": [
+        "Workers"
+      ],
+      "series": null,
+      "year": 2020,
+      "originalLang": "zh",
       "count": 1
     },
     {
@@ -481,7 +765,7 @@
       "series": "克里斯多福・諾蘭",
       "year": 2014,
       "originalLang": "en",
-      "count": 18
+      "count": 19
     },
     {
       "slug": "inception",
@@ -491,7 +775,7 @@
       "series": "克里斯多福・諾蘭",
       "year": 2010,
       "originalLang": "en",
-      "count": 17
+      "count": 18
     },
     {
       "slug": "the-dark-knight",
@@ -501,7 +785,7 @@
       "series": "黑暗騎士三部曲",
       "year": 2008,
       "originalLang": "en",
-      "count": 11
+      "count": 12
     },
     {
       "slug": "oppenheimer",
@@ -513,7 +797,7 @@
       "series": "克里斯多福・諾蘭",
       "year": 2023,
       "originalLang": "en",
-      "count": 10
+      "count": 11
     },
     {
       "slug": "the-prestige",
@@ -539,6 +823,18 @@
       "count": 8
     },
     {
+      "slug": "the-big-short",
+      "title": "大賣空",
+      "type": "movie",
+      "aliases": [
+        "The Big Short"
+      ],
+      "series": null,
+      "year": 2015,
+      "originalLang": "en",
+      "count": 7
+    },
+    {
       "slug": "the-dark-knight-rises",
       "title": "黑暗騎士：黎明昇起",
       "type": "movie",
@@ -547,6 +843,61 @@
       "year": 2012,
       "originalLang": "en",
       "count": 7
+    },
+    {
+      "slug": "batman-begins",
+      "title": "蝙蝠俠：開戰時刻",
+      "type": "movie",
+      "aliases": [],
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "originalLang": "en",
+      "count": 6
+    },
+    {
+      "slug": "forrest-gump",
+      "title": "阿甘正傳",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1994,
+      "originalLang": "en",
+      "count": 6
+    },
+    {
+      "slug": "moneyball",
+      "title": "魔球",
+      "type": "movie",
+      "aliases": [
+        "Moneyball"
+      ],
+      "series": null,
+      "year": 2011,
+      "originalLang": "en",
+      "count": 6
+    },
+    {
+      "slug": "the-shawshank-redemption",
+      "title": "刺激1995",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 1994,
+      "originalLang": "en",
+      "count": 6
+    },
+    {
+      "slug": "the-social-network",
+      "title": "社群網戰",
+      "type": "movie",
+      "aliases": [
+        "The Social Network",
+        "社交網絡"
+      ],
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "originalLang": "en",
+      "count": 6
     },
     {
       "slug": "avengers-endgame",
@@ -559,32 +910,24 @@
       "count": 5
     },
     {
-      "slug": "batman-begins",
-      "title": "蝙蝠俠：開戰時刻",
+      "slug": "good-will-hunting",
+      "title": "心靈捕手",
       "type": "movie",
       "aliases": [],
-      "series": "黑暗騎士三部曲",
-      "year": 2005,
+      "series": null,
+      "year": 1997,
       "originalLang": "en",
       "count": 5
     },
     {
-      "slug": "forrest-gump",
-      "title": "阿甘正傳",
+      "slug": "the-devil-wears-prada",
+      "title": "穿著 Prada 的惡魔",
       "type": "movie",
-      "aliases": [],
+      "aliases": [
+        "The Devil Wears Prada"
+      ],
       "series": null,
-      "year": 1994,
-      "originalLang": "en",
-      "count": 5
-    },
-    {
-      "slug": "the-shawshank-redemption",
-      "title": "刺激1995",
-      "type": "movie",
-      "aliases": [],
-      "series": null,
-      "year": 1994,
+      "year": 2006,
       "originalLang": "en",
       "count": 5
     },
@@ -601,16 +944,6 @@
       "count": 4
     },
     {
-      "slug": "good-will-hunting",
-      "title": "心靈捕手",
-      "type": "movie",
-      "aliases": [],
-      "series": null,
-      "year": 1997,
-      "originalLang": "en",
-      "count": 4
-    },
-    {
       "slug": "infernal-affairs",
       "title": "無間道",
       "type": "movie",
@@ -620,6 +953,18 @@
       "series": "無間道系列",
       "year": 2002,
       "originalLang": "zh",
+      "count": 4
+    },
+    {
+      "slug": "the-godfather",
+      "title": "教父",
+      "type": "movie",
+      "aliases": [
+        "The Godfather"
+      ],
+      "series": "教父三部曲",
+      "year": 1972,
+      "originalLang": "en",
       "count": 4
     },
     {
@@ -637,12 +982,36 @@
       "count": 3
     },
     {
+      "slug": "the-intern",
+      "title": "高年級實習生",
+      "type": "movie",
+      "aliases": [
+        "The Intern"
+      ],
+      "series": null,
+      "year": 2015,
+      "originalLang": "en",
+      "count": 3
+    },
+    {
       "slug": "the-truman-show",
       "title": "楚門的世界",
       "type": "movie",
       "aliases": [],
       "series": null,
       "year": 1998,
+      "originalLang": "en",
+      "count": 3
+    },
+    {
+      "slug": "the-wolf-of-wall-street",
+      "title": "華爾街之狼",
+      "type": "movie",
+      "aliases": [
+        "The Wolf of Wall Street"
+      ],
+      "series": "馬丁・史柯西斯",
+      "year": 2013,
       "originalLang": "en",
       "count": 3
     },
@@ -667,6 +1036,16 @@
       "year": 2000,
       "originalLang": "zh",
       "count": 3
+    },
+    {
+      "slug": "3-idiots",
+      "title": "三個傻瓜",
+      "type": "movie",
+      "aliases": [],
+      "series": null,
+      "year": 2009,
+      "originalLang": "hi",
+      "count": 2
     },
     {
       "slug": "about-time",
@@ -719,6 +1098,52 @@
       "count": 2
     },
     {
+      "slug": "dunkirk",
+      "title": "敦克爾克大行動",
+      "type": "movie",
+      "aliases": [
+        "Dunkirk"
+      ],
+      "series": "克里斯多福・諾蘭",
+      "year": 2017,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "green-book",
+      "title": "幸福綠皮書",
+      "type": "movie",
+      "aliases": [
+        "Green Book"
+      ],
+      "series": null,
+      "year": 2018,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "iron-man",
+      "title": "鋼鐵人",
+      "type": "movie",
+      "aliases": [],
+      "series": "漫威電影宇宙",
+      "year": 2008,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "memento",
+      "title": "記憶拼圖",
+      "type": "movie",
+      "aliases": [
+        "Memento"
+      ],
+      "series": "克里斯多福・諾蘭",
+      "year": 2000,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
       "slug": "soul",
       "title": "靈魂急轉彎",
       "type": "movie",
@@ -727,6 +1152,42 @@
       ],
       "series": "皮克斯",
       "year": 2020,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "tenet",
+      "title": "天能",
+      "type": "movie",
+      "aliases": [
+        "Tenet"
+      ],
+      "series": "克里斯多福・諾蘭",
+      "year": 2020,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "the-bucket-list",
+      "title": "一路玩到掛",
+      "type": "movie",
+      "aliases": [
+        "The Bucket List"
+      ],
+      "series": null,
+      "year": 2007,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "the-fellowship-of-the-ring",
+      "title": "魔戒首部曲：魔戒現身",
+      "type": "movie",
+      "aliases": [
+        "The Lord of the Rings: The Fellowship of the Ring"
+      ],
+      "series": "魔戒三部曲",
+      "year": 2001,
       "originalLang": "en",
       "count": 2
     },
@@ -741,27 +1202,36 @@
       "count": 2
     },
     {
-      "slug": "the-social-network",
-      "title": "社群網戰",
+      "slug": "the-pursuit-of-happyness",
+      "title": "當幸福來敲門",
       "type": "movie",
-      "aliases": [
-        "The Social Network",
-        "社交網絡"
-      ],
-      "series": "大衛・芬奇",
-      "year": 2010,
+      "aliases": [],
+      "series": null,
+      "year": 2006,
       "originalLang": "en",
       "count": 2
     },
     {
-      "slug": "the-wolf-of-wall-street",
-      "title": "華爾街之狼",
+      "slug": "the-return-of-the-king",
+      "title": "魔戒三部曲：王者再臨",
       "type": "movie",
       "aliases": [
-        "The Wolf of Wall Street"
+        "The Lord of the Rings: The Return of the King"
       ],
-      "series": "馬丁・史柯西斯",
-      "year": 2013,
+      "series": "魔戒三部曲",
+      "year": 2003,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "too-big-to-fail",
+      "title": "大到不能倒",
+      "type": "movie",
+      "aliases": [
+        "Too Big to Fail"
+      ],
+      "series": null,
+      "year": 2011,
       "originalLang": "en",
       "count": 2
     },
@@ -772,6 +1242,30 @@
       "aliases": [],
       "series": "玩具總動員系列",
       "year": 1995,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "up-in-the-air",
+      "title": "型男飛行日誌",
+      "type": "movie",
+      "aliases": [
+        "Up in the Air"
+      ],
+      "series": null,
+      "year": 2009,
+      "originalLang": "en",
+      "count": 2
+    },
+    {
+      "slug": "wall-street",
+      "title": "華爾街",
+      "type": "movie",
+      "aliases": [
+        "Wall Street"
+      ],
+      "series": null,
+      "year": 1987,
       "originalLang": "en",
       "count": 2
     },
@@ -788,26 +1282,6 @@
       "count": 2
     },
     {
-      "slug": "3-idiots",
-      "title": "三個傻瓜",
-      "type": "movie",
-      "aliases": [],
-      "series": null,
-      "year": 2009,
-      "originalLang": "hi",
-      "count": 1
-    },
-    {
-      "slug": "iron-man",
-      "title": "鋼鐵人",
-      "type": "movie",
-      "aliases": [],
-      "series": "漫威電影宇宙",
-      "year": 2008,
-      "originalLang": "en",
-      "count": 1
-    },
-    {
       "slug": "life-is-beautiful",
       "title": "美麗人生",
       "type": "movie",
@@ -821,6 +1295,42 @@
       "count": 1
     },
     {
+      "slug": "mollys-game",
+      "title": "決勝女王",
+      "type": "movie",
+      "aliases": [
+        "Molly's Game"
+      ],
+      "series": null,
+      "year": 2017,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "the-empire-strikes-back",
+      "title": "星際大戰五部曲：帝國大反擊",
+      "type": "movie",
+      "aliases": [
+        "The Empire Strikes Back"
+      ],
+      "series": "星際大戰",
+      "year": 1980,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "the-godfather-part-ii",
+      "title": "教父 II",
+      "type": "movie",
+      "aliases": [
+        "The Godfather Part II"
+      ],
+      "series": "教父三部曲",
+      "year": 1974,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
       "slug": "the-hunger-games-mockingjay",
       "title": "飢餓遊戲：自由幻夢",
       "type": "movie",
@@ -831,12 +1341,14 @@
       "count": 1
     },
     {
-      "slug": "the-pursuit-of-happyness",
-      "title": "當幸福來敲門",
+      "slug": "the-phantom-menace",
+      "title": "星際大戰首部曲：威脅潛伏",
       "type": "movie",
-      "aliases": [],
-      "series": null,
-      "year": 2006,
+      "aliases": [
+        "The Phantom Menace"
+      ],
+      "series": "星際大戰",
+      "year": 1999,
       "originalLang": "en",
       "count": 1
     },
@@ -847,6 +1359,18 @@
       "aliases": [],
       "series": null,
       "year": 2013,
+      "originalLang": "en",
+      "count": 1
+    },
+    {
+      "slug": "the-two-towers",
+      "title": "魔戒二部曲：雙城奇謀",
+      "type": "movie",
+      "aliases": [
+        "The Lord of the Rings: The Two Towers"
+      ],
+      "series": "魔戒三部曲",
+      "year": 2002,
       "originalLang": "en",
       "count": 1
     },

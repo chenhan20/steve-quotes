@@ -1,0 +1,34 @@
+{
+  "work": {
+    "slug": "the-two-towers",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "魔戒二部曲：雙城奇謀",
+    "aliases": [
+      "The Lord of the Rings: The Two Towers"
+    ],
+    "year": 2002,
+    "series": "魔戒三部曲"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "lotr-still-good",
+      "speaker": "山姆",
+      "adaptedQuote": "這世界還是有好的東西，佛羅多先生。而那值得我們去奮鬥。",
+      "originalQuote": "There's some good in this world, Mr. Frodo. And it's worth fighting for.",
+      "theme": "希望",
+      "tags": [
+        "希望",
+        "友情與信任"
+      ],
+      "source": "電影《魔戒：雙城奇謀》",
+      "scene": "在最黑的時刻，山姆說出這段話把佛羅多拉了回來。",
+      "reflection": "撐過難關的人身邊通常有一個會說這種話的人。也要記得當別人的那個人。"
+    }
+  ]
+}

@@ -97,6 +97,25 @@
         "https://en.wikiquote.org/wiki/Good_Will_Hunting",
         "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
       ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gw-perfect",
+      "speaker": "尚恩・馬奎爾",
+      "adaptedQuote": "人們把這些叫做缺陷，但它們不是。那才是最好的部分。",
+      "originalQuote": "People call these things imperfections, but they're not. That's the good stuff.",
+      "theme": "接納自我",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "source": "電影《心靈捕手》",
+      "scene": "尚恩談起亡妻放屁的習慣——他最想念的正是這些不完美。",
+      "reflection": "一個家不會因為帳算得漂亮而幸福。那些不划算的小事才是後來記得的。"
     }
   ]
 }

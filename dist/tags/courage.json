@@ -1,9 +1,99 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "勇氣與恐懼",
   "slug": "courage",
-  "count": 39,
+  "count": 63,
   "quotes": [
+    {
+      "id": "aot-erwin-dedicate",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "艾爾文・史密斯",
+      "speakerRole": "character",
+      "adaptedQuote": "獻出心臟！",
+      "originalQuote": "心臓を捧げよ！",
+      "originalLang": "ja",
+      "theme": "全力以赴的資格",
+      "tags": [
+        "領導與責任",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "courage"
+      ],
+      "source": "調查兵團",
+      "scene": "調查兵團的口號，也是每一次出城前對自己的確認。",
+      "reflection": "全力以赴不是喊出來的。先確認這件事值得，再談要投入多少。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "aot-eren-keep-moving",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "艾連・葉卡",
+      "speakerRole": "character",
+      "adaptedQuote": "戰鬥。戰鬥。不戰鬥就贏不了。",
+      "originalQuote": "戦え。戦え。戦わなければ勝てない。",
+      "originalLang": "ja",
+      "theme": "行動",
+      "tags": [
+        "勇氣與恐懼",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "courage",
+        "resilience"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有戰術也沒有勝算的時候，艾連只剩這句話推自己往前。",
+      "reflection": "情況最糟的時候，通常不需要更好的分析，需要的是先動起來的那一下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "clannad-family-town",
+      "type": "anime",
+      "work": "CLANNAD",
+      "workSlug": "clannad",
+      "series": null,
+      "year": 2007,
+      "speaker": "岡崎朋也",
+      "speakerRole": "character",
+      "adaptedQuote": "我討厭這座城市。但也可能，我只是害怕它會改變。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "害怕改變",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity"
+      ],
+      "source": "第 1 季",
+      "scene": "朋也把停滯說成討厭，其實只是不敢動。",
+      "reflection": "抗拒改變常常被說成有原則。分清楚是真的不需要，還是只是怕。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
     {
       "id": "demon-slayer-set-your-heart-ablaze",
       "type": "anime",
@@ -108,6 +198,66 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "ds-rengoku-heart",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "燃燒你的心。",
+      "originalQuote": "心を燃やせ。",
+      "originalLang": "ja",
+      "theme": "全力以赴",
+      "tags": [
+        "勇氣與恐懼",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "dream"
+      ],
+      "source": "無限列車篇",
+      "scene": "在最後一刻，煉獄留給後輩的只有這四個字。",
+      "reflection": "撐住長期的事需要理由，也需要熱度。理由讓你不走偏，熱度讓你走得動。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ds-giyu-do-not",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "富岡義勇",
+      "speakerRole": "character",
+      "adaptedQuote": "不要把生殺大權交到別人手上！",
+      "originalQuote": "生殺与奪の権を他人に握らせるな！",
+      "originalLang": "ja",
+      "theme": "拿回主導權",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity"
+      ],
+      "source": "第 1 話",
+      "scene": "面對跪地求饒的炭治郎，義勇的第一句話不是安慰，是斥責。",
+      "reflection": "把自己的財務完全交給別人決定——公司、房東、銀行——就是把主導權交出去。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "frieren-fear-brought-me-here",
       "type": "anime",
       "work": "葬送的芙莉蓮",
@@ -174,6 +324,66 @@
         "https://www.animatetimes.com/news/details.php?id=1629828877"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "hq-view-from-the-top",
+      "type": "anime",
+      "work": "排球少年!!",
+      "workSlug": "haikyu",
+      "series": null,
+      "year": 2014,
+      "speaker": "日向翔陽",
+      "speakerRole": "character",
+      "adaptedQuote": "站在球場上的，只有那些抬頭往上看的人。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "先站上去",
+      "tags": [
+        "勇氣與恐懼",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "dream"
+      ],
+      "source": "第 1 季",
+      "scene": "身高不足的日向被說不可能打排球，他的回答是先站到場上再說。",
+      "reflection": "條件不夠不是不能開始的理由。很多資格是站上去之後才長出來的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gh-howl-heart",
+      "type": "anime",
+      "work": "霍爾的移動城堡",
+      "workSlug": "howls-moving-castle",
+      "series": "吉卜力工作室",
+      "year": 2004,
+      "speaker": "霍爾",
+      "speakerRole": "character",
+      "adaptedQuote": "我已經逃夠了。我終於有了非守護不可的東西——就是你。",
+      "originalQuote": "僕はもう十分逃げた。ようやく守らなければならないものができたんだ。君だ。",
+      "originalLang": "ja",
+      "theme": "有了要守的東西",
+      "tags": [
+        "愛與陪伴",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "love",
+        "courage"
+      ],
+      "source": "《霍爾的移動城堡》",
+      "scene": "一個逃了一輩子的人，因為多了一個要保護的人而站住了。",
+      "reflection": "扛責任這件事，很多人是在有了家人之後才真正開始。那不是失去自由，是換了方向。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "hxh-killua-shadow",
@@ -276,6 +486,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "gh-totoro-neighbor",
+      "type": "anime",
+      "work": "龍貓",
+      "workSlug": "my-neighbor-totoro",
+      "series": "吉卜力工作室",
+      "year": 1988,
+      "speaker": "草壁達郎",
+      "speakerRole": "character",
+      "adaptedQuote": "笑一個看看。可怕的東西會自己跑掉的。",
+      "originalQuote": "笑ってごらん。怖いのは逃げちゃうから。",
+      "originalLang": "ja",
+      "theme": "面對恐懼",
+      "tags": [
+        "勇氣與恐懼",
+        "家人"
+      ],
+      "tagSlugs": [
+        "courage",
+        "family"
+      ],
+      "source": "《龍貓》",
+      "scene": "面對害怕的女兒，父親沒有講道理，只教了一個很小的動作。",
+      "reflection": "焦慮的時候，先做一件很小的具體事——查一次餘額、寫一行清單——比想通有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "nrt-obito-mask",
       "type": "anime",
       "work": "火影忍者",
@@ -307,6 +547,36 @@
         "https://www.sohu.com/a/639697200_120612278"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-tsunade-gamble",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "綱手",
+      "speakerRole": "character",
+      "adaptedQuote": "我賭博從來沒贏過。所以這一次，我要贏。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "翻轉自己的紀錄",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "courage",
+        "choice"
+      ],
+      "source": "第一部",
+      "scene": "綱手用最壞的紀錄，替自己下了一個最大的注。",
+      "reflection": "過去的失敗不是預言。但要翻轉它，得換做法，不是換心情。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "op-usopp-return",
@@ -400,6 +670,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "batman-begins-purpose",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "拉斯・阿爾・古",
+      "speakerRole": "character",
+      "adaptedQuote": "訓練什麼都不是！意志才是一切！",
+      "originalQuote": "The training is nothing! The will is everything!",
+      "originalLang": "en",
+      "theme": "意志力",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage"
+      ],
+      "source": "電影《蝙蝠俠：開戰時刻》",
+      "scene": "在冰湖上的訓練裡，拉斯把重點從技巧推回到決心。",
+      "reflection": "方法可以學，但撐不撐得下去是另一回事。長期的事最後比的是後者。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "dn-paul-fear",
       "type": "movie",
       "work": "沙丘",
@@ -426,6 +726,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dunkirk-survival",
+      "type": "movie",
+      "work": "敦克爾克大行動",
+      "workSlug": "dunkirk",
+      "series": "克里斯多福・諾蘭",
+      "year": 2017,
+      "speaker": "道森先生",
+      "speakerRole": "character",
+      "adaptedQuote": "孩子，這件事躲不掉的。",
+      "originalQuote": "There's no hiding from this, son.",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "courage",
+        "leadership"
+      ],
+      "source": "電影《敦克爾克大行動》",
+      "scene": "一位平民駕著自己的小船前往戰場，因為他知道有些事沒有旁觀的選項。",
+      "reflection": "有些事不會因為你不看就消失。房貸、稅、健康檢查都屬於這一類。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "fg-forrest-chocolate",
@@ -491,6 +821,64 @@
         "https://www.biography.com/movies-tv/forrest-gump-quotes"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "fg-run",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "珍妮",
+      "speakerRole": "character",
+      "adaptedQuote": "跑啊，阿甘，快跑！",
+      "originalQuote": "Run, Forrest, run!",
+      "originalLang": "en",
+      "theme": "先動起來",
+      "tags": [
+        "勇氣與恐懼",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "courage",
+        "friendship"
+      ],
+      "source": "電影《阿甘正傳》",
+      "scene": "腳上還綁著鐵架的阿甘，被朋友的一句話推著跑出了人生。",
+      "reflection": "改變常常不是想通了才發生，是被推了一把之後才發生。找到那個會推你的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gb-first-step",
+      "type": "movie",
+      "work": "幸福綠皮書",
+      "workSlug": "green-book",
+      "series": null,
+      "year": 2018,
+      "speaker": "奧列格",
+      "speakerRole": "character",
+      "adaptedQuote": "改變人心，是需要勇氣的。",
+      "originalQuote": "It takes courage to change people's hearts.",
+      "originalLang": "en",
+      "theme": "勇氣",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "courage"
+      ],
+      "source": "電影《幸福綠皮書》",
+      "scene": "他大可以留在紐約演出，卻選擇去最危險的南方巡演。",
+      "reflection": "改變一個家的用錢習慣也要勇氣。第一次把帳攤開來講的那次最難。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "ic-cobb-regret",
@@ -706,6 +1094,126 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "avengers-endgame-part",
+      "type": "movie",
+      "work": "鋼鐵人",
+      "workSlug": "iron-man",
+      "series": "漫威電影宇宙",
+      "year": 2008,
+      "speaker": "東尼・史塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候你得先用跑的，才學得會走。",
+      "originalQuote": "Sometimes you gotta run before you can walk.",
+      "originalLang": "en",
+      "theme": "先動起來",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth"
+      ],
+      "source": "電影《鋼鐵人》",
+      "scene": "還沒把裝甲做穩，東尼就已經飛出去了。他的方法從來不是先準備好。",
+      "reflection": "等所有條件都齊了才開始，通常永遠不會開始。先做一個很小的版本跑起來。",
+      "spoiler": "結局關鍵",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-first-through-wall",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "約翰・亨利",
+      "speakerRole": "character",
+      "adaptedQuote": "第一個撞破牆的人，總是會滿身是血。",
+      "originalQuote": "The first guy through the wall always gets bloody.",
+      "originalLang": "en",
+      "theme": "改變的代價",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "courage",
+        "choice"
+      ],
+      "source": "電影《魔球》",
+      "scene": "亨利告訴比恩：所有真正改變遊戲規則的人，第一輪都會被修理。",
+      "reflection": "跟身邊的人不一樣的做法，一開始一定不好受。願不願意承受那段難堪，決定你走不走得到後面。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sw-do-or-not",
+      "type": "movie",
+      "work": "星際大戰五部曲：帝國大反擊",
+      "workSlug": "the-empire-strikes-back",
+      "series": "星際大戰",
+      "year": 1980,
+      "speaker": "尤達",
+      "speakerRole": "character",
+      "adaptedQuote": "做，或不做。沒有試試看這回事。",
+      "originalQuote": "Do. Or do not. There is no try.",
+      "originalLang": "en",
+      "theme": "決斷",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage"
+      ],
+      "source": "電影《星際大戰五部曲：帝國大反擊》",
+      "scene": "路克說他會試試看，尤達直接否定了這個選項。",
+      "reflection": "「我試著多存一點」通常等於沒存。設定金額、設定自動扣款，才叫做。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-small-hands",
+      "type": "movie",
+      "work": "魔戒首部曲：魔戒現身",
+      "workSlug": "the-fellowship-of-the-ring",
+      "series": "魔戒三部曲",
+      "year": 2001,
+      "speaker": "凱蘭崔爾",
+      "speakerRole": "character",
+      "adaptedQuote": "即使是最渺小的人，也能改變未來的走向。",
+      "originalQuote": "Even the smallest person can change the course of the future.",
+      "originalLang": "en",
+      "theme": "小的力量",
+      "tags": [
+        "勇氣與恐懼",
+        "希望"
+      ],
+      "tagSlugs": [
+        "courage",
+        "hope"
+      ],
+      "source": "電影《魔戒：魔戒現身》",
+      "scene": "把毀滅魔戒的任務交給一個哈比人，是整個故事最大的賭注。",
+      "reflection": "每個月多存幾千塊看起來微不足道，十年後那是完全不同的一條線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "hg-katniss-burn",
       "type": "movie",
       "work": "飢餓遊戲：自由幻夢",
@@ -804,6 +1312,34 @@
       "addedAt": "2026-08-13"
     },
     {
+      "id": "sw-fear-path",
+      "type": "movie",
+      "work": "星際大戰首部曲：威脅潛伏",
+      "workSlug": "the-phantom-menace",
+      "series": "星際大戰",
+      "year": 1999,
+      "speaker": "尤達",
+      "speakerRole": "character",
+      "adaptedQuote": "恐懼是通往黑暗面的道路。",
+      "originalQuote": "Fear is the path to the dark side.",
+      "originalLang": "en",
+      "theme": "恐懼的代價",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "courage"
+      ],
+      "source": "電影《星際大戰首部曲》",
+      "scene": "尤達看穿了年幼的安納金：最大的危險不是敵人，是他心裡的害怕。",
+      "reflection": "因為恐慌而做的財務決定，事後看幾乎都是錯的。先降低恐慌，再做決定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "tm-truman-no-camera-in-my-head",
       "type": "movie",
       "work": "楚門的世界",
@@ -899,6 +1435,98 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "dr-do-not-lose",
+      "type": "drama",
+      "work": "浪漫醫生金師傅",
+      "workSlug": "dr-romantic",
+      "series": null,
+      "year": 2016,
+      "speaker": "金師傅",
+      "speakerRole": "character",
+      "adaptedQuote": "不要放棄。輸了不算輸，放棄才算輸。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "堅持與希望",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "在最沒有勝算的手術台上，他要求的不是成功，是不要先鬆手。",
+      "reflection": "很多長期的事沒有一次定生死。只要沒有停掉，帳戶、體重、關係都還有回轉的空間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-double-payback",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "被整了就整回去。加倍奉還！",
+      "originalQuote": "やられたらやり返す。倍返しだ！",
+      "originalLang": "ja",
+      "theme": "不當忍氣吞聲的人",
+      "tags": [
+        "面對挫折",
+        "職場與專業",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work",
+        "courage"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "被上司推去扛五億的呆帳，半澤沒有默默認栽。這句話與其說是報復宣言，不如說是一個受夠了的人替自己劃線。",
+      "reflection": "職場上最傷的不是被為難，是自己覺得只能吞。先確認自己願意為哪些事翻臉，界線才立得住。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "itc-my-worth",
+      "type": "drama",
+      "work": "梨泰院 Class",
+      "workSlug": "itaewon-class",
+      "series": null,
+      "year": 2020,
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "我不會讓別人來決定我的價值。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "自我定義",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage"
+      ],
+      "source": "《梨泰院Class》",
+      "scene": "從前科犯到創業者，世路唯一不肯讓步的就是這件事。",
+      "reflection": "薪水、職稱、房子大小都是別人給的標籤。定價權要留在自己手上。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "lh-komikado-reality",
       "type": "drama",
       "work": "王牌大律師",
@@ -927,6 +1555,100 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "sig-not-too-late",
+      "type": "drama",
+      "work": "Signal 信號",
+      "workSlug": "signal",
+      "series": null,
+      "year": 2016,
+      "speaker": "朴海英",
+      "speakerRole": "character",
+      "adaptedQuote": "請不要放棄。現在還來得及。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "還來得及",
+      "tags": [
+        "希望",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "hope",
+        "courage",
+        "restart"
+      ],
+      "source": "《Signal 信號》",
+      "scene": "跨越時空的無線電裡，這句話反覆出現——過去改得了，現在當然也改得了。",
+      "reflection": "任何時候開始整理財務都不算晚。晚開始的代價是要多走幾步，不是走不到。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gg-i-am-here",
+      "type": "drama",
+      "work": "黑暗榮耀",
+      "workSlug": "the-glory",
+      "series": null,
+      "year": 2022,
+      "speaker": "文同珢",
+      "speakerRole": "character",
+      "adaptedQuote": "我今天也沒有輸。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "撐住不等於贏",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "十幾年的準備裡，每一天她能做的只有一件事：不要垮掉。",
+      "reflection": "長期抗戰的日子，標準要從「有沒有進展」改成「有沒有守住」。守住才有下一輪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "vc-protect",
+      "type": "drama",
+      "work": "黑道律師文森佐",
+      "workSlug": "vincenzo",
+      "series": null,
+      "year": 2021,
+      "speaker": "洪車英",
+      "speakerRole": "character",
+      "adaptedQuote": "正義不是贏，而是撐住。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "撐住",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage",
+        "reality"
+      ],
+      "source": "《黑道律師文森佐》",
+      "scene": "面對資源碾壓的財團，能做的第一件事是不要先倒下。",
+      "reflection": "跟大到不對等的對手周旋，勝負常常取決於誰先撐不住。所以現金流比氣勢重要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frida-i-have-wings-to-fly",

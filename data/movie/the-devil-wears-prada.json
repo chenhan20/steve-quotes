@@ -1,0 +1,109 @@
+{
+  "work": {
+    "slug": "the-devil-wears-prada",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "穿著 Prada 的惡魔",
+    "aliases": [
+      "The Devil Wears Prada"
+    ],
+    "year": 2006
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "prada-not-trying",
+      "speaker": "奈潔",
+      "adaptedQuote": "你不是在努力，你是在抱怨。",
+      "originalQuote": "You're not trying. You're whining.",
+      "theme": "面對現實",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安抱怨自己再怎麼做都不夠好，奈潔直接把話戳破：她根本還沒真的投入。",
+      "reflection": "覺得卡住的時候，先誠實分辨：是真的做到極限了，還是只是還沒開始認真。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "prada-cerulean",
+      "speaker": "米蘭達・普瑞斯特利",
+      "adaptedQuote": "你以為這跟你無關……但那個藍色，代表的是好幾百萬美元和數不清的工作。",
+      "originalQuote": "You think this has nothing to do with you… that blue represents millions of dollars and countless jobs.",
+      "theme": "看見系統",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "米蘭達用一件毛衣的顏色，示範了個人選擇如何被一整條產業鏈決定。",
+      "reflection": "以為自己在自由選擇的消費，很多是被設計好的。知道這件事，至少可以選得清醒一點。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "prada-everybody-wants",
+      "speaker": "奈潔",
+      "adaptedQuote": "有幾百萬個女生願意為了這份工作拚命。",
+      "originalQuote": "",
+      "theme": "位置的代價",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "這句話是安慰也是威脅——它讓人留下來，也讓人不敢談條件。",
+      "reflection": "「很多人想要這個位置」不是留下的理由。適不適合你、代價你付不付得起，才是。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "prada-when-your-life-goes",
+      "speaker": "奈潔",
+      "adaptedQuote": "親愛的，當你開始在工作上做得好，就會這樣。",
+      "originalQuote": "That's what happens when you start doing well at work, darling.",
+      "theme": "取捨",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安的私生活開始崩壞，奈潔的回應冷靜到殘忍：這就是代價，你自己決定要不要付。",
+      "reflection": "事業起飛的那幾年，家庭與健康的帳單會延後寄到。要先決定哪些是你不願意透支的。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "devil-costs",
+      "speaker": "安德莉亞・薩克斯",
+      "adaptedQuote": "我得找一份不用出賣靈魂的工作。",
+      "originalQuote": "",
+      "theme": "為誰而做",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安終於承認：那份人人稱羨的工作，讓她變成不喜歡的樣子。",
+      "reflection": "薪水高但每天都在撐的工作，帳面划算、實際不划算。把身心的耗損也算進成本。"
+    }
+  ]
+}

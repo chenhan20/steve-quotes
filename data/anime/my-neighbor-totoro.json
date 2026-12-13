@@ -1,0 +1,35 @@
+{
+  "work": {
+    "slug": "my-neighbor-totoro",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "龍貓",
+    "aliases": [
+      "となりのトトロ",
+      "My Neighbor Totoro"
+    ],
+    "year": 1988,
+    "series": "吉卜力工作室"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gh-totoro-neighbor",
+      "speaker": "草壁達郎",
+      "adaptedQuote": "笑一個看看。可怕的東西會自己跑掉的。",
+      "originalQuote": "笑ってごらん。怖いのは逃げちゃうから。",
+      "theme": "面對恐懼",
+      "tags": [
+        "勇氣與恐懼",
+        "家人"
+      ],
+      "source": "《龍貓》",
+      "scene": "面對害怕的女兒，父親沒有講道理，只教了一個很小的動作。",
+      "reflection": "焦慮的時候，先做一件很小的具體事——查一次餘額、寫一行清單——比想通有用。"
+    }
+  ]
+}

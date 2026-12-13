@@ -1,0 +1,142 @@
+{
+  "work": {
+    "slug": "the-big-short",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "大賣空",
+    "aliases": [
+      "The Big Short"
+    ],
+    "year": 2015
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "bs-not-what-you-dont-know",
+      "speaker": "片頭字卡",
+      "adaptedQuote": "害你出事的不是你不知道的事，而是你以為自己確定、其實根本不是那樣的事。",
+      "originalQuote": "",
+      "theme": "自以為知道",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "電影《大賣空》開場",
+      "scene": "電影用這句話開場，替接下來的一切定調：所有人都「知道」房價不會跌。",
+      "reflection": "最危險的財務假設，是那些你從來沒想過要驗證的。每年至少把「我確定」的幾件事拿出來重算一次。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "bs-truth-poetry",
+      "speaker": "片中字卡",
+      "adaptedQuote": "真相就像詩。而大多數人恨死詩了。",
+      "originalQuote": "",
+      "theme": "沒人想聽的真話",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "當所有人都在派對上，那個說「這裡要塌了」的人不會被感謝。",
+      "reflection": "家裡的財務也一樣：最該講的那句話通常最掃興。掃興不代表可以不講。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "bs-everyone-was-wrong",
+      "speaker": "麥可・貝瑞",
+      "adaptedQuote": "我可能太早了，但我沒有錯。",
+      "originalQuote": "I may have been early, but I'm not wrong.",
+      "theme": "對的時機",
+      "tags": [
+        "面對挫折",
+        "職場與專業"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "貝瑞的判斷正確，但市場遲遲不動，投資人天天要他認錯。對，而且撐得住，才算贏。",
+      "reflection": "看對方向不夠，還要撐到那天。撐得住的關鍵不是意志力，是現金流。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "bs-numbers-are-people",
+      "speaker": "班・雷克特",
+      "adaptedQuote": "如果我們是對的，就會有人失去房子，有人失去工作。",
+      "originalQuote": "If we're right, people lose homes. People lose jobs.",
+      "theme": "數字背後是人",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "兩個年輕人為了做空成功而歡呼，前輩把他們拉回現實：那個賺頭是別人的災難。",
+      "reflection": "看報表久了會忘記每個數字後面都是生活。做決定前想一下受影響的是誰，判斷會比較準。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "bs-jenga",
+      "speaker": "賈瑞德・韋內特",
+      "adaptedQuote": "整個房市就撐在這些爛貸款上面。那是一顆定時炸彈。",
+      "originalQuote": "",
+      "theme": "看清結構",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "韋內特用疊疊樂示範：抽掉底層那幾塊，上面看起來再穩的東西都會垮。",
+      "reflection": "檢查自己的財務結構時，先看最底下那幾塊——收入來源、必要支出、貸款條件，而不是最上面的投資報酬。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "bs-fraud-vs-stupid",
+      "speaker": "馬克・鮑姆",
+      "adaptedQuote": "他們不是在懺悔，他們是在炫耀。",
+      "originalQuote": "They're not confessing. They're bragging.",
+      "theme": "看清對手",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "在房貸業務員的自誇裡，鮑姆聽出整個系統爛到根。",
+      "reflection": "當一個賺錢方式好到需要靠話術推銷，通常代價已經被藏在別的地方了。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "bs-bubble-margin",
+      "speaker": "麥可・貝瑞",
+      "adaptedQuote": "我不太懂怎麼講反話。",
+      "originalQuote": "",
+      "theme": "直說的價值",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "不擅長社交的貝瑞只會用數據講話，也只相信數據。",
+      "reflection": "財務討論不需要迂迴。把數字直接攤開講，比顧慮面子有效得多。"
+    }
+  ]
+}

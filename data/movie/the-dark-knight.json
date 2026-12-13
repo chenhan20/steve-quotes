@@ -212,6 +212,25 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "dark-knight-moral-choice",
+      "speaker": "蝙蝠俠",
+      "adaptedQuote": "有時候真相並不夠好。有時候人們值得更多。",
+      "originalQuote": "Sometimes the truth isn't good enough. Sometimes people deserve more.",
+      "theme": "責任與取捨",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "source": "電影《黑暗騎士》",
+      "scene": "為了保住哥譚的希望，蝙蝠俠選擇自己扛下罵名。",
+      "reflection": "有些決定不會被理解，也不該拿出來邀功。做完就走，比解釋有用。"
     }
   ]
 }

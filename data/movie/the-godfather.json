@@ -1,0 +1,90 @@
+{
+  "work": {
+    "slug": "the-godfather",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "教父",
+    "aliases": [
+      "The Godfather"
+    ],
+    "year": 1972,
+    "series": "教父三部曲"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gf-business",
+      "speaker": "麥可・柯里昂",
+      "adaptedQuote": "這不是私人恩怨，純粹是生意。",
+      "originalQuote": "It's not personal. It's strictly business.",
+      "theme": "分開處理",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "source": "電影《教父》",
+      "scene": "麥可用這句話說服自己走進那個世界——把情緒與決策切開。",
+      "reflection": "談錢的時候盡量不要摻情緒。但要記得：對家人說「這只是生意」通常行不通。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gf-family",
+      "speaker": "維多・柯里昂",
+      "adaptedQuote": "一個不花時間陪家人的男人，永遠不算是個真正的男人。",
+      "originalQuote": "A man who doesn't spend time with his family can never be a real man.",
+      "theme": "親情與家庭",
+      "tags": [
+        "家人"
+      ],
+      "source": "電影《教父》",
+      "scene": "在那樣的世界裡，老教父唯一不肯讓步的就是這件事。",
+      "reflection": "事業做多大，都補不回缺席的那幾年。時間是唯一不能延後支付的成本。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gf-refuse",
+      "speaker": "維多・柯里昂",
+      "adaptedQuote": "我會給他一個他無法拒絕的條件。",
+      "originalQuote": "I'm gonna make him an offer he can't refuse.",
+      "theme": "談判",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "source": "電影《教父》",
+      "scene": "電影史上最有名的一句台詞，講的是把選項設計到只剩一個。",
+      "reflection": "談任何條件之前，先弄清楚對方真正在意什麼。價格常常不是重點。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gf-women-children",
+      "speaker": "維多・柯里昂",
+      "adaptedQuote": "女人和小孩可以粗心，男人不行。",
+      "originalQuote": "Women and children can be careless, but not men.",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "source": "電影《教父》",
+      "scene": "麥可用父親的標準要求自己：家裡有人可以不用煩惱，代表有人要煩惱。",
+      "reflection": "有人能安心過日子，是因為有人把風險看在眼裡。那個角色要有人做，但不用永遠只有一個人做。"
+    }
+  ]
+}

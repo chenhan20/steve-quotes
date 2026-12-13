@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "希望",
   "slug": "hope",
-  "count": 37,
+  "count": 52,
   "quotes": [
     {
       "id": "demon-slayer-keep-living-after-loss",
@@ -141,6 +141,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "fma-hope-for-tomorrow",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "羅伊・馬斯坦古",
+      "speakerRole": "character",
+      "adaptedQuote": "現在絕望還太早了。什麼都還沒結束。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "還沒結束",
+      "tags": [
+        "希望",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "hope",
+        "resilience"
+      ],
+      "source": "劇中",
+      "scene": "在最壞的局面裡，馬斯坦古依然要求所有人站著。",
+      "reflection": "覺得完蛋的那一刻，通常只是資訊不足。先把數字算清楚，再決定要不要絕望。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kaze-cant-run-unless-you-win",
       "type": "anime",
       "work": "強風吹拂",
@@ -246,6 +276,124 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "nrt-minato-next",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "波風水門",
+      "speakerRole": "character",
+      "adaptedQuote": "我相信你。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "被信任的力量",
+      "tags": [
+        "家人",
+        "希望"
+      ],
+      "tagSlugs": [
+        "family",
+        "hope"
+      ],
+      "source": "疾風傳",
+      "scene": "封印九尾的那一夜，父親留給兒子的只有這句話。",
+      "reflection": "被信任的人會自己長出責任感。這是家庭裡最便宜也最有效的投資。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gh-nausicaa-live",
+      "type": "anime",
+      "work": "風之谷",
+      "workSlug": "nausicaa",
+      "series": "吉卜力工作室",
+      "year": 1984,
+      "speaker": "娜烏西卡",
+      "speakerRole": "character",
+      "adaptedQuote": "得活下去。",
+      "originalQuote": "生きねば。",
+      "originalLang": "ja",
+      "theme": "先活下來",
+      "tags": [
+        "希望",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "hope",
+        "resilience"
+      ],
+      "source": "《風之谷》",
+      "scene": "在幾乎沒有希望的世界裡，這兩個字就是全部的答案。",
+      "reflection": "任何長期計畫的第一條都是：先活著、先撐住。其他都排在後面。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gh-mononoke-live",
+      "type": "anime",
+      "work": "魔法公主",
+      "workSlug": "princess-mononoke",
+      "series": "吉卜力工作室",
+      "year": 1997,
+      "speaker": "阿席達卡",
+      "speakerRole": "character",
+      "adaptedQuote": "活下去。",
+      "originalQuote": "生きろ。",
+      "originalLang": "ja",
+      "theme": "先活下來",
+      "tags": [
+        "希望"
+      ],
+      "tagSlugs": [
+        "hope"
+      ],
+      "source": "《魔法公主》",
+      "scene": "在仇恨與詛咒之間，他給出的答案只有兩個字。",
+      "reflection": "狀況最糟的時候，唯一該做的就是先撐住。撐住了才有後面。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gh-spirited-work",
+      "type": "anime",
+      "work": "神隱少女",
+      "workSlug": "spirited-away",
+      "series": "吉卜力工作室",
+      "year": 2001,
+      "speaker": "錢婆婆",
+      "speakerRole": "character",
+      "adaptedQuote": "發生過的事不會忘記，只是想不起來而已。",
+      "originalQuote": "一度あったことは忘れないものさ。思い出せないだけで。",
+      "originalLang": "ja",
+      "theme": "累積不會消失",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "hope"
+      ],
+      "source": "《神隱少女》",
+      "scene": "錢婆婆給的不是魔法，是一句安慰：你做過的都還在。",
+      "reflection": "那些看不到成果的年份不是白過的。它們會在某一年突然變成你的底氣。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "the-first-slam-dunk-game-is-over",
       "type": "anime",
       "work": "灌籃高手 THE FIRST SLAM DUNK",
@@ -314,6 +462,66 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "sn-weathering-choice",
+      "type": "anime",
+      "work": "天氣之子",
+      "workSlug": "weathering-with-you",
+      "series": "新海誠",
+      "year": 2019,
+      "speaker": "森嶋帆高",
+      "speakerRole": "character",
+      "adaptedQuote": "我們，會沒事的。",
+      "originalQuote": "僕たちは、大丈夫だ。",
+      "originalLang": "ja",
+      "theme": "自己承擔的選擇",
+      "tags": [
+        "希望",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "hope",
+        "choice"
+      ],
+      "source": "《天氣之子》",
+      "scene": "為了一個人而讓世界改變的少年，最後選擇不後悔。",
+      "reflection": "做了不被理解的選擇之後，要自己撐住它。這句話是說給自己聽的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "3idiots-all-is-well",
+      "type": "movie",
+      "work": "三個傻瓜",
+      "workSlug": "3-idiots",
+      "series": null,
+      "year": 2009,
+      "speaker": "藍丘",
+      "speakerRole": "character",
+      "adaptedQuote": "一切都好。",
+      "originalQuote": "All is well.",
+      "originalLang": "hi",
+      "theme": "先穩住自己",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope"
+      ],
+      "source": "電影《三個傻瓜》",
+      "scene": "藍丘承認這句話騙不了問題，但它能騙住心臟，讓人有勇氣去解決問題。",
+      "reflection": "焦慮的時候先把心跳穩下來，才做得出好決定。恐慌時做的決定通常最貴。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "about-time-extraordinary-ordinary-life",
       "type": "movie",
       "work": "真愛每一天",
@@ -347,6 +555,36 @@
         "https://www.imdb.com/title/tt2194499/quotes/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "dunkirk-enough",
+      "type": "movie",
+      "work": "敦克爾克大行動",
+      "workSlug": "dunkirk",
+      "series": "克里斯多福・諾蘭",
+      "year": 2017,
+      "speaker": "碼頭上的盲眼老人",
+      "speakerRole": "character",
+      "adaptedQuote": "活著回來，就已經足夠了。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "先活下來",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope"
+      ],
+      "source": "電影《敦克爾克大行動》",
+      "scene": "士兵覺得撤退很丟臉，指揮官給了另一種定義。",
+      "reflection": "有些年份的目標就只是不要出大事。守成不算沒進度。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "gh-sean-bad-times",
@@ -565,6 +803,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "lotr-small-hands",
+      "type": "movie",
+      "work": "魔戒首部曲：魔戒現身",
+      "workSlug": "the-fellowship-of-the-ring",
+      "series": "魔戒三部曲",
+      "year": 2001,
+      "speaker": "凱蘭崔爾",
+      "speakerRole": "character",
+      "adaptedQuote": "即使是最渺小的人，也能改變未來的走向。",
+      "originalQuote": "Even the smallest person can change the course of the future.",
+      "originalLang": "en",
+      "theme": "小的力量",
+      "tags": [
+        "勇氣與恐懼",
+        "希望"
+      ],
+      "tagSlugs": [
+        "courage",
+        "hope"
+      ],
+      "source": "電影《魔戒：魔戒現身》",
+      "scene": "把毀滅魔戒的任務交給一個哈比人，是整個故事最大的賭注。",
+      "reflection": "每個月多存幾千塊看起來微不足道，十年後那是完全不同的一條線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "the-odyssey-language-of-gods",
       "type": "movie",
       "work": "奧德賽",
@@ -666,6 +934,36 @@
       "addedAt": "2026-08-13"
     },
     {
+      "id": "lotr-not-end",
+      "type": "movie",
+      "work": "魔戒三部曲：王者再臨",
+      "workSlug": "the-return-of-the-king",
+      "series": "魔戒三部曲",
+      "year": 2003,
+      "speaker": "甘道夫",
+      "speakerRole": "character",
+      "adaptedQuote": "結束？不，旅程不會在這裡結束。死亡只是另一條路。",
+      "originalQuote": "End? No, the journey doesn't end here. Death is just another path.",
+      "originalLang": "en",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "hope"
+      ],
+      "source": "電影《魔戒：王者再臨》",
+      "scene": "在最絕望的城牆上，甘道夫對害怕的皮聘說了這段話。",
+      "reflection": "每個階段結束都會有下一段。房貸繳完、孩子長大、退休——都不是終點是換場。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "sr-andy-hope",
       "type": "movie",
       "work": "刺激1995",
@@ -731,6 +1029,128 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "ss-time-and-pressure",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "瑞德（旁白）",
+      "speakerRole": "character",
+      "adaptedQuote": "地質學研究的是壓力與時間。真正需要的就只有這兩樣——壓力，跟時間。",
+      "originalQuote": "Geology is the study of pressure and time. That's all it takes really, pressure and time.",
+      "originalLang": "en",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "努力與成長",
+        "希望"
+      ],
+      "tagSlugs": [
+        "growth",
+        "hope"
+      ],
+      "source": "電影《刺激1995》",
+      "scene": "一把小鐵鎚、一面牆、十九年。安迪的方法沒有奇招，只有持續。",
+      "reflection": "複利、還款、存錢都是同一個公式：一個穩定的力量，乘上夠長的時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-still-good",
+      "type": "movie",
+      "work": "魔戒二部曲：雙城奇謀",
+      "workSlug": "the-two-towers",
+      "series": "魔戒三部曲",
+      "year": 2002,
+      "speaker": "山姆",
+      "speakerRole": "character",
+      "adaptedQuote": "這世界還是有好的東西，佛羅多先生。而那值得我們去奮鬥。",
+      "originalQuote": "There's some good in this world, Mr. Frodo. And it's worth fighting for.",
+      "originalLang": "en",
+      "theme": "希望",
+      "tags": [
+        "希望",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "hope",
+        "friendship"
+      ],
+      "source": "電影《魔戒：雙城奇謀》",
+      "scene": "在最黑的時刻，山姆說出這段話把佛羅多拉了回來。",
+      "reflection": "撐過難關的人身邊通常有一個會說這種話的人。也要記得當別人的那個人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "eaw-whale",
+      "type": "drama",
+      "work": "非常律師禹英禑",
+      "workSlug": "extraordinary-attorney-woo",
+      "series": null,
+      "year": 2022,
+      "speaker": "禹英禑",
+      "speakerRole": "character",
+      "adaptedQuote": "我的人生雖然奇怪又特別，但很美，也很有價值。",
+      "originalQuote": "제 삶은 이상하고 별나지만, 아름답고 가치 있습니다.",
+      "originalLang": "ko",
+      "theme": "自我價值",
+      "tags": [
+        "自我認同",
+        "希望"
+      ],
+      "tagSlugs": [
+        "identity",
+        "hope"
+      ],
+      "source": "《非常律師禹英禑》",
+      "scene": "在最後一集，她替自己下了這個結論。",
+      "reflection": "不用跟標準版本比較。你的財務、家庭、節奏都可以長得不一樣，只要撐得住、過得下去。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-someone-waiting",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "在這裡面，說不定就有一本會改變某個人一生的書。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "工作的意義",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "希望"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work",
+        "hope"
+      ],
+      "source": "《重版出來》",
+      "scene": "在堆滿退書的倉庫裡，心沒有覺得徒勞，而是想到那些還沒被找到的讀者。",
+      "reflection": "重複又瑣碎的工作要撐下去，得自己找到那條連到「有人因此變好」的線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-signal-hope",
       "type": "drama",
       "work": "Signal 信號",
@@ -759,6 +1179,38 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "sig-not-too-late",
+      "type": "drama",
+      "work": "Signal 信號",
+      "workSlug": "signal",
+      "series": null,
+      "year": 2016,
+      "speaker": "朴海英",
+      "speakerRole": "character",
+      "adaptedQuote": "請不要放棄。現在還來得及。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "還來得及",
+      "tags": [
+        "希望",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "hope",
+        "courage",
+        "restart"
+      ],
+      "source": "《Signal 信號》",
+      "scene": "跨越時空的無線電裡，這句話反覆出現——過去改得了，現在當然也改得了。",
+      "reflection": "任何時候開始整理財務都不算晚。晚開始的代價是要多走幾步，不是走不到。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frida-broken-not-sick",

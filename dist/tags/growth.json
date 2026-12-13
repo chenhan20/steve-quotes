@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "努力與成長",
   "slug": "growth",
-  "count": 52,
+  "count": 68,
   "quotes": [
     {
       "id": "aot-armin-curiosity",
@@ -170,6 +170,64 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "fma-humans-are-strong",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "愛德華・艾力克",
+      "speakerRole": "character",
+      "adaptedQuote": "不伴隨痛楚的教訓沒有意義。因為人不犧牲些什麼，就得不到任何東西。",
+      "originalQuote": "痛みを伴わない教訓には意義がない。人は何かの犠牲なしに何も得ることはできないのだから。",
+      "originalLang": "ja",
+      "theme": "代價",
+      "tags": [
+        "選擇與代價",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "choice",
+        "growth"
+      ],
+      "source": "最終話",
+      "scene": "兄弟倆用最慘痛的方式學到這件事，也因此再也不敢便宜行事。",
+      "reflection": "學費繳過的教訓才記得住。與其怕犯錯，不如把錯控制在賠得起的規模。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hq-simple-reason",
+      "type": "anime",
+      "work": "排球少年!!",
+      "workSlug": "haikyu",
+      "series": null,
+      "year": 2014,
+      "speaker": "及川徹",
+      "speakerRole": "character",
+      "adaptedQuote": "才能是要讓它開花的，感覺是要靠磨的。",
+      "originalQuote": "才能は開花させるもの、センスは磨くもの。",
+      "originalLang": "ja",
+      "theme": "努力與成長",
+      "tags": [
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "growth"
+      ],
+      "source": "第 2 季",
+      "scene": "被稱為天才的對手，其實是全隊練最久的那一個。",
+      "reflection": "看起來輕鬆的人，通常只是把辛苦的部分藏在你沒看到的時間裡。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "hxh-netero-all-out",
       "type": "anime",
       "work": "獵人 HUNTER×HUNTER",
@@ -199,6 +257,34 @@
         "https://www.thenewslens.com/article/164923"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-netero-limit",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "尼特羅會長",
+      "speakerRole": "character",
+      "adaptedQuote": "懷著感謝的一記正拳。",
+      "originalQuote": "感謝の正拳突き。",
+      "originalLang": "ja",
+      "theme": "重複的力量",
+      "tags": [
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "growth"
+      ],
+      "source": "螞蟻篇",
+      "scene": "會長每天磕一萬次頭、揮一萬次拳，四年下來練成別人一輩子追不上的東西。",
+      "reflection": "複利就是這件事的財務版本。無聊的重複，四年後會變成別人追不上的差距。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "jjk-small-despairs-make-adults",
@@ -669,6 +755,66 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "uk-can-i-do-it",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波六太",
+      "speakerRole": "character",
+      "adaptedQuote": "認真過後的失敗，是有價值的。",
+      "originalQuote": "本気の失敗には、価値がある。",
+      "originalLang": "ja",
+      "theme": "失敗的價值",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth"
+      ],
+      "source": "劇中",
+      "scene": "被裁員又落選的六太，把每一次失敗都當成資料留下來。",
+      "reflection": "沒賠過的人通常也沒學到。重點是把每次失誤變成下次的規則。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "uk-hard-way",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波日日人",
+      "speakerRole": "character",
+      "adaptedQuote": "反正都要選，那就選難的那一邊。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "選難的那條",
+      "tags": [
+        "選擇與代價",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "choice",
+        "growth"
+      ],
+      "source": "劇中",
+      "scene": "弟弟的原則簡單粗暴：兩條路都能走的時候，選會讓自己變強的那條。",
+      "reflection": "但財務上要反過來——能用簡單方式解決的，不要為了證明自己而繞遠路。難的留給值得的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "ti-rancho-excellence",
       "type": "movie",
       "work": "三個傻瓜",
@@ -787,6 +933,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "batman-begins-purpose",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "拉斯・阿爾・古",
+      "speakerRole": "character",
+      "adaptedQuote": "訓練什麼都不是！意志才是一切！",
+      "originalQuote": "The training is nothing! The will is everything!",
+      "originalLang": "en",
+      "theme": "意志力",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage"
+      ],
+      "source": "電影《蝙蝠俠：開戰時刻》",
+      "scene": "在冰湖上的訓練裡，拉斯把重點從技巧推回到決心。",
+      "reflection": "方法可以學，但撐不撐得下去是另一回事。長期的事最後比的是後者。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "dn-paul-desert",
@@ -914,6 +1090,66 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "avengers-endgame-part",
+      "type": "movie",
+      "work": "鋼鐵人",
+      "workSlug": "iron-man",
+      "series": "漫威電影宇宙",
+      "year": 2008,
+      "speaker": "東尼・史塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候你得先用跑的，才學得會走。",
+      "originalQuote": "Sometimes you gotta run before you can walk.",
+      "originalLang": "en",
+      "theme": "先動起來",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth"
+      ],
+      "source": "電影《鋼鐵人》",
+      "scene": "還沒把裝甲做穩，東尼就已經飛出去了。他的方法從來不是先準備好。",
+      "reflection": "等所有條件都齊了才開始，通常永遠不會開始。先做一個很小的版本跑起來。",
+      "spoiler": "結局關鍵",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-process-not-result",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "這是一個過程。是一個過程。是一個過程。",
+      "originalQuote": "It's a process. It's a process. It's a process.",
+      "originalLang": "en",
+      "theme": "看長不看短",
+      "tags": [
+        "努力與成長",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience"
+      ],
+      "source": "電影《魔球》",
+      "scene": "連敗的時候，比恩對自己重複這句話——短期的結果不能拿來驗證長期的方法。",
+      "reflection": "投資與存錢都一樣：三個月的波動說明不了什麼。要驗證方法，要用夠長的時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "dk-bane-darkness",
       "type": "movie",
       "work": "黑暗騎士：黎明昇起",
@@ -970,6 +1206,66 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prada-not-trying",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "奈潔",
+      "speakerRole": "character",
+      "adaptedQuote": "你不是在努力，你是在抱怨。",
+      "originalQuote": "You're not trying. You're whining.",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安抱怨自己再怎麼做都不夠好，奈潔直接把話戳破：她根本還沒真的投入。",
+      "reflection": "覺得卡住的時候，先誠實分辨：是真的做到極限了，還是只是還沒開始認真。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sw-do-or-not",
+      "type": "movie",
+      "work": "星際大戰五部曲：帝國大反擊",
+      "workSlug": "the-empire-strikes-back",
+      "series": "星際大戰",
+      "year": 1980,
+      "speaker": "尤達",
+      "speakerRole": "character",
+      "adaptedQuote": "做，或不做。沒有試試看這回事。",
+      "originalQuote": "Do. Or do not. There is no try.",
+      "originalLang": "en",
+      "theme": "決斷",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage"
+      ],
+      "source": "電影《星際大戰五部曲：帝國大反擊》",
+      "scene": "路克說他會試試看，尤達直接否定了這個選項。",
+      "reflection": "「我試著多存一點」通常等於沒存。設定金額、設定自動扣款，才叫做。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "the-odyssey-help-themselves",
@@ -1035,6 +1331,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "ss-time-and-pressure",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "瑞德（旁白）",
+      "speakerRole": "character",
+      "adaptedQuote": "地質學研究的是壓力與時間。真正需要的就只有這兩樣——壓力，跟時間。",
+      "originalQuote": "Geology is the study of pressure and time. That's all it takes really, pressure and time.",
+      "originalLang": "en",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "努力與成長",
+        "希望"
+      ],
+      "tagSlugs": [
+        "growth",
+        "hope"
+      ],
+      "source": "電影《刺激1995》",
+      "scene": "一把小鐵鎚、一面牆、十九年。安迪的方法沒有奇招，只有持續。",
+      "reflection": "複利、還款、存錢都是同一個公式：一個穩定的力量，乘上夠長的時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "whiplash-good-job-is-harmful",
       "type": "movie",
       "work": "爆裂鼓手",
@@ -1070,6 +1396,96 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "itc-15-years",
+      "type": "drama",
+      "work": "梨泰院 Class",
+      "workSlug": "itaewon-class",
+      "series": null,
+      "year": 2020,
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "十五年，說長很長，說短也很短。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "dream",
+        "growth"
+      ],
+      "source": "《梨泰院Class》",
+      "scene": "面對規模懸殊的對手，世路的答案不是奇招，是一份用十五年計算的計畫。",
+      "reflection": "把時間軸拉長，很多現在做不到的事會變成做得到。前提是你真的撐到那時候。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-print-again",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "再刷了！",
+      "originalQuote": "重版出来！",
+      "originalLang": "ja",
+      "theme": "努力被看見的那一刻",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《重版出來》",
+      "scene": "編輯部裡最讓人振奮的三個字。它代表有人真的把書買回家了——所有沒人看見的苦工，在這一刻換到了回音。",
+      "reflection": "長期的事很難天天有回饋。找出屬於自己的「重版出來」那一刻，並且允許自己好好高興一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-not-talent",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "五百旗頭敬",
+      "speakerRole": "character",
+      "adaptedQuote": "不是有才能的人活下來，是活下來的人，才被說有才能。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "留在場上",
+      "tags": [
+        "努力與成長",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience"
+      ],
+      "source": "《重版出來》",
+      "scene": "面對懷疑自己沒天分的新人，資深編輯把因果調了個方向。",
+      "reflection": "很多領域比的不是爆發力，是還在不在。撐住現金流、撐住健康、撐到下一輪，本身就是能力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-misaeng-incomplete",
       "type": "drama",
       "work": "未生",
@@ -1098,6 +1514,68 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ms-one-more-step",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "吳尚植",
+      "speakerRole": "character",
+      "adaptedQuote": "再一步就好。就是那一步，決定一個人成為什麼樣子。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "多做一點",
+      "tags": [
+        "努力與成長",
+        "領導與責任",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "leadership",
+        "work"
+      ],
+      "source": "《未生》",
+      "scene": "吳課長帶新人的方式不是喊口號，是每次都比要求的再多做一步。",
+      "reflection": "拉開差距的通常不是天分，是那個「其實可以不用做」但你還是做了的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ms-incomplete",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "還沒能活過來的棋子，叫做未生。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "還在路上",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《未生》",
+      "scene": "圍棋術語「未生」指還沒做活的棋。整部劇講的就是每個上班族都還在那個狀態。",
+      "reflection": "沒到終點不代表失敗。看看自己這一年是不是比去年多做活了一塊，就夠了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kd-signal-hope",

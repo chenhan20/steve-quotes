@@ -59,6 +59,82 @@
         "https://www.imdb.com/title/tt1285016/quotes/",
         "https://www.gradesaver.com/the-social-network/study-guide/quotes"
       ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "tsn-lawyer-jealous",
+      "speaker": "馬克・祖克柏",
+      "adaptedQuote": "如果你們真的是 Facebook 的發明者，你們早就發明出 Facebook 了。",
+      "originalQuote": "If you guys were the inventors of Facebook, you'd have invented Facebook.",
+      "theme": "想法與執行",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "面對指控他偷點子的雙胞胎，馬克丟出這句冷得刺人的話。",
+      "reflection": "點子不值錢，做出來才值錢。多數人卡在的不是想不到，是沒開始。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "tsn-attention",
+      "speaker": "西恩・帕克",
+      "adaptedQuote": "一百萬不夠酷。你知道什麼才酷嗎？十億。",
+      "originalQuote": "A million dollars isn't cool. You know what's cool? A billion dollars.",
+      "theme": "被放大的胃口",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "西恩・帕克一句話就改寫了整間公司的目標，也改寫了幾個人的關係。",
+      "reflection": "身邊的人會重設你的標準。挑選要聽誰說話，跟挑選投資標的一樣重要。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "tsn-friend-signature",
+      "speaker": "愛德華多・薩維林",
+      "adaptedQuote": "我曾經是你唯一的朋友。",
+      "originalQuote": "I was your only friend.",
+      "theme": "代價",
+      "tags": [
+        "友情與信任",
+        "放下與告別"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "股份被稀釋到幾乎歸零之後，愛德華多說出的不是金額，是這句。",
+      "reflection": "為了把事情做成而犧牲掉的關係，帳面上看不到，但那是真實的成本。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "tsn-focus",
+      "speaker": "馬克・祖克柏",
+      "adaptedQuote": "我在講的，是把整個大學的社交生活，搬到線上。",
+      "originalQuote": "I'm talking about taking the entire social experience of college and putting it online.",
+      "theme": "看見別人沒看見的",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "當所有人還在做交友網站時，馬克描述的是一件規模完全不同的事。",
+      "reflection": "把問題定義得夠大，答案才有空間。定義得太小，做再好也只是小事。"
     }
   ]
 }

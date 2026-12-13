@@ -1,0 +1,72 @@
+{
+  "work": {
+    "slug": "your-lie-in-april",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "四月是你的謊言",
+    "aliases": [
+      "四月は君の嘘",
+      "Your Lie in April"
+    ],
+    "year": 2014
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "kimiuso-spring",
+      "speaker": "宮園薰",
+      "adaptedQuote": "希望我們還能再見面。",
+      "originalQuote": "",
+      "theme": "好好道別",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "source": "最終話",
+      "scene": "知道自己時間不多的薰，把最想說的話寫進了一封等很久才被拆開的信。",
+      "reflection": "有些話沒有下一次機會說。想到的時候就說，比留到適當時機好。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "kimiuso-see-color",
+      "speaker": "宮園薰",
+      "adaptedQuote": "為了能一直住在你的心裡，我會拚命地演奏。",
+      "originalQuote": "",
+      "theme": "留下什麼",
+      "tags": [
+        "愛與陪伴",
+        "夢想與初心"
+      ],
+      "source": "第 1 季",
+      "scene": "她要的不是被記住的名聲，是在某一個人的生命裡留下痕跡。",
+      "reflection": "人最後留下的不是資產，是別人想起你時的那個畫面。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "kimiuso-move-forward",
+      "speaker": "有馬公生",
+      "adaptedQuote": "往前走吧。已經邁出的腳，別停下來。",
+      "originalQuote": "",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "面對挫折"
+      ],
+      "source": "第 1 季",
+      "scene": "因為母親過世而聽不見琴聲的公生，重新坐回鋼琴前。",
+      "reflection": "走出低潮很少是一次性的頓悟，是每天決定不要停下來。"
+    }
+  ]
+}

@@ -25,6 +25,44 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "ob-everyone-lead",
+      "speaker": "旁白",
+      "adaptedQuote": "我們每一個人，都是自己人生的主角。",
+      "originalQuote": "",
+      "theme": "各自的道路",
+      "tags": [
+        "自我認同",
+        "活在當下"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "劇集把鏡頭輪流交給市場裡的每一個人——沒有配角，只有還沒被說出來的故事。",
+      "reflection": "不用拿別人的進度表衡量自己。你這條線的重點，別人不一定看得懂，但那是你的。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "ob-live-well",
+      "speaker": "李東錫",
+      "adaptedQuote": "就這樣過下去啊。大家不都是這樣過的。",
+      "originalQuote": "",
+      "theme": "平凡的韌性",
+      "tags": [
+        "活在當下",
+        "人性與現實"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "沒有翻身的劇情，只有一天一天把日子過完的人。",
+      "reflection": "多數人的財務不是靠一次翻身，是靠很多年不出大錯。這種無聊的穩定，其實很難。"
     }
   ]
 }

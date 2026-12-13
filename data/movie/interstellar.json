@@ -342,6 +342,25 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "interstellar-love-dimension",
+      "speaker": "布蘭德教授",
+      "adaptedQuote": "我們的任務不是拯救這個世界，而是離開它。",
+      "originalQuote": "We're not meant to save the world. We're meant to leave it.",
+      "theme": "接受無法挽回的",
+      "tags": [
+        "重新開始",
+        "選擇與代價"
+      ],
+      "source": "電影《星際效應》",
+      "scene": "B 計畫從來不是救地球，而是承認救不了，然後帶著人類重新開始。",
+      "reflection": "有些東西修不回來了。承認之後把力氣放到下一步，比死守原地實際。"
     }
   ]
 }

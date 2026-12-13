@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "type": "drama",
-  "count": 21,
+  "count": 75,
   "quotes": [
     {
       "id": "b-axe-negotiation",
@@ -122,6 +122,66 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "dr-why-do-you-live",
+      "type": "drama",
+      "work": "浪漫醫生金師傅",
+      "workSlug": "dr-romantic",
+      "series": null,
+      "year": 2016,
+      "speaker": "金師傅",
+      "speakerRole": "character",
+      "adaptedQuote": "你為什麼活著？",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "問清楚自己",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "他不斷用這個問題逼年輕醫生想清楚——不想清楚，撐不過這一行。",
+      "reflection": "工作到某個階段，撐住你的不是薪水而是理由。理由講不出來的時候，就是該重新盤點的時候。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "dr-do-not-lose",
+      "type": "drama",
+      "work": "浪漫醫生金師傅",
+      "workSlug": "dr-romantic",
+      "series": null,
+      "year": 2016,
+      "speaker": "金師傅",
+      "speakerRole": "character",
+      "adaptedQuote": "不要放棄。輸了不算輸，放棄才算輸。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "堅持與希望",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "在最沒有勝算的手術台上，他要求的不是成功，是不要先鬆手。",
+      "reflection": "很多長期的事沒有一次定生死。只要沒有停掉，帳戶、體重、關係都還有回轉的空間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-attorneywoo-value",
       "type": "drama",
       "work": "非常律師禹英禑",
@@ -148,6 +208,220 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "eaw-different-is-not-wrong",
+      "type": "drama",
+      "work": "非常律師禹英禑",
+      "workSlug": "extraordinary-attorney-woo",
+      "series": null,
+      "year": 2022,
+      "speaker": "禹英禑",
+      "speakerRole": "character",
+      "adaptedQuote": "我有自閉症光譜障礙，所以我有一點不一樣。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "坦然面對自己",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《非常律師禹英禑》",
+      "scene": "每次自我介紹，她都把這件事講在前面——不是道歉，是說明。",
+      "reflection": "把自己的限制講清楚，別人才知道怎麼跟你合作。藏起來的成本通常更高。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "eaw-whale",
+      "type": "drama",
+      "work": "非常律師禹英禑",
+      "workSlug": "extraordinary-attorney-woo",
+      "series": null,
+      "year": 2022,
+      "speaker": "禹英禑",
+      "speakerRole": "character",
+      "adaptedQuote": "我的人生雖然奇怪又特別，但很美，也很有價值。",
+      "originalQuote": "제 삶은 이상하고 별나지만, 아름답고 가치 있습니다.",
+      "originalLang": "ko",
+      "theme": "自我價值",
+      "tags": [
+        "自我認同",
+        "希望"
+      ],
+      "tagSlugs": [
+        "identity",
+        "hope"
+      ],
+      "source": "《非常律師禹英禑》",
+      "scene": "在最後一集，她替自己下了這個結論。",
+      "reflection": "不用跟標準版本比較。你的財務、家庭、節奏都可以長得不一樣，只要撐得住、過得下去。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-double-payback",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "被整了就整回去。加倍奉還！",
+      "originalQuote": "やられたらやり返す。倍返しだ！",
+      "originalLang": "ja",
+      "theme": "不當忍氣吞聲的人",
+      "tags": [
+        "面對挫折",
+        "職場與專業",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work",
+        "courage"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "被上司推去扛五億的呆帳，半澤沒有默默認栽。這句話與其說是報復宣言，不如說是一個受夠了的人替自己劃線。",
+      "reflection": "職場上最傷的不是被為難，是自己覺得只能吞。先確認自己願意為哪些事翻臉，界線才立得住。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-people-not-numbers",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "銀行員的工作，是看人，然後賭在那個人的可能性上。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "專業與價值",
+      "tags": [
+        "職場與專業",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "work",
+        "friendship"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "同事只看擔保品與財報，半澤堅持要去見經營者本人——數字說得出過去，說不出這個人接下來會不會撐住。",
+      "reflection": "看一個決定值不值得，數字是必要條件不是充分條件。真正的變數常常是「做這件事的是誰」。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-do-right",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "能把對的事說成是對的；讓組織的常識，跟社會的常識一致。",
+      "originalQuote": "正しいことを正しいと言えること。組織の常識と世間の常識が一致すること。",
+      "originalLang": "ja",
+      "theme": "堅守底線",
+      "tags": [
+        "職場與專業",
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream",
+        "reality"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "半澤說出自己心中理想的銀行——不是賺最多的那間，而是不用說謊也待得下去的那間。",
+      "reflection": "在一個地方待久了，最怕的是慢慢覺得「本來就是這樣」。偶爾用外面的常識檢查一次自己的判斷。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-not-for-the-bank",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "我不是為了這間銀行工作。工作這種東西，是為了客戶而做的。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "為誰而做",
+      "tags": [
+        "職場與專業",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream"
+      ],
+      "source": "《半澤直樹》第 2 季",
+      "scene": "被要求「以行內立場為優先」時，半澤把順序講清楚：組織是手段，不是目的。",
+      "reflection": "搞清楚自己真正在服務誰，很多兩難就會變簡單。為了讓上面好看而做的事，通常也撐不久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-kagoshima-father",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "一旦失去了人心，那就只是一台機器而已。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "人性",
+      "tags": [
+        "職場與專業",
+        "人性與現實",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality",
+        "family"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "父親的工廠因為銀行抽銀根而倒閉。半澤沒有離開銀行業，而是選擇進去，改變裡面的人怎麼做事。",
+      "reflection": "效率、流程、KPI 都需要，但一個組織如果連「這樣對人公不公平」都不問了，剩下的就只是運轉。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kd-hospitalplaylist-today",
@@ -178,6 +452,66 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "hp-do-your-best",
+      "type": "drama",
+      "work": "機智醫生生活",
+      "workSlug": "hospital-playlist",
+      "series": null,
+      "year": 2020,
+      "speaker": "李益晙",
+      "speakerRole": "character",
+      "adaptedQuote": "我們能做的，就只有盡全力而已。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "承認極限",
+      "tags": [
+        "職場與專業",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "work",
+        "letting-go"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "面對救不回來的病人，醫生們沒有神話自己。",
+      "reflection": "把可控與不可控分開，才不會被結果壓垮。做完該做的，剩下的交給時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hp-friends",
+      "type": "drama",
+      "work": "機智醫生生活",
+      "workSlug": "hospital-playlist",
+      "series": null,
+      "year": 2020,
+      "speaker": "蔡頌和",
+      "speakerRole": "character",
+      "adaptedQuote": "我們就這樣，長長久久地一起吃飯吧。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "平凡的幸福",
+      "tags": [
+        "友情與信任",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "present"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "五個人二十年的友情，沒有什麼轟轟烈烈，就是持續一起吃飯。",
+      "reflection": "撐住一個人的通常是重複的小事。固定的一頓飯、固定的一通電話，比偶爾的大禮有效。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-itaewon-value",
       "type": "drama",
       "work": "梨泰院 Class",
@@ -206,6 +540,188 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "itc-my-worth",
+      "type": "drama",
+      "work": "梨泰院 Class",
+      "workSlug": "itaewon-class",
+      "series": null,
+      "year": 2020,
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "我不會讓別人來決定我的價值。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "自我定義",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage"
+      ],
+      "source": "《梨泰院Class》",
+      "scene": "從前科犯到創業者，世路唯一不肯讓步的就是這件事。",
+      "reflection": "薪水、職稱、房子大小都是別人給的標籤。定價權要留在自己手上。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "itc-15-years",
+      "type": "drama",
+      "work": "梨泰院 Class",
+      "workSlug": "itaewon-class",
+      "series": null,
+      "year": 2020,
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "十五年，說長很長，說短也很短。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "dream",
+        "growth"
+      ],
+      "source": "《梨泰院Class》",
+      "scene": "面對規模懸殊的對手，世路的答案不是奇招，是一份用十五年計算的計畫。",
+      "reflection": "把時間軸拉長，很多現在做不到的事會變成做得到。前提是你真的撐到那時候。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-print-again",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "再刷了！",
+      "originalQuote": "重版出来！",
+      "originalLang": "ja",
+      "theme": "努力被看見的那一刻",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《重版出來》",
+      "scene": "編輯部裡最讓人振奮的三個字。它代表有人真的把書買回家了——所有沒人看見的苦工，在這一刻換到了回音。",
+      "reflection": "長期的事很難天天有回饋。找出屬於自己的「重版出來」那一刻，並且允許自己好好高興一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-not-talent",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "五百旗頭敬",
+      "speakerRole": "character",
+      "adaptedQuote": "不是有才能的人活下來，是活下來的人，才被說有才能。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "留在場上",
+      "tags": [
+        "努力與成長",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience"
+      ],
+      "source": "《重版出來》",
+      "scene": "面對懷疑自己沒天分的新人，資深編輯把因果調了個方向。",
+      "reflection": "很多領域比的不是爆發力，是還在不在。撐住現金流、撐住健康、撐到下一輪，本身就是能力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-someone-waiting",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "在這裡面，說不定就有一本會改變某個人一生的書。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "工作的意義",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "希望"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work",
+        "hope"
+      ],
+      "source": "《重版出來》",
+      "scene": "在堆滿退書的倉庫裡，心沒有覺得徒勞，而是想到那些還沒被找到的讀者。",
+      "reflection": "重複又瑣碎的工作要撐下去，得自己找到那條連到「有人因此變好」的線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-behind-one-book",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "一本書裡面，裝著很多人的時間。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "看見背後的人",
+      "tags": [
+        "職場與專業",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "work",
+        "friendship"
+      ],
+      "source": "《重版出來》",
+      "scene": "從作者、編輯、印刷、業務到書店店員，一本書經過的手比讀者想像的多得多。",
+      "reflection": "任何看起來理所當然的東西，背後都有人在維持。看得見這些，比較不會把別人的付出當成應該。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "lh-komikado-public",
@@ -326,6 +842,98 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "ms-today-work",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "張克萊",
+      "speakerRole": "character",
+      "adaptedQuote": "今天這一天，也撐過來了。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "撐住本身就是成果",
+      "tags": [
+        "面對挫折",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work"
+      ],
+      "source": "《未生》",
+      "scene": "沒有戲劇性的勝利，只有下班時對自己說的這一句。",
+      "reflection": "有些階段的目標就只是撐住。房貸還沒繳完、孩子還小的那幾年，能穩住就已經是進度。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ms-one-more-step",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "吳尚植",
+      "speakerRole": "character",
+      "adaptedQuote": "再一步就好。就是那一步，決定一個人成為什麼樣子。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "多做一點",
+      "tags": [
+        "努力與成長",
+        "領導與責任",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "leadership",
+        "work"
+      ],
+      "source": "《未生》",
+      "scene": "吳課長帶新人的方式不是喊口號，是每次都比要求的再多做一步。",
+      "reflection": "拉開差距的通常不是天分，是那個「其實可以不用做」但你還是做了的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ms-incomplete",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "還沒能活過來的棋子，叫做未生。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "還在路上",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《未生》",
+      "scene": "圍棋術語「未生」指還沒做活的棋。整部劇講的就是每個上班族都還在那個狀態。",
+      "reflection": "沒到終點不代表失敗。看看自己這一年是不是比去年多做活了一塊，就夠了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-liberation-honest",
       "type": "drama",
       "work": "我的出走日記",
@@ -354,6 +962,66 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "mlr-adore-me",
+      "type": "drama",
+      "work": "我的出走日記",
+      "workSlug": "my-liberation-notes",
+      "series": null,
+      "year": 2022,
+      "speaker": "廉美貞",
+      "speakerRole": "character",
+      "adaptedQuote": "崇拜我吧。",
+      "originalQuote": "날 추앙해요.",
+      "originalLang": "ko",
+      "theme": "被全然接受",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "identity"
+      ],
+      "source": "《我的出走日記》",
+      "scene": "美貞提出的不是愛，是一個更奇怪也更誠實的要求：請無條件地看重我。",
+      "reflection": "人真正缺的常常不是被喜歡，是被當一回事。這件事在家裡最容易給，也最容易忘。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mlr-happy-once",
+      "type": "drama",
+      "work": "我的出走日記",
+      "workSlug": "my-liberation-notes",
+      "series": null,
+      "year": 2022,
+      "speaker": "廉美貞",
+      "speakerRole": "character",
+      "adaptedQuote": "我從來沒有被填滿過。就只是一直淡淡地不幸福。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "說不出口的低潮",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity"
+      ],
+      "source": "《我的出走日記》",
+      "scene": "沒有重大打擊，也沒有明顯的錯——就是每天都悶悶地不快樂。",
+      "reflection": "不是所有的低潮都有具體原因。承認「我現在不太好」，比找出兇手更有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-mymister-endure",
       "type": "drama",
       "work": "我的大叔",
@@ -380,6 +1048,156 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "mua-nothing-happened",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "朴東勳",
+      "speakerRole": "character",
+      "adaptedQuote": "沒什麼大不了的。",
+      "originalQuote": "아무것도 아니야.",
+      "originalLang": "ko",
+      "theme": "把事情變小",
+      "tags": [
+        "愛與陪伴",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "resilience"
+      ],
+      "source": "《我的大叔》",
+      "scene": "東勳反覆對李知安說這句話。不是輕描淡寫，是要她知道：這件事壓不垮你，因為有人陪你一起扛。",
+      "reflection": "在家人面前把難關說得可以承受，不是隱瞞，是不讓恐懼比事情本身更大。前提是你真的在處理它。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mua-you-are-good",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "李知安",
+      "speakerRole": "character",
+      "adaptedQuote": "你是個好人。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "被好好看待一次",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "《我的大叔》",
+      "scene": "一個從沒被溫柔對待過的人，第一次認真地對別人說出這句話。",
+      "reflection": "被肯定過的人才有力氣撐下去。這件事在家裡幾乎不用成本，卻常常是最缺的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mua-know-me",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "朴東勳",
+      "speakerRole": "character",
+      "adaptedQuote": "我的人生是什麼樣子沒有人知道，你又怎麼會知道？",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "別人的日子",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality"
+      ],
+      "source": "《我的大叔》",
+      "scene": "被隨口評價的東勳，難得地把話擋了回去。",
+      "reflection": "外人看到的永遠是結果那一面。別人的財務、婚姻、選擇，都不適合拿來當自己的標準。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "nige-contract",
+      "type": "drama",
+      "work": "月薪嬌妻",
+      "workSlug": "nigehaji",
+      "series": null,
+      "year": 2016,
+      "speaker": "森山實栗",
+      "speakerRole": "character",
+      "adaptedQuote": "家務，是一份正經的勞動。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "看見無償的付出",
+      "tags": [
+        "職場與專業",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "family"
+      ],
+      "source": "《逃避雖可恥但有用》",
+      "scene": "實栗把家事簽成一份有薪合約。這不是把感情商品化，而是先讓那份看不見的工作被算進來。",
+      "reflection": "家裡有人少賺、有人多做，帳面上都看不出來。把它明確算進家庭的收支，關係反而更穩。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "nige-shameful-but-useful",
+      "type": "drama",
+      "work": "月薪嬌妻",
+      "workSlug": "nigehaji",
+      "series": null,
+      "year": 2016,
+      "speaker": "津崎平匡",
+      "speakerRole": "character",
+      "adaptedQuote": "逃避雖然可恥，但很有用。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "撤退也是一種策略",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "《逃避雖可恥但有用》",
+      "scene": "劇名本身出自匈牙利諺語：打不贏的仗，換個戰場才是聰明的做法。",
+      "reflection": "硬撐在錯的位置上不叫堅強。換工作、賣掉負擔太重的東西、縮小規模，都是為了把力氣留給值得的仗。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kd-ourblues-storm",
@@ -412,6 +1230,66 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "ob-everyone-lead",
+      "type": "drama",
+      "work": "我們的藍調時光",
+      "workSlug": "our-blues",
+      "series": null,
+      "year": 2022,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "我們每一個人，都是自己人生的主角。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "各自的道路",
+      "tags": [
+        "自我認同",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "identity",
+        "present"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "劇集把鏡頭輪流交給市場裡的每一個人——沒有配角，只有還沒被說出來的故事。",
+      "reflection": "不用拿別人的進度表衡量自己。你這條線的重點，別人不一定看得懂，但那是你的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ob-live-well",
+      "type": "drama",
+      "work": "我們的藍調時光",
+      "workSlug": "our-blues",
+      "series": null,
+      "year": 2022,
+      "speaker": "李東錫",
+      "speakerRole": "character",
+      "adaptedQuote": "就這樣過下去啊。大家不都是這樣過的。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "平凡的韌性",
+      "tags": [
+        "活在當下",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "reality"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "沒有翻身的劇情，只有一天一天把日子過完的人。",
+      "reflection": "多數人的財務不是靠一次翻身，是靠很多年不出大錯。這種無聊的穩定，其實很難。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-rebornrich-time",
       "type": "drama",
       "work": "財閥家的小兒子",
@@ -442,6 +1320,66 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "rs-money-is-time",
+      "type": "drama",
+      "work": "財閥家的小兒子",
+      "workSlug": "reborn-rich",
+      "series": null,
+      "year": 2022,
+      "speaker": "陳道俊",
+      "speakerRole": "character",
+      "adaptedQuote": "錢，買的是時間。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "金錢與時間觀",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "重生後的道俊比誰都清楚：資本真正的用途不是擁有東西，是換到選擇的餘裕。",
+      "reflection": "存錢的意義不是數字變大，是有一天可以不用為了錢做不想做的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "rs-know-the-end",
+      "type": "drama",
+      "work": "財閥家的小兒子",
+      "workSlug": "reborn-rich",
+      "series": null,
+      "year": 2022,
+      "speaker": "陳道俊",
+      "speakerRole": "character",
+      "adaptedQuote": "知道結果，代表你可以選擇。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "資訊與決策",
+      "tags": [
+        "選擇與代價",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "choice",
+        "restart"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "他的優勢不是能力，是知道每一步會走到哪裡。",
+      "reflection": "現實裡沒有重生，但把自己的收支與長期預測算清楚，就是最接近「知道結果」的做法。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-reply1988-mother",
       "type": "drama",
       "work": "請回答1988",
@@ -468,6 +1406,66 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "r88-family-hurt",
+      "type": "drama",
+      "work": "請回答1988",
+      "workSlug": "reply-1988",
+      "series": null,
+      "year": 2015,
+      "speaker": "成德善的爸爸",
+      "speakerRole": "character",
+      "adaptedQuote": "爸爸也是第一次當爸爸啊。",
+      "originalQuote": "아빠도 아빠가 처음이니까.",
+      "originalLang": "ko",
+      "theme": "父母也在學",
+      "tags": [
+        "家人",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "love"
+      ],
+      "source": "《請回答1988》",
+      "scene": "被女兒抱怨偏心之後，父親在巷口遞出蛋糕，說了這句幾乎讓所有觀眾破防的話。",
+      "reflection": "父母不是天生就會，就像我們現在也是第一次當爸媽。允許自己犯錯，也允許上一代犯過錯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "r88-time-passes",
+      "type": "drama",
+      "work": "請回答1988",
+      "workSlug": "reply-1988",
+      "series": null,
+      "year": 2015,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "時間就這樣流過去，那段日子再也不會回來了。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "當下的價值",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "present"
+      ],
+      "source": "《請回答1988》",
+      "scene": "整部劇的基調——那些以為會一直在的鄰居、巷子、晚餐，某一天就都不在了。",
+      "reflection": "會後悔的通常不是花掉的錢，是沒有一起吃的那幾頓飯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kd-signal-hope",
@@ -500,6 +1498,38 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "sig-not-too-late",
+      "type": "drama",
+      "work": "Signal 信號",
+      "workSlug": "signal",
+      "series": null,
+      "year": 2016,
+      "speaker": "朴海英",
+      "speakerRole": "character",
+      "adaptedQuote": "請不要放棄。現在還來得及。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "還來得及",
+      "tags": [
+        "希望",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "hope",
+        "courage",
+        "restart"
+      ],
+      "source": "《Signal 信號》",
+      "scene": "跨越時空的無線電裡，這句話反覆出現——過去改得了，現在當然也改得了。",
+      "reflection": "任何時候開始整理財務都不算晚。晚開始的代價是要多走幾步，不是走不到。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-startup-voyage",
       "type": "drama",
       "work": "Start-Up：我的新創時代",
@@ -528,6 +1558,132 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "su-failure",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "韓志平",
+      "speakerRole": "character",
+      "adaptedQuote": "失敗不是成功的反義詞，放棄才是。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "挫折與成長",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "在一連串挫敗之後，前輩給出的不是安慰，是重新定義。",
+      "reflection": "把「失敗」重新定義成資料，而不是判決，才有辦法繼續下一輪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "su-sandbox",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "南道山",
+      "speakerRole": "character",
+      "adaptedQuote": "我們是從一片沙地開始的。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "從零開始",
+      "tags": [
+        "夢想與初心",
+        "重新開始",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "dream",
+        "restart",
+        "friendship"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "沒有資源、沒有背景，只有一群人和一個想法。",
+      "reflection": "起點低不是問題，問題是有沒有在累積。每個月多存一點，都是在把沙地變成地基。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "fs-cant-save-all",
+      "type": "drama",
+      "work": "火神的眼淚",
+      "workSlug": "tears-on-fire",
+      "series": null,
+      "year": 2021,
+      "speaker": "邱漢成",
+      "speakerRole": "character",
+      "adaptedQuote": "我們不是神，我們只是消防員。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "承認極限",
+      "tags": [
+        "職場與專業",
+        "放下與告別",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "work",
+        "letting-go",
+        "resilience"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "面對救不回來的人，隊員的自責幾乎壓垮自己。這句話不是推卸，是提醒自己不要被無限責任綁死。",
+      "reflection": "扛太多不屬於自己的責任，最後會連該扛的都扛不動。先劃清楚範圍，才走得久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "fs-go-home",
+      "type": "drama",
+      "work": "火神的眼淚",
+      "workSlug": "tears-on-fire",
+      "series": null,
+      "year": 2021,
+      "speaker": "張志遠",
+      "speakerRole": "character",
+      "adaptedQuote": "每一次出勤，都要記得回家。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "守住自己",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "family"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "在最危險的職場裡，最基本的期待就是所有人都活著回來。",
+      "reflection": "拚事業的前提是人還在。體檢、保險、休息，這些看起來沒有報酬的支出，其實報酬率最高。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kd-theglory-patience",
@@ -560,6 +1716,364 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "gg-i-am-here",
+      "type": "drama",
+      "work": "黑暗榮耀",
+      "workSlug": "the-glory",
+      "series": null,
+      "year": 2022,
+      "speaker": "文同珢",
+      "speakerRole": "character",
+      "adaptedQuote": "我今天也沒有輸。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "撐住不等於贏",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "十幾年的準備裡，每一天她能做的只有一件事：不要垮掉。",
+      "reflection": "長期抗戰的日子，標準要從「有沒有進展」改成「有沒有守住」。守住才有下一輪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gg-apology",
+      "type": "drama",
+      "work": "黑暗榮耀",
+      "workSlug": "the-glory",
+      "series": null,
+      "year": 2022,
+      "speaker": "文同珢",
+      "speakerRole": "character",
+      "adaptedQuote": "道歉，是加害者要做的事。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "不替別人扛",
+      "tags": [
+        "人性與現實",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "reality",
+        "letting-go"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "被要求原諒、被要求放下的，永遠是受害的那一方。",
+      "reflection": "有些責任本來就不是你的。分清楚哪些該扛、哪些不該，力氣才用在對的地方。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-be-yourself",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲",
+      "speakerRole": "character",
+      "adaptedQuote": "我不是那個最好的人，但我是那個最喜歡自己的人。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "接納自我",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "四十歲、沒房沒老公沒小孩的陳嘉玲，決定不再照著別人的進度表活。",
+      "reflection": "人生的 KPI 如果全是別人給的，再怎麼達標都不會踏實。先確定哪些是自己真的想要的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-back-home",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲",
+      "speakerRole": "character",
+      "adaptedQuote": "回家不是認輸，是我終於知道我要什麼。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "restart",
+        "identity",
+        "choice"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "從台北退回台南老家，看起來像失敗，其實是把選擇權拿回自己手上。",
+      "reflection": "縮小規模不等於退步。降低固定支出、換一個撐得住的節奏，常常是為了走更久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-parents-aging",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲",
+      "speakerRole": "character",
+      "adaptedQuote": "我們總以為爸媽會一直在原地等我們。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "時間與親情",
+      "tags": [
+        "家人",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "family",
+        "present"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "忙著在台北衝的那些年，家裡的人也在老。",
+      "reflection": "陪伴是唯一沒辦法補的支出。行事曆上如果連一個回家的日子都排不出來，那份忙就要重新檢查。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-good-enough",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲的阿嬤",
+      "speakerRole": "character",
+      "adaptedQuote": "人生就是這樣，沒有那麼多如果。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "present"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "阿嬤這輩子沒有為自己活過幾天，臨老才第一次替自己做決定。",
+      "reflection": "在「當初如果」上花的力氣，全部都是沉沒成本。省下來放到下個月，效果好得多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tw-evil-distance",
+      "type": "drama",
+      "work": "我們與惡的距離",
+      "workSlug": "the-world-between-us",
+      "series": null,
+      "year": 2019,
+      "speaker": "王赦",
+      "speakerRole": "character",
+      "adaptedQuote": "到底什麼是好人，什麼是壞人，你有標準答案嗎？",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "理解與立場",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《我們與惡的距離》",
+      "scene": "辯護律師王赦被全社會唾罵，他堅持的不是替誰脫罪，而是要弄清楚事情為什麼會走到那一步。",
+      "reflection": "急著把人分成好壞很省力，但省下來的那一步，通常正是真正要解決的問題。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tw-family-not-choose",
+      "type": "drama",
+      "work": "我們與惡的距離",
+      "workSlug": "the-world-between-us",
+      "series": null,
+      "year": 2019,
+      "speaker": "李大芝",
+      "speakerRole": "character",
+      "adaptedQuote": "我們家沒有一個人是壞人，可是為什麼會這樣？",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "無法選擇的處境",
+      "tags": [
+        "家人",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "family",
+        "reality"
+      ],
+      "source": "《我們與惡的距離》",
+      "scene": "加害者的妹妹被迫改名、搬家、放棄人生，只因為她姓什麼。",
+      "reflection": "有些困境不是誰做錯了才發生。與其追究誰該負責，不如先問現在能為身邊的人做什麼。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tw-no-quick-answer",
+      "type": "drama",
+      "work": "我們與惡的距離",
+      "workSlug": "the-world-between-us",
+      "series": null,
+      "year": 2019,
+      "speaker": "宋喬安",
+      "speakerRole": "character",
+      "adaptedQuote": "全天下沒有一個爸爸媽媽，要花二十年，去養一個殺人犯。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "人性",
+      "tags": [
+        "家人",
+        "人性與現實",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "reality",
+        "love"
+      ],
+      "source": "《我們與惡的距離》",
+      "scene": "失去兒子的母親，在最深的恨意裡說出了對另一位母親的理解。",
+      "reflection": "承認對方也是受害者，不會削弱自己的痛。能同時裝下兩種真實，是很難但很重要的能力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tjz-want-more",
+      "type": "drama",
+      "work": "東京女子圖鑑",
+      "workSlug": "tokyo-joshi-zukan",
+      "series": null,
+      "year": 2016,
+      "speaker": "齋藤綾",
+      "speakerRole": "character",
+      "adaptedQuote": "一旦得到了，就又會想要下一個。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "慾望的跑步機",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《東京女子圖鑑》",
+      "scene": "從秋田到東京，綾一路換工作、換住處、換交往對象，每一次得到之後，標準就又往上調一格。",
+      "reflection": "收入變高不等於比較安心，因為「想要的」通常漲得比收入快。想清楚哪裡是夠了，才停得下來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tjz-envy-list",
+      "type": "drama",
+      "work": "東京女子圖鑑",
+      "workSlug": "tokyo-joshi-zukan",
+      "series": null,
+      "year": 2016,
+      "speaker": "齋藤綾",
+      "speakerRole": "character",
+      "adaptedQuote": "讓人羨慕的人生，不見得就是幸福的人生。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "為誰而活",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality"
+      ],
+      "source": "《東京女子圖鑑》",
+      "scene": "綾把每一個階段活成別人眼中的樣板，回頭才發現這份清單不是自己列的。",
+      "reflection": "做財務規劃前先確認：這個目標是你要的，還是你以為別人會覺得好的？兩者的花費差很多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tjz-choose-and-lose",
+      "type": "drama",
+      "work": "東京女子圖鑑",
+      "workSlug": "tokyo-joshi-zukan",
+      "series": null,
+      "year": 2016,
+      "speaker": "齋藤綾",
+      "speakerRole": "character",
+      "adaptedQuote": "所謂選擇了某樣東西，就是放棄了另一樣。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "選擇與後果",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "《東京女子圖鑑》",
+      "scene": "職涯、婚姻、住的城市——每一次前進，都同時關上另一扇門。",
+      "reflection": "把「都想要」的期待放下，決定才做得下去。承認代價，反而比較不會後悔。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-2521-effort",
       "type": "drama",
       "work": "二十五，二十一",
@@ -590,6 +2104,68 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "ts-time-cannot",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "羅希度",
+      "speakerRole": "character",
+      "adaptedQuote": "時間不會把我們帶回那個時候。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "遺憾",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "present"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "整部劇最終的體悟：最好的那段時光，當時並不知道那是最好的。",
+      "reflection": "現在覺得平凡的日子，就是以後會懷念的那一段。這是花錢也買不回來的東西。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ts-cheer-me",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "白易辰",
+      "speakerRole": "character",
+      "adaptedQuote": "只要你替我加油，我什麼都做得到。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "陪伴與信任",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "resilience"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "兩個人在各自最狼狽的時期，成為對方唯一的觀眾。",
+      "reflection": "家人的支持不會直接解決問題，但它決定你有沒有力氣去解決。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-vincenzo-bottomline",
       "type": "drama",
       "work": "黑道律師文森佐",
@@ -618,6 +2194,68 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "vc-protect",
+      "type": "drama",
+      "work": "黑道律師文森佐",
+      "workSlug": "vincenzo",
+      "series": null,
+      "year": 2021,
+      "speaker": "洪車英",
+      "speakerRole": "character",
+      "adaptedQuote": "正義不是贏，而是撐住。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "撐住",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "courage",
+        "reality"
+      ],
+      "source": "《黑道律師文森佐》",
+      "scene": "面對資源碾壓的財團，能做的第一件事是不要先倒下。",
+      "reflection": "跟大到不對等的對手周旋，勝負常常取決於誰先撐不住。所以現金流比氣勢重要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gz-dream-cost",
+      "type": "drama",
+      "work": "做工的人",
+      "workSlug": "workers",
+      "series": null,
+      "year": 2020,
+      "speaker": "阿祈",
+      "speakerRole": "character",
+      "adaptedQuote": "我們這種人，作夢也要挑時間。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "現實與夢想",
+      "tags": [
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "dream",
+        "reality"
+      ],
+      "source": "《做工的人》",
+      "scene": "工地師傅們的發財夢一個接一個，笑鬧背後是清楚知道自己沒有失敗的餘裕。",
+      "reflection": "沒有安全水位的時候，任何機會都變成賭。先把緩衝墊起來，才有資格談冒險。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     }
   ]
 }

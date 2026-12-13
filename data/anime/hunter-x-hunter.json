@@ -235,6 +235,81 @@
         "https://forum.gamer.com.tw/C.php?bsn=1272&snA=10821"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hxh-killua-friend",
+      "speaker": "奇犽・揍敵客",
+      "adaptedQuote": "我是小傑的朋友。",
+      "originalQuote": "",
+      "theme": "自己選的身分",
+      "tags": [
+        "友情與信任",
+        "自我認同"
+      ],
+      "source": "貪婪之島篇",
+      "scene": "被家族當成殺手養大的奇犽，第一次替自己定義了身分。",
+      "reflection": "別人給的標籤不會自動消失，但你可以再給自己一個，然後照著它活。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hxh-kurapika-anger",
+      "speaker": "庫拉皮卡",
+      "adaptedQuote": "我不會忘記，沉睡在我心中的那一天的火。",
+      "originalQuote": "",
+      "theme": "憤怒的代價",
+      "tags": [
+        "選擇與代價",
+        "放下與告別"
+      ],
+      "source": "幻影旅團篇",
+      "scene": "復仇讓庫拉皮卡走得比誰都遠，也讓他失去得比誰都多。",
+      "reflection": "憤怒是很強的燃料，但它會把引擎燒壞。用它啟動，別用它續航。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "hxh-netero-limit",
+      "speaker": "尼特羅會長",
+      "adaptedQuote": "懷著感謝的一記正拳。",
+      "originalQuote": "感謝の正拳突き。",
+      "theme": "重複的力量",
+      "tags": [
+        "努力與成長"
+      ],
+      "source": "螞蟻篇",
+      "scene": "會長每天磕一萬次頭、揮一萬次拳，四年下來練成別人一輩子追不上的東西。",
+      "reflection": "複利就是這件事的財務版本。無聊的重複，四年後會變成別人追不上的差距。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hxh-hisoka-ripe",
+      "speaker": "西索",
+      "adaptedQuote": "等它成熟，也是樂趣的一部分。",
+      "originalQuote": "",
+      "theme": "耐心",
+      "tags": [
+        "人性與現實",
+        "活在當下"
+      ],
+      "source": "獵人考試篇",
+      "scene": "西索從不摘還沒熟的果實——他等得起。",
+      "reflection": "好機會不會天天有。在等的期間把自己準備好，比急著出手划算。"
     }
   ]
 }

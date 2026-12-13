@@ -1,0 +1,35 @@
+{
+  "work": {
+    "slug": "nausicaa",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "風之谷",
+    "aliases": [
+      "風の谷のナウシカ",
+      "Nausicaä of the Valley of the Wind"
+    ],
+    "year": 1984,
+    "series": "吉卜力工作室"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gh-nausicaa-live",
+      "speaker": "娜烏西卡",
+      "adaptedQuote": "得活下去。",
+      "originalQuote": "生きねば。",
+      "theme": "先活下來",
+      "tags": [
+        "希望",
+        "面對挫折"
+      ],
+      "source": "《風之谷》",
+      "scene": "在幾乎沒有希望的世界裡，這兩個字就是全部的答案。",
+      "reflection": "任何長期計畫的第一條都是：先活著、先撐住。其他都排在後面。"
+    }
+  ]
+}

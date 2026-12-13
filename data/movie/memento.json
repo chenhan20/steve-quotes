@@ -1,0 +1,52 @@
+{
+  "work": {
+    "slug": "memento",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "記憶拼圖",
+    "aliases": [
+      "Memento"
+    ],
+    "year": 2000,
+    "series": "克里斯多福・諾蘭"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "memento-facts",
+      "speaker": "藍納・薛比",
+      "adaptedQuote": "記憶會改變一個房間的形狀，改變一台車的顏色。記憶會扭曲——它只是一種詮釋。",
+      "originalQuote": "Memory can change the shape of a room. It can change the color of a car. Memories can be distorted. They're just an interpretation.",
+      "theme": "別只信自己的印象",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "電影《記憶拼圖》",
+      "scene": "無法形成新記憶的男人，只能相信自己寫下來的紀錄。",
+      "reflection": "「我覺得這個月沒花很多」是印象，不是事實。記帳的意義就在這裡。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "memento-lie",
+      "speaker": "藍納・薛比",
+      "adaptedQuote": "我必須相信，在我的腦袋之外還有一個世界。",
+      "originalQuote": "I have to believe in a world outside my own mind.",
+      "theme": "面對現實",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "source": "電影《記憶拼圖》",
+      "scene": "他最後承認：自己一直在挑選要相信哪個版本的真相。",
+      "reflection": "看數字最怕的是只挑對自己有利的那幾個。攤開全部再判斷。"
+    }
+  ]
+}

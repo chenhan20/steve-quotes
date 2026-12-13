@@ -1,0 +1,90 @@
+{
+  "work": {
+    "slug": "the-making-of-an-ordinary-woman",
+    "type": "drama",
+    "originalLang": "zh",
+    "title": "俗女養成記",
+    "aliases": [
+      "The Making of an Ordinary Woman"
+    ],
+    "year": 2019
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "sn-be-yourself",
+      "speaker": "陳嘉玲",
+      "adaptedQuote": "我不是那個最好的人，但我是那個最喜歡自己的人。",
+      "originalQuote": "",
+      "theme": "接納自我",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "四十歲、沒房沒老公沒小孩的陳嘉玲，決定不再照著別人的進度表活。",
+      "reflection": "人生的 KPI 如果全是別人給的，再怎麼達標都不會踏實。先確定哪些是自己真的想要的。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "sn-back-home",
+      "speaker": "陳嘉玲",
+      "adaptedQuote": "回家不是認輸，是我終於知道我要什麼。",
+      "originalQuote": "",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "自我認同",
+        "選擇與代價"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "從台北退回台南老家，看起來像失敗，其實是把選擇權拿回自己手上。",
+      "reflection": "縮小規模不等於退步。降低固定支出、換一個撐得住的節奏，常常是為了走更久。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "sn-parents-aging",
+      "speaker": "陳嘉玲",
+      "adaptedQuote": "我們總以為爸媽會一直在原地等我們。",
+      "originalQuote": "",
+      "theme": "時間與親情",
+      "tags": [
+        "家人",
+        "活在當下"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "忙著在台北衝的那些年，家裡的人也在老。",
+      "reflection": "陪伴是唯一沒辦法補的支出。行事曆上如果連一個回家的日子都排不出來，那份忙就要重新檢查。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "sn-good-enough",
+      "speaker": "陳嘉玲的阿嬤",
+      "adaptedQuote": "人生就是這樣，沒有那麼多如果。",
+      "originalQuote": "",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "阿嬤這輩子沒有為自己活過幾天，臨老才第一次替自己做決定。",
+      "reflection": "在「當初如果」上花的力氣，全部都是沉沒成本。省下來放到下個月，效果好得多。"
+    }
+  ]
+}

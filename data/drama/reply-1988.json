@@ -24,6 +24,44 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "r88-family-hurt",
+      "speaker": "成德善的爸爸",
+      "adaptedQuote": "爸爸也是第一次當爸爸啊。",
+      "originalQuote": "아빠도 아빠가 처음이니까.",
+      "theme": "父母也在學",
+      "tags": [
+        "家人",
+        "愛與陪伴"
+      ],
+      "source": "《請回答1988》",
+      "scene": "被女兒抱怨偏心之後，父親在巷口遞出蛋糕，說了這句幾乎讓所有觀眾破防的話。",
+      "reflection": "父母不是天生就會，就像我們現在也是第一次當爸媽。允許自己犯錯，也允許上一代犯過錯。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "r88-time-passes",
+      "speaker": "旁白",
+      "adaptedQuote": "時間就這樣流過去，那段日子再也不會回來了。",
+      "originalQuote": "",
+      "theme": "當下的價值",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "source": "《請回答1988》",
+      "scene": "整部劇的基調——那些以為會一直在的鄰居、巷子、晚餐，某一天就都不在了。",
+      "reflection": "會後悔的通常不是花掉的錢，是沒有一起吃的那幾頓飯。"
     }
   ]
 }

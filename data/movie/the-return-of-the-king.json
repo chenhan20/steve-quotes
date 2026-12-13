@@ -1,0 +1,53 @@
+{
+  "work": {
+    "slug": "the-return-of-the-king",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "魔戒三部曲：王者再臨",
+    "aliases": [
+      "The Lord of the Rings: The Return of the King"
+    ],
+    "year": 2003,
+    "series": "魔戒三部曲"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "lotr-carry-you",
+      "speaker": "山姆",
+      "adaptedQuote": "我沒辦法替你背它，但我可以背你！",
+      "originalQuote": "I can't carry it for you, but I can carry you!",
+      "theme": "陪伴的形狀",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "source": "電影《魔戒：王者再臨》",
+      "scene": "在末日火山的斜坡上，山姆把佛羅多扛了起來。",
+      "reflection": "有些擔子沒辦法替人扛，但可以扛住那個人。這通常就夠了。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "lotr-not-end",
+      "speaker": "甘道夫",
+      "adaptedQuote": "結束？不，旅程不會在這裡結束。死亡只是另一條路。",
+      "originalQuote": "End? No, the journey doesn't end here. Death is just another path.",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "source": "電影《魔戒：王者再臨》",
+      "scene": "在最絕望的城牆上，甘道夫對害怕的皮聘說了這段話。",
+      "reflection": "每個階段結束都會有下一段。房貸繳完、孩子長大、退休——都不是終點是換場。"
+    }
+  ]
+}

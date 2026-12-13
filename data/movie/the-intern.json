@@ -1,0 +1,71 @@
+{
+  "work": {
+    "slug": "the-intern",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "高年級實習生",
+    "aliases": [
+      "The Intern"
+    ],
+    "year": 2015
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "intern-handkerchief",
+      "speaker": "班・惠塔克",
+      "adaptedQuote": "帶手帕的理由，是為了借給別人。",
+      "originalQuote": "The reason for carrying a handkerchief is to lend it.",
+      "theme": "為別人準備",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "老派紳士的小習慣，準備的從來不是給自己用的。",
+      "reflection": "緊急預備金也是這個道理——多準備的那一份，是為了有人需要的時候拿得出來。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "intern-musicians",
+      "speaker": "班・惠塔克",
+      "adaptedQuote": "音樂家不會退休。他們是在心裡沒有音樂了才停下來。",
+      "originalQuote": "Musicians don't retire. They stop when there's no more music in them.",
+      "theme": "工作的意義",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "班解釋自己為什麼在退休之後又跑回職場。",
+      "reflection": "財務自由的重點不是不工作，是可以選擇做什麼。把目標訂在選擇權上。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "intern-jeans",
+      "speaker": "班・惠塔克",
+      "adaptedQuote": "我只知道我的人生破了一個洞，我得把它補起來。而且要快。",
+      "originalQuote": "I just know there's a hole in my life and I need to fill it. Soon.",
+      "theme": "退休之後",
+      "tags": [
+        "重新開始",
+        "自我認同"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "退休、喪偶、環遊世界都做完之後，班發現自己還是空的。",
+      "reflection": "財務自由之後要做什麼，比怎麼達成更難回答。愈早想，落地愈順。"
+    }
+  ]
+}

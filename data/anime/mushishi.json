@@ -1,0 +1,53 @@
+{
+  "work": {
+    "slug": "mushishi",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "蟲師",
+    "aliases": [
+      "蟲師",
+      "Mushishi"
+    ],
+    "year": 2005
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mushishi-just-are",
+      "speaker": "銀古",
+      "adaptedQuote": "它們只是，如其所是地存在著而已。",
+      "originalQuote": "",
+      "theme": "接受無法控制的事",
+      "tags": [
+        "人性與現實",
+        "放下與告別"
+      ],
+      "source": "劇中",
+      "scene": "蟲不是善也不是惡，它們只是存在。銀古的工作不是消滅，是共處。",
+      "reflection": "有些事沒有對錯也沒有兇手——景氣、疾病、意外。與其對抗，不如先安排怎麼共存。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mushishi-flow",
+      "speaker": "銀古",
+      "adaptedQuote": "活著的東西，都在那條流裡面。",
+      "originalQuote": "",
+      "theme": "順應與駕馭",
+      "tags": [
+        "活在當下",
+        "人性與現實"
+      ],
+      "source": "劇中",
+      "scene": "銀古走遍各地，看到的都是同一件事：一切都在動，停不住。",
+      "reflection": "市場、收入、健康都會變動。與其求不變，不如把緩衝做厚一點。"
+    }
+  ]
+}

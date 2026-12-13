@@ -1,0 +1,71 @@
+{
+  "work": {
+    "slug": "the-world-between-us",
+    "type": "drama",
+    "originalLang": "zh",
+    "title": "我們與惡的距離",
+    "aliases": [
+      "The World Between Us"
+    ],
+    "year": 2019
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "tw-evil-distance",
+      "speaker": "王赦",
+      "adaptedQuote": "到底什麼是好人，什麼是壞人，你有標準答案嗎？",
+      "originalQuote": "",
+      "theme": "理解與立場",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "《我們與惡的距離》",
+      "scene": "辯護律師王赦被全社會唾罵，他堅持的不是替誰脫罪，而是要弄清楚事情為什麼會走到那一步。",
+      "reflection": "急著把人分成好壞很省力，但省下來的那一步，通常正是真正要解決的問題。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "tw-family-not-choose",
+      "speaker": "李大芝",
+      "adaptedQuote": "我們家沒有一個人是壞人，可是為什麼會這樣？",
+      "originalQuote": "",
+      "theme": "無法選擇的處境",
+      "tags": [
+        "家人",
+        "人性與現實"
+      ],
+      "source": "《我們與惡的距離》",
+      "scene": "加害者的妹妹被迫改名、搬家、放棄人生，只因為她姓什麼。",
+      "reflection": "有些困境不是誰做錯了才發生。與其追究誰該負責，不如先問現在能為身邊的人做什麼。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "tw-no-quick-answer",
+      "speaker": "宋喬安",
+      "adaptedQuote": "全天下沒有一個爸爸媽媽，要花二十年，去養一個殺人犯。",
+      "originalQuote": "",
+      "theme": "人性",
+      "tags": [
+        "家人",
+        "人性與現實",
+        "愛與陪伴"
+      ],
+      "source": "《我們與惡的距離》",
+      "scene": "失去兒子的母親，在最深的恨意裡說出了對另一位母親的理解。",
+      "reflection": "承認對方也是受害者，不會削弱自己的痛。能同時裝下兩種真實，是很難但很重要的能力。"
+    }
+  ]
+}

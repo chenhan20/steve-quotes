@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "活在當下",
   "slug": "present",
-  "count": 30,
+  "count": 44,
   "quotes": [
     {
       "id": "demon-slayer-time-does-not-wait",
@@ -176,6 +176,96 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "hxh-hisoka-ripe",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "西索",
+      "speakerRole": "character",
+      "adaptedQuote": "等它成熟，也是樂趣的一部分。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "耐心",
+      "tags": [
+        "人性與現實",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "reality",
+        "present"
+      ],
+      "source": "獵人考試篇",
+      "scene": "西索從不摘還沒熟的果實——他等得起。",
+      "reflection": "好機會不會天天有。在等的期間把自己準備好，比急著出手划算。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gh-kiki-slump",
+      "type": "anime",
+      "work": "魔女宅急便",
+      "workSlug": "kikis-delivery-service",
+      "series": "吉卜力工作室",
+      "year": 1989,
+      "speaker": "娥蘇拉",
+      "speakerRole": "character",
+      "adaptedQuote": "就停下來不畫。去散步、去睡午覺，什麼都不做。",
+      "originalQuote": "描くのをやめる。散歩したり、昼寝したり、何もしない。",
+      "originalLang": "ja",
+      "theme": "低潮的解法",
+      "tags": [
+        "面對挫折",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "present"
+      ],
+      "source": "《魔女宅急便》",
+      "scene": "琪琪失去了飛行的能力，畫家朋友給的建議不是更努力，是先停下來。",
+      "reflection": "撞牆的時候加倍努力通常沒用。休息不是放棄，是把狀態換回來的必要成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mushishi-flow",
+      "type": "anime",
+      "work": "蟲師",
+      "workSlug": "mushishi",
+      "series": null,
+      "year": 2005,
+      "speaker": "銀古",
+      "speakerRole": "character",
+      "adaptedQuote": "活著的東西，都在那條流裡面。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "順應與駕馭",
+      "tags": [
+        "活在當下",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "reality"
+      ],
+      "source": "劇中",
+      "scene": "銀古走遍各地，看到的都是同一件事：一切都在動，停不住。",
+      "reflection": "市場、收入、健康都會變動。與其求不變，不如把緩衝做厚一點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "mt-s2e15-home-table",
       "type": "anime",
       "work": "無職轉生～到了異世界就拿出真本事～",
@@ -304,6 +394,36 @@
         "https://slamdunk-movie.jp/"
       ],
       "addedAt": "2026-08-13"
+    },
+    {
+      "id": "sn-your-name-thread",
+      "type": "anime",
+      "work": "你的名字。",
+      "workSlug": "your-name",
+      "series": "新海誠",
+      "year": 2016,
+      "speaker": "宮水一葉",
+      "speakerRole": "character",
+      "adaptedQuote": "所謂的結——那是繩結，是時間，也是人與人之間的連結。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "連結",
+      "tags": [
+        "愛與陪伴",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "love",
+        "present"
+      ],
+      "source": "《你的名字》",
+      "scene": "外婆一邊編繩一邊解釋：所有的東西都會纏、會斷、會再接起來。",
+      "reflection": "關係跟財務都不是一次做好就結束。斷了再接、亂了再理，本來就是常態。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "about-time-live-every-day-again",
@@ -599,6 +719,96 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "bl-joy",
+      "type": "movie",
+      "work": "一路玩到掛",
+      "workSlug": "the-bucket-list",
+      "series": null,
+      "year": 2007,
+      "speaker": "卡特・錢伯斯",
+      "speakerRole": "character",
+      "adaptedQuote": "你在人生裡找到快樂了嗎？你的人生有帶給別人快樂嗎？",
+      "originalQuote": "Have you found joy in your life? Has your life brought joy to others?",
+      "originalLang": "en",
+      "theme": "生命的價值",
+      "tags": [
+        "活在當下",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "present",
+        "love"
+      ],
+      "source": "電影《一路玩到掛》",
+      "scene": "古埃及人在死後被問的兩個問題，成了兩個老人的清單。",
+      "reflection": "財務規劃到最後要回答的也是這兩題。數字達標但兩題都答不出來，就要重新看一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bl-list",
+      "type": "movie",
+      "work": "一路玩到掛",
+      "workSlug": "the-bucket-list",
+      "series": null,
+      "year": 2007,
+      "speaker": "愛德華・柯爾",
+      "speakerRole": "character",
+      "adaptedQuote": "我們活著，我們死去，公車的輪子就這樣一直轉。",
+      "originalQuote": "We live, we die, and the wheels on the bus go round and round.",
+      "originalLang": "en",
+      "theme": "接受有限",
+      "tags": [
+        "活在當下",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "reality"
+      ],
+      "source": "電影《一路玩到掛》",
+      "scene": "面對診斷結果，愛德華用玩笑話講了一件很嚴肅的事。",
+      "reflection": "承認時間有限，才排得出優先順序。無限期的計畫通常等於沒有計畫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-time-given",
+      "type": "movie",
+      "work": "魔戒首部曲：魔戒現身",
+      "workSlug": "the-fellowship-of-the-ring",
+      "series": "魔戒三部曲",
+      "year": 2001,
+      "speaker": "甘道夫",
+      "speakerRole": "character",
+      "adaptedQuote": "我們所能決定的，只有如何運用被給予的時間。",
+      "originalQuote": "All we have to decide is what to do with the time that is given us.",
+      "originalLang": "en",
+      "theme": "時間",
+      "tags": [
+        "活在當下",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "present",
+        "choice"
+      ],
+      "source": "電影《魔戒：魔戒現身》",
+      "scene": "佛羅多說他希望這一切不要發生在他身上，甘道夫給了這個回答。",
+      "reflection": "生在什麼年代、什麼家庭都不能選。能選的只有接下來這幾年怎麼用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "the-odyssey-language-of-gods",
       "type": "movie",
       "work": "奧德賽",
@@ -718,6 +928,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "hp-friends",
+      "type": "drama",
+      "work": "機智醫生生活",
+      "workSlug": "hospital-playlist",
+      "series": null,
+      "year": 2020,
+      "speaker": "蔡頌和",
+      "speakerRole": "character",
+      "adaptedQuote": "我們就這樣，長長久久地一起吃飯吧。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "平凡的幸福",
+      "tags": [
+        "友情與信任",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "present"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "五個人二十年的友情，沒有什麼轟轟烈烈，就是持續一起吃飯。",
+      "reflection": "撐住一個人的通常是重複的小事。固定的一頓飯、固定的一通電話，比偶爾的大禮有效。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-ourblues-storm",
       "type": "drama",
       "work": "我們的藍調時光",
@@ -748,6 +988,66 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "ob-everyone-lead",
+      "type": "drama",
+      "work": "我們的藍調時光",
+      "workSlug": "our-blues",
+      "series": null,
+      "year": 2022,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "我們每一個人，都是自己人生的主角。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "各自的道路",
+      "tags": [
+        "自我認同",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "identity",
+        "present"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "劇集把鏡頭輪流交給市場裡的每一個人——沒有配角，只有還沒被說出來的故事。",
+      "reflection": "不用拿別人的進度表衡量自己。你這條線的重點，別人不一定看得懂，但那是你的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ob-live-well",
+      "type": "drama",
+      "work": "我們的藍調時光",
+      "workSlug": "our-blues",
+      "series": null,
+      "year": 2022,
+      "speaker": "李東錫",
+      "speakerRole": "character",
+      "adaptedQuote": "就這樣過下去啊。大家不都是這樣過的。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "平凡的韌性",
+      "tags": [
+        "活在當下",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "reality"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "沒有翻身的劇情，只有一天一天把日子過完的人。",
+      "reflection": "多數人的財務不是靠一次翻身，是靠很多年不出大錯。這種無聊的穩定，其實很難。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-rebornrich-time",
       "type": "drama",
       "work": "財閥家的小兒子",
@@ -776,6 +1076,126 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "r88-time-passes",
+      "type": "drama",
+      "work": "請回答1988",
+      "workSlug": "reply-1988",
+      "series": null,
+      "year": 2015,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "時間就這樣流過去，那段日子再也不會回來了。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "當下的價值",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "present"
+      ],
+      "source": "《請回答1988》",
+      "scene": "整部劇的基調——那些以為會一直在的鄰居、巷子、晚餐，某一天就都不在了。",
+      "reflection": "會後悔的通常不是花掉的錢，是沒有一起吃的那幾頓飯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-parents-aging",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲",
+      "speakerRole": "character",
+      "adaptedQuote": "我們總以為爸媽會一直在原地等我們。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "時間與親情",
+      "tags": [
+        "家人",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "family",
+        "present"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "忙著在台北衝的那些年，家裡的人也在老。",
+      "reflection": "陪伴是唯一沒辦法補的支出。行事曆上如果連一個回家的日子都排不出來，那份忙就要重新檢查。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-good-enough",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲的阿嬤",
+      "speakerRole": "character",
+      "adaptedQuote": "人生就是這樣，沒有那麼多如果。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "present"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "阿嬤這輩子沒有為自己活過幾天，臨老才第一次替自己做決定。",
+      "reflection": "在「當初如果」上花的力氣，全部都是沉沒成本。省下來放到下個月，效果好得多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ts-time-cannot",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "羅希度",
+      "speakerRole": "character",
+      "adaptedQuote": "時間不會把我們帶回那個時候。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "遺憾",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "present"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "整部劇最終的體悟：最好的那段時光，當時並不知道那是最好的。",
+      "reflection": "現在覺得平凡的日子，就是以後會懷念的那一段。這是花錢也買不回來的東西。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "lin-enjoy-the-process",

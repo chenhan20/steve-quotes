@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "夢想與初心",
   "slug": "dream",
-  "count": 54,
+  "count": 74,
   "quotes": [
     {
       "id": "aot-eren-outside-walls",
@@ -33,6 +33,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "ds-rengoku-heart",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "燃燒你的心。",
+      "originalQuote": "心を燃やせ。",
+      "originalLang": "ja",
+      "theme": "全力以赴",
+      "tags": [
+        "勇氣與恐懼",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "dream"
+      ],
+      "source": "無限列車篇",
+      "scene": "在最後一刻，煉獄留給後輩的只有這四個字。",
+      "reflection": "撐住長期的事需要理由，也需要熱度。理由讓你不走偏，熱度讓你走得動。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frieren-searching-is-the-best-part",
@@ -69,6 +99,66 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "gt-soul",
+      "type": "anime",
+      "work": "銀魂",
+      "workSlug": "gintama",
+      "series": null,
+      "year": 2006,
+      "speaker": "坂田銀時",
+      "speakerRole": "character",
+      "adaptedQuote": "只要有一件事是絕對不彎的，那就夠了。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "劇中",
+      "scene": "在什麼都可以妥協的世界裡，銀時只留下一條線。",
+      "reflection": "不用每件事都堅持。挑一兩件真的不讓步的，其他的可以談。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hq-view-from-the-top",
+      "type": "anime",
+      "work": "排球少年!!",
+      "workSlug": "haikyu",
+      "series": null,
+      "year": 2014,
+      "speaker": "日向翔陽",
+      "speakerRole": "character",
+      "adaptedQuote": "站在球場上的，只有那些抬頭往上看的人。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "先站上去",
+      "tags": [
+        "勇氣與恐懼",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "courage",
+        "dream"
+      ],
+      "source": "第 1 季",
+      "scene": "身高不足的日向被說不可能打排球，他的回答是先站到場上再說。",
+      "reflection": "條件不夠不是不能開始的理由。很多資格是站上去之後才長出來的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kaze-cant-run-unless-you-win",
       "type": "anime",
       "work": "強風吹拂",
@@ -102,6 +192,36 @@
         "https://honcierge.jp/articles/shelf_story/6591"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "nrt-jiraiya-gutsy",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "自來也",
+      "speakerRole": "character",
+      "adaptedQuote": "不放棄——那才是真正的忍道。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "堅持與希望",
+      "tags": [
+        "面對挫折",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "dream"
+      ],
+      "source": "疾風傳",
+      "scene": "自來也一生沒有實現多少目標，卻把這件事教給了兩代人。",
+      "reflection": "做得到的人不一定最聰明，但幾乎都是沒有中途離場的那些。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "op-luffy-freedom-dream",
@@ -158,6 +278,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-brook-promise",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "布魯克",
+      "speakerRole": "character",
+      "adaptedQuote": "我等了五十年。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "承諾與等待",
+      "tags": [
+        "友情與信任",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "dream"
+      ],
+      "source": "恐怖三桅帆船篇",
+      "scene": "為了一個約定，他孤獨地在海上漂了五十年。",
+      "reflection": "長期的承諾不靠熱情維持，靠的是每天都還記得為什麼要做。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "shirobako-i-can-support-yours",
@@ -228,6 +378,36 @@
         "https://musyoku30.net/2023/07/06/shirobako-meigen/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "sb-why-here",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮森葵",
+      "speakerRole": "character",
+      "adaptedQuote": "我到底想成為什麼？",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "問清楚自己",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "第 1 季",
+      "scene": "在最忙的時候，葵反而停下來問了自己這個問題。",
+      "reflection": "忙起來最容易忘記為什麼開始。每年至少停一次，確認方向還對不對。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "the-first-slam-dunk-reason-to-keep-going",
@@ -368,6 +548,36 @@
         "https://renote.net/articles/2707"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kimiuso-see-color",
+      "type": "anime",
+      "work": "四月是你的謊言",
+      "workSlug": "your-lie-in-april",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮園薰",
+      "speakerRole": "character",
+      "adaptedQuote": "為了能一直住在你的心裡，我會拚命地演奏。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "留下什麼",
+      "tags": [
+        "愛與陪伴",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "love",
+        "dream"
+      ],
+      "source": "第 1 季",
+      "scene": "她要的不是被記住的名聲，是在某一個人的生命裡留下痕跡。",
+      "reflection": "人最後留下的不是資產，是別人想起你時的那個畫面。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "batman-begins-symbol-belief",
@@ -676,6 +886,64 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "mb-what-are-you-worth",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "我這輩子只做過一次以錢為考量的決定。我發誓再也不要那樣做第二次。",
+      "originalQuote": "I made one decision in my life based on money. And I swore I would never do it again.",
+      "originalLang": "en",
+      "theme": "錢不是唯一標準",
+      "tags": [
+        "選擇與代價",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "choice",
+        "dream"
+      ],
+      "source": "電影《魔球》",
+      "scene": "當年被高薪說服放棄大學，是比恩一生的遺憾。所以他拒絕了史上最高的球隊經理合約。",
+      "reflection": "把錢當成唯一的決策依據，通常會做出當下最划算、長期最後悔的選擇。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-hard-not-quit",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "怎麼可能不對棒球動感情？",
+      "originalQuote": "How can you not get romantic about baseball?",
+      "originalLang": "en",
+      "theme": "理性與熱情",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "電影《魔球》",
+      "scene": "連勝紀錄達成的那一夜，數據派的比恩也說不出理性的話。",
+      "reflection": "數字要算，但生活不能只剩下算。留一點空間給不划算但你喜歡的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "oppenheimer-scientist",
       "type": "movie",
       "work": "奧本海默",
@@ -864,6 +1132,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "intern-musicians",
+      "type": "movie",
+      "work": "高年級實習生",
+      "workSlug": "the-intern",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・惠塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "音樂家不會退休。他們是在心裡沒有音樂了才停下來。",
+      "originalQuote": "Musicians don't retire. They stop when there's no more music in them.",
+      "originalLang": "en",
+      "theme": "工作的意義",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "班解釋自己為什麼在退休之後又跑回職場。",
+      "reflection": "財務自由的重點不是不工作，是可以選擇做什麼。把目標訂在選擇權上。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "prestige-obsession",
       "type": "movie",
       "work": "頂尖對決",
@@ -920,6 +1218,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "pursuit-protect-dream",
+      "type": "movie",
+      "work": "當幸福來敲門",
+      "workSlug": "the-pursuit-of-happyness",
+      "series": null,
+      "year": 2006,
+      "speaker": "克里斯・賈納",
+      "speakerRole": "character",
+      "adaptedQuote": "永遠不要讓別人告訴你「你做不到」。就算是我也不行。",
+      "originalQuote": "Don't ever let somebody tell you you can't do something. Not even me.",
+      "originalLang": "en",
+      "theme": "守護夢想",
+      "tags": [
+        "夢想與初心",
+        "家人"
+      ],
+      "tagSlugs": [
+        "dream",
+        "family"
+      ],
+      "source": "電影《當幸福來敲門》",
+      "scene": "在最落魄的時候，父親對兒子說出這句話。",
+      "reflection": "身邊的懷疑很難避免，但要留一個人相信你——最好那個人是自己。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "wm-walter-life",
@@ -980,6 +1308,66 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "tsn-attention",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "西恩・帕克",
+      "speakerRole": "character",
+      "adaptedQuote": "一百萬不夠酷。你知道什麼才酷嗎？十億。",
+      "originalQuote": "A million dollars isn't cool. You know what's cool? A billion dollars.",
+      "originalLang": "en",
+      "theme": "被放大的胃口",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "西恩・帕克一句話就改寫了整間公司的目標，也改寫了幾個人的關係。",
+      "reflection": "身邊的人會重設你的標準。挑選要聽誰說話，跟挑選投資標的一樣重要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tsn-focus",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "馬克・祖克柏",
+      "speakerRole": "character",
+      "adaptedQuote": "我在講的，是把整個大學的社交生活，搬到線上。",
+      "originalQuote": "I'm talking about taking the entire social experience of college and putting it online.",
+      "originalLang": "en",
+      "theme": "看見別人沒看見的",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "當所有人還在做交友網站時，馬克描述的是一件規模完全不同的事。",
+      "reflection": "把問題定義得夠大，答案才有空間。定義得太小，做再好也只是小事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "wolf-bullshit-story",
@@ -1075,6 +1463,98 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "dr-why-do-you-live",
+      "type": "drama",
+      "work": "浪漫醫生金師傅",
+      "workSlug": "dr-romantic",
+      "series": null,
+      "year": 2016,
+      "speaker": "金師傅",
+      "speakerRole": "character",
+      "adaptedQuote": "你為什麼活著？",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "問清楚自己",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "他不斷用這個問題逼年輕醫生想清楚——不想清楚，撐不過這一行。",
+      "reflection": "工作到某個階段，撐住你的不是薪水而是理由。理由講不出來的時候，就是該重新盤點的時候。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-do-right",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "能把對的事說成是對的；讓組織的常識，跟社會的常識一致。",
+      "originalQuote": "正しいことを正しいと言えること。組織の常識と世間の常識が一致すること。",
+      "originalLang": "ja",
+      "theme": "堅守底線",
+      "tags": [
+        "職場與專業",
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream",
+        "reality"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "半澤說出自己心中理想的銀行——不是賺最多的那間，而是不用說謊也待得下去的那間。",
+      "reflection": "在一個地方待久了，最怕的是慢慢覺得「本來就是這樣」。偶爾用外面的常識檢查一次自己的判斷。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-not-for-the-bank",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "我不是為了這間銀行工作。工作這種東西，是為了客戶而做的。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "為誰而做",
+      "tags": [
+        "職場與專業",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream"
+      ],
+      "source": "《半澤直樹》第 2 季",
+      "scene": "被要求「以行內立場為優先」時，半澤把順序講清楚：組織是手段，不是目的。",
+      "reflection": "搞清楚自己真正在服務誰，很多兩難就會變簡單。為了讓上面好看而做的事，通常也撐不久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-itaewon-value",
       "type": "drama",
       "work": "梨泰院 Class",
@@ -1103,6 +1583,130 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "itc-15-years",
+      "type": "drama",
+      "work": "梨泰院 Class",
+      "workSlug": "itaewon-class",
+      "series": null,
+      "year": 2020,
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "十五年，說長很長，說短也很短。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "dream",
+        "growth"
+      ],
+      "source": "《梨泰院Class》",
+      "scene": "面對規模懸殊的對手，世路的答案不是奇招，是一份用十五年計算的計畫。",
+      "reflection": "把時間軸拉長，很多現在做不到的事會變成做得到。前提是你真的撐到那時候。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-someone-waiting",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "在這裡面，說不定就有一本會改變某個人一生的書。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "工作的意義",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "希望"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work",
+        "hope"
+      ],
+      "source": "《重版出來》",
+      "scene": "在堆滿退書的倉庫裡，心沒有覺得徒勞，而是想到那些還沒被找到的讀者。",
+      "reflection": "重複又瑣碎的工作要撐下去，得自己找到那條連到「有人因此變好」的線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "su-sandbox",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "南道山",
+      "speakerRole": "character",
+      "adaptedQuote": "我們是從一片沙地開始的。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "從零開始",
+      "tags": [
+        "夢想與初心",
+        "重新開始",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "dream",
+        "restart",
+        "friendship"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "沒有資源、沒有背景，只有一群人和一個想法。",
+      "reflection": "起點低不是問題，問題是有沒有在累積。每個月多存一點，都是在把沙地變成地基。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gz-dream-cost",
+      "type": "drama",
+      "work": "做工的人",
+      "workSlug": "workers",
+      "series": null,
+      "year": 2020,
+      "speaker": "阿祈",
+      "speakerRole": "character",
+      "adaptedQuote": "我們這種人，作夢也要挑時間。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "現實與夢想",
+      "tags": [
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "dream",
+        "reality"
+      ],
+      "source": "《做工的人》",
+      "scene": "工地師傅們的發財夢一個接一個，笑鬧背後是清楚知道自己沒有失敗的餘裕。",
+      "reflection": "沒有安全水位的時候，任何機會都變成賭。先把緩衝墊起來，才有資格談冒險。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "jensen-endure-pain-for-dreams",

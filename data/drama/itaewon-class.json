@@ -25,6 +25,44 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "itc-my-worth",
+      "speaker": "朴世路",
+      "adaptedQuote": "我不會讓別人來決定我的價值。",
+      "originalQuote": "",
+      "theme": "自我定義",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "source": "《梨泰院Class》",
+      "scene": "從前科犯到創業者，世路唯一不肯讓步的就是這件事。",
+      "reflection": "薪水、職稱、房子大小都是別人給的標籤。定價權要留在自己手上。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "itc-15-years",
+      "speaker": "朴世路",
+      "adaptedQuote": "十五年，說長很長，說短也很短。",
+      "originalQuote": "",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "夢想與初心",
+        "努力與成長"
+      ],
+      "source": "《梨泰院Class》",
+      "scene": "面對規模懸殊的對手，世路的答案不是奇招，是一份用十五年計算的計畫。",
+      "reflection": "把時間軸拉長，很多現在做不到的事會變成做得到。前提是你真的撐到那時候。"
     }
   ]
 }

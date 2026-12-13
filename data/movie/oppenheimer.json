@@ -196,6 +196,25 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "oppenheimer-destroyer",
+      "speaker": "奧本海默",
+      "adaptedQuote": "我不知道我們能不能被信任去掌握這種武器。但我知道納粹不行。",
+      "originalQuote": "I don't know if we can be trusted with such a weapon. But I know the Nazis can't.",
+      "theme": "兩害相權",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "source": "電影《奧本海默》",
+      "scene": "面對「該不該做」的質疑，奧本海默的理由不是我們夠格，是別人更不夠格。",
+      "reflection": "很多決定不是在好與壞之間選，是在兩個都不理想的選項裡挑一個。講清楚理由就好。"
     }
   ]
 }

@@ -81,6 +81,44 @@
         "https://mangalines.com/2020/09/13/2335/",
         "https://renote.net/articles/2707"
       ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "uk-can-i-do-it",
+      "speaker": "南波六太",
+      "adaptedQuote": "認真過後的失敗，是有價值的。",
+      "originalQuote": "本気の失敗には、価値がある。",
+      "theme": "失敗的價值",
+      "tags": [
+        "面對挫折",
+        "努力與成長"
+      ],
+      "source": "劇中",
+      "scene": "被裁員又落選的六太，把每一次失敗都當成資料留下來。",
+      "reflection": "沒賠過的人通常也沒學到。重點是把每次失誤變成下次的規則。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "uk-hard-way",
+      "speaker": "南波日日人",
+      "adaptedQuote": "反正都要選，那就選難的那一邊。",
+      "originalQuote": "",
+      "theme": "選難的那條",
+      "tags": [
+        "選擇與代價",
+        "努力與成長"
+      ],
+      "source": "劇中",
+      "scene": "弟弟的原則簡單粗暴：兩條路都能走的時候，選會讓自己變強的那條。",
+      "reflection": "但財務上要反過來——能用簡單方式解決的，不要為了證明自己而繞遠路。難的留給值得的事。"
     }
   ]
 }

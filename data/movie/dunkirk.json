@@ -1,0 +1,53 @@
+{
+  "work": {
+    "slug": "dunkirk",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "敦克爾克大行動",
+    "aliases": [
+      "Dunkirk"
+    ],
+    "year": 2017,
+    "series": "克里斯多福・諾蘭"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "dunkirk-survival",
+      "speaker": "道森先生",
+      "adaptedQuote": "孩子，這件事躲不掉的。",
+      "originalQuote": "There's no hiding from this, son.",
+      "theme": "面對現實",
+      "tags": [
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "source": "電影《敦克爾克大行動》",
+      "scene": "一位平民駕著自己的小船前往戰場，因為他知道有些事沒有旁觀的選項。",
+      "reflection": "有些事不會因為你不看就消失。房貸、稅、健康檢查都屬於這一類。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "dunkirk-enough",
+      "speaker": "碼頭上的盲眼老人",
+      "adaptedQuote": "活著回來，就已經足夠了。",
+      "originalQuote": "",
+      "theme": "先活下來",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "source": "電影《敦克爾克大行動》",
+      "scene": "士兵覺得撤退很丟臉，指揮官給了另一種定義。",
+      "reflection": "有些年份的目標就只是不要出大事。守成不算沒進度。"
+    }
+  ]
+}

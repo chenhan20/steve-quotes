@@ -24,6 +24,44 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hp-do-your-best",
+      "speaker": "李益晙",
+      "adaptedQuote": "我們能做的，就只有盡全力而已。",
+      "originalQuote": "",
+      "theme": "承認極限",
+      "tags": [
+        "職場與專業",
+        "放下與告別"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "面對救不回來的病人，醫生們沒有神話自己。",
+      "reflection": "把可控與不可控分開，才不會被結果壓垮。做完該做的，剩下的交給時間。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hp-friends",
+      "speaker": "蔡頌和",
+      "adaptedQuote": "我們就這樣，長長久久地一起吃飯吧。",
+      "originalQuote": "",
+      "theme": "平凡的幸福",
+      "tags": [
+        "友情與信任",
+        "活在當下"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "五個人二十年的友情，沒有什麼轟轟烈烈，就是持續一起吃飯。",
+      "reflection": "撐住一個人的通常是重複的小事。固定的一頓飯、固定的一通電話，比偶爾的大禮有效。"
     }
   ]
 }

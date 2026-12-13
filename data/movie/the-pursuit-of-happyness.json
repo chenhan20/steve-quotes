@@ -24,6 +24,25 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "pursuit-protect-dream",
+      "speaker": "克里斯・賈納",
+      "adaptedQuote": "永遠不要讓別人告訴你「你做不到」。就算是我也不行。",
+      "originalQuote": "Don't ever let somebody tell you you can't do something. Not even me.",
+      "theme": "守護夢想",
+      "tags": [
+        "夢想與初心",
+        "家人"
+      ],
+      "source": "電影《當幸福來敲門》",
+      "scene": "在最落魄的時候，父親對兒子說出這句話。",
+      "reflection": "身邊的懷疑很難避免，但要留一個人相信你——最好那個人是自己。"
     }
   ]
 }

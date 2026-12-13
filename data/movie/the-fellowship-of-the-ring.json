@@ -1,0 +1,53 @@
+{
+  "work": {
+    "slug": "the-fellowship-of-the-ring",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "魔戒首部曲：魔戒現身",
+    "aliases": [
+      "The Lord of the Rings: The Fellowship of the Ring"
+    ],
+    "year": 2001,
+    "series": "魔戒三部曲"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "lotr-time-given",
+      "speaker": "甘道夫",
+      "adaptedQuote": "我們所能決定的，只有如何運用被給予的時間。",
+      "originalQuote": "All we have to decide is what to do with the time that is given us.",
+      "theme": "時間",
+      "tags": [
+        "活在當下",
+        "選擇與代價"
+      ],
+      "source": "電影《魔戒：魔戒現身》",
+      "scene": "佛羅多說他希望這一切不要發生在他身上，甘道夫給了這個回答。",
+      "reflection": "生在什麼年代、什麼家庭都不能選。能選的只有接下來這幾年怎麼用。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "lotr-small-hands",
+      "speaker": "凱蘭崔爾",
+      "adaptedQuote": "即使是最渺小的人，也能改變未來的走向。",
+      "originalQuote": "Even the smallest person can change the course of the future.",
+      "theme": "小的力量",
+      "tags": [
+        "勇氣與恐懼",
+        "希望"
+      ],
+      "source": "電影《魔戒：魔戒現身》",
+      "scene": "把毀滅魔戒的任務交給一個哈比人，是整個故事最大的賭注。",
+      "reflection": "每個月多存幾千塊看起來微不足道，十年後那是完全不同的一條線。"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "work": {
+    "slug": "spirited-away",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "神隱少女",
+    "aliases": [
+      "千と千尋の神隠し",
+      "Spirited Away",
+      "千與千尋"
+    ],
+    "year": 2001,
+    "series": "吉卜力工作室"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "gh-spirited-name",
+      "speaker": "白龍",
+      "adaptedQuote": "一旦忘記自己的名字，就再也回不去原本的世界了。",
+      "originalQuote": "",
+      "theme": "別弄丟自己",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "《神隱少女》",
+      "scene": "湯婆婆奪走名字，就等於奪走一個人回家的路。",
+      "reflection": "被工作、被身分吃掉的人，通常就是從忘記自己要什麼開始的。定期把名字唸回來。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gh-spirited-work",
+      "speaker": "錢婆婆",
+      "adaptedQuote": "發生過的事不會忘記，只是想不起來而已。",
+      "originalQuote": "一度あったことは忘れないものさ。思い出せないだけで。",
+      "theme": "累積不會消失",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "source": "《神隱少女》",
+      "scene": "錢婆婆給的不是魔法，是一句安慰：你做過的都還在。",
+      "reflection": "那些看不到成果的年份不是白過的。它們會在某一年突然變成你的底氣。"
+    }
+  ]
+}

@@ -25,6 +25,26 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "vc-protect",
+      "speaker": "洪車英",
+      "adaptedQuote": "正義不是贏，而是撐住。",
+      "originalQuote": "",
+      "theme": "撐住",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼",
+        "人性與現實"
+      ],
+      "source": "《黑道律師文森佐》",
+      "scene": "面對資源碾壓的財團，能做的第一件事是不要先倒下。",
+      "reflection": "跟大到不對等的對手周旋，勝負常常取決於誰先撐不住。所以現金流比氣勢重要。"
     }
   ]
 }

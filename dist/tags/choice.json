@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "選擇與代價",
   "slug": "choice",
-  "count": 71,
+  "count": 99,
   "quotes": [
     {
       "id": "aot-levi-no-regret",
@@ -93,6 +93,64 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "aot-levi-choose-yourself",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "里維・阿卡曼",
+      "speakerRole": "character",
+      "adaptedQuote": "自己去選那個不會留下後悔的。",
+      "originalQuote": "悔いが残らない方を、自分で選べ。",
+      "originalLang": "ja",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "第 1 季",
+      "scene": "面對怎麼選都會死人的兩難，里維不給答案，只給標準。",
+      "reflection": "沒有正確答案的時候，用「哪一個我以後比較解釋得了」來選，通常不會太錯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "aot-armin-give-up",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "阿爾敏・阿諾德",
+      "speakerRole": "character",
+      "adaptedQuote": "如果真的有能改變什麼的人，那個人一定是能捨棄重要東西的人。",
+      "originalQuote": "何かを変えることのできる人間がいるとすれば、その人はきっと、大事なものを捨てることができる人だ。",
+      "originalLang": "ja",
+      "theme": "取捨",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "第 1 季",
+      "scene": "阿爾敏在最關鍵的時刻說出這段話——他自己也正在放棄某些東西。",
+      "reflection": "什麼都不放棄，通常什麼也改不了。先想清楚哪一樣是可以放的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "demon-slayer-why-you-were-born-strong",
@@ -230,6 +288,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "fma-humans-are-strong",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "愛德華・艾力克",
+      "speakerRole": "character",
+      "adaptedQuote": "不伴隨痛楚的教訓沒有意義。因為人不犧牲些什麼，就得不到任何東西。",
+      "originalQuote": "痛みを伴わない教訓には意義がない。人は何かの犠牲なしに何も得ることはできないのだから。",
+      "originalLang": "ja",
+      "theme": "代價",
+      "tags": [
+        "選擇與代價",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "choice",
+        "growth"
+      ],
+      "source": "最終話",
+      "scene": "兄弟倆用最慘痛的方式學到這件事，也因此再也不敢便宜行事。",
+      "reflection": "學費繳過的教訓才記得住。與其怕犯錯，不如把錯控制在賠得起的規模。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "hxh-gon-cost-of-rage",
       "type": "anime",
       "work": "獵人 HUNTER×HUNTER",
@@ -261,6 +349,36 @@
         "https://forum.gamer.com.tw/C.php?bsn=1272&snA=10821"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "hxh-kurapika-anger",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "庫拉皮卡",
+      "speakerRole": "character",
+      "adaptedQuote": "我不會忘記，沉睡在我心中的那一天的火。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "憤怒的代價",
+      "tags": [
+        "選擇與代價",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "choice",
+        "letting-go"
+      ],
+      "source": "幻影旅團篇",
+      "scene": "復仇讓庫拉皮卡走得比誰都遠，也讓他失去得比誰都多。",
+      "reflection": "憤怒是很強的燃料，但它會把引擎燒壞。用它啟動，別用它續航。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "jjk-overtime-starts-now",
@@ -330,6 +448,36 @@
         "http://phoenix-wind.com/character/jujutukaisen_gojo_satoru.php"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-cursed-womb",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "虎杖悠仁",
+      "speakerRole": "character",
+      "adaptedQuote": "我相信我自己的那份正確。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "自己的標準",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有人能替他決定什麼叫做對，他只能自己扛著那個判斷走。",
+      "reflection": "別人的財務建議只能參考。最後撐住結果的是你，標準也該是你的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "mt-s1e7-future-regret",
@@ -580,6 +728,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "nrt-tsunade-gamble",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "綱手",
+      "speakerRole": "character",
+      "adaptedQuote": "我賭博從來沒贏過。所以這一次，我要贏。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "翻轉自己的紀錄",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "courage",
+        "choice"
+      ],
+      "source": "第一部",
+      "scene": "綱手用最壞的紀錄，替自己下了一個最大的注。",
+      "reflection": "過去的失敗不是預言。但要翻轉它，得換做法，不是換心情。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "op-ace-grateful",
       "type": "anime",
       "work": "海賊王",
@@ -608,6 +786,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-shanks-arm",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "紅髮傑克",
+      "speakerRole": "character",
+      "adaptedQuote": "一條手臂而已，很便宜了。",
+      "originalQuote": "腕の一本くらい安いもんだ。",
+      "originalLang": "ja",
+      "theme": "值不值得",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "東海篇・風車村",
+      "scene": "為了救一個小孩，四皇之一失去一隻手，然後笑著說這句話。",
+      "reflection": "算成本效益的時候，記得把「這個人對我的意義」也放進去。有些帳不能只看數字。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "shirobako-dont-let-sales-blur-it",
@@ -713,6 +921,66 @@
         "https://renote.net/articles/2707"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "uk-hard-way",
+      "type": "anime",
+      "work": "宇宙兄弟",
+      "workSlug": "uchuu-kyoudai",
+      "series": null,
+      "year": 2012,
+      "speaker": "南波日日人",
+      "speakerRole": "character",
+      "adaptedQuote": "反正都要選，那就選難的那一邊。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "選難的那條",
+      "tags": [
+        "選擇與代價",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "choice",
+        "growth"
+      ],
+      "source": "劇中",
+      "scene": "弟弟的原則簡單粗暴：兩條路都能走的時候，選會讓自己變強的那條。",
+      "reflection": "但財務上要反過來——能用簡單方式解決的，不要為了證明自己而繞遠路。難的留給值得的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-weathering-choice",
+      "type": "anime",
+      "work": "天氣之子",
+      "workSlug": "weathering-with-you",
+      "series": "新海誠",
+      "year": 2019,
+      "speaker": "森嶋帆高",
+      "speakerRole": "character",
+      "adaptedQuote": "我們，會沒事的。",
+      "originalQuote": "僕たちは、大丈夫だ。",
+      "originalLang": "ja",
+      "theme": "自己承擔的選擇",
+      "tags": [
+        "希望",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "hope",
+        "choice"
+      ],
+      "source": "《天氣之子》",
+      "scene": "為了一個人而讓世界改變的少年，最後選擇不後悔。",
+      "reflection": "做了不被理解的選擇之後，要自己撐住它。這句話是說給自己聽的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "im-tony-ironman",
@@ -1201,6 +1469,126 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "interstellar-love-dimension",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "布蘭德教授",
+      "speakerRole": "character",
+      "adaptedQuote": "我們的任務不是拯救這個世界，而是離開它。",
+      "originalQuote": "We're not meant to save the world. We're meant to leave it.",
+      "originalLang": "en",
+      "theme": "接受無法挽回的",
+      "tags": [
+        "重新開始",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "restart",
+        "choice"
+      ],
+      "source": "電影《星際效應》",
+      "scene": "B 計畫從來不是救地球，而是承認救不了，然後帶著人類重新開始。",
+      "reflection": "有些東西修不回來了。承認之後把力氣放到下一步，比死守原地實際。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "molly-worth",
+      "type": "movie",
+      "work": "決勝女王",
+      "workSlug": "mollys-game",
+      "series": null,
+      "year": 2017,
+      "speaker": "莫莉・布倫",
+      "speakerRole": "character",
+      "adaptedQuote": "我的名字，是我唯一還剩下的東西。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice"
+      ],
+      "source": "電影《決勝女王》",
+      "scene": "面對認罪就能脫身的交易，莫莉拒絕交出那份名單。",
+      "reflection": "錢賠光了還能再賺。信用跟名聲賠掉了，是真的很難回來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-first-through-wall",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "約翰・亨利",
+      "speakerRole": "character",
+      "adaptedQuote": "第一個撞破牆的人，總是會滿身是血。",
+      "originalQuote": "The first guy through the wall always gets bloody.",
+      "originalLang": "en",
+      "theme": "改變的代價",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "courage",
+        "choice"
+      ],
+      "source": "電影《魔球》",
+      "scene": "亨利告訴比恩：所有真正改變遊戲規則的人，第一輪都會被修理。",
+      "reflection": "跟身邊的人不一樣的做法，一開始一定不好受。願不願意承受那段難堪，決定你走不走得到後面。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-what-are-you-worth",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "我這輩子只做過一次以錢為考量的決定。我發誓再也不要那樣做第二次。",
+      "originalQuote": "I made one decision in my life based on money. And I swore I would never do it again.",
+      "originalLang": "en",
+      "theme": "錢不是唯一標準",
+      "tags": [
+        "選擇與代價",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "choice",
+        "dream"
+      ],
+      "source": "電影《魔球》",
+      "scene": "當年被高薪說服放棄大學，是比恩一生的遺憾。所以他拒絕了史上最高的球隊經理合約。",
+      "reflection": "把錢當成唯一的決策依據，通常會做出當下最划算、長期最後悔的選擇。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "oppenheimer-creator",
       "type": "movie",
       "work": "奧本海默",
@@ -1317,6 +1705,36 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "oppenheimer-destroyer",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "我不知道我們能不能被信任去掌握這種武器。但我知道納粹不行。",
+      "originalQuote": "I don't know if we can be trusted with such a weapon. But I know the Nazis can't.",
+      "originalLang": "en",
+      "theme": "兩害相權",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "電影《奧本海默》",
+      "scene": "面對「該不該做」的質疑，奧本海默的理由不是我們夠格，是別人更不夠格。",
+      "reflection": "很多決定不是在好與壞之間選，是在兩個都不理想的選項裡挑一個。講清楚理由就好。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "parasite-no-plan-never-fails",
@@ -1462,6 +1880,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "bs-numbers-are-people",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・雷克特",
+      "speakerRole": "character",
+      "adaptedQuote": "如果我們是對的，就會有人失去房子，有人失去工作。",
+      "originalQuote": "If we're right, people lose homes. People lose jobs.",
+      "originalLang": "en",
+      "theme": "數字背後是人",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "兩個年輕人為了做空成功而歡呼，前輩把他們拉回現實：那個賺頭是別人的災難。",
+      "reflection": "看報表久了會忘記每個數字後面都是生活。做決定前想一下受影響的是誰，判斷會比較準。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "dk-gordon-hero",
       "type": "movie",
       "work": "黑暗騎士",
@@ -1578,6 +2026,156 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dark-knight-moral-choice",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "蝙蝠俠",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候真相並不夠好。有時候人們值得更多。",
+      "originalQuote": "Sometimes the truth isn't good enough. Sometimes people deserve more.",
+      "originalLang": "en",
+      "theme": "責任與取捨",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "電影《黑暗騎士》",
+      "scene": "為了保住哥譚的希望，蝙蝠俠選擇自己扛下罵名。",
+      "reflection": "有些決定不會被理解，也不該拿出來邀功。做完就走，比解釋有用。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "prada-when-your-life-goes",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "奈潔",
+      "speakerRole": "character",
+      "adaptedQuote": "親愛的，當你開始在工作上做得好，就會這樣。",
+      "originalQuote": "That's what happens when you start doing well at work, darling.",
+      "originalLang": "en",
+      "theme": "取捨",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安的私生活開始崩壞，奈潔的回應冷靜到殘忍：這就是代價，你自己決定要不要付。",
+      "reflection": "事業起飛的那幾年，家庭與健康的帳單會延後寄到。要先決定哪些是你不願意透支的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-time-given",
+      "type": "movie",
+      "work": "魔戒首部曲：魔戒現身",
+      "workSlug": "the-fellowship-of-the-ring",
+      "series": "魔戒三部曲",
+      "year": 2001,
+      "speaker": "甘道夫",
+      "speakerRole": "character",
+      "adaptedQuote": "我們所能決定的，只有如何運用被給予的時間。",
+      "originalQuote": "All we have to decide is what to do with the time that is given us.",
+      "originalLang": "en",
+      "theme": "時間",
+      "tags": [
+        "活在當下",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "present",
+        "choice"
+      ],
+      "source": "電影《魔戒：魔戒現身》",
+      "scene": "佛羅多說他希望這一切不要發生在他身上，甘道夫給了這個回答。",
+      "reflection": "生在什麼年代、什麼家庭都不能選。能選的只有接下來這幾年怎麼用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gf-business",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "麥可・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "這不是私人恩怨，純粹是生意。",
+      "originalQuote": "It's not personal. It's strictly business.",
+      "originalLang": "en",
+      "theme": "分開處理",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "電影《教父》",
+      "scene": "麥可用這句話說服自己走進那個世界——把情緒與決策切開。",
+      "reflection": "談錢的時候盡量不要摻情緒。但要記得：對家人說「這只是生意」通常行不通。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gf-refuse",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "維多・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "我會給他一個他無法拒絕的條件。",
+      "originalQuote": "I'm gonna make him an offer he can't refuse.",
+      "originalLang": "en",
+      "theme": "談判",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "電影《教父》",
+      "scene": "電影史上最有名的一句台詞，講的是把選項設計到只剩一個。",
+      "reflection": "談任何條件之前，先弄清楚對方真正在意什麼。價格常常不是重點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "the-odyssey-real-or-earned",
@@ -1892,6 +2490,66 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "wolf-poor-again",
+      "type": "movie",
+      "work": "華爾街之狼",
+      "workSlug": "the-wolf-of-wall-street",
+      "series": "馬丁・史柯西斯",
+      "year": 2013,
+      "speaker": "喬丹・貝爾福",
+      "speakerRole": "character",
+      "adaptedQuote": "我當過窮人，也當過有錢人。每一次我都選有錢。",
+      "originalQuote": "I've been a poor man, and I've been a rich man. And I choose rich every f***ing time.",
+      "originalLang": "en",
+      "theme": "誠實的慾望",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "電影《華爾街之狼》",
+      "scene": "整部片對財富毫不遮掩的態度，也毫不遮掩地演出它的下場。",
+      "reflection": "想要錢不用不好意思，但要說清楚要它做什麼。沒有目的的追逐，停不下來也不會滿足。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tbtf-nobody-wants",
+      "type": "movie",
+      "work": "大到不能倒",
+      "workSlug": "too-big-to-fail",
+      "series": null,
+      "year": 2011,
+      "speaker": "亨利・鮑爾森",
+      "speakerRole": "character",
+      "adaptedQuote": "我們必須救華爾街，才能救得了一般人的日子。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "難堪的選擇",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "電影《大到不能倒》",
+      "scene": "財長要求納稅人去救那些造成危機的銀行——沒有好選項，只有比較不糟的那個。",
+      "reflection": "有些決定不是在對與錯之間選，是在兩個都難看的選項裡挑一個。先想清楚哪一個的後果撐得住。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "b-axe-nature",
       "type": "drama",
       "work": "金融戰爭 Billions",
@@ -1922,6 +2580,96 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "nige-shameful-but-useful",
+      "type": "drama",
+      "work": "月薪嬌妻",
+      "workSlug": "nigehaji",
+      "series": null,
+      "year": 2016,
+      "speaker": "津崎平匡",
+      "speakerRole": "character",
+      "adaptedQuote": "逃避雖然可恥，但很有用。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "撤退也是一種策略",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "《逃避雖可恥但有用》",
+      "scene": "劇名本身出自匈牙利諺語：打不贏的仗，換個戰場才是聰明的做法。",
+      "reflection": "硬撐在錯的位置上不叫堅強。換工作、賣掉負擔太重的東西、縮小規模，都是為了把力氣留給值得的仗。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "rs-money-is-time",
+      "type": "drama",
+      "work": "財閥家的小兒子",
+      "workSlug": "reborn-rich",
+      "series": null,
+      "year": 2022,
+      "speaker": "陳道俊",
+      "speakerRole": "character",
+      "adaptedQuote": "錢，買的是時間。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "金錢與時間觀",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "重生後的道俊比誰都清楚：資本真正的用途不是擁有東西，是換到選擇的餘裕。",
+      "reflection": "存錢的意義不是數字變大，是有一天可以不用為了錢做不想做的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "rs-know-the-end",
+      "type": "drama",
+      "work": "財閥家的小兒子",
+      "workSlug": "reborn-rich",
+      "series": null,
+      "year": 2022,
+      "speaker": "陳道俊",
+      "speakerRole": "character",
+      "adaptedQuote": "知道結果，代表你可以選擇。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "資訊與決策",
+      "tags": [
+        "選擇與代價",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "choice",
+        "restart"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "他的優勢不是能力，是知道每一步會走到哪裡。",
+      "reflection": "現實裡沒有重生，但把自己的收支與長期預測算清楚，就是最接近「知道結果」的做法。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-startup-voyage",
       "type": "drama",
       "work": "Start-Up：我的新創時代",
@@ -1950,6 +2698,96 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "sn-back-home",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲",
+      "speakerRole": "character",
+      "adaptedQuote": "回家不是認輸，是我終於知道我要什麼。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "restart",
+        "identity",
+        "choice"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "從台北退回台南老家，看起來像失敗，其實是把選擇權拿回自己手上。",
+      "reflection": "縮小規模不等於退步。降低固定支出、換一個撐得住的節奏，常常是為了走更久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tjz-want-more",
+      "type": "drama",
+      "work": "東京女子圖鑑",
+      "workSlug": "tokyo-joshi-zukan",
+      "series": null,
+      "year": 2016,
+      "speaker": "齋藤綾",
+      "speakerRole": "character",
+      "adaptedQuote": "一旦得到了，就又會想要下一個。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "慾望的跑步機",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《東京女子圖鑑》",
+      "scene": "從秋田到東京，綾一路換工作、換住處、換交往對象，每一次得到之後，標準就又往上調一格。",
+      "reflection": "收入變高不等於比較安心，因為「想要的」通常漲得比收入快。想清楚哪裡是夠了，才停得下來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tjz-choose-and-lose",
+      "type": "drama",
+      "work": "東京女子圖鑑",
+      "workSlug": "tokyo-joshi-zukan",
+      "series": null,
+      "year": 2016,
+      "speaker": "齋藤綾",
+      "speakerRole": "character",
+      "adaptedQuote": "所謂選擇了某樣東西，就是放棄了另一樣。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "選擇與後果",
+      "tags": [
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "choice"
+      ],
+      "source": "《東京女子圖鑑》",
+      "scene": "職涯、婚姻、住的城市——每一次前進，都同時關上另一扇門。",
+      "reflection": "把「都想要」的期待放下，決定才做得下去。承認代價，反而比較不會後悔。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "jensen-strategic-retreat",

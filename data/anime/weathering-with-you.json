@@ -1,0 +1,35 @@
+{
+  "work": {
+    "slug": "weathering-with-you",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "天氣之子",
+    "aliases": [
+      "天気の子",
+      "Weathering with You"
+    ],
+    "year": 2019,
+    "series": "新海誠"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "sn-weathering-choice",
+      "speaker": "森嶋帆高",
+      "adaptedQuote": "我們，會沒事的。",
+      "originalQuote": "僕たちは、大丈夫だ。",
+      "theme": "自己承擔的選擇",
+      "tags": [
+        "希望",
+        "選擇與代價"
+      ],
+      "source": "《天氣之子》",
+      "scene": "為了一個人而讓世界改變的少年，最後選擇不後悔。",
+      "reflection": "做了不被理解的選擇之後，要自己撐住它。這句話是說給自己聽的。"
+    }
+  ]
+}

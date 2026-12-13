@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "重新開始",
   "slug": "restart",
-  "count": 16,
+  "count": 29,
   "quotes": [
     {
       "id": "aot-reiner-carry-the-guilt",
@@ -70,6 +70,96 @@
         "https://www.animatetimes.com/news/details.php?id=1629828877"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "gt-run-away",
+      "type": "anime",
+      "work": "銀魂",
+      "workSlug": "gintama",
+      "series": null,
+      "year": 2006,
+      "speaker": "坂田銀時",
+      "speakerRole": "character",
+      "adaptedQuote": "逃跑不可恥。重點是逃到之後你要做什麼。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "撤退之後",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "劇中",
+      "scene": "銀時從來不美化硬撐。",
+      "reflection": "止損、換工作、搬到房租低一點的地方，都不丟臉。丟臉的是逃到一半就停在那裡。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hq-loser-until",
+      "type": "anime",
+      "work": "排球少年!!",
+      "workSlug": "haikyu",
+      "series": null,
+      "year": 2014,
+      "speaker": "烏養繫心",
+      "speakerRole": "character",
+      "adaptedQuote": "輸了不算結束，放棄了才算。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "還在場上",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "第 2 季",
+      "scene": "教練在連敗之後對球員說的話。",
+      "reflection": "投資與存錢一樣：中途出場才是真的實現虧損。留在場上就還有下一輪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hq-next-match",
+      "type": "anime",
+      "work": "排球少年!!",
+      "workSlug": "haikyu",
+      "series": null,
+      "year": 2014,
+      "speaker": "日向翔陽",
+      "speakerRole": "character",
+      "adaptedQuote": "下一場。下一場，一定要贏。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "輸了之後",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "第 1 季",
+      "scene": "輸球之後，哭完的下一句話就是這個。",
+      "reflection": "輸掉之後最重要的是有沒有下一場。財務也一樣，重點是還在不在場上。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kaze-your-past-doesnt-run",
@@ -207,6 +297,66 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "mt-rudeus-restart",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "說不定做得到——就算是這樣的我。無業、繭居、廢到不行的我，也能夠重來一次。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "restart",
+        "identity"
+      ],
+      "source": "動畫第 1 季・第 1 話",
+      "scene": "被丟出家門的那一刻，前世的他終於承認自己浪費了整整三十四年。",
+      "reflection": "承認到目前為止做得不好，是重新開始的第一步。愈晚承認，重來的成本愈高。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-suzume-door",
+      "type": "anime",
+      "work": "鈴芽之旅",
+      "workSlug": "suzume",
+      "series": "新海誠",
+      "year": 2022,
+      "speaker": "岩戶鈴芽",
+      "speakerRole": "character",
+      "adaptedQuote": "我出門了。",
+      "originalQuote": "行ってきます。",
+      "originalLang": "ja",
+      "theme": "日常的重量",
+      "tags": [
+        "家人",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "family",
+        "restart"
+      ],
+      "source": "《鈴芽之旅》",
+      "scene": "能夠說出「我出門了」，代表有一個會等你回去的地方。",
+      "reflection": "有個回得去的家，就是最基本的安全感。財務規劃保護的其實是這個。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "the-first-slam-dunk-after-the-fall",
       "type": "anime",
       "work": "灌籃高手 THE FIRST SLAM DUNK",
@@ -275,6 +425,36 @@
       "addedAt": "2026-08-13"
     },
     {
+      "id": "kimiuso-move-forward",
+      "type": "anime",
+      "work": "四月是你的謊言",
+      "workSlug": "your-lie-in-april",
+      "series": null,
+      "year": 2014,
+      "speaker": "有馬公生",
+      "speakerRole": "character",
+      "adaptedQuote": "往前走吧。已經邁出的腳，別停下來。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "restart",
+        "resilience"
+      ],
+      "source": "第 1 季",
+      "scene": "因為母親過世而聽不見琴聲的公生，重新坐回鋼琴前。",
+      "reflection": "走出低潮很少是一次性的頓悟，是每天決定不要停下來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "fg-put-the-past-behind-you",
       "type": "movie",
       "work": "阿甘正傳",
@@ -340,6 +520,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "interstellar-love-dimension",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "布蘭德教授",
+      "speakerRole": "character",
+      "adaptedQuote": "我們的任務不是拯救這個世界，而是離開它。",
+      "originalQuote": "We're not meant to save the world. We're meant to leave it.",
+      "originalLang": "en",
+      "theme": "接受無法挽回的",
+      "tags": [
+        "重新開始",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "restart",
+        "choice"
+      ],
+      "source": "電影《星際效應》",
+      "scene": "B 計畫從來不是救地球，而是承認救不了，然後帶著人類重新開始。",
+      "reflection": "有些東西修不回來了。承認之後把力氣放到下一步，比死守原地實際。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "dark-knight-rises-pain",
       "type": "movie",
       "work": "黑暗騎士：黎明昇起",
@@ -398,6 +608,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "intern-jeans",
+      "type": "movie",
+      "work": "高年級實習生",
+      "workSlug": "the-intern",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・惠塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "我只知道我的人生破了一個洞，我得把它補起來。而且要快。",
+      "originalQuote": "I just know there's a hole in my life and I need to fill it. Soon.",
+      "originalLang": "en",
+      "theme": "退休之後",
+      "tags": [
+        "重新開始",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "restart",
+        "identity"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "退休、喪偶、環遊世界都做完之後，班發現自己還是空的。",
+      "reflection": "財務自由之後要做什麼，比怎麼達成更難回答。愈早想，落地愈順。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "yiyi-live-it-again",
       "type": "movie",
       "work": "一一",
@@ -431,6 +671,162 @@
         "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "rs-know-the-end",
+      "type": "drama",
+      "work": "財閥家的小兒子",
+      "workSlug": "reborn-rich",
+      "series": null,
+      "year": 2022,
+      "speaker": "陳道俊",
+      "speakerRole": "character",
+      "adaptedQuote": "知道結果，代表你可以選擇。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "資訊與決策",
+      "tags": [
+        "選擇與代價",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "choice",
+        "restart"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "他的優勢不是能力，是知道每一步會走到哪裡。",
+      "reflection": "現實裡沒有重生，但把自己的收支與長期預測算清楚，就是最接近「知道結果」的做法。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sig-not-too-late",
+      "type": "drama",
+      "work": "Signal 信號",
+      "workSlug": "signal",
+      "series": null,
+      "year": 2016,
+      "speaker": "朴海英",
+      "speakerRole": "character",
+      "adaptedQuote": "請不要放棄。現在還來得及。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "還來得及",
+      "tags": [
+        "希望",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "hope",
+        "courage",
+        "restart"
+      ],
+      "source": "《Signal 信號》",
+      "scene": "跨越時空的無線電裡，這句話反覆出現——過去改得了，現在當然也改得了。",
+      "reflection": "任何時候開始整理財務都不算晚。晚開始的代價是要多走幾步，不是走不到。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "su-failure",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "韓志平",
+      "speakerRole": "character",
+      "adaptedQuote": "失敗不是成功的反義詞，放棄才是。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "挫折與成長",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "restart"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "在一連串挫敗之後，前輩給出的不是安慰，是重新定義。",
+      "reflection": "把「失敗」重新定義成資料，而不是判決，才有辦法繼續下一輪。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "su-sandbox",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "南道山",
+      "speakerRole": "character",
+      "adaptedQuote": "我們是從一片沙地開始的。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "從零開始",
+      "tags": [
+        "夢想與初心",
+        "重新開始",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "dream",
+        "restart",
+        "friendship"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "沒有資源、沒有背景，只有一群人和一個想法。",
+      "reflection": "起點低不是問題，問題是有沒有在累積。每個月多存一點，都是在把沙地變成地基。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-back-home",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲",
+      "speakerRole": "character",
+      "adaptedQuote": "回家不是認輸，是我終於知道我要什麼。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "restart",
+        "identity",
+        "choice"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "從台北退回台南老家，看起來像失敗，其實是把選擇權拿回自己手上。",
+      "reflection": "縮小規模不等於退步。降低固定支出、換一個撐得住的節奏，常常是為了走更久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "lin-growth-from-biggest-failure",

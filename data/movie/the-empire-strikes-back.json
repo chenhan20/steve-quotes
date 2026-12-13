@@ -1,0 +1,34 @@
+{
+  "work": {
+    "slug": "the-empire-strikes-back",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "星際大戰五部曲：帝國大反擊",
+    "aliases": [
+      "The Empire Strikes Back"
+    ],
+    "year": 1980,
+    "series": "星際大戰"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "sw-do-or-not",
+      "speaker": "尤達",
+      "adaptedQuote": "做，或不做。沒有試試看這回事。",
+      "originalQuote": "Do. Or do not. There is no try.",
+      "theme": "決斷",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "source": "電影《星際大戰五部曲：帝國大反擊》",
+      "scene": "路克說他會試試看，尤達直接否定了這個選項。",
+      "reflection": "「我試著多存一點」通常等於沒存。設定金額、設定自動扣款，才叫做。"
+    }
+  ]
+}

@@ -24,6 +24,44 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "mlr-adore-me",
+      "speaker": "廉美貞",
+      "adaptedQuote": "崇拜我吧。",
+      "originalQuote": "날 추앙해요.",
+      "theme": "被全然接受",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "source": "《我的出走日記》",
+      "scene": "美貞提出的不是愛，是一個更奇怪也更誠實的要求：請無條件地看重我。",
+      "reflection": "人真正缺的常常不是被喜歡，是被當一回事。這件事在家裡最容易給，也最容易忘。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mlr-happy-once",
+      "speaker": "廉美貞",
+      "adaptedQuote": "我從來沒有被填滿過。就只是一直淡淡地不幸福。",
+      "originalQuote": "",
+      "theme": "說不出口的低潮",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "source": "《我的出走日記》",
+      "scene": "沒有重大打擊，也沒有明顯的錯——就是每天都悶悶地不快樂。",
+      "reflection": "不是所有的低潮都有具體原因。承認「我現在不太好」，比找出兇手更有用。"
     }
   ]
 }

@@ -1,0 +1,92 @@
+{
+  "work": {
+    "slug": "juhan-shuttai",
+    "type": "drama",
+    "originalLang": "ja",
+    "title": "重版出來！",
+    "aliases": [
+      "重版出来！",
+      "Sleepeeer Hit!"
+    ],
+    "year": 2016
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "jh-print-again",
+      "speaker": "黑澤心",
+      "adaptedQuote": "再刷了！",
+      "originalQuote": "重版出来！",
+      "theme": "努力被看見的那一刻",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "source": "《重版出來》",
+      "scene": "編輯部裡最讓人振奮的三個字。它代表有人真的把書買回家了——所有沒人看見的苦工，在這一刻換到了回音。",
+      "reflection": "長期的事很難天天有回饋。找出屬於自己的「重版出來」那一刻，並且允許自己好好高興一次。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "jh-not-talent",
+      "speaker": "五百旗頭敬",
+      "adaptedQuote": "不是有才能的人活下來，是活下來的人，才被說有才能。",
+      "originalQuote": "",
+      "theme": "留在場上",
+      "tags": [
+        "努力與成長",
+        "面對挫折"
+      ],
+      "source": "《重版出來》",
+      "scene": "面對懷疑自己沒天分的新人，資深編輯把因果調了個方向。",
+      "reflection": "很多領域比的不是爆發力，是還在不在。撐住現金流、撐住健康、撐到下一輪，本身就是能力。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "jh-someone-waiting",
+      "speaker": "黑澤心",
+      "adaptedQuote": "在這裡面，說不定就有一本會改變某個人一生的書。",
+      "originalQuote": "",
+      "theme": "工作的意義",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "希望"
+      ],
+      "source": "《重版出來》",
+      "scene": "在堆滿退書的倉庫裡，心沒有覺得徒勞，而是想到那些還沒被找到的讀者。",
+      "reflection": "重複又瑣碎的工作要撐下去，得自己找到那條連到「有人因此變好」的線。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "jh-behind-one-book",
+      "speaker": "黑澤心",
+      "adaptedQuote": "一本書裡面，裝著很多人的時間。",
+      "originalQuote": "",
+      "theme": "看見背後的人",
+      "tags": [
+        "職場與專業",
+        "友情與信任"
+      ],
+      "source": "《重版出來》",
+      "scene": "從作者、編輯、印刷、業務到書店店員，一本書經過的手比讀者想像的多得多。",
+      "reflection": "任何看起來理所當然的東西，背後都有人在維持。看得見這些，比較不會把別人的付出當成應該。"
+    }
+  ]
+}

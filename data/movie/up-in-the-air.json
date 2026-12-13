@@ -1,0 +1,51 @@
+{
+  "work": {
+    "slug": "up-in-the-air",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "型男飛行日誌",
+    "aliases": [
+      "Up in the Air"
+    ],
+    "year": 2009
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "uita-backpack",
+      "speaker": "萊恩・賓漢",
+      "adaptedQuote": "你的人生有多重？",
+      "originalQuote": "How much does your life weigh?",
+      "theme": "背了多少東西",
+      "tags": [
+        "放下與告別",
+        "自我認同"
+      ],
+      "source": "電影《型男飛行日誌》",
+      "scene": "萊恩要聽眾想像把所有擁有的東西都裝進背包——然後感受它的重量。",
+      "reflection": "每一樣擁有的東西都有持有成本：保養、保險、心力。定期問一次，這些還值得背嗎。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "uita-moments",
+      "speaker": "萊恩・賓漢",
+      "adaptedQuote": "有人陪，日子會比較好過。",
+      "originalQuote": "Life's better with company.",
+      "theme": "關係的價值",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "source": "電影《型男飛行日誌》",
+      "scene": "一個以「不建立關係」為信條的人，最後承認自己弄錯了。",
+      "reflection": "極度精簡的人生看起來很自由，但撐住一個人的從來不是行李少，是有人在。"
+    }
+  ]
+}

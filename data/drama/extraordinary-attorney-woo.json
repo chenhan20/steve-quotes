@@ -24,6 +24,43 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "eaw-different-is-not-wrong",
+      "speaker": "禹英禑",
+      "adaptedQuote": "我有自閉症光譜障礙，所以我有一點不一樣。",
+      "originalQuote": "",
+      "theme": "坦然面對自己",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "《非常律師禹英禑》",
+      "scene": "每次自我介紹，她都把這件事講在前面——不是道歉，是說明。",
+      "reflection": "把自己的限制講清楚，別人才知道怎麼跟你合作。藏起來的成本通常更高。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "eaw-whale",
+      "speaker": "禹英禑",
+      "adaptedQuote": "我的人生雖然奇怪又特別，但很美，也很有價值。",
+      "originalQuote": "제 삶은 이상하고 별나지만, 아름답고 가치 있습니다.",
+      "theme": "自我價值",
+      "tags": [
+        "自我認同",
+        "希望"
+      ],
+      "source": "《非常律師禹英禑》",
+      "scene": "在最後一集，她替自己下了這個結論。",
+      "reflection": "不用跟標準版本比較。你的財務、家庭、節奏都可以長得不一樣，只要撐得住、過得下去。"
     }
   ]
 }

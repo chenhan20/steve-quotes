@@ -1,0 +1,35 @@
+{
+  "work": {
+    "slug": "kikis-delivery-service",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "魔女宅急便",
+    "aliases": [
+      "魔女の宅急便",
+      "Kiki's Delivery Service"
+    ],
+    "year": 1989,
+    "series": "吉卜力工作室"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gh-kiki-slump",
+      "speaker": "娥蘇拉",
+      "adaptedQuote": "就停下來不畫。去散步、去睡午覺，什麼都不做。",
+      "originalQuote": "描くのをやめる。散歩したり、昼寝したり、何もしない。",
+      "theme": "低潮的解法",
+      "tags": [
+        "面對挫折",
+        "活在當下"
+      ],
+      "source": "《魔女宅急便》",
+      "scene": "琪琪失去了飛行的能力，畫家朋友給的建議不是更努力，是先停下來。",
+      "reflection": "撞牆的時候加倍努力通常沒用。休息不是放棄，是把狀態換回來的必要成本。"
+    }
+  ]
+}

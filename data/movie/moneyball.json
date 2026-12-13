@@ -1,0 +1,126 @@
+{
+  "work": {
+    "slug": "moneyball",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "魔球",
+    "aliases": [
+      "Moneyball"
+    ],
+    "year": 2011
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "mb-adapt-or-die",
+      "speaker": "比利・比恩",
+      "adaptedQuote": "適應，不然就淘汰。",
+      "originalQuote": "Adapt or die.",
+      "theme": "逆境適應",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "source": "電影《魔球》",
+      "scene": "面對比自己有錢好幾倍的球隊，運動家隊沒有錢可以拚，只剩下改變玩法這條路。",
+      "reflection": "資源比不過人的時候，唯一的優勢是願意換方法。守著舊做法通常比較舒服，也比較慢死。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "mb-buy-runs",
+      "speaker": "彼得・布蘭德",
+      "adaptedQuote": "你的目標不該是買球員，該是買勝場。而要買到勝場，你得買的是得分。",
+      "originalQuote": "Your goal shouldn't be to buy players. Your goal should be to buy wins. And in order to buy wins, you need to buy runs.",
+      "theme": "買對的東西",
+      "tags": [
+        "職場與專業"
+      ],
+      "source": "電影《魔球》",
+      "scene": "所有人都在搶明星球員，布蘭德把目標拆解到最底層：真正決定輸贏的單位是什麼。",
+      "reflection": "先問「我真正要的結果是什麼」，再回推該花錢買什麼。很多支出是買了過程，沒買到結果。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "mb-first-through-wall",
+      "speaker": "約翰・亨利",
+      "adaptedQuote": "第一個撞破牆的人，總是會滿身是血。",
+      "originalQuote": "The first guy through the wall always gets bloody.",
+      "theme": "改變的代價",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "source": "電影《魔球》",
+      "scene": "亨利告訴比恩：所有真正改變遊戲規則的人，第一輪都會被修理。",
+      "reflection": "跟身邊的人不一樣的做法，一開始一定不好受。願不願意承受那段難堪，決定你走不走得到後面。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "mb-process-not-result",
+      "speaker": "比利・比恩",
+      "adaptedQuote": "這是一個過程。是一個過程。是一個過程。",
+      "originalQuote": "It's a process. It's a process. It's a process.",
+      "theme": "看長不看短",
+      "tags": [
+        "努力與成長",
+        "面對挫折"
+      ],
+      "source": "電影《魔球》",
+      "scene": "連敗的時候，比恩對自己重複這句話——短期的結果不能拿來驗證長期的方法。",
+      "reflection": "投資與存錢都一樣：三個月的波動說明不了什麼。要驗證方法，要用夠長的時間。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "mb-what-are-you-worth",
+      "speaker": "比利・比恩",
+      "adaptedQuote": "我這輩子只做過一次以錢為考量的決定。我發誓再也不要那樣做第二次。",
+      "originalQuote": "I made one decision in my life based on money. And I swore I would never do it again.",
+      "theme": "錢不是唯一標準",
+      "tags": [
+        "選擇與代價",
+        "夢想與初心"
+      ],
+      "source": "電影《魔球》",
+      "scene": "當年被高薪說服放棄大學，是比恩一生的遺憾。所以他拒絕了史上最高的球隊經理合約。",
+      "reflection": "把錢當成唯一的決策依據，通常會做出當下最划算、長期最後悔的選擇。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "mb-hard-not-quit",
+      "speaker": "比利・比恩",
+      "adaptedQuote": "怎麼可能不對棒球動感情？",
+      "originalQuote": "How can you not get romantic about baseball?",
+      "theme": "理性與熱情",
+      "tags": [
+        "夢想與初心"
+      ],
+      "source": "電影《魔球》",
+      "scene": "連勝紀錄達成的那一夜，數據派的比恩也說不出理性的話。",
+      "reflection": "數字要算，但生活不能只剩下算。留一點空間給不划算但你喜歡的事。"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "work": {
+    "slug": "the-bucket-list",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "一路玩到掛",
+    "aliases": [
+      "The Bucket List"
+    ],
+    "year": 2007
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "bl-joy",
+      "speaker": "卡特・錢伯斯",
+      "adaptedQuote": "你在人生裡找到快樂了嗎？你的人生有帶給別人快樂嗎？",
+      "originalQuote": "Have you found joy in your life? Has your life brought joy to others?",
+      "theme": "生命的價值",
+      "tags": [
+        "活在當下",
+        "愛與陪伴"
+      ],
+      "source": "電影《一路玩到掛》",
+      "scene": "古埃及人在死後被問的兩個問題，成了兩個老人的清單。",
+      "reflection": "財務規劃到最後要回答的也是這兩題。數字達標但兩題都答不出來，就要重新看一次。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "bl-list",
+      "speaker": "愛德華・柯爾",
+      "adaptedQuote": "我們活著，我們死去，公車的輪子就這樣一直轉。",
+      "originalQuote": "We live, we die, and the wheels on the bus go round and round.",
+      "theme": "接受有限",
+      "tags": [
+        "活在當下",
+        "人性與現實"
+      ],
+      "source": "電影《一路玩到掛》",
+      "scene": "面對診斷結果，愛德華用玩笑話講了一件很嚴肅的事。",
+      "reflection": "承認時間有限，才排得出優先順序。無限期的計畫通常等於沒有計畫。"
+    }
+  ]
+}

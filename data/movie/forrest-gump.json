@@ -119,6 +119,25 @@
         "https://www.imdb.com/title/tt0109830/quotes/",
         "https://www.biography.com/movies-tv/forrest-gump-quotes"
       ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "fg-run",
+      "speaker": "珍妮",
+      "adaptedQuote": "跑啊，阿甘，快跑！",
+      "originalQuote": "Run, Forrest, run!",
+      "theme": "先動起來",
+      "tags": [
+        "勇氣與恐懼",
+        "友情與信任"
+      ],
+      "source": "電影《阿甘正傳》",
+      "scene": "腳上還綁著鐵架的阿甘，被朋友的一句話推著跑出了人生。",
+      "reflection": "改變常常不是想通了才發生，是被推了一把之後才發生。找到那個會推你的人。"
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "work": {
+    "slug": "the-godfather-part-ii",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "教父 II",
+    "aliases": [
+      "The Godfather Part II"
+    ],
+    "year": 1974,
+    "series": "教父三部曲"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gf-keep-close",
+      "speaker": "麥可・柯里昂",
+      "adaptedQuote": "把朋友放近一點，但把敵人放得更近。",
+      "originalQuote": "Keep your friends close, but your enemies closer.",
+      "theme": "看清局勢",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "電影《教父 II》",
+      "scene": "麥可的生存法則：最危險的永遠是你沒在看的那一邊。",
+      "reflection": "財務上最該盯緊的，是那些你不喜歡看的數字——負債、固定支出、保單條款。"
+    }
+  ]
+}

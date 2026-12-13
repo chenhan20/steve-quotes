@@ -1,0 +1,52 @@
+{
+  "work": {
+    "slug": "tenet",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "天能",
+    "aliases": [
+      "Tenet"
+    ],
+    "year": 2020,
+    "series": "克里斯多福・諾蘭"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "tenet-ignorance",
+      "speaker": "尼爾",
+      "adaptedQuote": "無知就是我們的彈藥。",
+      "originalQuote": "",
+      "theme": "資訊的價值",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "電影《天能》",
+      "scene": "在資訊就是武器的世界裡，不知道也是一種保護。",
+      "reflection": "反過來說：在自己的財務裡，不知道從來不會保護你。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "tenet-happened",
+      "speaker": "尼爾",
+      "adaptedQuote": "發生過的，就是發生了。",
+      "originalQuote": "What's happened, happened.",
+      "theme": "接受既成事實",
+      "tags": [
+        "放下與告別",
+        "人性與現實"
+      ],
+      "source": "電影《天能》",
+      "scene": "整部片的世界觀：時間可以逆行，但已發生的無法否認。",
+      "reflection": "賠掉的錢、做錯的決定都已經發生了。從現在的位置往前算，比重算過去有用。"
+    }
+  ]
+}

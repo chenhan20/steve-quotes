@@ -25,6 +25,44 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "rs-money-is-time",
+      "speaker": "陳道俊",
+      "adaptedQuote": "錢，買的是時間。",
+      "originalQuote": "",
+      "theme": "金錢與時間觀",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "重生後的道俊比誰都清楚：資本真正的用途不是擁有東西，是換到選擇的餘裕。",
+      "reflection": "存錢的意義不是數字變大，是有一天可以不用為了錢做不想做的事。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "rs-know-the-end",
+      "speaker": "陳道俊",
+      "adaptedQuote": "知道結果，代表你可以選擇。",
+      "originalQuote": "",
+      "theme": "資訊與決策",
+      "tags": [
+        "選擇與代價",
+        "重新開始"
+      ],
+      "source": "《財閥家的小兒子》",
+      "scene": "他的優勢不是能力，是知道每一步會走到哪裡。",
+      "reflection": "現實裡沒有重生，但把自己的收支與長期預測算清楚，就是最接近「知道結果」的做法。"
     }
   ]
 }

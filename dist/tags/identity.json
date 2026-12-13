@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "自我認同",
   "slug": "identity",
-  "count": 82,
+  "count": 111,
   "quotes": [
     {
       "id": "aot-eren-outside-walls",
@@ -94,6 +94,36 @@
         "https://vocus.cc/article/62161083fd89780001a081cc"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "clannad-family-town",
+      "type": "anime",
+      "work": "CLANNAD",
+      "workSlug": "clannad",
+      "series": null,
+      "year": 2007,
+      "speaker": "岡崎朋也",
+      "speakerRole": "character",
+      "adaptedQuote": "我討厭這座城市。但也可能，我只是害怕它會改變。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "害怕改變",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity"
+      ],
+      "source": "第 1 季",
+      "scene": "朋也把停滯說成討厭，其實只是不敢動。",
+      "reflection": "抗拒改變常常被說成有原則。分清楚是真的不需要，還是只是怕。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "demon-slayer-set-your-heart-ablaze",
@@ -197,6 +227,36 @@
         "https://news.mynavi.jp/article/20220526-2349788/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ds-giyu-do-not",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "富岡義勇",
+      "speakerRole": "character",
+      "adaptedQuote": "不要把生殺大權交到別人手上！",
+      "originalQuote": "生殺与奪の権を他人に握らせるな！",
+      "originalLang": "ja",
+      "theme": "拿回主導權",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "courage",
+        "identity"
+      ],
+      "source": "第 1 話",
+      "scene": "面對跪地求饒的炭治郎，義勇的第一句話不是安慰，是斥責。",
+      "reflection": "把自己的財務完全交給別人決定——公司、房東、銀行——就是把主導權交出去。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frieren-glad-you-tried-to-know-me",
@@ -333,6 +393,66 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "fma-nothing-perfect",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "愛德華・艾力克",
+      "speakerRole": "character",
+      "adaptedQuote": "根本沒有完美的人。所以大家才要互相扶持著活下去。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "互相扶持",
+      "tags": [
+        "友情與信任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity"
+      ],
+      "source": "劇中",
+      "scene": "承認自己不完整，是兄弟倆最後真正成長的那一步。",
+      "reflection": "一個家不需要有人全能。分工、互補、坦承做不到，比硬撐一個完美角色實際得多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gt-soul",
+      "type": "anime",
+      "work": "銀魂",
+      "workSlug": "gintama",
+      "series": null,
+      "year": 2006,
+      "speaker": "坂田銀時",
+      "speakerRole": "character",
+      "adaptedQuote": "只要有一件事是絕對不彎的，那就夠了。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "劇中",
+      "scene": "在什麼都可以妥協的世界裡，銀時只留下一條線。",
+      "reflection": "不用每件事都堅持。挑一兩件真的不讓步的，其他的可以談。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "hxh-gon-simple-reason",
       "type": "anime",
       "work": "獵人 HUNTER×HUNTER",
@@ -389,6 +509,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "hxh-killua-friend",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "奇犽・揍敵客",
+      "speakerRole": "character",
+      "adaptedQuote": "我是小傑的朋友。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "自己選的身分",
+      "tags": [
+        "友情與信任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity"
+      ],
+      "source": "貪婪之島篇",
+      "scene": "被家族當成殺手養大的奇犽，第一次替自己定義了身分。",
+      "reflection": "別人給的標籤不會自動消失，但你可以再給自己一個，然後照著它活。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "jjk-labor-is-shit",
       "type": "anime",
       "work": "咒術迴戰",
@@ -422,6 +572,36 @@
         "https://bontoku.com/meigen-jyujyutunanamin"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-cursed-womb",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "虎杖悠仁",
+      "speakerRole": "character",
+      "adaptedQuote": "我相信我自己的那份正確。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "自己的標準",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有人能替他決定什麼叫做對，他只能自己扛著那個判斷走。",
+      "reflection": "別人的財務建議只能參考。最後撐住結果的是你，標準也該是你的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kaze-strong-not-fast",
@@ -527,6 +707,66 @@
         "https://www.dokusyo-geek-ki.com/entry/2016/04/19/214130"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "mt-rudeus-restart",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "魯迪烏斯",
+      "speakerRole": "character",
+      "adaptedQuote": "說不定做得到——就算是這樣的我。無業、繭居、廢到不行的我，也能夠重來一次。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "restart",
+        "identity"
+      ],
+      "source": "動畫第 1 季・第 1 話",
+      "scene": "被丟出家門的那一刻，前世的他終於承認自己浪費了整整三十四年。",
+      "reflection": "承認到目前為止做得不好，是重新開始的第一步。愈晚承認，重來的成本愈高。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mt-paulo-strength",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "保羅",
+      "speakerRole": "character",
+      "adaptedQuote": "男人的強大，就是為了在女孩子面前耍帥用的吧。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "不完美的大人",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality"
+      ],
+      "source": "動畫第 1 季",
+      "scene": "保羅是個到處闖禍的父親，但他從不假裝自己是完人。",
+      "reflection": "家長不用演得完美。承認自己的弱點，孩子反而學得到怎麼處理弱點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "nrt-naruto-attention",
@@ -648,6 +888,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "op-luffy-cant-do",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "蒙其・D・魯夫",
+      "speakerRole": "character",
+      "adaptedQuote": "我不會用劍！也不懂航海術！也不會做菜！也不會說謊！我有自信，沒有人幫忙我就活不下去！",
+      "originalQuote": "おれは剣術を使えねェんだコノヤロー！！ 航海術も持ってねェし！！ 料理も作れねェし！！ ウソもつけねェ！！ おれは助けてもらわねェと生きていけねェ自信がある！！！",
+      "originalLang": "ja",
+      "theme": "承認自己不行",
+      "tags": [
+        "友情與信任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity"
+      ],
+      "source": "東海篇",
+      "scene": "船長毫不遲疑地承認自己什麼都不會——所以他才需要夥伴。",
+      "reflection": "把做不到的事講清楚，才找得到對的人補位。硬撐全能只會拖垮整艘船。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "shirobako-i-can-support-yours",
       "type": "anime",
       "work": "白箱 SHIROBAKO",
@@ -681,6 +951,64 @@
         "https://musyoku30.net/2023/07/06/shirobako-meigen/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "sb-why-here",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮森葵",
+      "speakerRole": "character",
+      "adaptedQuote": "我到底想成為什麼？",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "問清楚自己",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "identity",
+        "dream"
+      ],
+      "source": "第 1 季",
+      "scene": "在最忙的時候，葵反而停下來問了自己這個問題。",
+      "reflection": "忙起來最容易忘記為什麼開始。每年至少停一次，確認方向還對不對。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gh-spirited-name",
+      "type": "anime",
+      "work": "神隱少女",
+      "workSlug": "spirited-away",
+      "series": "吉卜力工作室",
+      "year": 2001,
+      "speaker": "白龍",
+      "speakerRole": "character",
+      "adaptedQuote": "一旦忘記自己的名字，就再也回不去原本的世界了。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "別弄丟自己",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《神隱少女》",
+      "scene": "湯婆婆奪走名字，就等於奪走一個人回家的路。",
+      "reflection": "被工作、被身分吃掉的人，通常就是從忘記自己要什麼開始的。定期把名字唸回來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "the-first-slam-dunk-small-player-way",
@@ -1115,6 +1443,64 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "gw-perfect",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・馬奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "人們把這些叫做缺陷，但它們不是。那才是最好的部分。",
+      "originalQuote": "People call these things imperfections, but they're not. That's the good stuff.",
+      "originalLang": "en",
+      "theme": "接納自我",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "identity"
+      ],
+      "source": "電影《心靈捕手》",
+      "scene": "尚恩談起亡妻放屁的習慣——他最想念的正是這些不完美。",
+      "reflection": "一個家不會因為帳算得漂亮而幸福。那些不划算的小事才是後來記得的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gb-not-enough",
+      "type": "movie",
+      "work": "幸福綠皮書",
+      "workSlug": "green-book",
+      "series": null,
+      "year": 2018,
+      "speaker": "唐・薛利",
+      "speakerRole": "character",
+      "adaptedQuote": "如果我不夠黑，也不夠白，那你告訴我，東尼，我到底是什麼？",
+      "originalQuote": "If I'm not black enough, and if I'm not white enough, then tell me, Tony, what am I?",
+      "originalLang": "en",
+      "theme": "自我認同",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "電影《幸福綠皮書》",
+      "scene": "在雨中的這段爆發，是整部電影最痛的一刻。",
+      "reflection": "夾在兩種期待之間的人最辛苦。先承認自己的位置，比硬要歸類舒服。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "inception-mal-choice",
       "type": "movie",
       "work": "全面啟動",
@@ -1340,6 +1726,66 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "memento-lie",
+      "type": "movie",
+      "work": "記憶拼圖",
+      "workSlug": "memento",
+      "series": "克里斯多福・諾蘭",
+      "year": 2000,
+      "speaker": "藍納・薛比",
+      "speakerRole": "character",
+      "adaptedQuote": "我必須相信，在我的腦袋之外還有一個世界。",
+      "originalQuote": "I have to believe in a world outside my own mind.",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity"
+      ],
+      "source": "電影《記憶拼圖》",
+      "scene": "他最後承認：自己一直在挑選要相信哪個版本的真相。",
+      "reflection": "看數字最怕的是只挑對自己有利的那幾個。攤開全部再判斷。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "molly-worth",
+      "type": "movie",
+      "work": "決勝女王",
+      "workSlug": "mollys-game",
+      "series": null,
+      "year": 2017,
+      "speaker": "莫莉・布倫",
+      "speakerRole": "character",
+      "adaptedQuote": "我的名字，是我唯一還剩下的東西。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice"
+      ],
+      "source": "電影《決勝女王》",
+      "scene": "面對認罪就能脫身的交易，莫莉拒絕交出那份名單。",
+      "reflection": "錢賠光了還能再賺。信用跟名聲賠掉了，是真的很難回來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "oppenheimer-genius",
       "type": "movie",
       "work": "奧本海默",
@@ -1439,6 +1885,34 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "bs-bubble-margin",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "麥可・貝瑞",
+      "speakerRole": "character",
+      "adaptedQuote": "我不太懂怎麼講反話。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "直說的價值",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "不擅長社交的貝瑞只會用數據講話，也只相信數據。",
+      "reflection": "財務討論不需要迂迴。把數字直接攤開講，比顧慮面子有效得多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "dark-knight-rises-bane",
       "type": "movie",
       "work": "黑暗騎士：黎明昇起",
@@ -1497,6 +1971,66 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "devil-costs",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "安德莉亞・薩克斯",
+      "speakerRole": "character",
+      "adaptedQuote": "我得找一份不用出賣靈魂的工作。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "為誰而做",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安終於承認：那份人人稱羨的工作，讓她變成不喜歡的樣子。",
+      "reflection": "薪水高但每天都在撐的工作，帳面划算、實際不划算。把身心的耗損也算進成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "intern-jeans",
+      "type": "movie",
+      "work": "高年級實習生",
+      "workSlug": "the-intern",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・惠塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "我只知道我的人生破了一個洞，我得把它補起來。而且要快。",
+      "originalQuote": "I just know there's a hole in my life and I need to fill it. Soon.",
+      "originalLang": "en",
+      "theme": "退休之後",
+      "tags": [
+        "重新開始",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "restart",
+        "identity"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "退休、喪偶、環遊世界都做完之後，班發現自己還是空的。",
+      "reflection": "財務自由之後要做什麼，比怎麼達成更難回答。愈早想，落地愈順。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "prestige-identity",
@@ -1767,6 +2301,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "uita-backpack",
+      "type": "movie",
+      "work": "型男飛行日誌",
+      "workSlug": "up-in-the-air",
+      "series": null,
+      "year": 2009,
+      "speaker": "萊恩・賓漢",
+      "speakerRole": "character",
+      "adaptedQuote": "你的人生有多重？",
+      "originalQuote": "How much does your life weigh?",
+      "originalLang": "en",
+      "theme": "背了多少東西",
+      "tags": [
+        "放下與告別",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "identity"
+      ],
+      "source": "電影《型男飛行日誌》",
+      "scene": "萊恩要聽眾想像把所有擁有的東西都裝進背包——然後感受它的重量。",
+      "reflection": "每一樣擁有的東西都有持有成本：保養、保險、心力。定期問一次，這些還值得背嗎。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "yiyi-only-half-the-truth",
       "type": "movie",
       "work": "一一",
@@ -1895,6 +2459,94 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "eaw-different-is-not-wrong",
+      "type": "drama",
+      "work": "非常律師禹英禑",
+      "workSlug": "extraordinary-attorney-woo",
+      "series": null,
+      "year": 2022,
+      "speaker": "禹英禑",
+      "speakerRole": "character",
+      "adaptedQuote": "我有自閉症光譜障礙，所以我有一點不一樣。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "坦然面對自己",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《非常律師禹英禑》",
+      "scene": "每次自我介紹，她都把這件事講在前面——不是道歉，是說明。",
+      "reflection": "把自己的限制講清楚，別人才知道怎麼跟你合作。藏起來的成本通常更高。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "eaw-whale",
+      "type": "drama",
+      "work": "非常律師禹英禑",
+      "workSlug": "extraordinary-attorney-woo",
+      "series": null,
+      "year": 2022,
+      "speaker": "禹英禑",
+      "speakerRole": "character",
+      "adaptedQuote": "我的人生雖然奇怪又特別，但很美，也很有價值。",
+      "originalQuote": "제 삶은 이상하고 별나지만, 아름답고 가치 있습니다.",
+      "originalLang": "ko",
+      "theme": "自我價值",
+      "tags": [
+        "自我認同",
+        "希望"
+      ],
+      "tagSlugs": [
+        "identity",
+        "hope"
+      ],
+      "source": "《非常律師禹英禑》",
+      "scene": "在最後一集，她替自己下了這個結論。",
+      "reflection": "不用跟標準版本比較。你的財務、家庭、節奏都可以長得不一樣，只要撐得住、過得下去。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "itc-my-worth",
+      "type": "drama",
+      "work": "梨泰院 Class",
+      "workSlug": "itaewon-class",
+      "series": null,
+      "year": 2020,
+      "speaker": "朴世路",
+      "speakerRole": "character",
+      "adaptedQuote": "我不會讓別人來決定我的價值。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "自我定義",
+      "tags": [
+        "自我認同",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "identity",
+        "courage"
+      ],
+      "source": "《梨泰院Class》",
+      "scene": "從前科犯到創業者，世路唯一不肯讓步的就是這件事。",
+      "reflection": "薪水、職稱、房子大小都是別人給的標籤。定價權要留在自己手上。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "lh-komikado-public",
       "type": "drama",
       "work": "王牌大律師",
@@ -1951,6 +2603,216 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "mlr-adore-me",
+      "type": "drama",
+      "work": "我的出走日記",
+      "workSlug": "my-liberation-notes",
+      "series": null,
+      "year": 2022,
+      "speaker": "廉美貞",
+      "speakerRole": "character",
+      "adaptedQuote": "崇拜我吧。",
+      "originalQuote": "날 추앙해요.",
+      "originalLang": "ko",
+      "theme": "被全然接受",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "identity"
+      ],
+      "source": "《我的出走日記》",
+      "scene": "美貞提出的不是愛，是一個更奇怪也更誠實的要求：請無條件地看重我。",
+      "reflection": "人真正缺的常常不是被喜歡，是被當一回事。這件事在家裡最容易給，也最容易忘。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mlr-happy-once",
+      "type": "drama",
+      "work": "我的出走日記",
+      "workSlug": "my-liberation-notes",
+      "series": null,
+      "year": 2022,
+      "speaker": "廉美貞",
+      "speakerRole": "character",
+      "adaptedQuote": "我從來沒有被填滿過。就只是一直淡淡地不幸福。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "說不出口的低潮",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity"
+      ],
+      "source": "《我的出走日記》",
+      "scene": "沒有重大打擊，也沒有明顯的錯——就是每天都悶悶地不快樂。",
+      "reflection": "不是所有的低潮都有具體原因。承認「我現在不太好」，比找出兇手更有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mua-know-me",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "朴東勳",
+      "speakerRole": "character",
+      "adaptedQuote": "我的人生是什麼樣子沒有人知道，你又怎麼會知道？",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "別人的日子",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality"
+      ],
+      "source": "《我的大叔》",
+      "scene": "被隨口評價的東勳，難得地把話擋了回去。",
+      "reflection": "外人看到的永遠是結果那一面。別人的財務、婚姻、選擇，都不適合拿來當自己的標準。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ob-everyone-lead",
+      "type": "drama",
+      "work": "我們的藍調時光",
+      "workSlug": "our-blues",
+      "series": null,
+      "year": 2022,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "我們每一個人，都是自己人生的主角。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "各自的道路",
+      "tags": [
+        "自我認同",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "identity",
+        "present"
+      ],
+      "source": "《我們的藍調時光》",
+      "scene": "劇集把鏡頭輪流交給市場裡的每一個人——沒有配角，只有還沒被說出來的故事。",
+      "reflection": "不用拿別人的進度表衡量自己。你這條線的重點，別人不一定看得懂，但那是你的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-be-yourself",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲",
+      "speakerRole": "character",
+      "adaptedQuote": "我不是那個最好的人，但我是那個最喜歡自己的人。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "接納自我",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "四十歲、沒房沒老公沒小孩的陳嘉玲，決定不再照著別人的進度表活。",
+      "reflection": "人生的 KPI 如果全是別人給的，再怎麼達標都不會踏實。先確定哪些是自己真的想要的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-back-home",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲",
+      "speakerRole": "character",
+      "adaptedQuote": "回家不是認輸，是我終於知道我要什麼。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "restart",
+        "identity",
+        "choice"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "從台北退回台南老家，看起來像失敗，其實是把選擇權拿回自己手上。",
+      "reflection": "縮小規模不等於退步。降低固定支出、換一個撐得住的節奏，常常是為了走更久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tjz-envy-list",
+      "type": "drama",
+      "work": "東京女子圖鑑",
+      "workSlug": "tokyo-joshi-zukan",
+      "series": null,
+      "year": 2016,
+      "speaker": "齋藤綾",
+      "speakerRole": "character",
+      "adaptedQuote": "讓人羨慕的人生，不見得就是幸福的人生。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "為誰而活",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "identity",
+        "reality"
+      ],
+      "source": "《東京女子圖鑑》",
+      "scene": "綾把每一個階段活成別人眼中的樣板，回頭才發現這份清單不是自己列的。",
+      "reflection": "做財務規劃前先確認：這個目標是你要的，還是你以為別人會覺得好的？兩者的花費差很多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frida-i-have-wings-to-fly",

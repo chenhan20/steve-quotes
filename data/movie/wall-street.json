@@ -1,0 +1,51 @@
+{
+  "work": {
+    "slug": "wall-street",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "華爾街",
+    "aliases": [
+      "Wall Street"
+    ],
+    "year": 1987
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "ws-greed",
+      "speaker": "戈登・蓋科",
+      "adaptedQuote": "貪婪——找不到更好的詞了——是好的。",
+      "originalQuote": "Greed, for lack of a better word, is good.",
+      "theme": "被包裝的價值觀",
+      "tags": [
+        "人性與現實",
+        "職場與專業"
+      ],
+      "source": "電影《華爾街》",
+      "scene": "蓋科在股東會上把貪婪講成進步的引擎。整場演說最可怕的地方，是它聽起來很有道理。",
+      "reflection": "聽起來很有力的說法，要多想一層：它讓誰受益？很多理財論述其實是銷售話術。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "ws-most-valuable",
+      "speaker": "戈登・蓋科",
+      "adaptedQuote": "我所知道最有價值的商品，是資訊。",
+      "originalQuote": "The most valuable commodity I know of is information.",
+      "theme": "資訊的價值",
+      "tags": [
+        "職場與專業"
+      ],
+      "source": "電影《華爾街》",
+      "scene": "蓋科的優勢從來不是資金，是他比別人早知道。",
+      "reflection": "自己的財務也一樣：知道每個月真正花去哪，比多賺一點更早改變結果。"
+    }
+  ]
+}

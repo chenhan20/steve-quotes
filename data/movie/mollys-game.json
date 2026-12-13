@@ -1,0 +1,33 @@
+{
+  "work": {
+    "slug": "mollys-game",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "決勝女王",
+    "aliases": [
+      "Molly's Game"
+    ],
+    "year": 2017
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "molly-worth",
+      "speaker": "莫莉・布倫",
+      "adaptedQuote": "我的名字，是我唯一還剩下的東西。",
+      "originalQuote": "",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "source": "電影《決勝女王》",
+      "scene": "面對認罪就能脫身的交易，莫莉拒絕交出那份名單。",
+      "reflection": "錢賠光了還能再賺。信用跟名聲賠掉了，是真的很難回來。"
+    }
+  ]
+}

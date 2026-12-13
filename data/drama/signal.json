@@ -25,6 +25,26 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "sig-not-too-late",
+      "speaker": "朴海英",
+      "adaptedQuote": "請不要放棄。現在還來得及。",
+      "originalQuote": "",
+      "theme": "還來得及",
+      "tags": [
+        "希望",
+        "勇氣與恐懼",
+        "重新開始"
+      ],
+      "source": "《Signal 信號》",
+      "scene": "跨越時空的無線電裡，這句話反覆出現——過去改得了，現在當然也改得了。",
+      "reflection": "任何時候開始整理財務都不算晚。晚開始的代價是要多走幾步，不是走不到。"
     }
   ]
 }

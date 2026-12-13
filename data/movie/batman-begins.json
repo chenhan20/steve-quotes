@@ -100,6 +100,25 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "batman-begins-purpose",
+      "speaker": "拉斯・阿爾・古",
+      "adaptedQuote": "訓練什麼都不是！意志才是一切！",
+      "originalQuote": "The training is nothing! The will is everything!",
+      "theme": "意志力",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "source": "電影《蝙蝠俠：開戰時刻》",
+      "scene": "在冰湖上的訓練裡，拉斯把重點從技巧推回到決心。",
+      "reflection": "方法可以學，但撐不撐得下去是另一回事。長期的事最後比的是後者。"
     }
   ]
 }

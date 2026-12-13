@@ -549,6 +549,101 @@
         "https://bookmeter.com/books/11997445"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mt-rudeus-restart",
+      "speaker": "魯迪烏斯",
+      "adaptedQuote": "說不定做得到——就算是這樣的我。無業、繭居、廢到不行的我，也能夠重來一次。",
+      "originalQuote": "",
+      "theme": "重新開始",
+      "tags": [
+        "重新開始",
+        "自我認同"
+      ],
+      "source": "動畫第 1 季・第 1 話",
+      "scene": "被丟出家門的那一刻，前世的他終於承認自己浪費了整整三十四年。",
+      "reflection": "承認到目前為止做得不好，是重新開始的第一步。愈晚承認，重來的成本愈高。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mt-paulo-strength",
+      "speaker": "保羅",
+      "adaptedQuote": "男人的強大，就是為了在女孩子面前耍帥用的吧。",
+      "originalQuote": "",
+      "theme": "不完美的大人",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "source": "動畫第 1 季",
+      "scene": "保羅是個到處闖禍的父親，但他從不假裝自己是完人。",
+      "reflection": "家長不用演得完美。承認自己的弱點，孩子反而學得到怎麼處理弱點。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mt-sylphie-not-hate",
+      "speaker": "希露菲",
+      "adaptedQuote": "對不起。可是我，並沒有因此就討厭魯迪喔。",
+      "originalQuote": "",
+      "theme": "關係的修復",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "source": "動畫第 1 季",
+      "scene": "在誤會與距離之後，希露菲先把最重要的那件事講清楚。",
+      "reflection": "吵架時最該先確認的不是誰對，是「我們還是一夥的」。這句話先說，後面才談得下去。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mt-ruijerd-warrior",
+      "speaker": "瑞傑路德",
+      "adaptedQuote": "戰士要保護孩子，要珍惜同伴。",
+      "originalQuote": "",
+      "theme": "簡單的原則",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "source": "動畫第 1 季",
+      "scene": "被全世界當成惡魔的瑞傑路德，守著一條非常樸素的規矩。",
+      "reflection": "原則不用複雜。一兩條講得出口、也做得到的，比一整套精細的規則有用。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "mt-eris-thanks",
+      "speaker": "艾莉絲",
+      "adaptedQuote": "謝謝你，魯迪烏斯。",
+      "originalQuote": "",
+      "theme": "說出口的感謝",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別"
+      ],
+      "source": "動畫第 2 季",
+      "scene": "從來只會動手的艾莉絲，最後留下的是一句好好說完的道謝。",
+      "reflection": "家人之間最省的往往是這兩個字。省下來沒有比較好，只是讓對方不確定。"
     }
   ]
 }

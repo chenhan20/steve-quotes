@@ -105,6 +105,119 @@
         "http://phoenix-wind.com/character/jujutukaisen_gojo_satoru.php"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "jjk-proper-death",
+      "speaker": "虎杖悠仁",
+      "adaptedQuote": "我想讓大家迎接一個正確的死亡。",
+      "originalQuote": "",
+      "theme": "好好結束",
+      "tags": [
+        "放下與告別",
+        "領導與責任"
+      ],
+      "source": "第 1 季",
+      "scene": "爺爺過世後，虎杖對「死」的想法變得很具體：不要有人在孤獨與遺憾裡離開。",
+      "reflection": "把身後的事先安排好——保險、遺囑、帳戶——不是觸霉頭，是替留下來的人減負擔。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "jjk-help-others",
+      "speaker": "虎杖悠仁的爺爺",
+      "adaptedQuote": "你很強，所以要去幫助別人。",
+      "originalQuote": "お前は強いんだから、人助けろ。",
+      "theme": "有餘力就分出去",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "source": "第 1 話",
+      "scene": "爺爺的遺言只有兩件事：去幫助別人，還有——不要孤獨地死去。",
+      "reflection": "行有餘力再幫人，順序不能顛倒。先把自己的底撐住，才有能力接住別人。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "jjk-no-regret",
+      "speaker": "五條悟",
+      "adaptedQuote": "你不是一個人。",
+      "originalQuote": "",
+      "theme": "有人在後面",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "source": "第 1 季",
+      "scene": "五條對學生說得最多的不是戰術，是這句。",
+      "reflection": "扛家計的人最需要聽到的也是這句。分擔不一定是分錢，有時候只是有人知道你在扛。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "jjk-become-strong",
+      "speaker": "七海建人",
+      "adaptedQuote": "勞動是垃圾。",
+      "originalQuote": "労働はクソです。",
+      "theme": "工作的真相",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "source": "第 1 季",
+      "scene": "從證券公司跳回咒術界的七海，用一句話總結上班族生活。他不是不負責，是誠實。",
+      "reflection": "承認工作辛苦，跟認真把它做完不衝突。硬要說服自己「我很享受」，反而撐不久。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "jjk-adults-job",
+      "speaker": "七海建人",
+      "adaptedQuote": "所謂的大人，是不會讓小孩去勉強的。",
+      "originalQuote": "",
+      "theme": "大人的責任",
+      "tags": [
+        "領導與責任"
+      ],
+      "source": "第 1 季",
+      "scene": "七名把最危險的部分接過去，只留下一句這樣的解釋。",
+      "reflection": "上一代把風險扛下來，下一代才有機會慢慢長。這件事在家庭財務裡同樣成立。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "jjk-cursed-womb",
+      "speaker": "虎杖悠仁",
+      "adaptedQuote": "我相信我自己的那份正確。",
+      "originalQuote": "",
+      "theme": "自己的標準",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有人能替他決定什麼叫做對，他只能自己扛著那個判斷走。",
+      "reflection": "別人的財務建議只能參考。最後撐住結果的是你，標準也該是你的。"
     }
   ]
 }

@@ -115,6 +115,25 @@
         "https://www.imdb.com/title/tt0111161/quotes/",
         "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
       ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "ss-time-and-pressure",
+      "speaker": "瑞德（旁白）",
+      "adaptedQuote": "地質學研究的是壓力與時間。真正需要的就只有這兩樣——壓力，跟時間。",
+      "originalQuote": "Geology is the study of pressure and time. That's all it takes really, pressure and time.",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "努力與成長",
+        "希望"
+      ],
+      "source": "電影《刺激1995》",
+      "scene": "一把小鐵鎚、一面牆、十九年。安迪的方法沒有奇招，只有持續。",
+      "reflection": "複利、還款、存錢都是同一個公式：一個穩定的力量，乘上夠長的時間。"
     }
   ]
 }

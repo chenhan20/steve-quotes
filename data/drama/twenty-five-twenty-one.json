@@ -25,6 +25,45 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "ts-time-cannot",
+      "speaker": "羅希度",
+      "adaptedQuote": "時間不會把我們帶回那個時候。",
+      "originalQuote": "",
+      "theme": "遺憾",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "整部劇最終的體悟：最好的那段時光，當時並不知道那是最好的。",
+      "reflection": "現在覺得平凡的日子，就是以後會懷念的那一段。這是花錢也買不回來的東西。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "ts-cheer-me",
+      "speaker": "白易辰",
+      "adaptedQuote": "只要你替我加油，我什麼都做得到。",
+      "originalQuote": "",
+      "theme": "陪伴與信任",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "面對挫折"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "兩個人在各自最狼狽的時期，成為對方唯一的觀眾。",
+      "reflection": "家人的支持不會直接解決問題，但它決定你有沒有力氣去解決。"
     }
   ]
 }

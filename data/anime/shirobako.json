@@ -154,6 +154,43 @@
         "https://note.com/tsubasano/n/na9d1c064e604",
         "https://musyoku30.net/2023/07/06/shirobako-meigen/"
       ]
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "sb-deadline",
+      "speaker": "宮森葵",
+      "adaptedQuote": "與其找做不到的理由，不如找做得到的方法。",
+      "originalQuote": "",
+      "theme": "找方法",
+      "tags": [
+        "職場與專業"
+      ],
+      "source": "第 1 季",
+      "scene": "製作進行的工作就是在無數個「來不及」裡，把片子生出來。",
+      "reflection": "預算不夠的時候也一樣：先列出還能動的變數，再談做不做得到。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "sb-why-here",
+      "speaker": "宮森葵",
+      "adaptedQuote": "我到底想成為什麼？",
+      "originalQuote": "",
+      "theme": "問清楚自己",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "source": "第 1 季",
+      "scene": "在最忙的時候，葵反而停下來問了自己這個問題。",
+      "reflection": "忙起來最容易忘記為什麼開始。每年至少停一次，確認方向還對不對。"
     }
   ]
 }

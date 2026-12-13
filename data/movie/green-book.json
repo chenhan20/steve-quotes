@@ -1,0 +1,50 @@
+{
+  "work": {
+    "slug": "green-book",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "幸福綠皮書",
+    "aliases": [
+      "Green Book"
+    ],
+    "year": 2018
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gb-not-enough",
+      "speaker": "唐・薛利",
+      "adaptedQuote": "如果我不夠黑，也不夠白，那你告訴我，東尼，我到底是什麼？",
+      "originalQuote": "If I'm not black enough, and if I'm not white enough, then tell me, Tony, what am I?",
+      "theme": "自我認同",
+      "tags": [
+        "自我認同"
+      ],
+      "source": "電影《幸福綠皮書》",
+      "scene": "在雨中的這段爆發，是整部電影最痛的一刻。",
+      "reflection": "夾在兩種期待之間的人最辛苦。先承認自己的位置，比硬要歸類舒服。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gb-first-step",
+      "speaker": "奧列格",
+      "adaptedQuote": "改變人心，是需要勇氣的。",
+      "originalQuote": "It takes courage to change people's hearts.",
+      "theme": "勇氣",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "source": "電影《幸福綠皮書》",
+      "scene": "他大可以留在紐約演出，卻選擇去最危險的南方巡演。",
+      "reflection": "改變一個家的用錢習慣也要勇氣。第一次把帳攤開來講的那次最難。"
+    }
+  ]
+}

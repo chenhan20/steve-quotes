@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "友情與信任",
   "slug": "friendship",
-  "count": 34,
+  "count": 59,
   "quotes": [
     {
       "id": "aot-marley-perspective",
@@ -304,6 +304,122 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "fma-nothing-perfect",
+      "type": "anime",
+      "work": "鋼之鍊金術師 FULLMETAL ALCHEMIST",
+      "workSlug": "fullmetal-alchemist-brotherhood",
+      "series": "鋼之鍊金術師",
+      "year": 2009,
+      "speaker": "愛德華・艾力克",
+      "speakerRole": "character",
+      "adaptedQuote": "根本沒有完美的人。所以大家才要互相扶持著活下去。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "互相扶持",
+      "tags": [
+        "友情與信任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity"
+      ],
+      "source": "劇中",
+      "scene": "承認自己不完整，是兄弟倆最後真正成長的那一步。",
+      "reflection": "一個家不需要有人全能。分工、互補、坦承做不到，比硬撐一個完美角色實際得多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gt-protect",
+      "type": "anime",
+      "work": "銀魂",
+      "workSlug": "gintama",
+      "series": null,
+      "year": 2006,
+      "speaker": "坂田銀時",
+      "speakerRole": "character",
+      "adaptedQuote": "我只要能守住自己想守住的東西，那就夠了。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "守護的選擇",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "friendship"
+      ],
+      "source": "劇中",
+      "scene": "銀時對大局沒興趣，他的標準只有一個：眼前這幾個人有沒有事。",
+      "reflection": "顧好自己家的人不是格局小。把身邊守住，本來就是最實際的責任。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hq-someone-behind",
+      "type": "anime",
+      "work": "排球少年!!",
+      "workSlug": "haikyu",
+      "series": null,
+      "year": 2014,
+      "speaker": "菅原孝支",
+      "speakerRole": "character",
+      "adaptedQuote": "我們的背後，有人在。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "團隊的意義",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "第 2 季",
+      "scene": "球場上唯一的規則：球不能落地，而你身後永遠有人補位。",
+      "reflection": "一個人扛所有事很悲壯，但不長久。讓家裡的人知道彼此在補什麼位，才撐得住。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hq-six-people",
+      "type": "anime",
+      "work": "排球少年!!",
+      "workSlug": "haikyu",
+      "series": null,
+      "year": 2014,
+      "speaker": "澤村大地",
+      "speakerRole": "character",
+      "adaptedQuote": "排球，一個人打不了。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "合作",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "第 1 季",
+      "scene": "隊長最常講的一句話，也是這部作品的核心。",
+      "reflection": "家庭的財務目標也是團體賽。一個人省得要死、另一個人不知情，怎麼樣都達不了標。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "hxh-gon-respect-elders",
       "type": "anime",
       "work": "獵人 HUNTER×HUNTER",
@@ -367,6 +483,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "hxh-killua-friend",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "奇犽・揍敵客",
+      "speakerRole": "character",
+      "adaptedQuote": "我是小傑的朋友。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "自己選的身分",
+      "tags": [
+        "友情與信任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity"
+      ],
+      "source": "貪婪之島篇",
+      "scene": "被家族當成殺手養大的奇犽，第一次替自己定義了身分。",
+      "reflection": "別人給的標籤不會自動消失，但你可以再給自己一個，然後照著它活。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "jjk-rest-is-up-to-you",
       "type": "anime",
       "work": "咒術迴戰",
@@ -399,6 +545,36 @@
         "https://times.abema.tv/articles/-/8642172"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-no-regret",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "五條悟",
+      "speakerRole": "character",
+      "adaptedQuote": "你不是一個人。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "有人在後面",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "love"
+      ],
+      "source": "第 1 季",
+      "scene": "五條對學生說得最多的不是戰術，是這句。",
+      "reflection": "扛家計的人最需要聽到的也是這句。分擔不一定是分錢，有時候只是有人知道你在扛。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kaze-not-alone-even-running-alone",
@@ -561,6 +737,66 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "mt-sylphie-not-hate",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "希露菲",
+      "speakerRole": "character",
+      "adaptedQuote": "對不起。可是我，並沒有因此就討厭魯迪喔。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "關係的修復",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "動畫第 1 季",
+      "scene": "在誤會與距離之後，希露菲先把最重要的那件事講清楚。",
+      "reflection": "吵架時最該先確認的不是誰對，是「我們還是一夥的」。這句話先說，後面才談得下去。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mt-ruijerd-warrior",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "瑞傑路德",
+      "speakerRole": "character",
+      "adaptedQuote": "戰士要保護孩子，要珍惜同伴。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "簡單的原則",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "friendship"
+      ],
+      "source": "動畫第 1 季",
+      "scene": "被全世界當成惡魔的瑞傑路德，守著一條非常樸素的規矩。",
+      "reflection": "原則不用複雜。一兩條講得出口、也做得到的，比一整套精細的規則有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "nrt-kakashi-comrades",
       "type": "anime",
       "work": "火影忍者",
@@ -617,6 +853,34 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "nrt-obito-abandon",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "宇智波帶土",
+      "speakerRole": "character",
+      "adaptedQuote": "拋下同伴的人，是比垃圾還不如的東西。",
+      "originalQuote": "仲間を見捨てる奴は、それ以上のクズだ。",
+      "originalLang": "ja",
+      "theme": "夥伴的定義",
+      "tags": [
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "friendship"
+      ],
+      "source": "第一部",
+      "scene": "帶土用命換來的這句話，卡卡西記了一輩子。",
+      "reflection": "有些原則是別人用代價換給你的。守住它，也是替那個人守著。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "op-nami-ask-for-help",
@@ -705,6 +969,126 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "op-zoro-nothing-happened",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "羅羅諾亞・索隆",
+      "speakerRole": "character",
+      "adaptedQuote": "什麼事都沒有。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "默默扛下來",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "friendship"
+      ],
+      "source": "司法島篇之後・恐怖三桅帆船篇",
+      "scene": "索隆一個人承受了魯夫全部的痛楚，隔天面對夥伴的追問，只說了這四個字。",
+      "reflection": "有些扛法不需要被知道。但如果扛到自己垮掉，那就不叫承擔，叫逞強。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "op-luffy-cant-do",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "蒙其・D・魯夫",
+      "speakerRole": "character",
+      "adaptedQuote": "我不會用劍！也不懂航海術！也不會做菜！也不會說謊！我有自信，沒有人幫忙我就活不下去！",
+      "originalQuote": "おれは剣術を使えねェんだコノヤロー！！ 航海術も持ってねェし！！ 料理も作れねェし！！ ウソもつけねェ！！ おれは助けてもらわねェと生きていけねェ自信がある！！！",
+      "originalLang": "ja",
+      "theme": "承認自己不行",
+      "tags": [
+        "友情與信任",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "identity"
+      ],
+      "source": "東海篇",
+      "scene": "船長毫不遲疑地承認自己什麼都不會——所以他才需要夥伴。",
+      "reflection": "把做不到的事講清楚，才找得到對的人補位。硬撐全能只會拖垮整艘船。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "op-nami-my-fight",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "娜美",
+      "speakerRole": "character",
+      "adaptedQuote": "我不想把我的仗，推到這些人身上。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "自己的責任",
+      "tags": [
+        "友情與信任",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "resilience"
+      ],
+      "source": "可可亞西村篇",
+      "scene": "娜美獨自扛了八年，一直到扛不動的那一刻才開口求救。",
+      "reflection": "撐到最後一刻才說，通常已經太晚。求助的時機也是一種能力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "op-brook-promise",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "布魯克",
+      "speakerRole": "character",
+      "adaptedQuote": "我等了五十年。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "承諾與等待",
+      "tags": [
+        "友情與信任",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "dream"
+      ],
+      "source": "恐怖三桅帆船篇",
+      "scene": "為了一個約定，他孤獨地在海上漂了五十年。",
+      "reflection": "長期的承諾不靠熱情維持，靠的是每天都還記得為什麼要做。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "the-first-slam-dunk-this-is-shohoku",
       "type": "anime",
       "work": "灌籃高手 THE FIRST SLAM DUNK",
@@ -768,6 +1152,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "fg-run",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "珍妮",
+      "speakerRole": "character",
+      "adaptedQuote": "跑啊，阿甘，快跑！",
+      "originalQuote": "Run, Forrest, run!",
+      "originalLang": "en",
+      "theme": "先動起來",
+      "tags": [
+        "勇氣與恐懼",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "courage",
+        "friendship"
+      ],
+      "source": "電影《阿甘正傳》",
+      "scene": "腳上還綁著鐵架的阿甘，被朋友的一句話推著跑出了人生。",
+      "reflection": "改變常常不是想通了才發生，是被推了一把之後才發生。找到那個會推你的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "inception-team",
@@ -888,6 +1302,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "intern-handkerchief",
+      "type": "movie",
+      "work": "高年級實習生",
+      "workSlug": "the-intern",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・惠塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "帶手帕的理由，是為了借給別人。",
+      "originalQuote": "The reason for carrying a handkerchief is to lend it.",
+      "originalLang": "en",
+      "theme": "為別人準備",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "老派紳士的小習慣，準備的從來不是給自己用的。",
+      "reflection": "緊急預備金也是這個道理——多準備的那一份，是為了有人需要的時候拿得出來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "the-odyssey-defy-the-gods",
       "type": "movie",
       "work": "奧德賽",
@@ -921,6 +1365,36 @@
         "https://shop.bfi.org.uk/pre-order-the-odyssey-screenplay/"
       ],
       "addedAt": "2026-08-13"
+    },
+    {
+      "id": "lotr-carry-you",
+      "type": "movie",
+      "work": "魔戒三部曲：王者再臨",
+      "workSlug": "the-return-of-the-king",
+      "series": "魔戒三部曲",
+      "year": 2003,
+      "speaker": "山姆",
+      "speakerRole": "character",
+      "adaptedQuote": "我沒辦法替你背它，但我可以背你！",
+      "originalQuote": "I can't carry it for you, but I can carry you!",
+      "originalLang": "en",
+      "theme": "陪伴的形狀",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "love"
+      ],
+      "source": "電影《魔戒：王者再臨》",
+      "scene": "在末日火山的斜坡上，山姆把佛羅多扛了起來。",
+      "reflection": "有些擔子沒辦法替人扛，但可以扛住那個人。這通常就夠了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "sr-red-birds-not-caged",
@@ -1028,6 +1502,96 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "tsn-friend-signature",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "愛德華多・薩維林",
+      "speakerRole": "character",
+      "adaptedQuote": "我曾經是你唯一的朋友。",
+      "originalQuote": "I was your only friend.",
+      "originalLang": "en",
+      "theme": "代價",
+      "tags": [
+        "友情與信任",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "letting-go"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "股份被稀釋到幾乎歸零之後，愛德華多說出的不是金額，是這句。",
+      "reflection": "為了把事情做成而犧牲掉的關係，帳面上看不到，但那是真實的成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-still-good",
+      "type": "movie",
+      "work": "魔戒二部曲：雙城奇謀",
+      "workSlug": "the-two-towers",
+      "series": "魔戒三部曲",
+      "year": 2002,
+      "speaker": "山姆",
+      "speakerRole": "character",
+      "adaptedQuote": "這世界還是有好的東西，佛羅多先生。而那值得我們去奮鬥。",
+      "originalQuote": "There's some good in this world, Mr. Frodo. And it's worth fighting for.",
+      "originalLang": "en",
+      "theme": "希望",
+      "tags": [
+        "希望",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "hope",
+        "friendship"
+      ],
+      "source": "電影《魔戒：雙城奇謀》",
+      "scene": "在最黑的時刻，山姆說出這段話把佛羅多拉了回來。",
+      "reflection": "撐過難關的人身邊通常有一個會說這種話的人。也要記得當別人的那個人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tbtf-trust",
+      "type": "movie",
+      "work": "大到不能倒",
+      "workSlug": "too-big-to-fail",
+      "series": null,
+      "year": 2011,
+      "speaker": "班・柏南克",
+      "speakerRole": "character",
+      "adaptedQuote": "這件事關乎信心。沒有信心，整個系統就不會運作。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "信任的價值",
+      "tags": [
+        "人性與現實",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "reality",
+        "friendship"
+      ],
+      "source": "電影《大到不能倒》",
+      "scene": "整場金融危機最脆弱的東西，不是資產，是大家願不願意相信對方明天還在。",
+      "reflection": "家庭財務也靠信任運作。帳目透明、說到做到，比多存一點更能穩住關係。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "ts-andy-woody",
       "type": "movie",
       "work": "玩具總動員3",
@@ -1084,6 +1648,190 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "hz-people-not-numbers",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "銀行員的工作，是看人，然後賭在那個人的可能性上。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "專業與價值",
+      "tags": [
+        "職場與專業",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "work",
+        "friendship"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "同事只看擔保品與財報，半澤堅持要去見經營者本人——數字說得出過去，說不出這個人接下來會不會撐住。",
+      "reflection": "看一個決定值不值得，數字是必要條件不是充分條件。真正的變數常常是「做這件事的是誰」。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hp-friends",
+      "type": "drama",
+      "work": "機智醫生生活",
+      "workSlug": "hospital-playlist",
+      "series": null,
+      "year": 2020,
+      "speaker": "蔡頌和",
+      "speakerRole": "character",
+      "adaptedQuote": "我們就這樣，長長久久地一起吃飯吧。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "平凡的幸福",
+      "tags": [
+        "友情與信任",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "present"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "五個人二十年的友情，沒有什麼轟轟烈烈，就是持續一起吃飯。",
+      "reflection": "撐住一個人的通常是重複的小事。固定的一頓飯、固定的一通電話，比偶爾的大禮有效。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-behind-one-book",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "一本書裡面，裝著很多人的時間。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "看見背後的人",
+      "tags": [
+        "職場與專業",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "work",
+        "friendship"
+      ],
+      "source": "《重版出來》",
+      "scene": "從作者、編輯、印刷、業務到書店店員，一本書經過的手比讀者想像的多得多。",
+      "reflection": "任何看起來理所當然的東西，背後都有人在維持。看得見這些，比較不會把別人的付出當成應該。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mua-you-are-good",
+      "type": "drama",
+      "work": "我的大叔",
+      "workSlug": "my-mister",
+      "series": null,
+      "year": 2018,
+      "speaker": "李知安",
+      "speakerRole": "character",
+      "adaptedQuote": "你是個好人。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "被好好看待一次",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "《我的大叔》",
+      "scene": "一個從沒被溫柔對待過的人，第一次認真地對別人說出這句話。",
+      "reflection": "被肯定過的人才有力氣撐下去。這件事在家裡幾乎不用成本，卻常常是最缺的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "su-sandbox",
+      "type": "drama",
+      "work": "Start-Up：我的新創時代",
+      "workSlug": "start-up",
+      "series": null,
+      "year": 2020,
+      "speaker": "南道山",
+      "speakerRole": "character",
+      "adaptedQuote": "我們是從一片沙地開始的。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "從零開始",
+      "tags": [
+        "夢想與初心",
+        "重新開始",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "dream",
+        "restart",
+        "friendship"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "沒有資源、沒有背景，只有一群人和一個想法。",
+      "reflection": "起點低不是問題，問題是有沒有在累積。每個月多存一點，都是在把沙地變成地基。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ts-cheer-me",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "白易辰",
+      "speakerRole": "character",
+      "adaptedQuote": "只要你替我加油，我什麼都做得到。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "陪伴與信任",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship",
+        "resilience"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "兩個人在各自最狼狽的時期，成為對方唯一的觀眾。",
+      "reflection": "家人的支持不會直接解決問題，但它決定你有沒有力氣去解決。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     }
   ]
 }

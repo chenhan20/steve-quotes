@@ -323,6 +323,24 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "inception-fischer-father",
+      "speaker": "柯柏",
+      "adaptedQuote": "夢正在崩塌。",
+      "originalQuote": "",
+      "theme": "察覺警訊",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "電影《全面啟動》",
+      "scene": "夢境開始瓦解的徵兆很明顯，問題是身在其中的人常常最後才發現。",
+      "reflection": "財務出事前幾乎都有警訊——刷卡愈來愈晚繳、餘額愈壓愈低。看到就要當一回事。"
     }
   ]
 }

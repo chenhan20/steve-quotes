@@ -1,0 +1,53 @@
+{
+  "work": {
+    "slug": "clannad",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "CLANNAD",
+    "aliases": [
+      "クラナド",
+      "CLANNAD ～AFTER STORY～"
+    ],
+    "year": 2007
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "clannad-family-town",
+      "speaker": "岡崎朋也",
+      "adaptedQuote": "我討厭這座城市。但也可能，我只是害怕它會改變。",
+      "originalQuote": "",
+      "theme": "害怕改變",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "source": "第 1 季",
+      "scene": "朋也把停滯說成討厭，其實只是不敢動。",
+      "reflection": "抗拒改變常常被說成有原則。分清楚是真的不需要，還是只是怕。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "clannad-be-there",
+      "speaker": "古河早苗",
+      "adaptedQuote": "都是家人了，在一起就好。",
+      "originalQuote": "",
+      "theme": "家人的定義",
+      "tags": [
+        "家人",
+        "愛與陪伴"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有血緣的一家人，用最簡單的方式接納了新成員。",
+      "reflection": "家人不是靠條件成立的。承認彼此是一夥的，很多事就好談了。"
+    }
+  ]
+}

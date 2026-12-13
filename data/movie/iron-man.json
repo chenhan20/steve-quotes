@@ -26,6 +26,25 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "結局關鍵",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "avengers-endgame-part",
+      "speaker": "東尼・史塔克",
+      "adaptedQuote": "有時候你得先用跑的，才學得會走。",
+      "originalQuote": "Sometimes you gotta run before you can walk.",
+      "theme": "先動起來",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "source": "電影《鋼鐵人》",
+      "scene": "還沒把裝甲做穩，東尼就已經飛出去了。他的方法從來不是先準備好。",
+      "reflection": "等所有條件都齊了才開始，通常永遠不會開始。先做一個很小的版本跑起來。"
     }
   ]
 }

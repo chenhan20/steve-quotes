@@ -1,0 +1,113 @@
+{
+  "work": {
+    "slug": "hanzawa-naoki",
+    "type": "drama",
+    "originalLang": "ja",
+    "title": "半澤直樹",
+    "aliases": [
+      "半沢直樹",
+      "Hanzawa Naoki"
+    ],
+    "year": 2013
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "hz-double-payback",
+      "speaker": "半澤直樹",
+      "adaptedQuote": "被整了就整回去。加倍奉還！",
+      "originalQuote": "やられたらやり返す。倍返しだ！",
+      "theme": "不當忍氣吞聲的人",
+      "tags": [
+        "面對挫折",
+        "職場與專業",
+        "勇氣與恐懼"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "被上司推去扛五億的呆帳，半澤沒有默默認栽。這句話與其說是報復宣言，不如說是一個受夠了的人替自己劃線。",
+      "reflection": "職場上最傷的不是被為難，是自己覺得只能吞。先確認自己願意為哪些事翻臉，界線才立得住。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hz-people-not-numbers",
+      "speaker": "半澤直樹",
+      "adaptedQuote": "銀行員的工作，是看人，然後賭在那個人的可能性上。",
+      "originalQuote": "",
+      "theme": "專業與價值",
+      "tags": [
+        "職場與專業",
+        "友情與信任"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "同事只看擔保品與財報，半澤堅持要去見經營者本人——數字說得出過去，說不出這個人接下來會不會撐住。",
+      "reflection": "看一個決定值不值得，數字是必要條件不是充分條件。真正的變數常常是「做這件事的是誰」。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "hz-do-right",
+      "speaker": "半澤直樹",
+      "adaptedQuote": "能把對的事說成是對的；讓組織的常識，跟社會的常識一致。",
+      "originalQuote": "正しいことを正しいと言えること。組織の常識と世間の常識が一致すること。",
+      "theme": "堅守底線",
+      "tags": [
+        "職場與專業",
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "半澤說出自己心中理想的銀行——不是賺最多的那間，而是不用說謊也待得下去的那間。",
+      "reflection": "在一個地方待久了，最怕的是慢慢覺得「本來就是這樣」。偶爾用外面的常識檢查一次自己的判斷。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hz-not-for-the-bank",
+      "speaker": "半澤直樹",
+      "adaptedQuote": "我不是為了這間銀行工作。工作這種東西，是為了客戶而做的。",
+      "originalQuote": "",
+      "theme": "為誰而做",
+      "tags": [
+        "職場與專業",
+        "夢想與初心"
+      ],
+      "source": "《半澤直樹》第 2 季",
+      "scene": "被要求「以行內立場為優先」時，半澤把順序講清楚：組織是手段，不是目的。",
+      "reflection": "搞清楚自己真正在服務誰，很多兩難就會變簡單。為了讓上面好看而做的事，通常也撐不久。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "hz-kagoshima-father",
+      "speaker": "半澤直樹",
+      "adaptedQuote": "一旦失去了人心，那就只是一台機器而已。",
+      "originalQuote": "",
+      "theme": "人性",
+      "tags": [
+        "職場與專業",
+        "人性與現實",
+        "家人"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "父親的工廠因為銀行抽銀根而倒閉。半澤沒有離開銀行業，而是選擇進去，改變裡面的人怎麼做事。",
+      "reflection": "效率、流程、KPI 都需要，但一個組織如果連「這樣對人公不公平」都不問了，剩下的就只是運轉。"
+    }
+  ]
+}

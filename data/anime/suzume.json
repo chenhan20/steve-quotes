@@ -1,0 +1,35 @@
+{
+  "work": {
+    "slug": "suzume",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "鈴芽之旅",
+    "aliases": [
+      "すずめの戸締まり",
+      "Suzume"
+    ],
+    "year": 2022,
+    "series": "新海誠"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "sn-suzume-door",
+      "speaker": "岩戶鈴芽",
+      "adaptedQuote": "我出門了。",
+      "originalQuote": "行ってきます。",
+      "theme": "日常的重量",
+      "tags": [
+        "家人",
+        "重新開始"
+      ],
+      "source": "《鈴芽之旅》",
+      "scene": "能夠說出「我出門了」，代表有一個會等你回去的地方。",
+      "reflection": "有個回得去的家，就是最基本的安全感。財務規劃保護的其實是這個。"
+    }
+  ]
+}

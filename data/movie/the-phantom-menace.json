@@ -1,0 +1,33 @@
+{
+  "work": {
+    "slug": "the-phantom-menace",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "星際大戰首部曲：威脅潛伏",
+    "aliases": [
+      "The Phantom Menace"
+    ],
+    "year": 1999,
+    "series": "星際大戰"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "sw-fear-path",
+      "speaker": "尤達",
+      "adaptedQuote": "恐懼是通往黑暗面的道路。",
+      "originalQuote": "Fear is the path to the dark side.",
+      "theme": "恐懼的代價",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "source": "電影《星際大戰首部曲》",
+      "scene": "尤達看穿了年幼的安納金：最大的危險不是敵人，是他心裡的害怕。",
+      "reflection": "因為恐慌而做的財務決定，事後看幾乎都是錯的。先降低恐慌，再做決定。"
+    }
+  ]
+}

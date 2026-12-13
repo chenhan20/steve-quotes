@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "放下與告別",
   "slug": "letting-go",
-  "count": 30,
+  "count": 46,
   "quotes": [
     {
       "id": "demon-slayer-keep-living-after-loss",
@@ -138,6 +138,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "hxh-kurapika-anger",
+      "type": "anime",
+      "work": "獵人 HUNTER×HUNTER",
+      "workSlug": "hunter-x-hunter",
+      "series": null,
+      "year": 2011,
+      "speaker": "庫拉皮卡",
+      "speakerRole": "character",
+      "adaptedQuote": "我不會忘記，沉睡在我心中的那一天的火。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "憤怒的代價",
+      "tags": [
+        "選擇與代價",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "choice",
+        "letting-go"
+      ],
+      "source": "幻影旅團篇",
+      "scene": "復仇讓庫拉皮卡走得比誰都遠，也讓他失去得比誰都多。",
+      "reflection": "憤怒是很強的燃料，但它會把引擎燒壞。用它啟動，別用它續航。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "jjk-rest-is-up-to-you",
       "type": "anime",
       "work": "咒術迴戰",
@@ -172,6 +202,66 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "jjk-proper-death",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "虎杖悠仁",
+      "speakerRole": "character",
+      "adaptedQuote": "我想讓大家迎接一個正確的死亡。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "好好結束",
+      "tags": [
+        "放下與告別",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "leadership"
+      ],
+      "source": "第 1 季",
+      "scene": "爺爺過世後，虎杖對「死」的想法變得很具體：不要有人在孤獨與遺憾裡離開。",
+      "reflection": "把身後的事先安排好——保險、遺囑、帳戶——不是觸霉頭，是替留下來的人減負擔。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mushishi-just-are",
+      "type": "anime",
+      "work": "蟲師",
+      "workSlug": "mushishi",
+      "series": null,
+      "year": 2005,
+      "speaker": "銀古",
+      "speakerRole": "character",
+      "adaptedQuote": "它們只是，如其所是地存在著而已。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "接受無法控制的事",
+      "tags": [
+        "人性與現實",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "reality",
+        "letting-go"
+      ],
+      "source": "劇中",
+      "scene": "蟲不是善也不是惡，它們只是存在。銀古的工作不是消滅，是共處。",
+      "reflection": "有些事沒有對錯也沒有兇手——景氣、疾病、意外。與其對抗，不如先安排怎麼共存。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "mt-s3e4-fear-into-work",
       "type": "anime",
       "work": "無職轉生～到了異世界就拿出真本事～",
@@ -203,6 +293,36 @@
         "https://tricast.org/mushokutensei3-04/"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "mt-eris-thanks",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "艾莉絲",
+      "speakerRole": "character",
+      "adaptedQuote": "謝謝你，魯迪烏斯。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "說出口的感謝",
+      "tags": [
+        "愛與陪伴",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "love",
+        "letting-go"
+      ],
+      "source": "動畫第 2 季",
+      "scene": "從來只會動手的艾莉絲，最後留下的是一句好好說完的道謝。",
+      "reflection": "家人之間最省的往往是這兩個字。省下來沒有比較好，只是讓對方不確定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "nrt-pain-shared-weight",
@@ -266,6 +386,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "gh-spirited-work",
+      "type": "anime",
+      "work": "神隱少女",
+      "workSlug": "spirited-away",
+      "series": "吉卜力工作室",
+      "year": 2001,
+      "speaker": "錢婆婆",
+      "speakerRole": "character",
+      "adaptedQuote": "發生過的事不會忘記，只是想不起來而已。",
+      "originalQuote": "一度あったことは忘れないものさ。思い出せないだけで。",
+      "originalLang": "ja",
+      "theme": "累積不會消失",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "hope"
+      ],
+      "source": "《神隱少女》",
+      "scene": "錢婆婆給的不是魔法，是一句安慰：你做過的都還在。",
+      "reflection": "那些看不到成果的年份不是白過的。它們會在某一年突然變成你的底氣。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "the-first-slam-dunk-reason-to-keep-going",
       "type": "anime",
       "work": "灌籃高手 THE FIRST SLAM DUNK",
@@ -299,6 +449,36 @@
         "https://www.subtitlecat.com/subs/722/The%20First%20Slam%20Dunk%20%282022%29_track4_%5Beng%5D.html"
       ],
       "addedAt": "2026-08-13"
+    },
+    {
+      "id": "kimiuso-spring",
+      "type": "anime",
+      "work": "四月是你的謊言",
+      "workSlug": "your-lie-in-april",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮園薰",
+      "speakerRole": "character",
+      "adaptedQuote": "希望我們還能再見面。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "好好道別",
+      "tags": [
+        "放下與告別",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "love"
+      ],
+      "source": "最終話",
+      "scene": "知道自己時間不多的薰，把最想說的話寫進了一封等很久才被拆開的信。",
+      "reflection": "有些話沒有下一次機會說。想到的時候就說，比留到適當時機好。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "im-tony-end",
@@ -695,6 +875,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "tenet-happened",
+      "type": "movie",
+      "work": "天能",
+      "workSlug": "tenet",
+      "series": "克里斯多福・諾蘭",
+      "year": 2020,
+      "speaker": "尼爾",
+      "speakerRole": "character",
+      "adaptedQuote": "發生過的，就是發生了。",
+      "originalQuote": "What's happened, happened.",
+      "originalLang": "en",
+      "theme": "接受既成事實",
+      "tags": [
+        "放下與告別",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "reality"
+      ],
+      "source": "電影《天能》",
+      "scene": "整部片的世界觀：時間可以逆行，但已發生的無法否認。",
+      "reflection": "賠掉的錢、做錯的決定都已經發生了。從現在的位置往前算，比重算過去有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "the-odyssey-already-had-and-lost",
       "type": "movie",
       "work": "奧德賽",
@@ -761,6 +971,36 @@
       "addedAt": "2026-08-13"
     },
     {
+      "id": "lotr-not-end",
+      "type": "movie",
+      "work": "魔戒三部曲：王者再臨",
+      "workSlug": "the-return-of-the-king",
+      "series": "魔戒三部曲",
+      "year": 2003,
+      "speaker": "甘道夫",
+      "speakerRole": "character",
+      "adaptedQuote": "結束？不，旅程不會在這裡結束。死亡只是另一條路。",
+      "originalQuote": "End? No, the journey doesn't end here. Death is just another path.",
+      "originalLang": "en",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "hope"
+      ],
+      "source": "電影《魔戒：王者再臨》",
+      "scene": "在最絕望的城牆上，甘道夫對害怕的皮聘說了這段話。",
+      "reflection": "每個階段結束都會有下一段。房貸繳完、孩子長大、退休——都不是終點是換場。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "sr-red-birds-not-caged",
       "type": "movie",
       "work": "刺激1995",
@@ -794,6 +1034,36 @@
         "https://en.wikiquote.org/wiki/The_Shawshank_Redemption"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "tsn-friend-signature",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "愛德華多・薩維林",
+      "speakerRole": "character",
+      "adaptedQuote": "我曾經是你唯一的朋友。",
+      "originalQuote": "I was your only friend.",
+      "originalLang": "en",
+      "theme": "代價",
+      "tags": [
+        "友情與信任",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "letting-go"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "股份被稀釋到幾乎歸零之後，愛德華多說出的不是金額，是這句。",
+      "reflection": "為了把事情做成而犧牲掉的關係，帳面上看不到，但那是真實的成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "tm-truman-goodbye",
@@ -852,6 +1122,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "uita-backpack",
+      "type": "movie",
+      "work": "型男飛行日誌",
+      "workSlug": "up-in-the-air",
+      "series": null,
+      "year": 2009,
+      "speaker": "萊恩・賓漢",
+      "speakerRole": "character",
+      "adaptedQuote": "你的人生有多重？",
+      "originalQuote": "How much does your life weigh?",
+      "originalLang": "en",
+      "theme": "背了多少東西",
+      "tags": [
+        "放下與告別",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "identity"
+      ],
+      "source": "電影《型男飛行日誌》",
+      "scene": "萊恩要聽眾想像把所有擁有的東西都裝進背包——然後感受它的重量。",
+      "reflection": "每一樣擁有的東西都有持有成本：保養、保險、心力。定期問一次，這些還值得背嗎。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "yiyi-live-it-again",
       "type": "movie",
       "work": "一一",
@@ -885,6 +1185,188 @@
         "https://www.filmcritics.org.hk/zh-hant/%E9%9B%BB%E5%BD%B1%E8%A9%95%E8%AB%96/%E9%9B%BB%E5%BD%B1%E6%96%B0%E4%BA%BA%E9%A1%9E/%E7%B0%A1%E5%96%AE%E9%96%B1%E8%AE%80%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%EF%BC%9A%E3%80%8A%E4%B8%80%E4%B8%80%E3%80%8B%E5%8E%9F%E4%BE%86%E6%98%AF%E9%80%99%E6%A8%A3"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "hp-do-your-best",
+      "type": "drama",
+      "work": "機智醫生生活",
+      "workSlug": "hospital-playlist",
+      "series": null,
+      "year": 2020,
+      "speaker": "李益晙",
+      "speakerRole": "character",
+      "adaptedQuote": "我們能做的，就只有盡全力而已。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "承認極限",
+      "tags": [
+        "職場與專業",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "work",
+        "letting-go"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "面對救不回來的病人，醫生們沒有神話自己。",
+      "reflection": "把可控與不可控分開，才不會被結果壓垮。做完該做的，剩下的交給時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "r88-time-passes",
+      "type": "drama",
+      "work": "請回答1988",
+      "workSlug": "reply-1988",
+      "series": null,
+      "year": 2015,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "時間就這樣流過去，那段日子再也不會回來了。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "當下的價值",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "present"
+      ],
+      "source": "《請回答1988》",
+      "scene": "整部劇的基調——那些以為會一直在的鄰居、巷子、晚餐，某一天就都不在了。",
+      "reflection": "會後悔的通常不是花掉的錢，是沒有一起吃的那幾頓飯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "fs-cant-save-all",
+      "type": "drama",
+      "work": "火神的眼淚",
+      "workSlug": "tears-on-fire",
+      "series": null,
+      "year": 2021,
+      "speaker": "邱漢成",
+      "speakerRole": "character",
+      "adaptedQuote": "我們不是神，我們只是消防員。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "承認極限",
+      "tags": [
+        "職場與專業",
+        "放下與告別",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "work",
+        "letting-go",
+        "resilience"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "面對救不回來的人，隊員的自責幾乎壓垮自己。這句話不是推卸，是提醒自己不要被無限責任綁死。",
+      "reflection": "扛太多不屬於自己的責任，最後會連該扛的都扛不動。先劃清楚範圍，才走得久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gg-apology",
+      "type": "drama",
+      "work": "黑暗榮耀",
+      "workSlug": "the-glory",
+      "series": null,
+      "year": 2022,
+      "speaker": "文同珢",
+      "speakerRole": "character",
+      "adaptedQuote": "道歉，是加害者要做的事。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "不替別人扛",
+      "tags": [
+        "人性與現實",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "reality",
+        "letting-go"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "被要求原諒、被要求放下的，永遠是受害的那一方。",
+      "reflection": "有些責任本來就不是你的。分清楚哪些該扛、哪些不該，力氣才用在對的地方。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-good-enough",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲的阿嬤",
+      "speakerRole": "character",
+      "adaptedQuote": "人生就是這樣，沒有那麼多如果。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "present"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "阿嬤這輩子沒有為自己活過幾天，臨老才第一次替自己做決定。",
+      "reflection": "在「當初如果」上花的力氣，全部都是沉沒成本。省下來放到下個月，效果好得多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ts-time-cannot",
+      "type": "drama",
+      "work": "二十五，二十一",
+      "workSlug": "twenty-five-twenty-one",
+      "series": null,
+      "year": 2022,
+      "speaker": "羅希度",
+      "speakerRole": "character",
+      "adaptedQuote": "時間不會把我們帶回那個時候。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "遺憾",
+      "tags": [
+        "放下與告別",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "present"
+      ],
+      "source": "《二十五，二十一》",
+      "scene": "整部劇最終的體悟：最好的那段時光，當時並不知道那是最好的。",
+      "reflection": "現在覺得平凡的日子，就是以後會懷念的那一段。這是花錢也買不回來的東西。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frida-walling-in-your-suffering",

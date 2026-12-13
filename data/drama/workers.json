@@ -1,0 +1,33 @@
+{
+  "work": {
+    "slug": "workers",
+    "type": "drama",
+    "originalLang": "zh",
+    "title": "做工的人",
+    "aliases": [
+      "Workers"
+    ],
+    "year": 2020
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "gz-dream-cost",
+      "speaker": "阿祈",
+      "adaptedQuote": "我們這種人，作夢也要挑時間。",
+      "originalQuote": "",
+      "theme": "現實與夢想",
+      "tags": [
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "source": "《做工的人》",
+      "scene": "工地師傅們的發財夢一個接一個，笑鬧背後是清楚知道自己沒有失敗的餘裕。",
+      "reflection": "沒有安全水位的時候，任何機會都變成賭。先把緩衝墊起來，才有資格談冒險。"
+    }
+  ]
+}

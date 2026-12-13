@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "職場與專業",
   "slug": "work",
-  "count": 52,
+  "count": 85,
   "quotes": [
     {
       "id": "demon-slayer-gifted-must-serve",
@@ -140,6 +140,36 @@
         "https://times.abema.tv/articles/-/10129374?page=1"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-become-strong",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "勞動是垃圾。",
+      "originalQuote": "労働はクソです。",
+      "originalLang": "ja",
+      "theme": "工作的真相",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "第 1 季",
+      "scene": "從證券公司跳回咒術界的七海，用一句話總結上班族生活。他不是不負責，是誠實。",
+      "reflection": "承認工作辛苦，跟認真把它做完不衝突。硬要說服自己「我很享受」，反而撐不久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kaze-strong-not-fast",
@@ -387,6 +417,34 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "sb-deadline",
+      "type": "anime",
+      "work": "白箱 SHIROBAKO",
+      "workSlug": "shirobako",
+      "series": null,
+      "year": 2014,
+      "speaker": "宮森葵",
+      "speakerRole": "character",
+      "adaptedQuote": "與其找做不到的理由，不如找做得到的方法。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "找方法",
+      "tags": [
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "work"
+      ],
+      "source": "第 1 季",
+      "scene": "製作進行的工作就是在無數個「來不及」裡，把片子生出來。",
+      "reflection": "預算不夠的時候也一樣：先列出還能動的變數，再談做不做得到。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "ti-rancho-excellence",
       "type": "movie",
       "work": "三個傻瓜",
@@ -582,6 +640,64 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "mb-adapt-or-die",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "適應，不然就淘汰。",
+      "originalQuote": "Adapt or die.",
+      "originalLang": "en",
+      "theme": "逆境適應",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "電影《魔球》",
+      "scene": "面對比自己有錢好幾倍的球隊，運動家隊沒有錢可以拚，只剩下改變玩法這條路。",
+      "reflection": "資源比不過人的時候，唯一的優勢是願意換方法。守著舊做法通常比較舒服，也比較慢死。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-buy-runs",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "彼得・布蘭德",
+      "speakerRole": "character",
+      "adaptedQuote": "你的目標不該是買球員，該是買勝場。而要買到勝場，你得買的是得分。",
+      "originalQuote": "Your goal shouldn't be to buy players. Your goal should be to buy wins. And in order to buy wins, you need to buy runs.",
+      "originalLang": "en",
+      "theme": "買對的東西",
+      "tags": [
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "work"
+      ],
+      "source": "電影《魔球》",
+      "scene": "所有人都在搶明星球員，布蘭德把目標拆解到最底層：真正決定輸贏的單位是什麼。",
+      "reflection": "先問「我真正要的結果是什麼」，再回推該花錢買什麼。很多支出是買了過程，沒買到結果。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "parasite-money-is-an-iron",
       "type": "movie",
       "work": "寄生上流",
@@ -618,6 +734,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "bs-everyone-was-wrong",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "麥可・貝瑞",
+      "speakerRole": "character",
+      "adaptedQuote": "我可能太早了，但我沒有錯。",
+      "originalQuote": "I may have been early, but I'm not wrong.",
+      "originalLang": "en",
+      "theme": "對的時機",
+      "tags": [
+        "面對挫折",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "貝瑞的判斷正確，但市場遲遲不動，投資人天天要他認錯。對，而且撐得住，才算贏。",
+      "reflection": "看對方向不夠，還要撐到那天。撐得住的關鍵不是意志力，是現金流。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "dk-joker-free",
       "type": "movie",
       "work": "黑暗騎士",
@@ -644,6 +790,186 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "prada-not-trying",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "奈潔",
+      "speakerRole": "character",
+      "adaptedQuote": "你不是在努力，你是在抱怨。",
+      "originalQuote": "You're not trying. You're whining.",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安抱怨自己再怎麼做都不夠好，奈潔直接把話戳破：她根本還沒真的投入。",
+      "reflection": "覺得卡住的時候，先誠實分辨：是真的做到極限了，還是只是還沒開始認真。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "prada-cerulean",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "米蘭達・普瑞斯特利",
+      "speakerRole": "character",
+      "adaptedQuote": "你以為這跟你無關……但那個藍色，代表的是好幾百萬美元和數不清的工作。",
+      "originalQuote": "You think this has nothing to do with you… that blue represents millions of dollars and countless jobs.",
+      "originalLang": "en",
+      "theme": "看見系統",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "米蘭達用一件毛衣的顏色，示範了個人選擇如何被一整條產業鏈決定。",
+      "reflection": "以為自己在自由選擇的消費，很多是被設計好的。知道這件事，至少可以選得清醒一點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "prada-everybody-wants",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "奈潔",
+      "speakerRole": "character",
+      "adaptedQuote": "有幾百萬個女生願意為了這份工作拚命。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "位置的代價",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "這句話是安慰也是威脅——它讓人留下來，也讓人不敢談條件。",
+      "reflection": "「很多人想要這個位置」不是留下的理由。適不適合你、代價你付不付得起，才是。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "prada-when-your-life-goes",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "奈潔",
+      "speakerRole": "character",
+      "adaptedQuote": "親愛的，當你開始在工作上做得好，就會這樣。",
+      "originalQuote": "That's what happens when you start doing well at work, darling.",
+      "originalLang": "en",
+      "theme": "取捨",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安的私生活開始崩壞，奈潔的回應冷靜到殘忍：這就是代價，你自己決定要不要付。",
+      "reflection": "事業起飛的那幾年，家庭與健康的帳單會延後寄到。要先決定哪些是你不願意透支的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "devil-costs",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "安德莉亞・薩克斯",
+      "speakerRole": "character",
+      "adaptedQuote": "我得找一份不用出賣靈魂的工作。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "為誰而做",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安終於承認：那份人人稱羨的工作，讓她變成不喜歡的樣子。",
+      "reflection": "薪水高但每天都在撐的工作，帳面划算、實際不划算。把身心的耗損也算進成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gf-business",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "麥可・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "這不是私人恩怨，純粹是生意。",
+      "originalQuote": "It's not personal. It's strictly business.",
+      "originalLang": "en",
+      "theme": "分開處理",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "電影《教父》",
+      "scene": "麥可用這句話說服自己走進那個世界——把情緒與決策切開。",
+      "reflection": "談錢的時候盡量不要摻情緒。但要記得：對家人說「這只是生意」通常行不通。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "hg-haymitch-survive",
@@ -674,6 +1000,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "intern-musicians",
+      "type": "movie",
+      "work": "高年級實習生",
+      "workSlug": "the-intern",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・惠塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "音樂家不會退休。他們是在心裡沒有音樂了才停下來。",
+      "originalQuote": "Musicians don't retire. They stop when there's no more music in them.",
+      "originalLang": "en",
+      "theme": "工作的意義",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "班解釋自己為什麼在退休之後又跑回職場。",
+      "reflection": "財務自由的重點不是不工作，是可以選擇做什麼。把目標訂在選擇權上。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "prestige-sacrifice",
@@ -829,6 +1185,96 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "tsn-lawyer-jealous",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "馬克・祖克柏",
+      "speakerRole": "character",
+      "adaptedQuote": "如果你們真的是 Facebook 的發明者，你們早就發明出 Facebook 了。",
+      "originalQuote": "If you guys were the inventors of Facebook, you'd have invented Facebook.",
+      "originalLang": "en",
+      "theme": "想法與執行",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "面對指控他偷點子的雙胞胎，馬克丟出這句冷得刺人的話。",
+      "reflection": "點子不值錢，做出來才值錢。多數人卡在的不是想不到，是沒開始。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tsn-attention",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "西恩・帕克",
+      "speakerRole": "character",
+      "adaptedQuote": "一百萬不夠酷。你知道什麼才酷嗎？十億。",
+      "originalQuote": "A million dollars isn't cool. You know what's cool? A billion dollars.",
+      "originalLang": "en",
+      "theme": "被放大的胃口",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "西恩・帕克一句話就改寫了整間公司的目標，也改寫了幾個人的關係。",
+      "reflection": "身邊的人會重設你的標準。挑選要聽誰說話，跟挑選投資標的一樣重要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tsn-focus",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "馬克・祖克柏",
+      "speakerRole": "character",
+      "adaptedQuote": "我在講的，是把整個大學的社交生活，搬到線上。",
+      "originalQuote": "I'm talking about taking the entire social experience of college and putting it online.",
+      "originalLang": "en",
+      "theme": "看見別人沒看見的",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "當所有人還在做交友網站時，馬克描述的是一件規模完全不同的事。",
+      "reflection": "把問題定義得夠大，答案才有空間。定義得太小，做再好也只是小事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "wolf-sell-me-this-pen",
       "type": "movie",
       "work": "華爾街之狼",
@@ -860,6 +1306,64 @@
         "https://www.shortform.com/blog/the-wolf-of-wall-street-quotes/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ws-greed",
+      "type": "movie",
+      "work": "華爾街",
+      "workSlug": "wall-street",
+      "series": null,
+      "year": 1987,
+      "speaker": "戈登・蓋科",
+      "speakerRole": "character",
+      "adaptedQuote": "貪婪——找不到更好的詞了——是好的。",
+      "originalQuote": "Greed, for lack of a better word, is good.",
+      "originalLang": "en",
+      "theme": "被包裝的價值觀",
+      "tags": [
+        "人性與現實",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "work"
+      ],
+      "source": "電影《華爾街》",
+      "scene": "蓋科在股東會上把貪婪講成進步的引擎。整場演說最可怕的地方，是它聽起來很有道理。",
+      "reflection": "聽起來很有力的說法，要多想一層：它讓誰受益？很多理財論述其實是銷售話術。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ws-most-valuable",
+      "type": "movie",
+      "work": "華爾街",
+      "workSlug": "wall-street",
+      "series": null,
+      "year": 1987,
+      "speaker": "戈登・蓋科",
+      "speakerRole": "character",
+      "adaptedQuote": "我所知道最有價值的商品，是資訊。",
+      "originalQuote": "The most valuable commodity I know of is information.",
+      "originalLang": "en",
+      "theme": "資訊的價值",
+      "tags": [
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "work"
+      ],
+      "source": "電影《華爾街》",
+      "scene": "蓋科的優勢從來不是資金，是他比別人早知道。",
+      "reflection": "自己的財務也一樣：知道每個月真正花去哪，比多賺一點更早改變結果。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "whiplash-good-job-is-harmful",
@@ -957,6 +1461,314 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "dr-why-do-you-live",
+      "type": "drama",
+      "work": "浪漫醫生金師傅",
+      "workSlug": "dr-romantic",
+      "series": null,
+      "year": 2016,
+      "speaker": "金師傅",
+      "speakerRole": "character",
+      "adaptedQuote": "你為什麼活著？",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "問清楚自己",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "《浪漫醫生金師傅》",
+      "scene": "他不斷用這個問題逼年輕醫生想清楚——不想清楚，撐不過這一行。",
+      "reflection": "工作到某個階段，撐住你的不是薪水而是理由。理由講不出來的時候，就是該重新盤點的時候。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-double-payback",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "被整了就整回去。加倍奉還！",
+      "originalQuote": "やられたらやり返す。倍返しだ！",
+      "originalLang": "ja",
+      "theme": "不當忍氣吞聲的人",
+      "tags": [
+        "面對挫折",
+        "職場與專業",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work",
+        "courage"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "被上司推去扛五億的呆帳，半澤沒有默默認栽。這句話與其說是報復宣言，不如說是一個受夠了的人替自己劃線。",
+      "reflection": "職場上最傷的不是被為難，是自己覺得只能吞。先確認自己願意為哪些事翻臉，界線才立得住。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-people-not-numbers",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "銀行員的工作，是看人，然後賭在那個人的可能性上。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "專業與價值",
+      "tags": [
+        "職場與專業",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "work",
+        "friendship"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "同事只看擔保品與財報，半澤堅持要去見經營者本人——數字說得出過去，說不出這個人接下來會不會撐住。",
+      "reflection": "看一個決定值不值得，數字是必要條件不是充分條件。真正的變數常常是「做這件事的是誰」。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-do-right",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "能把對的事說成是對的；讓組織的常識，跟社會的常識一致。",
+      "originalQuote": "正しいことを正しいと言えること。組織の常識と世間の常識が一致すること。",
+      "originalLang": "ja",
+      "theme": "堅守底線",
+      "tags": [
+        "職場與專業",
+        "夢想與初心",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream",
+        "reality"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "半澤說出自己心中理想的銀行——不是賺最多的那間，而是不用說謊也待得下去的那間。",
+      "reflection": "在一個地方待久了，最怕的是慢慢覺得「本來就是這樣」。偶爾用外面的常識檢查一次自己的判斷。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-not-for-the-bank",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "我不是為了這間銀行工作。工作這種東西，是為了客戶而做的。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "為誰而做",
+      "tags": [
+        "職場與專業",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "work",
+        "dream"
+      ],
+      "source": "《半澤直樹》第 2 季",
+      "scene": "被要求「以行內立場為優先」時，半澤把順序講清楚：組織是手段，不是目的。",
+      "reflection": "搞清楚自己真正在服務誰，很多兩難就會變簡單。為了讓上面好看而做的事，通常也撐不久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hz-kagoshima-father",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "一旦失去了人心，那就只是一台機器而已。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "人性",
+      "tags": [
+        "職場與專業",
+        "人性與現實",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality",
+        "family"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "父親的工廠因為銀行抽銀根而倒閉。半澤沒有離開銀行業，而是選擇進去，改變裡面的人怎麼做事。",
+      "reflection": "效率、流程、KPI 都需要，但一個組織如果連「這樣對人公不公平」都不問了，剩下的就只是運轉。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "hp-do-your-best",
+      "type": "drama",
+      "work": "機智醫生生活",
+      "workSlug": "hospital-playlist",
+      "series": null,
+      "year": 2020,
+      "speaker": "李益晙",
+      "speakerRole": "character",
+      "adaptedQuote": "我們能做的，就只有盡全力而已。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "承認極限",
+      "tags": [
+        "職場與專業",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "work",
+        "letting-go"
+      ],
+      "source": "《機智醫生生活》",
+      "scene": "面對救不回來的病人，醫生們沒有神話自己。",
+      "reflection": "把可控與不可控分開，才不會被結果壓垮。做完該做的，剩下的交給時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-print-again",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "再刷了！",
+      "originalQuote": "重版出来！",
+      "originalLang": "ja",
+      "theme": "努力被看見的那一刻",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《重版出來》",
+      "scene": "編輯部裡最讓人振奮的三個字。它代表有人真的把書買回家了——所有沒人看見的苦工，在這一刻換到了回音。",
+      "reflection": "長期的事很難天天有回饋。找出屬於自己的「重版出來」那一刻，並且允許自己好好高興一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-someone-waiting",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "在這裡面，說不定就有一本會改變某個人一生的書。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "工作的意義",
+      "tags": [
+        "夢想與初心",
+        "職場與專業",
+        "希望"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work",
+        "hope"
+      ],
+      "source": "《重版出來》",
+      "scene": "在堆滿退書的倉庫裡，心沒有覺得徒勞，而是想到那些還沒被找到的讀者。",
+      "reflection": "重複又瑣碎的工作要撐下去，得自己找到那條連到「有人因此變好」的線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jh-behind-one-book",
+      "type": "drama",
+      "work": "重版出來！",
+      "workSlug": "juhan-shuttai",
+      "series": null,
+      "year": 2016,
+      "speaker": "黑澤心",
+      "speakerRole": "character",
+      "adaptedQuote": "一本書裡面，裝著很多人的時間。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "看見背後的人",
+      "tags": [
+        "職場與專業",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "work",
+        "friendship"
+      ],
+      "source": "《重版出來》",
+      "scene": "從作者、編輯、印刷、業務到書店店員，一本書經過的手比讀者想像的多得多。",
+      "reflection": "任何看起來理所當然的東西，背後都有人在維持。看得見這些，比較不會把別人的付出當成應該。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-misaeng-incomplete",
       "type": "drama",
       "work": "未生",
@@ -985,6 +1797,128 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "ms-today-work",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "張克萊",
+      "speakerRole": "character",
+      "adaptedQuote": "今天這一天，也撐過來了。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "撐住本身就是成果",
+      "tags": [
+        "面對挫折",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work"
+      ],
+      "source": "《未生》",
+      "scene": "沒有戲劇性的勝利，只有下班時對自己說的這一句。",
+      "reflection": "有些階段的目標就只是撐住。房貸還沒繳完、孩子還小的那幾年，能穩住就已經是進度。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ms-one-more-step",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "吳尚植",
+      "speakerRole": "character",
+      "adaptedQuote": "再一步就好。就是那一步，決定一個人成為什麼樣子。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "多做一點",
+      "tags": [
+        "努力與成長",
+        "領導與責任",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "leadership",
+        "work"
+      ],
+      "source": "《未生》",
+      "scene": "吳課長帶新人的方式不是喊口號，是每次都比要求的再多做一步。",
+      "reflection": "拉開差距的通常不是天分，是那個「其實可以不用做」但你還是做了的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ms-incomplete",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "旁白",
+      "speakerRole": "character",
+      "adaptedQuote": "還沒能活過來的棋子，叫做未生。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "還在路上",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "《未生》",
+      "scene": "圍棋術語「未生」指還沒做活的棋。整部劇講的就是每個上班族都還在那個狀態。",
+      "reflection": "沒到終點不代表失敗。看看自己這一年是不是比去年多做活了一塊，就夠了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "nige-contract",
+      "type": "drama",
+      "work": "月薪嬌妻",
+      "workSlug": "nigehaji",
+      "series": null,
+      "year": 2016,
+      "speaker": "森山實栗",
+      "speakerRole": "character",
+      "adaptedQuote": "家務，是一份正經的勞動。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "看見無償的付出",
+      "tags": [
+        "職場與專業",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "family"
+      ],
+      "source": "《逃避雖可恥但有用》",
+      "scene": "實栗把家事簽成一份有薪合約。這不是把感情商品化，而是先讓那份看不見的工作被算進來。",
+      "reflection": "家裡有人少賺、有人多做，帳面上都看不出來。把它明確算進家庭的收支，關係反而更穩。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kd-rebornrich-time",
@@ -1045,6 +1979,70 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "fs-cant-save-all",
+      "type": "drama",
+      "work": "火神的眼淚",
+      "workSlug": "tears-on-fire",
+      "series": null,
+      "year": 2021,
+      "speaker": "邱漢成",
+      "speakerRole": "character",
+      "adaptedQuote": "我們不是神，我們只是消防員。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "承認極限",
+      "tags": [
+        "職場與專業",
+        "放下與告別",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "work",
+        "letting-go",
+        "resilience"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "面對救不回來的人，隊員的自責幾乎壓垮自己。這句話不是推卸，是提醒自己不要被無限責任綁死。",
+      "reflection": "扛太多不屬於自己的責任，最後會連該扛的都扛不動。先劃清楚範圍，才走得久。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "fs-go-home",
+      "type": "drama",
+      "work": "火神的眼淚",
+      "workSlug": "tears-on-fire",
+      "series": null,
+      "year": 2021,
+      "speaker": "張志遠",
+      "speakerRole": "character",
+      "adaptedQuote": "每一次出勤，都要記得回家。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "守住自己",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "family"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "在最危險的職場裡，最基本的期待就是所有人都活著回來。",
+      "reflection": "拚事業的前提是人還在。體檢、保險、休息，這些看起來沒有報酬的支出，其實報酬率最高。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "kd-theglory-patience",

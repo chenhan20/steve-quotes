@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "type": "movie",
-  "count": 150,
+  "count": 216,
   "quotes": [
     {
       "id": "ti-rancho-excellence",
@@ -32,6 +32,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "3idiots-all-is-well",
+      "type": "movie",
+      "work": "三個傻瓜",
+      "workSlug": "3-idiots",
+      "series": null,
+      "year": 2009,
+      "speaker": "藍丘",
+      "speakerRole": "character",
+      "adaptedQuote": "一切都好。",
+      "originalQuote": "All is well.",
+      "originalLang": "hi",
+      "theme": "先穩住自己",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope"
+      ],
+      "source": "電影《三個傻瓜》",
+      "scene": "藍丘承認這句話騙不了問題，但它能騙住心臟，讓人有勇氣去解決問題。",
+      "reflection": "焦慮的時候先把心跳穩下來，才做得出好決定。恐慌時做的決定通常最貴。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "about-time-live-every-day-again",
@@ -398,6 +428,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "batman-begins-purpose",
+      "type": "movie",
+      "work": "蝙蝠俠：開戰時刻",
+      "workSlug": "batman-begins",
+      "series": "黑暗騎士三部曲",
+      "year": 2005,
+      "speaker": "拉斯・阿爾・古",
+      "speakerRole": "character",
+      "adaptedQuote": "訓練什麼都不是！意志才是一切！",
+      "originalQuote": "The training is nothing! The will is everything!",
+      "originalLang": "en",
+      "theme": "意志力",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage"
+      ],
+      "source": "電影《蝙蝠俠：開戰時刻》",
+      "scene": "在冰湖上的訓練裡，拉斯把重點從技巧推回到決心。",
+      "reflection": "方法可以學，但撐不撐得下去是另一回事。長期的事最後比的是後者。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "coco-the-final-death",
       "type": "movie",
       "work": "可可夜總會",
@@ -580,6 +640,66 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dunkirk-survival",
+      "type": "movie",
+      "work": "敦克爾克大行動",
+      "workSlug": "dunkirk",
+      "series": "克里斯多福・諾蘭",
+      "year": 2017,
+      "speaker": "道森先生",
+      "speakerRole": "character",
+      "adaptedQuote": "孩子，這件事躲不掉的。",
+      "originalQuote": "There's no hiding from this, son.",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "courage",
+        "leadership"
+      ],
+      "source": "電影《敦克爾克大行動》",
+      "scene": "一位平民駕著自己的小船前往戰場，因為他知道有些事沒有旁觀的選項。",
+      "reflection": "有些事不會因為你不看就消失。房貸、稅、健康檢查都屬於這一類。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "dunkirk-enough",
+      "type": "movie",
+      "work": "敦克爾克大行動",
+      "workSlug": "dunkirk",
+      "series": "克里斯多福・諾蘭",
+      "year": 2017,
+      "speaker": "碼頭上的盲眼老人",
+      "speakerRole": "character",
+      "adaptedQuote": "活著回來，就已經足夠了。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "先活下來",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "hope"
+      ],
+      "source": "電影《敦克爾克大行動》",
+      "scene": "士兵覺得撤退很丟臉，指揮官給了另一種定義。",
+      "reflection": "有些年份的目標就只是不要出大事。守成不算沒進度。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "fc-a-whole-lifetime",
@@ -888,6 +1008,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "fg-run",
+      "type": "movie",
+      "work": "阿甘正傳",
+      "workSlug": "forrest-gump",
+      "series": null,
+      "year": 1994,
+      "speaker": "珍妮",
+      "speakerRole": "character",
+      "adaptedQuote": "跑啊，阿甘，快跑！",
+      "originalQuote": "Run, Forrest, run!",
+      "originalLang": "en",
+      "theme": "先動起來",
+      "tags": [
+        "勇氣與恐懼",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "courage",
+        "friendship"
+      ],
+      "source": "電影《阿甘正傳》",
+      "scene": "腳上還綁著鐵架的阿甘，被朋友的一句話推著跑出了人生。",
+      "reflection": "改變常常不是想通了才發生，是被推了一把之後才發生。找到那個會推你的人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "gh-sean-fault",
       "type": "movie",
       "work": "心靈捕手",
@@ -1021,6 +1171,92 @@
         "https://scrapsfromtheloft.com/movies/good-will-hunting-transcript/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "gw-perfect",
+      "type": "movie",
+      "work": "心靈捕手",
+      "workSlug": "good-will-hunting",
+      "series": null,
+      "year": 1997,
+      "speaker": "尚恩・馬奎爾",
+      "speakerRole": "character",
+      "adaptedQuote": "人們把這些叫做缺陷，但它們不是。那才是最好的部分。",
+      "originalQuote": "People call these things imperfections, but they're not. That's the good stuff.",
+      "originalLang": "en",
+      "theme": "接納自我",
+      "tags": [
+        "愛與陪伴",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "love",
+        "identity"
+      ],
+      "source": "電影《心靈捕手》",
+      "scene": "尚恩談起亡妻放屁的習慣——他最想念的正是這些不完美。",
+      "reflection": "一個家不會因為帳算得漂亮而幸福。那些不划算的小事才是後來記得的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gb-not-enough",
+      "type": "movie",
+      "work": "幸福綠皮書",
+      "workSlug": "green-book",
+      "series": null,
+      "year": 2018,
+      "speaker": "唐・薛利",
+      "speakerRole": "character",
+      "adaptedQuote": "如果我不夠黑，也不夠白，那你告訴我，東尼，我到底是什麼？",
+      "originalQuote": "If I'm not black enough, and if I'm not white enough, then tell me, Tony, what am I?",
+      "originalLang": "en",
+      "theme": "自我認同",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "電影《幸福綠皮書》",
+      "scene": "在雨中的這段爆發，是整部電影最痛的一刻。",
+      "reflection": "夾在兩種期待之間的人最辛苦。先承認自己的位置，比硬要歸類舒服。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gb-first-step",
+      "type": "movie",
+      "work": "幸福綠皮書",
+      "workSlug": "green-book",
+      "series": null,
+      "year": 2018,
+      "speaker": "奧列格",
+      "speakerRole": "character",
+      "adaptedQuote": "改變人心，是需要勇氣的。",
+      "originalQuote": "It takes courage to change people's hearts.",
+      "originalLang": "en",
+      "theme": "勇氣",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "courage"
+      ],
+      "source": "電影《幸福綠皮書》",
+      "scene": "他大可以留在紐約演出，卻選擇去最危險的南方巡演。",
+      "reflection": "改變一個家的用錢習慣也要勇氣。第一次把帳攤開來講的那次最難。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "ic-cobb-virus",
@@ -1517,6 +1753,34 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "inception-fischer-father",
+      "type": "movie",
+      "work": "全面啟動",
+      "workSlug": "inception",
+      "series": "克里斯多福・諾蘭",
+      "year": 2010,
+      "speaker": "柯柏",
+      "speakerRole": "character",
+      "adaptedQuote": "夢正在崩塌。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "察覺警訊",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "電影《全面啟動》",
+      "scene": "夢境開始瓦解的徵兆很明顯，問題是身在其中的人常常最後才發現。",
+      "reflection": "財務出事前幾乎都有警訊——刷卡愈來愈晚繳、餘額愈壓愈低。看到就要當一回事。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "ia-i-want-to-be-a-good-person",
@@ -2183,6 +2447,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "interstellar-love-dimension",
+      "type": "movie",
+      "work": "星際效應",
+      "workSlug": "interstellar",
+      "series": "克里斯多福・諾蘭",
+      "year": 2014,
+      "speaker": "布蘭德教授",
+      "speakerRole": "character",
+      "adaptedQuote": "我們的任務不是拯救這個世界，而是離開它。",
+      "originalQuote": "We're not meant to save the world. We're meant to leave it.",
+      "originalLang": "en",
+      "theme": "接受無法挽回的",
+      "tags": [
+        "重新開始",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "restart",
+        "choice"
+      ],
+      "source": "電影《星際效應》",
+      "scene": "B 計畫從來不是救地球，而是承認救不了，然後帶著人類重新開始。",
+      "reflection": "有些東西修不回來了。承認之後把力氣放到下一步，比死守原地實際。",
+      "spoiler": "電影中段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "im-yinsen-waste",
       "type": "movie",
       "work": "鋼鐵人",
@@ -2211,6 +2505,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "avengers-endgame-part",
+      "type": "movie",
+      "work": "鋼鐵人",
+      "workSlug": "iron-man",
+      "series": "漫威電影宇宙",
+      "year": 2008,
+      "speaker": "東尼・史塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候你得先用跑的，才學得會走。",
+      "originalQuote": "Sometimes you gotta run before you can walk.",
+      "originalLang": "en",
+      "theme": "先動起來",
+      "tags": [
+        "勇氣與恐懼",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "courage",
+        "growth"
+      ],
+      "source": "電影《鋼鐵人》",
+      "scene": "還沒把裝甲做穩，東尼就已經飛出去了。他的方法從來不是先準備好。",
+      "reflection": "等所有條件都齊了才開始，通常永遠不會開始。先做一個很小的版本跑起來。",
+      "spoiler": "結局關鍵",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "life-is-beautiful-my-fathers-gift",
@@ -2246,6 +2570,270 @@
         "https://www.shmoop.com/study-guides/life-is-beautiful/ending.html"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "memento-facts",
+      "type": "movie",
+      "work": "記憶拼圖",
+      "workSlug": "memento",
+      "series": "克里斯多福・諾蘭",
+      "year": 2000,
+      "speaker": "藍納・薛比",
+      "speakerRole": "character",
+      "adaptedQuote": "記憶會改變一個房間的形狀，改變一台車的顏色。記憶會扭曲——它只是一種詮釋。",
+      "originalQuote": "Memory can change the shape of a room. It can change the color of a car. Memories can be distorted. They're just an interpretation.",
+      "originalLang": "en",
+      "theme": "別只信自己的印象",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "電影《記憶拼圖》",
+      "scene": "無法形成新記憶的男人，只能相信自己寫下來的紀錄。",
+      "reflection": "「我覺得這個月沒花很多」是印象，不是事實。記帳的意義就在這裡。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "memento-lie",
+      "type": "movie",
+      "work": "記憶拼圖",
+      "workSlug": "memento",
+      "series": "克里斯多福・諾蘭",
+      "year": 2000,
+      "speaker": "藍納・薛比",
+      "speakerRole": "character",
+      "adaptedQuote": "我必須相信，在我的腦袋之外還有一個世界。",
+      "originalQuote": "I have to believe in a world outside my own mind.",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity"
+      ],
+      "source": "電影《記憶拼圖》",
+      "scene": "他最後承認：自己一直在挑選要相信哪個版本的真相。",
+      "reflection": "看數字最怕的是只挑對自己有利的那幾個。攤開全部再判斷。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "molly-worth",
+      "type": "movie",
+      "work": "決勝女王",
+      "workSlug": "mollys-game",
+      "series": null,
+      "year": 2017,
+      "speaker": "莫莉・布倫",
+      "speakerRole": "character",
+      "adaptedQuote": "我的名字，是我唯一還剩下的東西。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "identity",
+        "choice"
+      ],
+      "source": "電影《決勝女王》",
+      "scene": "面對認罪就能脫身的交易，莫莉拒絕交出那份名單。",
+      "reflection": "錢賠光了還能再賺。信用跟名聲賠掉了，是真的很難回來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-adapt-or-die",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "適應，不然就淘汰。",
+      "originalQuote": "Adapt or die.",
+      "originalLang": "en",
+      "theme": "逆境適應",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "電影《魔球》",
+      "scene": "面對比自己有錢好幾倍的球隊，運動家隊沒有錢可以拚，只剩下改變玩法這條路。",
+      "reflection": "資源比不過人的時候，唯一的優勢是願意換方法。守著舊做法通常比較舒服，也比較慢死。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-buy-runs",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "彼得・布蘭德",
+      "speakerRole": "character",
+      "adaptedQuote": "你的目標不該是買球員，該是買勝場。而要買到勝場，你得買的是得分。",
+      "originalQuote": "Your goal shouldn't be to buy players. Your goal should be to buy wins. And in order to buy wins, you need to buy runs.",
+      "originalLang": "en",
+      "theme": "買對的東西",
+      "tags": [
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "work"
+      ],
+      "source": "電影《魔球》",
+      "scene": "所有人都在搶明星球員，布蘭德把目標拆解到最底層：真正決定輸贏的單位是什麼。",
+      "reflection": "先問「我真正要的結果是什麼」，再回推該花錢買什麼。很多支出是買了過程，沒買到結果。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-first-through-wall",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "約翰・亨利",
+      "speakerRole": "character",
+      "adaptedQuote": "第一個撞破牆的人，總是會滿身是血。",
+      "originalQuote": "The first guy through the wall always gets bloody.",
+      "originalLang": "en",
+      "theme": "改變的代價",
+      "tags": [
+        "勇氣與恐懼",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "courage",
+        "choice"
+      ],
+      "source": "電影《魔球》",
+      "scene": "亨利告訴比恩：所有真正改變遊戲規則的人，第一輪都會被修理。",
+      "reflection": "跟身邊的人不一樣的做法，一開始一定不好受。願不願意承受那段難堪，決定你走不走得到後面。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-process-not-result",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "這是一個過程。是一個過程。是一個過程。",
+      "originalQuote": "It's a process. It's a process. It's a process.",
+      "originalLang": "en",
+      "theme": "看長不看短",
+      "tags": [
+        "努力與成長",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "growth",
+        "resilience"
+      ],
+      "source": "電影《魔球》",
+      "scene": "連敗的時候，比恩對自己重複這句話——短期的結果不能拿來驗證長期的方法。",
+      "reflection": "投資與存錢都一樣：三個月的波動說明不了什麼。要驗證方法，要用夠長的時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-what-are-you-worth",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "我這輩子只做過一次以錢為考量的決定。我發誓再也不要那樣做第二次。",
+      "originalQuote": "I made one decision in my life based on money. And I swore I would never do it again.",
+      "originalLang": "en",
+      "theme": "錢不是唯一標準",
+      "tags": [
+        "選擇與代價",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "choice",
+        "dream"
+      ],
+      "source": "電影《魔球》",
+      "scene": "當年被高薪說服放棄大學，是比恩一生的遺憾。所以他拒絕了史上最高的球隊經理合約。",
+      "reflection": "把錢當成唯一的決策依據，通常會做出當下最划算、長期最後悔的選擇。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "mb-hard-not-quit",
+      "type": "movie",
+      "work": "魔球",
+      "workSlug": "moneyball",
+      "series": null,
+      "year": 2011,
+      "speaker": "比利・比恩",
+      "speakerRole": "character",
+      "adaptedQuote": "怎麼可能不對棒球動感情？",
+      "originalQuote": "How can you not get romantic about baseball?",
+      "originalLang": "en",
+      "theme": "理性與熱情",
+      "tags": [
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "dream"
+      ],
+      "source": "電影《魔球》",
+      "scene": "連勝紀錄達成的那一夜，數據派的比恩也說不出理性的話。",
+      "reflection": "數字要算，但生活不能只剩下算。留一點空間給不划算但你喜歡的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "oppenheimer-creator",
@@ -2540,6 +3128,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "oppenheimer-destroyer",
+      "type": "movie",
+      "work": "奧本海默",
+      "workSlug": "oppenheimer",
+      "series": "克里斯多福・諾蘭",
+      "year": 2023,
+      "speaker": "奧本海默",
+      "speakerRole": "character",
+      "adaptedQuote": "我不知道我們能不能被信任去掌握這種武器。但我知道納粹不行。",
+      "originalQuote": "I don't know if we can be trusted with such a weapon. But I know the Nazis can't.",
+      "originalLang": "en",
+      "theme": "兩害相權",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "電影《奧本海默》",
+      "scene": "面對「該不該做」的質疑，奧本海默的理由不是我們夠格，是別人更不夠格。",
+      "reflection": "很多決定不是在好與壞之間選，是在兩個都不理想的選項裡挑一個。講清楚理由就好。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "parasite-no-plan-never-fails",
       "type": "movie",
       "work": "寄生上流",
@@ -2716,6 +3334,324 @@
         "https://en.wikipedia.org/wiki/Soul_(2020_film)"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "tenet-ignorance",
+      "type": "movie",
+      "work": "天能",
+      "workSlug": "tenet",
+      "series": "克里斯多福・諾蘭",
+      "year": 2020,
+      "speaker": "尼爾",
+      "speakerRole": "character",
+      "adaptedQuote": "無知就是我們的彈藥。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "資訊的價值",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "電影《天能》",
+      "scene": "在資訊就是武器的世界裡，不知道也是一種保護。",
+      "reflection": "反過來說：在自己的財務裡，不知道從來不會保護你。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tenet-happened",
+      "type": "movie",
+      "work": "天能",
+      "workSlug": "tenet",
+      "series": "克里斯多福・諾蘭",
+      "year": 2020,
+      "speaker": "尼爾",
+      "speakerRole": "character",
+      "adaptedQuote": "發生過的，就是發生了。",
+      "originalQuote": "What's happened, happened.",
+      "originalLang": "en",
+      "theme": "接受既成事實",
+      "tags": [
+        "放下與告別",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "reality"
+      ],
+      "source": "電影《天能》",
+      "scene": "整部片的世界觀：時間可以逆行，但已發生的無法否認。",
+      "reflection": "賠掉的錢、做錯的決定都已經發生了。從現在的位置往前算，比重算過去有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bs-not-what-you-dont-know",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "片頭字卡",
+      "speakerRole": "character",
+      "adaptedQuote": "害你出事的不是你不知道的事，而是你以為自己確定、其實根本不是那樣的事。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "自以為知道",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "電影《大賣空》開場",
+      "scene": "電影用這句話開場，替接下來的一切定調：所有人都「知道」房價不會跌。",
+      "reflection": "最危險的財務假設，是那些你從來沒想過要驗證的。每年至少把「我確定」的幾件事拿出來重算一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bs-truth-poetry",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "片中字卡",
+      "speakerRole": "character",
+      "adaptedQuote": "真相就像詩。而大多數人恨死詩了。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "沒人想聽的真話",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "當所有人都在派對上，那個說「這裡要塌了」的人不會被感謝。",
+      "reflection": "家裡的財務也一樣：最該講的那句話通常最掃興。掃興不代表可以不講。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bs-everyone-was-wrong",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "麥可・貝瑞",
+      "speakerRole": "character",
+      "adaptedQuote": "我可能太早了，但我沒有錯。",
+      "originalQuote": "I may have been early, but I'm not wrong.",
+      "originalLang": "en",
+      "theme": "對的時機",
+      "tags": [
+        "面對挫折",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "work"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "貝瑞的判斷正確，但市場遲遲不動，投資人天天要他認錯。對，而且撐得住，才算贏。",
+      "reflection": "看對方向不夠，還要撐到那天。撐得住的關鍵不是意志力，是現金流。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bs-numbers-are-people",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・雷克特",
+      "speakerRole": "character",
+      "adaptedQuote": "如果我們是對的，就會有人失去房子，有人失去工作。",
+      "originalQuote": "If we're right, people lose homes. People lose jobs.",
+      "originalLang": "en",
+      "theme": "數字背後是人",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "兩個年輕人為了做空成功而歡呼，前輩把他們拉回現實：那個賺頭是別人的災難。",
+      "reflection": "看報表久了會忘記每個數字後面都是生活。做決定前想一下受影響的是誰，判斷會比較準。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bs-jenga",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "賈瑞德・韋內特",
+      "speakerRole": "character",
+      "adaptedQuote": "整個房市就撐在這些爛貸款上面。那是一顆定時炸彈。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "看清結構",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "韋內特用疊疊樂示範：抽掉底層那幾塊，上面看起來再穩的東西都會垮。",
+      "reflection": "檢查自己的財務結構時，先看最底下那幾塊——收入來源、必要支出、貸款條件，而不是最上面的投資報酬。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bs-fraud-vs-stupid",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "馬克・鮑姆",
+      "speakerRole": "character",
+      "adaptedQuote": "他們不是在懺悔，他們是在炫耀。",
+      "originalQuote": "They're not confessing. They're bragging.",
+      "originalLang": "en",
+      "theme": "看清對手",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "在房貸業務員的自誇裡，鮑姆聽出整個系統爛到根。",
+      "reflection": "當一個賺錢方式好到需要靠話術推銷，通常代價已經被藏在別的地方了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bs-bubble-margin",
+      "type": "movie",
+      "work": "大賣空",
+      "workSlug": "the-big-short",
+      "series": null,
+      "year": 2015,
+      "speaker": "麥可・貝瑞",
+      "speakerRole": "character",
+      "adaptedQuote": "我不太懂怎麼講反話。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "直說的價值",
+      "tags": [
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "identity"
+      ],
+      "source": "電影《大賣空》",
+      "scene": "不擅長社交的貝瑞只會用數據講話，也只相信數據。",
+      "reflection": "財務討論不需要迂迴。把數字直接攤開講，比顧慮面子有效得多。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bl-joy",
+      "type": "movie",
+      "work": "一路玩到掛",
+      "workSlug": "the-bucket-list",
+      "series": null,
+      "year": 2007,
+      "speaker": "卡特・錢伯斯",
+      "speakerRole": "character",
+      "adaptedQuote": "你在人生裡找到快樂了嗎？你的人生有帶給別人快樂嗎？",
+      "originalQuote": "Have you found joy in your life? Has your life brought joy to others?",
+      "originalLang": "en",
+      "theme": "生命的價值",
+      "tags": [
+        "活在當下",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "present",
+        "love"
+      ],
+      "source": "電影《一路玩到掛》",
+      "scene": "古埃及人在死後被問的兩個問題，成了兩個老人的清單。",
+      "reflection": "財務規劃到最後要回答的也是這兩題。數字達標但兩題都答不出來，就要重新看一次。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bl-list",
+      "type": "movie",
+      "work": "一路玩到掛",
+      "workSlug": "the-bucket-list",
+      "series": null,
+      "year": 2007,
+      "speaker": "愛德華・柯爾",
+      "speakerRole": "character",
+      "adaptedQuote": "我們活著，我們死去，公車的輪子就這樣一直轉。",
+      "originalQuote": "We live, we die, and the wheels on the bus go round and round.",
+      "originalLang": "en",
+      "theme": "接受有限",
+      "tags": [
+        "活在當下",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "present",
+        "reality"
+      ],
+      "source": "電影《一路玩到掛》",
+      "scene": "面對診斷結果，愛德華用玩笑話講了一件很嚴肅的事。",
+      "reflection": "承認時間有限，才排得出優先順序。無限期的計畫通常等於沒有計畫。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "dk-bane-darkness",
@@ -3244,6 +4180,422 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "dark-knight-moral-choice",
+      "type": "movie",
+      "work": "黑暗騎士",
+      "workSlug": "the-dark-knight",
+      "series": "黑暗騎士三部曲",
+      "year": 2008,
+      "speaker": "蝙蝠俠",
+      "speakerRole": "character",
+      "adaptedQuote": "有時候真相並不夠好。有時候人們值得更多。",
+      "originalQuote": "Sometimes the truth isn't good enough. Sometimes people deserve more.",
+      "originalLang": "en",
+      "theme": "責任與取捨",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "choice",
+        "reality"
+      ],
+      "source": "電影《黑暗騎士》",
+      "scene": "為了保住哥譚的希望，蝙蝠俠選擇自己扛下罵名。",
+      "reflection": "有些決定不會被理解，也不該拿出來邀功。做完就走，比解釋有用。",
+      "spoiler": "電影後段",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "prada-not-trying",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "奈潔",
+      "speakerRole": "character",
+      "adaptedQuote": "你不是在努力，你是在抱怨。",
+      "originalQuote": "You're not trying. You're whining.",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "work",
+        "growth"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安抱怨自己再怎麼做都不夠好，奈潔直接把話戳破：她根本還沒真的投入。",
+      "reflection": "覺得卡住的時候，先誠實分辨：是真的做到極限了，還是只是還沒開始認真。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "prada-cerulean",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "米蘭達・普瑞斯特利",
+      "speakerRole": "character",
+      "adaptedQuote": "你以為這跟你無關……但那個藍色，代表的是好幾百萬美元和數不清的工作。",
+      "originalQuote": "You think this has nothing to do with you… that blue represents millions of dollars and countless jobs.",
+      "originalLang": "en",
+      "theme": "看見系統",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "米蘭達用一件毛衣的顏色，示範了個人選擇如何被一整條產業鏈決定。",
+      "reflection": "以為自己在自由選擇的消費，很多是被設計好的。知道這件事，至少可以選得清醒一點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "prada-everybody-wants",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "奈潔",
+      "speakerRole": "character",
+      "adaptedQuote": "有幾百萬個女生願意為了這份工作拚命。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "位置的代價",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "這句話是安慰也是威脅——它讓人留下來，也讓人不敢談條件。",
+      "reflection": "「很多人想要這個位置」不是留下的理由。適不適合你、代價你付不付得起，才是。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "prada-when-your-life-goes",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "奈潔",
+      "speakerRole": "character",
+      "adaptedQuote": "親愛的，當你開始在工作上做得好，就會這樣。",
+      "originalQuote": "That's what happens when you start doing well at work, darling.",
+      "originalLang": "en",
+      "theme": "取捨",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安的私生活開始崩壞，奈潔的回應冷靜到殘忍：這就是代價，你自己決定要不要付。",
+      "reflection": "事業起飛的那幾年，家庭與健康的帳單會延後寄到。要先決定哪些是你不願意透支的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "devil-costs",
+      "type": "movie",
+      "work": "穿著 Prada 的惡魔",
+      "workSlug": "the-devil-wears-prada",
+      "series": null,
+      "year": 2006,
+      "speaker": "安德莉亞・薩克斯",
+      "speakerRole": "character",
+      "adaptedQuote": "我得找一份不用出賣靈魂的工作。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "為誰而做",
+      "tags": [
+        "自我認同",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work"
+      ],
+      "source": "電影《穿著 Prada 的惡魔》",
+      "scene": "小安終於承認：那份人人稱羨的工作，讓她變成不喜歡的樣子。",
+      "reflection": "薪水高但每天都在撐的工作，帳面划算、實際不划算。把身心的耗損也算進成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sw-do-or-not",
+      "type": "movie",
+      "work": "星際大戰五部曲：帝國大反擊",
+      "workSlug": "the-empire-strikes-back",
+      "series": "星際大戰",
+      "year": 1980,
+      "speaker": "尤達",
+      "speakerRole": "character",
+      "adaptedQuote": "做，或不做。沒有試試看這回事。",
+      "originalQuote": "Do. Or do not. There is no try.",
+      "originalLang": "en",
+      "theme": "決斷",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage"
+      ],
+      "source": "電影《星際大戰五部曲：帝國大反擊》",
+      "scene": "路克說他會試試看，尤達直接否定了這個選項。",
+      "reflection": "「我試著多存一點」通常等於沒存。設定金額、設定自動扣款，才叫做。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-time-given",
+      "type": "movie",
+      "work": "魔戒首部曲：魔戒現身",
+      "workSlug": "the-fellowship-of-the-ring",
+      "series": "魔戒三部曲",
+      "year": 2001,
+      "speaker": "甘道夫",
+      "speakerRole": "character",
+      "adaptedQuote": "我們所能決定的，只有如何運用被給予的時間。",
+      "originalQuote": "All we have to decide is what to do with the time that is given us.",
+      "originalLang": "en",
+      "theme": "時間",
+      "tags": [
+        "活在當下",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "present",
+        "choice"
+      ],
+      "source": "電影《魔戒：魔戒現身》",
+      "scene": "佛羅多說他希望這一切不要發生在他身上，甘道夫給了這個回答。",
+      "reflection": "生在什麼年代、什麼家庭都不能選。能選的只有接下來這幾年怎麼用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-small-hands",
+      "type": "movie",
+      "work": "魔戒首部曲：魔戒現身",
+      "workSlug": "the-fellowship-of-the-ring",
+      "series": "魔戒三部曲",
+      "year": 2001,
+      "speaker": "凱蘭崔爾",
+      "speakerRole": "character",
+      "adaptedQuote": "即使是最渺小的人，也能改變未來的走向。",
+      "originalQuote": "Even the smallest person can change the course of the future.",
+      "originalLang": "en",
+      "theme": "小的力量",
+      "tags": [
+        "勇氣與恐懼",
+        "希望"
+      ],
+      "tagSlugs": [
+        "courage",
+        "hope"
+      ],
+      "source": "電影《魔戒：魔戒現身》",
+      "scene": "把毀滅魔戒的任務交給一個哈比人，是整個故事最大的賭注。",
+      "reflection": "每個月多存幾千塊看起來微不足道，十年後那是完全不同的一條線。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gf-keep-close",
+      "type": "movie",
+      "work": "教父 II",
+      "workSlug": "the-godfather-part-ii",
+      "series": "教父三部曲",
+      "year": 1974,
+      "speaker": "麥可・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "把朋友放近一點，但把敵人放得更近。",
+      "originalQuote": "Keep your friends close, but your enemies closer.",
+      "originalLang": "en",
+      "theme": "看清局勢",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "電影《教父 II》",
+      "scene": "麥可的生存法則：最危險的永遠是你沒在看的那一邊。",
+      "reflection": "財務上最該盯緊的，是那些你不喜歡看的數字——負債、固定支出、保單條款。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gf-business",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "麥可・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "這不是私人恩怨，純粹是生意。",
+      "originalQuote": "It's not personal. It's strictly business.",
+      "originalLang": "en",
+      "theme": "分開處理",
+      "tags": [
+        "職場與專業",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "work",
+        "choice"
+      ],
+      "source": "電影《教父》",
+      "scene": "麥可用這句話說服自己走進那個世界——把情緒與決策切開。",
+      "reflection": "談錢的時候盡量不要摻情緒。但要記得：對家人說「這只是生意」通常行不通。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gf-family",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "維多・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "一個不花時間陪家人的男人，永遠不算是個真正的男人。",
+      "originalQuote": "A man who doesn't spend time with his family can never be a real man.",
+      "originalLang": "en",
+      "theme": "親情與家庭",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "電影《教父》",
+      "scene": "在那樣的世界裡，老教父唯一不肯讓步的就是這件事。",
+      "reflection": "事業做多大，都補不回缺席的那幾年。時間是唯一不能延後支付的成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gf-refuse",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "維多・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "我會給他一個他無法拒絕的條件。",
+      "originalQuote": "I'm gonna make him an offer he can't refuse.",
+      "originalLang": "en",
+      "theme": "談判",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "電影《教父》",
+      "scene": "電影史上最有名的一句台詞，講的是把選項設計到只剩一個。",
+      "reflection": "談任何條件之前，先弄清楚對方真正在意什麼。價格常常不是重點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gf-women-children",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "維多・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "女人和小孩可以粗心，男人不行。",
+      "originalQuote": "Women and children can be careless, but not men.",
+      "originalLang": "en",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "電影《教父》",
+      "scene": "麥可用父親的標準要求自己：家裡有人可以不用煩惱，代表有人要煩惱。",
+      "reflection": "有人能安心過日子，是因為有人把風險看在眼裡。那個角色要有人做，但不用永遠只有一個人做。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "hg-katniss-burn",
       "type": "movie",
       "work": "飢餓遊戲：自由幻夢",
@@ -3330,6 +4682,96 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "intern-handkerchief",
+      "type": "movie",
+      "work": "高年級實習生",
+      "workSlug": "the-intern",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・惠塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "帶手帕的理由，是為了借給別人。",
+      "originalQuote": "The reason for carrying a handkerchief is to lend it.",
+      "originalLang": "en",
+      "theme": "為別人準備",
+      "tags": [
+        "愛與陪伴",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "love",
+        "friendship"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "老派紳士的小習慣，準備的從來不是給自己用的。",
+      "reflection": "緊急預備金也是這個道理——多準備的那一份，是為了有人需要的時候拿得出來。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "intern-musicians",
+      "type": "movie",
+      "work": "高年級實習生",
+      "workSlug": "the-intern",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・惠塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "音樂家不會退休。他們是在心裡沒有音樂了才停下來。",
+      "originalQuote": "Musicians don't retire. They stop when there's no more music in them.",
+      "originalLang": "en",
+      "theme": "工作的意義",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "班解釋自己為什麼在退休之後又跑回職場。",
+      "reflection": "財務自由的重點不是不工作，是可以選擇做什麼。把目標訂在選擇權上。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "intern-jeans",
+      "type": "movie",
+      "work": "高年級實習生",
+      "workSlug": "the-intern",
+      "series": null,
+      "year": 2015,
+      "speaker": "班・惠塔克",
+      "speakerRole": "character",
+      "adaptedQuote": "我只知道我的人生破了一個洞，我得把它補起來。而且要快。",
+      "originalQuote": "I just know there's a hole in my life and I need to fill it. Soon.",
+      "originalLang": "en",
+      "theme": "退休之後",
+      "tags": [
+        "重新開始",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "restart",
+        "identity"
+      ],
+      "source": "電影《高年級實習生》",
+      "scene": "退休、喪偶、環遊世界都做完之後，班發現自己還是空的。",
+      "reflection": "財務自由之後要做什麼，比怎麼達成更難回答。愈早想，落地愈順。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "the-odyssey-language-of-gods",
@@ -3598,6 +5040,34 @@
         "https://www.odysseymovie.com/"
       ],
       "addedAt": "2026-08-13"
+    },
+    {
+      "id": "sw-fear-path",
+      "type": "movie",
+      "work": "星際大戰首部曲：威脅潛伏",
+      "workSlug": "the-phantom-menace",
+      "series": "星際大戰",
+      "year": 1999,
+      "speaker": "尤達",
+      "speakerRole": "character",
+      "adaptedQuote": "恐懼是通往黑暗面的道路。",
+      "originalQuote": "Fear is the path to the dark side.",
+      "originalLang": "en",
+      "theme": "恐懼的代價",
+      "tags": [
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "courage"
+      ],
+      "source": "電影《星際大戰首部曲》",
+      "scene": "尤達看穿了年幼的安納金：最大的危險不是敵人，是他心裡的害怕。",
+      "reflection": "因為恐慌而做的財務決定，事後看幾乎都是錯的。先降低恐慌，再做決定。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "prestige-obsession",
@@ -3892,6 +5362,96 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "pursuit-protect-dream",
+      "type": "movie",
+      "work": "當幸福來敲門",
+      "workSlug": "the-pursuit-of-happyness",
+      "series": null,
+      "year": 2006,
+      "speaker": "克里斯・賈納",
+      "speakerRole": "character",
+      "adaptedQuote": "永遠不要讓別人告訴你「你做不到」。就算是我也不行。",
+      "originalQuote": "Don't ever let somebody tell you you can't do something. Not even me.",
+      "originalLang": "en",
+      "theme": "守護夢想",
+      "tags": [
+        "夢想與初心",
+        "家人"
+      ],
+      "tagSlugs": [
+        "dream",
+        "family"
+      ],
+      "source": "電影《當幸福來敲門》",
+      "scene": "在最落魄的時候，父親對兒子說出這句話。",
+      "reflection": "身邊的懷疑很難避免，但要留一個人相信你——最好那個人是自己。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-carry-you",
+      "type": "movie",
+      "work": "魔戒三部曲：王者再臨",
+      "workSlug": "the-return-of-the-king",
+      "series": "魔戒三部曲",
+      "year": 2003,
+      "speaker": "山姆",
+      "speakerRole": "character",
+      "adaptedQuote": "我沒辦法替你背它，但我可以背你！",
+      "originalQuote": "I can't carry it for you, but I can carry you!",
+      "originalLang": "en",
+      "theme": "陪伴的形狀",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "love"
+      ],
+      "source": "電影《魔戒：王者再臨》",
+      "scene": "在末日火山的斜坡上，山姆把佛羅多扛了起來。",
+      "reflection": "有些擔子沒辦法替人扛，但可以扛住那個人。這通常就夠了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "lotr-not-end",
+      "type": "movie",
+      "work": "魔戒三部曲：王者再臨",
+      "workSlug": "the-return-of-the-king",
+      "series": "魔戒三部曲",
+      "year": 2003,
+      "speaker": "甘道夫",
+      "speakerRole": "character",
+      "adaptedQuote": "結束？不，旅程不會在這裡結束。死亡只是另一條路。",
+      "originalQuote": "End? No, the journey doesn't end here. Death is just another path.",
+      "originalLang": "en",
+      "theme": "接受與前進",
+      "tags": [
+        "放下與告別",
+        "希望"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "hope"
+      ],
+      "source": "電影《魔戒：王者再臨》",
+      "scene": "在最絕望的城牆上，甘道夫對害怕的皮聘說了這段話。",
+      "reflection": "每個階段結束都會有下一段。房貸繳完、孩子長大、退休——都不是終點是換場。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "wm-walter-life",
       "type": "movie",
       "work": "白日夢冒險王",
@@ -4085,6 +5645,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "ss-time-and-pressure",
+      "type": "movie",
+      "work": "刺激1995",
+      "workSlug": "the-shawshank-redemption",
+      "series": null,
+      "year": 1994,
+      "speaker": "瑞德（旁白）",
+      "speakerRole": "character",
+      "adaptedQuote": "地質學研究的是壓力與時間。真正需要的就只有這兩樣——壓力，跟時間。",
+      "originalQuote": "Geology is the study of pressure and time. That's all it takes really, pressure and time.",
+      "originalLang": "en",
+      "theme": "長期佈局與耐心",
+      "tags": [
+        "努力與成長",
+        "希望"
+      ],
+      "tagSlugs": [
+        "growth",
+        "hope"
+      ],
+      "source": "電影《刺激1995》",
+      "scene": "一把小鐵鎚、一面牆、十九年。安迪的方法沒有奇招，只有持續。",
+      "reflection": "複利、還款、存錢都是同一個公式：一個穩定的力量，乘上夠長的時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "social-network-not-because-youre-a-nerd",
       "type": "movie",
       "work": "社群網戰",
@@ -4153,6 +5743,126 @@
         "https://www.gradesaver.com/the-social-network/study-guide/quotes"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "tsn-lawyer-jealous",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "馬克・祖克柏",
+      "speakerRole": "character",
+      "adaptedQuote": "如果你們真的是 Facebook 的發明者，你們早就發明出 Facebook 了。",
+      "originalQuote": "If you guys were the inventors of Facebook, you'd have invented Facebook.",
+      "originalLang": "en",
+      "theme": "想法與執行",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "面對指控他偷點子的雙胞胎，馬克丟出這句冷得刺人的話。",
+      "reflection": "點子不值錢，做出來才值錢。多數人卡在的不是想不到，是沒開始。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tsn-attention",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "西恩・帕克",
+      "speakerRole": "character",
+      "adaptedQuote": "一百萬不夠酷。你知道什麼才酷嗎？十億。",
+      "originalQuote": "A million dollars isn't cool. You know what's cool? A billion dollars.",
+      "originalLang": "en",
+      "theme": "被放大的胃口",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "西恩・帕克一句話就改寫了整間公司的目標，也改寫了幾個人的關係。",
+      "reflection": "身邊的人會重設你的標準。挑選要聽誰說話，跟挑選投資標的一樣重要。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tsn-friend-signature",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "愛德華多・薩維林",
+      "speakerRole": "character",
+      "adaptedQuote": "我曾經是你唯一的朋友。",
+      "originalQuote": "I was your only friend.",
+      "originalLang": "en",
+      "theme": "代價",
+      "tags": [
+        "友情與信任",
+        "放下與告別"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "letting-go"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "股份被稀釋到幾乎歸零之後，愛德華多說出的不是金額，是這句。",
+      "reflection": "為了把事情做成而犧牲掉的關係，帳面上看不到，但那是真實的成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tsn-focus",
+      "type": "movie",
+      "work": "社群網戰",
+      "workSlug": "the-social-network",
+      "series": "大衛・芬奇",
+      "year": 2010,
+      "speaker": "馬克・祖克柏",
+      "speakerRole": "character",
+      "adaptedQuote": "我在講的，是把整個大學的社交生活，搬到線上。",
+      "originalQuote": "I'm talking about taking the entire social experience of college and putting it online.",
+      "originalLang": "en",
+      "theme": "看見別人沒看見的",
+      "tags": [
+        "夢想與初心",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "dream",
+        "work"
+      ],
+      "source": "電影《社群網戰》",
+      "scene": "當所有人還在做交友網站時，馬克描述的是一件規模完全不同的事。",
+      "reflection": "把問題定義得夠大，答案才有空間。定義得太小，做再好也只是小事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "tm-truman-goodbye",
@@ -4253,6 +5963,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "lotr-still-good",
+      "type": "movie",
+      "work": "魔戒二部曲：雙城奇謀",
+      "workSlug": "the-two-towers",
+      "series": "魔戒三部曲",
+      "year": 2002,
+      "speaker": "山姆",
+      "speakerRole": "character",
+      "adaptedQuote": "這世界還是有好的東西，佛羅多先生。而那值得我們去奮鬥。",
+      "originalQuote": "There's some good in this world, Mr. Frodo. And it's worth fighting for.",
+      "originalLang": "en",
+      "theme": "希望",
+      "tags": [
+        "希望",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "hope",
+        "friendship"
+      ],
+      "source": "電影《魔戒：雙城奇謀》",
+      "scene": "在最黑的時刻，山姆說出這段話把佛羅多拉了回來。",
+      "reflection": "撐過難關的人身邊通常有一個會說這種話的人。也要記得當別人的那個人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "wolf-bullshit-story",
       "type": "movie",
       "work": "華爾街之狼",
@@ -4319,6 +6059,96 @@
         "https://www.shortform.com/blog/the-wolf-of-wall-street-quotes/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "wolf-poor-again",
+      "type": "movie",
+      "work": "華爾街之狼",
+      "workSlug": "the-wolf-of-wall-street",
+      "series": "馬丁・史柯西斯",
+      "year": 2013,
+      "speaker": "喬丹・貝爾福",
+      "speakerRole": "character",
+      "adaptedQuote": "我當過窮人，也當過有錢人。每一次我都選有錢。",
+      "originalQuote": "I've been a poor man, and I've been a rich man. And I choose rich every f***ing time.",
+      "originalLang": "en",
+      "theme": "誠實的慾望",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "電影《華爾街之狼》",
+      "scene": "整部片對財富毫不遮掩的態度，也毫不遮掩地演出它的下場。",
+      "reflection": "想要錢不用不好意思，但要說清楚要它做什麼。沒有目的的追逐，停不下來也不會滿足。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tbtf-nobody-wants",
+      "type": "movie",
+      "work": "大到不能倒",
+      "workSlug": "too-big-to-fail",
+      "series": null,
+      "year": 2011,
+      "speaker": "亨利・鮑爾森",
+      "speakerRole": "character",
+      "adaptedQuote": "我們必須救華爾街，才能救得了一般人的日子。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "難堪的選擇",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "電影《大到不能倒》",
+      "scene": "財長要求納稅人去救那些造成危機的銀行——沒有好選項，只有比較不糟的那個。",
+      "reflection": "有些決定不是在對與錯之間選，是在兩個都難看的選項裡挑一個。先想清楚哪一個的後果撐得住。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tbtf-trust",
+      "type": "movie",
+      "work": "大到不能倒",
+      "workSlug": "too-big-to-fail",
+      "series": null,
+      "year": 2011,
+      "speaker": "班・柏南克",
+      "speakerRole": "character",
+      "adaptedQuote": "這件事關乎信心。沒有信心，整個系統就不會運作。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "信任的價值",
+      "tags": [
+        "人性與現實",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "reality",
+        "friendship"
+      ],
+      "source": "電影《大到不能倒》",
+      "scene": "整場金融危機最脆弱的東西，不是資產，是大家願不願意相信對方明天還在。",
+      "reflection": "家庭財務也靠信任運作。帳目透明、說到做到，比多存一點更能穩住關係。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "ts-andy-woody",
@@ -4463,6 +6293,122 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "uita-backpack",
+      "type": "movie",
+      "work": "型男飛行日誌",
+      "workSlug": "up-in-the-air",
+      "series": null,
+      "year": 2009,
+      "speaker": "萊恩・賓漢",
+      "speakerRole": "character",
+      "adaptedQuote": "你的人生有多重？",
+      "originalQuote": "How much does your life weigh?",
+      "originalLang": "en",
+      "theme": "背了多少東西",
+      "tags": [
+        "放下與告別",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "identity"
+      ],
+      "source": "電影《型男飛行日誌》",
+      "scene": "萊恩要聽眾想像把所有擁有的東西都裝進背包——然後感受它的重量。",
+      "reflection": "每一樣擁有的東西都有持有成本：保養、保險、心力。定期問一次，這些還值得背嗎。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "uita-moments",
+      "type": "movie",
+      "work": "型男飛行日誌",
+      "workSlug": "up-in-the-air",
+      "series": null,
+      "year": 2009,
+      "speaker": "萊恩・賓漢",
+      "speakerRole": "character",
+      "adaptedQuote": "有人陪，日子會比較好過。",
+      "originalQuote": "Life's better with company.",
+      "originalLang": "en",
+      "theme": "關係的價值",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "love"
+      ],
+      "source": "電影《型男飛行日誌》",
+      "scene": "一個以「不建立關係」為信條的人，最後承認自己弄錯了。",
+      "reflection": "極度精簡的人生看起來很自由，但撐住一個人的從來不是行李少，是有人在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ws-greed",
+      "type": "movie",
+      "work": "華爾街",
+      "workSlug": "wall-street",
+      "series": null,
+      "year": 1987,
+      "speaker": "戈登・蓋科",
+      "speakerRole": "character",
+      "adaptedQuote": "貪婪——找不到更好的詞了——是好的。",
+      "originalQuote": "Greed, for lack of a better word, is good.",
+      "originalLang": "en",
+      "theme": "被包裝的價值觀",
+      "tags": [
+        "人性與現實",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "reality",
+        "work"
+      ],
+      "source": "電影《華爾街》",
+      "scene": "蓋科在股東會上把貪婪講成進步的引擎。整場演說最可怕的地方，是它聽起來很有道理。",
+      "reflection": "聽起來很有力的說法，要多想一層：它讓誰受益？很多理財論述其實是銷售話術。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ws-most-valuable",
+      "type": "movie",
+      "work": "華爾街",
+      "workSlug": "wall-street",
+      "series": null,
+      "year": 1987,
+      "speaker": "戈登・蓋科",
+      "speakerRole": "character",
+      "adaptedQuote": "我所知道最有價值的商品，是資訊。",
+      "originalQuote": "The most valuable commodity I know of is information.",
+      "originalLang": "en",
+      "theme": "資訊的價值",
+      "tags": [
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "work"
+      ],
+      "source": "電影《華爾街》",
+      "scene": "蓋科的優勢從來不是資金，是他比別人早知道。",
+      "reflection": "自己的財務也一樣：知道每個月真正花去哪，比多賺一點更早改變結果。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "whiplash-good-job-is-harmful",

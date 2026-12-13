@@ -1,0 +1,72 @@
+{
+  "work": {
+    "slug": "gintama",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "銀魂",
+    "aliases": [
+      "銀魂",
+      "Gintama"
+    ],
+    "year": 2006
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "gt-protect",
+      "speaker": "坂田銀時",
+      "adaptedQuote": "我只要能守住自己想守住的東西，那就夠了。",
+      "originalQuote": "",
+      "theme": "守護的選擇",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "source": "劇中",
+      "scene": "銀時對大局沒興趣，他的標準只有一個：眼前這幾個人有沒有事。",
+      "reflection": "顧好自己家的人不是格局小。把身邊守住，本來就是最實際的責任。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "gt-soul",
+      "speaker": "坂田銀時",
+      "adaptedQuote": "只要有一件事是絕對不彎的，那就夠了。",
+      "originalQuote": "",
+      "theme": "堅守底線",
+      "tags": [
+        "自我認同",
+        "夢想與初心"
+      ],
+      "source": "劇中",
+      "scene": "在什麼都可以妥協的世界裡，銀時只留下一條線。",
+      "reflection": "不用每件事都堅持。挑一兩件真的不讓步的，其他的可以談。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "gt-run-away",
+      "speaker": "坂田銀時",
+      "adaptedQuote": "逃跑不可恥。重點是逃到之後你要做什麼。",
+      "originalQuote": "",
+      "theme": "撤退之後",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "source": "劇中",
+      "scene": "銀時從來不美化硬撐。",
+      "reflection": "止損、換工作、搬到房租低一點的地方，都不丟臉。丟臉的是逃到一半就停在那裡。"
+    }
+  ]
+}

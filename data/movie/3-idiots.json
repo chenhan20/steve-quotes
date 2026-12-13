@@ -25,6 +25,25 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "3idiots-all-is-well",
+      "speaker": "藍丘",
+      "adaptedQuote": "一切都好。",
+      "originalQuote": "All is well.",
+      "theme": "先穩住自己",
+      "tags": [
+        "面對挫折",
+        "希望"
+      ],
+      "source": "電影《三個傻瓜》",
+      "scene": "藍丘承認這句話騙不了問題，但它能騙住心臟，讓人有勇氣去解決問題。",
+      "reflection": "焦慮的時候先把心跳穩下來，才做得出好決定。恐慌時做的決定通常最貴。"
     }
   ]
 }

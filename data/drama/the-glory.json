@@ -29,6 +29,44 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "gg-i-am-here",
+      "speaker": "文同珢",
+      "adaptedQuote": "我今天也沒有輸。",
+      "originalQuote": "",
+      "theme": "撐住不等於贏",
+      "tags": [
+        "面對挫折",
+        "勇氣與恐懼"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "十幾年的準備裡，每一天她能做的只有一件事：不要垮掉。",
+      "reflection": "長期抗戰的日子，標準要從「有沒有進展」改成「有沒有守住」。守住才有下一輪。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "gg-apology",
+      "speaker": "文同珢",
+      "adaptedQuote": "道歉，是加害者要做的事。",
+      "originalQuote": "",
+      "theme": "不替別人扛",
+      "tags": [
+        "人性與現實",
+        "放下與告別"
+      ],
+      "source": "《黑暗榮耀》",
+      "scene": "被要求原諒、被要求放下的，永遠是受害的那一方。",
+      "reflection": "有些責任本來就不是你的。分清楚哪些該扛、哪些不該，力氣才用在對的地方。"
     }
   ]
 }

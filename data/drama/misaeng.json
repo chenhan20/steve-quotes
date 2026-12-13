@@ -25,6 +25,64 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "ms-today-work",
+      "speaker": "張克萊",
+      "adaptedQuote": "今天這一天，也撐過來了。",
+      "originalQuote": "",
+      "theme": "撐住本身就是成果",
+      "tags": [
+        "面對挫折",
+        "職場與專業"
+      ],
+      "source": "《未生》",
+      "scene": "沒有戲劇性的勝利，只有下班時對自己說的這一句。",
+      "reflection": "有些階段的目標就只是撐住。房貸還沒繳完、孩子還小的那幾年，能穩住就已經是進度。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "ms-one-more-step",
+      "speaker": "吳尚植",
+      "adaptedQuote": "再一步就好。就是那一步，決定一個人成為什麼樣子。",
+      "originalQuote": "",
+      "theme": "多做一點",
+      "tags": [
+        "努力與成長",
+        "領導與責任",
+        "職場與專業"
+      ],
+      "source": "《未生》",
+      "scene": "吳課長帶新人的方式不是喊口號，是每次都比要求的再多做一步。",
+      "reflection": "拉開差距的通常不是天分，是那個「其實可以不用做」但你還是做了的部分。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "ms-incomplete",
+      "speaker": "旁白",
+      "adaptedQuote": "還沒能活過來的棋子，叫做未生。",
+      "originalQuote": "",
+      "theme": "還在路上",
+      "tags": [
+        "職場與專業",
+        "努力與成長"
+      ],
+      "source": "《未生》",
+      "scene": "圍棋術語「未生」指還沒做活的棋。整部劇講的就是每個上班族都還在那個狀態。",
+      "reflection": "沒到終點不代表失敗。看看自己這一年是不是比去年多做活了一塊，就夠了。"
     }
   ]
 }

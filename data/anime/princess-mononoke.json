@@ -1,0 +1,34 @@
+{
+  "work": {
+    "slug": "princess-mononoke",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "魔法公主",
+    "aliases": [
+      "もののけ姫",
+      "Princess Mononoke"
+    ],
+    "year": 1997,
+    "series": "吉卜力工作室"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "gh-mononoke-live",
+      "speaker": "阿席達卡",
+      "adaptedQuote": "活下去。",
+      "originalQuote": "生きろ。",
+      "theme": "先活下來",
+      "tags": [
+        "希望"
+      ],
+      "source": "《魔法公主》",
+      "scene": "在仇恨與詛咒之間，他給出的答案只有兩個字。",
+      "reflection": "狀況最糟的時候，唯一該做的就是先撐住。撐住了才有後面。"
+    }
+  ]
+}

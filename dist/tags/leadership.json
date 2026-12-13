@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "領導與責任",
   "slug": "leadership",
-  "count": 44,
+  "count": 59,
   "quotes": [
     {
       "id": "aot-mikasa-devotion",
@@ -95,6 +95,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "aot-erwin-dedicate",
+      "type": "anime",
+      "work": "進擊的巨人",
+      "workSlug": "attack-on-titan",
+      "series": null,
+      "year": 2013,
+      "speaker": "艾爾文・史密斯",
+      "speakerRole": "character",
+      "adaptedQuote": "獻出心臟！",
+      "originalQuote": "心臓を捧げよ！",
+      "originalLang": "ja",
+      "theme": "全力以赴的資格",
+      "tags": [
+        "領導與責任",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "courage"
+      ],
+      "source": "調查兵團",
+      "scene": "調查兵團的口號，也是每一次出城前對自己的確認。",
+      "reflection": "全力以赴不是喊出來的。先確認這件事值得，再談要投入多少。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "demon-slayer-why-you-were-born-strong",
       "type": "anime",
       "work": "鬼滅之刃",
@@ -161,6 +191,64 @@
         "https://magmix.jp/data/kimetsu/kimetsu-character/rengoku-ruka"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ds-rengoku-weak",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "煉獄杏壽郎",
+      "speakerRole": "character",
+      "adaptedQuote": "幫助弱者，是天生強壯的人的義務。",
+      "originalQuote": "弱い者を助けることは、強く生まれた者の責務だ。",
+      "originalLang": "ja",
+      "theme": "有能力就分擔",
+      "tags": [
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "leadership"
+      ],
+      "source": "無限列車篇",
+      "scene": "煉獄不認為自己的強是私產。",
+      "reflection": "能力、收入、時間比較多的那一方，本來就該多分擔一點。這不是委屈，是分工。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ds-nezuko-family",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "灶門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有任何保證會有誰替你去做。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "自己的責任",
+      "tags": [
+        "面對挫折",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "leadership"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有人會來救的時候，只剩下自己站起來這條路。",
+      "reflection": "沒有人會替你整理你家的帳。這件事沒有外包選項。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frieren-wont-abandon-those-in-front-of-me",
@@ -261,6 +349,36 @@
       "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "gt-protect",
+      "type": "anime",
+      "work": "銀魂",
+      "workSlug": "gintama",
+      "series": null,
+      "year": 2006,
+      "speaker": "坂田銀時",
+      "speakerRole": "character",
+      "adaptedQuote": "我只要能守住自己想守住的東西，那就夠了。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "守護的選擇",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "friendship"
+      ],
+      "source": "劇中",
+      "scene": "銀時對大局沒興趣，他的標準只有一個：眼前這幾個人有沒有事。",
+      "reflection": "顧好自己家的人不是格局小。把身邊守住，本來就是最實際的責任。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "hxh-gon-respect-elders",
@@ -396,6 +514,94 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "jjk-proper-death",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "虎杖悠仁",
+      "speakerRole": "character",
+      "adaptedQuote": "我想讓大家迎接一個正確的死亡。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "好好結束",
+      "tags": [
+        "放下與告別",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "letting-go",
+        "leadership"
+      ],
+      "source": "第 1 季",
+      "scene": "爺爺過世後，虎杖對「死」的想法變得很具體：不要有人在孤獨與遺憾裡離開。",
+      "reflection": "把身後的事先安排好——保險、遺囑、帳戶——不是觸霉頭，是替留下來的人減負擔。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jjk-help-others",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "虎杖悠仁的爺爺",
+      "speakerRole": "character",
+      "adaptedQuote": "你很強，所以要去幫助別人。",
+      "originalQuote": "お前は強いんだから、人助けろ。",
+      "originalLang": "ja",
+      "theme": "有餘力就分出去",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "第 1 話",
+      "scene": "爺爺的遺言只有兩件事：去幫助別人，還有——不要孤獨地死去。",
+      "reflection": "行有餘力再幫人，順序不能顛倒。先把自己的底撐住，才有能力接住別人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "jjk-adults-job",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "七海建人",
+      "speakerRole": "character",
+      "adaptedQuote": "所謂的大人，是不會讓小孩去勉強的。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "大人的責任",
+      "tags": [
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "leadership"
+      ],
+      "source": "第 1 季",
+      "scene": "七名把最危險的部分接過去，只留下一句這樣的解釋。",
+      "reflection": "上一代把風險扛下來，下一代才有機會慢慢長。這件事在家庭財務裡同樣成立。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "march-lion-rely-on-someone",
       "type": "anime",
       "work": "三月的獅子",
@@ -527,6 +733,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "mt-ruijerd-warrior",
+      "type": "anime",
+      "work": "無職轉生～到了異世界就拿出真本事～",
+      "workSlug": "mushoku-tensei",
+      "series": null,
+      "year": 2021,
+      "speaker": "瑞傑路德",
+      "speakerRole": "character",
+      "adaptedQuote": "戰士要保護孩子，要珍惜同伴。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "簡單的原則",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "friendship"
+      ],
+      "source": "動畫第 1 季",
+      "scene": "被全世界當成惡魔的瑞傑路德，守著一條非常樸素的規矩。",
+      "reflection": "原則不用複雜。一兩條講得出口、也做得到的，比一整套精細的規則有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "nrt-jiraiya-belief",
       "type": "anime",
       "work": "火影忍者",
@@ -618,6 +854,66 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "op-zoro-nothing-happened",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "羅羅諾亞・索隆",
+      "speakerRole": "character",
+      "adaptedQuote": "什麼事都沒有。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "默默扛下來",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "friendship"
+      ],
+      "source": "司法島篇之後・恐怖三桅帆船篇",
+      "scene": "索隆一個人承受了魯夫全部的痛楚，隔天面對夥伴的追問，只說了這四個字。",
+      "reflection": "有些扛法不需要被知道。但如果扛到自己垮掉，那就不叫承擔，叫逞強。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "op-shanks-arm",
+      "type": "anime",
+      "work": "海賊王",
+      "workSlug": "one-piece",
+      "series": null,
+      "year": 1999,
+      "speaker": "紅髮傑克",
+      "speakerRole": "character",
+      "adaptedQuote": "一條手臂而已，很便宜了。",
+      "originalQuote": "腕の一本くらい安いもんだ。",
+      "originalLang": "ja",
+      "theme": "值不值得",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "東海篇・風車村",
+      "scene": "為了救一個小孩，四皇之一失去一隻手，然後笑著說這句話。",
+      "reflection": "算成本效益的時候，記得把「這個人對我的意義」也放進去。有些帳不能只看數字。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "shirobako-dont-carry-it-alone",
@@ -781,6 +1077,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "dunkirk-survival",
+      "type": "movie",
+      "work": "敦克爾克大行動",
+      "workSlug": "dunkirk",
+      "series": "克里斯多福・諾蘭",
+      "year": 2017,
+      "speaker": "道森先生",
+      "speakerRole": "character",
+      "adaptedQuote": "孩子，這件事躲不掉的。",
+      "originalQuote": "There's no hiding from this, son.",
+      "originalLang": "en",
+      "theme": "面對現實",
+      "tags": [
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "courage",
+        "leadership"
+      ],
+      "source": "電影《敦克爾克大行動》",
+      "scene": "一位平民駕著自己的小船前往戰場，因為他知道有些事沒有旁觀的選項。",
+      "reflection": "有些事不會因為你不看就消失。房貸、稅、健康檢查都屬於這一類。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "ic-cobb-virus",
@@ -1049,6 +1375,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "gf-women-children",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "維多・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "女人和小孩可以粗心，男人不行。",
+      "originalQuote": "Women and children can be careless, but not men.",
+      "originalLang": "en",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "電影《教父》",
+      "scene": "麥可用父親的標準要求自己：家裡有人可以不用煩惱，代表有人要煩惱。",
+      "reflection": "有人能安心過日子，是因為有人把風險看在眼裡。那個角色要有人做，但不用永遠只有一個人做。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "hg-katniss-burn",
       "type": "movie",
       "work": "飢餓遊戲：自由幻夢",
@@ -1179,6 +1535,36 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "tbtf-nobody-wants",
+      "type": "movie",
+      "work": "大到不能倒",
+      "workSlug": "too-big-to-fail",
+      "series": null,
+      "year": 2011,
+      "speaker": "亨利・鮑爾森",
+      "speakerRole": "character",
+      "adaptedQuote": "我們必須救華爾街，才能救得了一般人的日子。",
+      "originalQuote": "",
+      "originalLang": "en",
+      "theme": "難堪的選擇",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "choice",
+        "leadership"
+      ],
+      "source": "電影《大到不能倒》",
+      "scene": "財長要求納稅人去救那些造成危機的銀行——沒有好選項，只有比較不糟的那個。",
+      "reflection": "有些決定不是在對與錯之間選，是在兩個都難看的選項裡挑一個。先想清楚哪一個的後果撐得住。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "ts-woody-change",
       "type": "movie",
       "work": "玩具總動員3",
@@ -1242,6 +1628,70 @@
         "https://tvtropes.org/pmwiki/pmwiki.php/Quotes/Whiplash2014"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "ms-one-more-step",
+      "type": "drama",
+      "work": "未生",
+      "workSlug": "misaeng",
+      "series": null,
+      "year": 2014,
+      "speaker": "吳尚植",
+      "speakerRole": "character",
+      "adaptedQuote": "再一步就好。就是那一步，決定一個人成為什麼樣子。",
+      "originalQuote": "",
+      "originalLang": "ko",
+      "theme": "多做一點",
+      "tags": [
+        "努力與成長",
+        "領導與責任",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "leadership",
+        "work"
+      ],
+      "source": "《未生》",
+      "scene": "吳課長帶新人的方式不是喊口號，是每次都比要求的再多做一步。",
+      "reflection": "拉開差距的通常不是天分，是那個「其實可以不用做」但你還是做了的部分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "fs-go-home",
+      "type": "drama",
+      "work": "火神的眼淚",
+      "workSlug": "tears-on-fire",
+      "series": null,
+      "year": 2021,
+      "speaker": "張志遠",
+      "speakerRole": "character",
+      "adaptedQuote": "每一次出勤，都要記得回家。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "守住自己",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "family"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "在最危險的職場裡，最基本的期待就是所有人都活著回來。",
+      "reflection": "拚事業的前提是人還在。體檢、保險、休息，這些看起來沒有報酬的支出，其實報酬率最高。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "jensen-humility-ask-for-help",

@@ -1,0 +1,52 @@
+{
+  "work": {
+    "slug": "too-big-to-fail",
+    "type": "movie",
+    "originalLang": "en",
+    "title": "大到不能倒",
+    "aliases": [
+      "Too Big to Fail"
+    ],
+    "year": 2011
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "tbtf-nobody-wants",
+      "speaker": "亨利・鮑爾森",
+      "adaptedQuote": "我們必須救華爾街，才能救得了一般人的日子。",
+      "originalQuote": "",
+      "theme": "難堪的選擇",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "source": "電影《大到不能倒》",
+      "scene": "財長要求納稅人去救那些造成危機的銀行——沒有好選項，只有比較不糟的那個。",
+      "reflection": "有些決定不是在對與錯之間選，是在兩個都難看的選項裡挑一個。先想清楚哪一個的後果撐得住。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "tbtf-trust",
+      "speaker": "班・柏南克",
+      "adaptedQuote": "這件事關乎信心。沒有信心，整個系統就不會運作。",
+      "originalQuote": "",
+      "theme": "信任的價值",
+      "tags": [
+        "人性與現實",
+        "友情與信任"
+      ],
+      "source": "電影《大到不能倒》",
+      "scene": "整場金融危機最脆弱的東西，不是資產，是大家願不願意相信對方明天還在。",
+      "reflection": "家庭財務也靠信任運作。帳目透明、說到做到，比多存一點更能穩住關係。"
+    }
+  ]
+}

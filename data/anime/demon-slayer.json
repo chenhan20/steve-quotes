@@ -141,6 +141,100 @@
         "https://news.mynavi.jp/article/20220526-2349788/"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "ds-tanjiro-strong",
+      "speaker": "灶門炭治郎",
+      "adaptedQuote": "因為我是長男，所以忍得下來。",
+      "originalQuote": "俺は長男だから我慢できた。",
+      "theme": "位置帶來的責任",
+      "tags": [
+        "家人",
+        "面對挫折"
+      ],
+      "source": "第 1 季",
+      "scene": "炭治郎的忍耐不是天生的，是因為他是家裡年紀最大的那個。",
+      "reflection": "家裡總有人扛得多一點。那份責任要被看見，也要有人幫忙分。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "ds-rengoku-heart",
+      "speaker": "煉獄杏壽郎",
+      "adaptedQuote": "燃燒你的心。",
+      "originalQuote": "心を燃やせ。",
+      "theme": "全力以赴",
+      "tags": [
+        "勇氣與恐懼",
+        "夢想與初心"
+      ],
+      "source": "無限列車篇",
+      "scene": "在最後一刻，煉獄留給後輩的只有這四個字。",
+      "reflection": "撐住長期的事需要理由，也需要熱度。理由讓你不走偏，熱度讓你走得動。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "ds-rengoku-weak",
+      "speaker": "煉獄杏壽郎",
+      "adaptedQuote": "幫助弱者，是天生強壯的人的義務。",
+      "originalQuote": "弱い者を助けることは、強く生まれた者の責務だ。",
+      "theme": "有能力就分擔",
+      "tags": [
+        "領導與責任"
+      ],
+      "source": "無限列車篇",
+      "scene": "煉獄不認為自己的強是私產。",
+      "reflection": "能力、收入、時間比較多的那一方，本來就該多分擔一點。這不是委屈，是分工。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "ds-nezuko-family",
+      "speaker": "灶門炭治郎",
+      "adaptedQuote": "沒有任何保證會有誰替你去做。",
+      "originalQuote": "",
+      "theme": "自己的責任",
+      "tags": [
+        "面對挫折",
+        "領導與責任"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有人會來救的時候，只剩下自己站起來這條路。",
+      "reflection": "沒有人會替你整理你家的帳。這件事沒有外包選項。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "ds-giyu-do-not",
+      "speaker": "富岡義勇",
+      "adaptedQuote": "不要把生殺大權交到別人手上！",
+      "originalQuote": "生殺与奪の権を他人に握らせるな！",
+      "theme": "拿回主導權",
+      "tags": [
+        "勇氣與恐懼",
+        "自我認同"
+      ],
+      "source": "第 1 話",
+      "scene": "面對跪地求饒的炭治郎，義勇的第一句話不是安慰，是斥責。",
+      "reflection": "把自己的財務完全交給別人決定——公司、房東、銀行——就是把主導權交出去。"
     }
   ]
 }

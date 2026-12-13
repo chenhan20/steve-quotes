@@ -231,6 +231,101 @@
         "https://mapotofublog.pixnet.net/blog/post/328953637"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "op-zoro-nothing-happened",
+      "speaker": "羅羅諾亞・索隆",
+      "adaptedQuote": "什麼事都沒有。",
+      "originalQuote": "",
+      "theme": "默默扛下來",
+      "tags": [
+        "領導與責任",
+        "友情與信任"
+      ],
+      "source": "司法島篇之後・恐怖三桅帆船篇",
+      "scene": "索隆一個人承受了魯夫全部的痛楚，隔天面對夥伴的追問，只說了這四個字。",
+      "reflection": "有些扛法不需要被知道。但如果扛到自己垮掉，那就不叫承擔，叫逞強。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "op-luffy-cant-do",
+      "speaker": "蒙其・D・魯夫",
+      "adaptedQuote": "我不會用劍！也不懂航海術！也不會做菜！也不會說謊！我有自信，沒有人幫忙我就活不下去！",
+      "originalQuote": "おれは剣術を使えねェんだコノヤロー！！ 航海術も持ってねェし！！ 料理も作れねェし！！ ウソもつけねェ！！ おれは助けてもらわねェと生きていけねェ自信がある！！！",
+      "theme": "承認自己不行",
+      "tags": [
+        "友情與信任",
+        "自我認同"
+      ],
+      "source": "東海篇",
+      "scene": "船長毫不遲疑地承認自己什麼都不會——所以他才需要夥伴。",
+      "reflection": "把做不到的事講清楚，才找得到對的人補位。硬撐全能只會拖垮整艘船。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "op-shanks-arm",
+      "speaker": "紅髮傑克",
+      "adaptedQuote": "一條手臂而已，很便宜了。",
+      "originalQuote": "腕の一本くらい安いもんだ。",
+      "theme": "值不值得",
+      "tags": [
+        "選擇與代價",
+        "領導與責任"
+      ],
+      "source": "東海篇・風車村",
+      "scene": "為了救一個小孩，四皇之一失去一隻手，然後笑著說這句話。",
+      "reflection": "算成本效益的時候，記得把「這個人對我的意義」也放進去。有些帳不能只看數字。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "op-nami-my-fight",
+      "speaker": "娜美",
+      "adaptedQuote": "我不想把我的仗，推到這些人身上。",
+      "originalQuote": "",
+      "theme": "自己的責任",
+      "tags": [
+        "友情與信任",
+        "面對挫折"
+      ],
+      "source": "可可亞西村篇",
+      "scene": "娜美獨自扛了八年，一直到扛不動的那一刻才開口求救。",
+      "reflection": "撐到最後一刻才說，通常已經太晚。求助的時機也是一種能力。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "op-brook-promise",
+      "speaker": "布魯克",
+      "adaptedQuote": "我等了五十年。",
+      "originalQuote": "",
+      "theme": "承諾與等待",
+      "tags": [
+        "友情與信任",
+        "夢想與初心"
+      ],
+      "source": "恐怖三桅帆船篇",
+      "scene": "為了一個約定，他孤獨地在海上漂了五十年。",
+      "reflection": "長期的承諾不靠熱情維持，靠的是每天都還記得為什麼要做。"
     }
   ]
 }

@@ -257,6 +257,81 @@
         "https://forum.gamer.com.tw/C.php?bsn=43473&snA=12190"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "aot-erwin-dedicate",
+      "speaker": "艾爾文・史密斯",
+      "adaptedQuote": "獻出心臟！",
+      "originalQuote": "心臓を捧げよ！",
+      "theme": "全力以赴的資格",
+      "tags": [
+        "領導與責任",
+        "勇氣與恐懼"
+      ],
+      "source": "調查兵團",
+      "scene": "調查兵團的口號，也是每一次出城前對自己的確認。",
+      "reflection": "全力以赴不是喊出來的。先確認這件事值得，再談要投入多少。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "aot-levi-choose-yourself",
+      "speaker": "里維・阿卡曼",
+      "adaptedQuote": "自己去選那個不會留下後悔的。",
+      "originalQuote": "悔いが残らない方を、自分で選べ。",
+      "theme": "選擇與後悔",
+      "tags": [
+        "選擇與代價"
+      ],
+      "source": "第 1 季",
+      "scene": "面對怎麼選都會死人的兩難，里維不給答案，只給標準。",
+      "reflection": "沒有正確答案的時候，用「哪一個我以後比較解釋得了」來選，通常不會太錯。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "aot-armin-give-up",
+      "speaker": "阿爾敏・阿諾德",
+      "adaptedQuote": "如果真的有能改變什麼的人，那個人一定是能捨棄重要東西的人。",
+      "originalQuote": "何かを変えることのできる人間がいるとすれば、その人はきっと、大事なものを捨てることができる人だ。",
+      "theme": "取捨",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "source": "第 1 季",
+      "scene": "阿爾敏在最關鍵的時刻說出這段話——他自己也正在放棄某些東西。",
+      "reflection": "什麼都不放棄，通常什麼也改不了。先想清楚哪一樣是可以放的。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "aot-eren-keep-moving",
+      "speaker": "艾連・葉卡",
+      "adaptedQuote": "戰鬥。戰鬥。不戰鬥就贏不了。",
+      "originalQuote": "戦え。戦え。戦わなければ勝てない。",
+      "theme": "行動",
+      "tags": [
+        "勇氣與恐懼",
+        "面對挫折"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有戰術也沒有勝算的時候，艾連只剩這句話推自己往前。",
+      "reflection": "情況最糟的時候，通常不需要更好的分析，需要的是先動起來的那一下。"
     }
   ]
 }

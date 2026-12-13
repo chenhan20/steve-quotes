@@ -25,6 +25,45 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "su-failure",
+      "speaker": "韓志平",
+      "adaptedQuote": "失敗不是成功的反義詞，放棄才是。",
+      "originalQuote": "",
+      "theme": "挫折與成長",
+      "tags": [
+        "面對挫折",
+        "重新開始"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "在一連串挫敗之後，前輩給出的不是安慰，是重新定義。",
+      "reflection": "把「失敗」重新定義成資料，而不是判決，才有辦法繼續下一輪。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "su-sandbox",
+      "speaker": "南道山",
+      "adaptedQuote": "我們是從一片沙地開始的。",
+      "originalQuote": "",
+      "theme": "從零開始",
+      "tags": [
+        "夢想與初心",
+        "重新開始",
+        "友情與信任"
+      ],
+      "source": "《Start-Up：我的新創時代》",
+      "scene": "沒有資源、沒有背景，只有一群人和一個想法。",
+      "reflection": "起點低不是問題，問題是有沒有在累積。每個月多存一點，都是在把沙地變成地基。"
     }
   ]
 }

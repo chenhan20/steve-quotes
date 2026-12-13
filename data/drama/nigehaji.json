@@ -1,0 +1,54 @@
+{
+  "work": {
+    "slug": "nigehaji",
+    "type": "drama",
+    "originalLang": "ja",
+    "title": "月薪嬌妻",
+    "aliases": [
+      "逃げるは恥だが役に立つ",
+      "逃避雖可恥但有用",
+      "We Married as Job!"
+    ],
+    "year": 2016
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "nige-contract",
+      "speaker": "森山實栗",
+      "adaptedQuote": "家務，是一份正經的勞動。",
+      "originalQuote": "",
+      "theme": "看見無償的付出",
+      "tags": [
+        "職場與專業",
+        "家人"
+      ],
+      "source": "《逃避雖可恥但有用》",
+      "scene": "實栗把家事簽成一份有薪合約。這不是把感情商品化，而是先讓那份看不見的工作被算進來。",
+      "reflection": "家裡有人少賺、有人多做，帳面上都看不出來。把它明確算進家庭的收支，關係反而更穩。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "nige-shameful-but-useful",
+      "speaker": "津崎平匡",
+      "adaptedQuote": "逃避雖然可恥，但很有用。",
+      "originalQuote": "",
+      "theme": "撤退也是一種策略",
+      "tags": [
+        "選擇與代價",
+        "人性與現實"
+      ],
+      "source": "《逃避雖可恥但有用》",
+      "scene": "劇名本身出自匈牙利諺語：打不贏的仗，換個戰場才是聰明的做法。",
+      "reflection": "硬撐在錯的位置上不叫堅強。換工作、賣掉負擔太重的東西、縮小規模，都是為了把力氣留給值得的仗。"
+    }
+  ]
+}

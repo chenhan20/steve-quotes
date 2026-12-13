@@ -1,0 +1,71 @@
+{
+  "work": {
+    "slug": "tokyo-joshi-zukan",
+    "type": "drama",
+    "originalLang": "ja",
+    "title": "東京女子圖鑑",
+    "aliases": [
+      "東京女子図鑑",
+      "Tokyo Girl"
+    ],
+    "year": 2016
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "tjz-want-more",
+      "speaker": "齋藤綾",
+      "adaptedQuote": "一旦得到了，就又會想要下一個。",
+      "originalQuote": "",
+      "theme": "慾望的跑步機",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "source": "《東京女子圖鑑》",
+      "scene": "從秋田到東京，綾一路換工作、換住處、換交往對象，每一次得到之後，標準就又往上調一格。",
+      "reflection": "收入變高不等於比較安心，因為「想要的」通常漲得比收入快。想清楚哪裡是夠了，才停得下來。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "tjz-envy-list",
+      "speaker": "齋藤綾",
+      "adaptedQuote": "讓人羨慕的人生，不見得就是幸福的人生。",
+      "originalQuote": "",
+      "theme": "為誰而活",
+      "tags": [
+        "自我認同",
+        "人性與現實"
+      ],
+      "source": "《東京女子圖鑑》",
+      "scene": "綾把每一個階段活成別人眼中的樣板，回頭才發現這份清單不是自己列的。",
+      "reflection": "做財務規劃前先確認：這個目標是你要的，還是你以為別人會覺得好的？兩者的花費差很多。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "tjz-choose-and-lose",
+      "speaker": "齋藤綾",
+      "adaptedQuote": "所謂選擇了某樣東西，就是放棄了另一樣。",
+      "originalQuote": "",
+      "theme": "選擇與後果",
+      "tags": [
+        "選擇與代價"
+      ],
+      "source": "《東京女子圖鑑》",
+      "scene": "職涯、婚姻、住的城市——每一次前進，都同時關上另一扇門。",
+      "reflection": "把「都想要」的期待放下，決定才做得下去。承認代價，反而比較不會後悔。"
+    }
+  ]
+}

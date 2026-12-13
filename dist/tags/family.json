@@ -1,9 +1,39 @@
 {
-  "updatedAt": "2026-08-27",
+  "updatedAt": "2026-12-13",
   "tag": "家人",
   "slug": "family",
-  "count": 26,
+  "count": 42,
   "quotes": [
+    {
+      "id": "clannad-be-there",
+      "type": "anime",
+      "work": "CLANNAD",
+      "workSlug": "clannad",
+      "series": null,
+      "year": 2007,
+      "speaker": "古河早苗",
+      "speakerRole": "character",
+      "adaptedQuote": "都是家人了，在一起就好。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "家人的定義",
+      "tags": [
+        "家人",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "love"
+      ],
+      "source": "第 1 季",
+      "scene": "沒有血緣的一家人，用最簡單的方式接納了新成員。",
+      "reflection": "家人不是靠條件成立的。承認彼此是一夥的，很多事就好談了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
     {
       "id": "demon-slayer-why-you-were-born-strong",
       "type": "anime",
@@ -39,6 +69,36 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "ds-tanjiro-strong",
+      "type": "anime",
+      "work": "鬼滅之刃",
+      "workSlug": "demon-slayer",
+      "series": null,
+      "year": 2019,
+      "speaker": "灶門炭治郎",
+      "speakerRole": "character",
+      "adaptedQuote": "因為我是長男，所以忍得下來。",
+      "originalQuote": "俺は長男だから我慢できた。",
+      "originalLang": "ja",
+      "theme": "位置帶來的責任",
+      "tags": [
+        "家人",
+        "面對挫折"
+      ],
+      "tagSlugs": [
+        "family",
+        "resilience"
+      ],
+      "source": "第 1 季",
+      "scene": "炭治郎的忍耐不是天生的，是因為他是家裡年紀最大的那個。",
+      "reflection": "家裡總有人扛得多一點。那份責任要被看見，也要有人幫忙分。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "frieren-feelings-need-words",
       "type": "anime",
       "work": "葬送的芙莉蓮",
@@ -71,6 +131,36 @@
         "https://ciatr.jp/topics/325268"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "jjk-help-others",
+      "type": "anime",
+      "work": "咒術迴戰",
+      "workSlug": "jujutsu-kaisen",
+      "series": null,
+      "year": 2020,
+      "speaker": "虎杖悠仁的爺爺",
+      "speakerRole": "character",
+      "adaptedQuote": "你很強，所以要去幫助別人。",
+      "originalQuote": "お前は強いんだから、人助けろ。",
+      "originalLang": "ja",
+      "theme": "有餘力就分出去",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "第 1 話",
+      "scene": "爺爺的遺言只有兩件事：去幫助別人，還有——不要孤獨地死去。",
+      "reflection": "行有餘力再幫人，順序不能顛倒。先把自己的底撐住，才有能力接住別人。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "mt-s3e4-lucky-action",
@@ -195,6 +285,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "gh-totoro-neighbor",
+      "type": "anime",
+      "work": "龍貓",
+      "workSlug": "my-neighbor-totoro",
+      "series": "吉卜力工作室",
+      "year": 1988,
+      "speaker": "草壁達郎",
+      "speakerRole": "character",
+      "adaptedQuote": "笑一個看看。可怕的東西會自己跑掉的。",
+      "originalQuote": "笑ってごらん。怖いのは逃げちゃうから。",
+      "originalLang": "ja",
+      "theme": "面對恐懼",
+      "tags": [
+        "勇氣與恐懼",
+        "家人"
+      ],
+      "tagSlugs": [
+        "courage",
+        "family"
+      ],
+      "source": "《龍貓》",
+      "scene": "面對害怕的女兒，父親沒有講道理，只教了一個很小的動作。",
+      "reflection": "焦慮的時候，先做一件很小的具體事——查一次餘額、寫一行清單——比想通有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "nrt-jiraiya-belief",
       "type": "anime",
       "work": "火影忍者",
@@ -258,6 +378,36 @@
       "addedAt": "2026-07-23"
     },
     {
+      "id": "nrt-minato-next",
+      "type": "anime",
+      "work": "火影忍者",
+      "workSlug": "naruto",
+      "series": null,
+      "year": 2002,
+      "speaker": "波風水門",
+      "speakerRole": "character",
+      "adaptedQuote": "我相信你。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "被信任的力量",
+      "tags": [
+        "家人",
+        "希望"
+      ],
+      "tagSlugs": [
+        "family",
+        "hope"
+      ],
+      "source": "疾風傳",
+      "scene": "封印九尾的那一夜，父親留給兒子的只有這句話。",
+      "reflection": "被信任的人會自己長出責任感。這是家庭裡最便宜也最有效的投資。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "op-sanji-chosen-family",
       "type": "anime",
       "work": "海賊王",
@@ -287,6 +437,36 @@
         "https://onepiece.fandom.com/zh/wiki/%E8%B3%93%E4%BB%80%E8%8E%AB%E5%85%8B%C2%B7%E9%A6%99%E5%90%89%E5%A3%AB"
       ],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "sn-suzume-door",
+      "type": "anime",
+      "work": "鈴芽之旅",
+      "workSlug": "suzume",
+      "series": "新海誠",
+      "year": 2022,
+      "speaker": "岩戶鈴芽",
+      "speakerRole": "character",
+      "adaptedQuote": "我出門了。",
+      "originalQuote": "行ってきます。",
+      "originalLang": "ja",
+      "theme": "日常的重量",
+      "tags": [
+        "家人",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "family",
+        "restart"
+      ],
+      "source": "《鈴芽之旅》",
+      "scene": "能夠說出「我出門了」，代表有一個會等你回去的地方。",
+      "reflection": "有個回得去的家，就是最基本的安全感。財務規劃保護的其實是這個。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "the-first-slam-dunk-reason-to-keep-going",
@@ -707,6 +887,94 @@
       "addedAt": "2026-07-24"
     },
     {
+      "id": "gf-family",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "維多・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "一個不花時間陪家人的男人，永遠不算是個真正的男人。",
+      "originalQuote": "A man who doesn't spend time with his family can never be a real man.",
+      "originalLang": "en",
+      "theme": "親情與家庭",
+      "tags": [
+        "家人"
+      ],
+      "tagSlugs": [
+        "family"
+      ],
+      "source": "電影《教父》",
+      "scene": "在那樣的世界裡，老教父唯一不肯讓步的就是這件事。",
+      "reflection": "事業做多大，都補不回缺席的那幾年。時間是唯一不能延後支付的成本。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "gf-women-children",
+      "type": "movie",
+      "work": "教父",
+      "workSlug": "the-godfather",
+      "series": "教父三部曲",
+      "year": 1972,
+      "speaker": "維多・柯里昂",
+      "speakerRole": "character",
+      "adaptedQuote": "女人和小孩可以粗心，男人不行。",
+      "originalQuote": "Women and children can be careless, but not men.",
+      "originalLang": "en",
+      "theme": "責任與取捨",
+      "tags": [
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "leadership",
+        "family"
+      ],
+      "source": "電影《教父》",
+      "scene": "麥可用父親的標準要求自己：家裡有人可以不用煩惱，代表有人要煩惱。",
+      "reflection": "有人能安心過日子，是因為有人把風險看在眼裡。那個角色要有人做，但不用永遠只有一個人做。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "pursuit-protect-dream",
+      "type": "movie",
+      "work": "當幸福來敲門",
+      "workSlug": "the-pursuit-of-happyness",
+      "series": null,
+      "year": 2006,
+      "speaker": "克里斯・賈納",
+      "speakerRole": "character",
+      "adaptedQuote": "永遠不要讓別人告訴你「你做不到」。就算是我也不行。",
+      "originalQuote": "Don't ever let somebody tell you you can't do something. Not even me.",
+      "originalLang": "en",
+      "theme": "守護夢想",
+      "tags": [
+        "夢想與初心",
+        "家人"
+      ],
+      "tagSlugs": [
+        "dream",
+        "family"
+      ],
+      "source": "電影《當幸福來敲門》",
+      "scene": "在最落魄的時候，父親對兒子說出這句話。",
+      "reflection": "身邊的懷疑很難避免，但要留一個人相信你——最好那個人是自己。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "yiyi-only-half-the-truth",
       "type": "movie",
       "work": "一一",
@@ -742,6 +1010,68 @@
       "addedAt": "2026-08-26"
     },
     {
+      "id": "hz-kagoshima-father",
+      "type": "drama",
+      "work": "半澤直樹",
+      "workSlug": "hanzawa-naoki",
+      "series": null,
+      "year": 2013,
+      "speaker": "半澤直樹",
+      "speakerRole": "character",
+      "adaptedQuote": "一旦失去了人心，那就只是一台機器而已。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "人性",
+      "tags": [
+        "職場與專業",
+        "人性與現實",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality",
+        "family"
+      ],
+      "source": "《半澤直樹》第 1 季",
+      "scene": "父親的工廠因為銀行抽銀根而倒閉。半澤沒有離開銀行業，而是選擇進去，改變裡面的人怎麼做事。",
+      "reflection": "效率、流程、KPI 都需要，但一個組織如果連「這樣對人公不公平」都不問了，剩下的就只是運轉。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "nige-contract",
+      "type": "drama",
+      "work": "月薪嬌妻",
+      "workSlug": "nigehaji",
+      "series": null,
+      "year": 2016,
+      "speaker": "森山實栗",
+      "speakerRole": "character",
+      "adaptedQuote": "家務，是一份正經的勞動。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "看見無償的付出",
+      "tags": [
+        "職場與專業",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "family"
+      ],
+      "source": "《逃避雖可恥但有用》",
+      "scene": "實栗把家事簽成一份有薪合約。這不是把感情商品化，而是先讓那份看不見的工作被算進來。",
+      "reflection": "家裡有人少賺、有人多做，帳面上都看不出來。把它明確算進家庭的收支，關係反而更穩。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "kd-reply1988-mother",
       "type": "drama",
       "work": "請回答1988",
@@ -768,6 +1098,160 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-24"
+    },
+    {
+      "id": "r88-family-hurt",
+      "type": "drama",
+      "work": "請回答1988",
+      "workSlug": "reply-1988",
+      "series": null,
+      "year": 2015,
+      "speaker": "成德善的爸爸",
+      "speakerRole": "character",
+      "adaptedQuote": "爸爸也是第一次當爸爸啊。",
+      "originalQuote": "아빠도 아빠가 처음이니까.",
+      "originalLang": "ko",
+      "theme": "父母也在學",
+      "tags": [
+        "家人",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "love"
+      ],
+      "source": "《請回答1988》",
+      "scene": "被女兒抱怨偏心之後，父親在巷口遞出蛋糕，說了這句幾乎讓所有觀眾破防的話。",
+      "reflection": "父母不是天生就會，就像我們現在也是第一次當爸媽。允許自己犯錯，也允許上一代犯過錯。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "fs-go-home",
+      "type": "drama",
+      "work": "火神的眼淚",
+      "workSlug": "tears-on-fire",
+      "series": null,
+      "year": 2021,
+      "speaker": "張志遠",
+      "speakerRole": "character",
+      "adaptedQuote": "每一次出勤，都要記得回家。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "守住自己",
+      "tags": [
+        "職場與專業",
+        "領導與責任",
+        "家人"
+      ],
+      "tagSlugs": [
+        "work",
+        "leadership",
+        "family"
+      ],
+      "source": "《火神的眼淚》",
+      "scene": "在最危險的職場裡，最基本的期待就是所有人都活著回來。",
+      "reflection": "拚事業的前提是人還在。體檢、保險、休息，這些看起來沒有報酬的支出，其實報酬率最高。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sn-parents-aging",
+      "type": "drama",
+      "work": "俗女養成記",
+      "workSlug": "the-making-of-an-ordinary-woman",
+      "series": null,
+      "year": 2019,
+      "speaker": "陳嘉玲",
+      "speakerRole": "character",
+      "adaptedQuote": "我們總以為爸媽會一直在原地等我們。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "時間與親情",
+      "tags": [
+        "家人",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "family",
+        "present"
+      ],
+      "source": "《俗女養成記》",
+      "scene": "忙著在台北衝的那些年，家裡的人也在老。",
+      "reflection": "陪伴是唯一沒辦法補的支出。行事曆上如果連一個回家的日子都排不出來，那份忙就要重新檢查。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tw-family-not-choose",
+      "type": "drama",
+      "work": "我們與惡的距離",
+      "workSlug": "the-world-between-us",
+      "series": null,
+      "year": 2019,
+      "speaker": "李大芝",
+      "speakerRole": "character",
+      "adaptedQuote": "我們家沒有一個人是壞人，可是為什麼會這樣？",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "無法選擇的處境",
+      "tags": [
+        "家人",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "family",
+        "reality"
+      ],
+      "source": "《我們與惡的距離》",
+      "scene": "加害者的妹妹被迫改名、搬家、放棄人生，只因為她姓什麼。",
+      "reflection": "有些困境不是誰做錯了才發生。與其追究誰該負責，不如先問現在能為身邊的人做什麼。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "tw-no-quick-answer",
+      "type": "drama",
+      "work": "我們與惡的距離",
+      "workSlug": "the-world-between-us",
+      "series": null,
+      "year": 2019,
+      "speaker": "宋喬安",
+      "speakerRole": "character",
+      "adaptedQuote": "全天下沒有一個爸爸媽媽，要花二十年，去養一個殺人犯。",
+      "originalQuote": "",
+      "originalLang": "zh",
+      "theme": "人性",
+      "tags": [
+        "家人",
+        "人性與現實",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "family",
+        "reality",
+        "love"
+      ],
+      "source": "《我們與惡的距離》",
+      "scene": "失去兒子的母親，在最深的恨意裡說出了對另一位母親的理解。",
+      "reflection": "承認對方也是受害者，不會削弱自己的痛。能同時裝下兩種真實，是很難但很重要的能力。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "oprah-harvard-max-out-your-humanity",

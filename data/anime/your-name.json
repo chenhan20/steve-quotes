@@ -1,0 +1,53 @@
+{
+  "work": {
+    "slug": "your-name",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "你的名字。",
+    "aliases": [
+      "君の名は。",
+      "Your Name."
+    ],
+    "year": 2016,
+    "series": "新海誠"
+  },
+  "quotes": [
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "id": "sn-your-name-thread",
+      "speaker": "宮水一葉",
+      "adaptedQuote": "所謂的結——那是繩結，是時間，也是人與人之間的連結。",
+      "originalQuote": "",
+      "theme": "連結",
+      "tags": [
+        "愛與陪伴",
+        "活在當下"
+      ],
+      "source": "《你的名字》",
+      "scene": "外婆一邊編繩一邊解釋：所有的東西都會纏、會斷、會再接起來。",
+      "reflection": "關係跟財務都不是一次做好就結束。斷了再接、亂了再理，本來就是常態。"
+    },
+    {
+      "speakerRole": "character",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13",
+      "id": "sn-your-name-search",
+      "speaker": "立花瀧",
+      "adaptedQuote": "我一直在尋找著什麼，尋找著某個人。",
+      "originalQuote": "ずっと何かを、誰かを探している。",
+      "theme": "說不清的空缺",
+      "tags": [
+        "愛與陪伴"
+      ],
+      "source": "《你的名字》",
+      "scene": "忘記了一切之後，只剩下一種找不到東西的感覺。",
+      "reflection": "有時候的不安不是因為缺錢，是因為缺一個方向。錢解決不了那一塊。"
+    }
+  ]
+}
