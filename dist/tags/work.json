@@ -2,8 +2,70 @@
   "updatedAt": "2026-12-13",
   "tag": "職場與專業",
   "slug": "work",
-  "count": 85,
+  "count": 89,
   "quotes": [
+    {
+      "id": "aoashi-not-your-position",
+      "type": "anime",
+      "work": "青之蘆葦",
+      "workSlug": "aoashi",
+      "series": null,
+      "year": 2022,
+      "speaker": "福田達也",
+      "speakerRole": "character",
+      "adaptedQuote": "你的才能，不一定在你以為的那個位置上。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "重新找到位置",
+      "tags": [
+        "自我認同",
+        "職場與專業",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work",
+        "restart"
+      ],
+      "source": "《青之蘆葦》福田達也把葦人改成邊後衛",
+      "scene": "一心想當前鋒、靠進球證明自己的青井葦人，被 Esperion 青年隊總教練福田達也改派到邊後衛；他一度覺得被否定，後來才看懂自己真正的武器是俯瞰全場的視野。",
+      "reflection": "被調到不想去的位置，不一定是被看輕，也可能是別人看見了你自己還沒發現的長處。先別急著抗拒，給新位置一點時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "aoashi-think-and-run",
+      "type": "anime",
+      "work": "青之蘆葦",
+      "workSlug": "aoashi",
+      "series": null,
+      "year": 2022,
+      "speaker": "福田達也",
+      "speakerRole": "character",
+      "adaptedQuote": "不先想清楚就拚命跑，只是在消耗自己。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "用腦踢球",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work"
+      ],
+      "source": "《青之蘆葦》Esperion 青年隊的訓練主軸",
+      "scene": "只靠衝勁的葦人在青年隊處處碰壁，教練群一再要他先看、先想，再決定往哪裡跑。",
+      "reflection": "努力的方向比努力的量更重要。忙了一整天卻沒進展的時候，停下來想十分鐘，常常比再衝一小時有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
     {
       "id": "demon-slayer-gifted-must-serve",
       "type": "anime",
@@ -205,6 +267,66 @@
         "https://honcierge.jp/articles/shelf_story/6591"
       ],
       "addedAt": "2026-08-26"
+    },
+    {
+      "id": "kusuriya-no-guessing",
+      "type": "anime",
+      "work": "藥師少女的獨語",
+      "workSlug": "kusuriya-no-hitorigoto",
+      "series": null,
+      "year": 2023,
+      "speaker": "羅門",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有證據之前，不要用猜的下結論。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "憑證據說話",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《藥師少女的獨語》貓貓轉述養父的教誨",
+      "scene": "貓貓在後宮查案時一再壓住自己的推測，因為養父羅門教過她：沒有確證，就不該把猜測說出口。",
+      "reflection": "工作上最傷人的常常不是錯誤，而是說得太篤定的猜測。先講「我知道什麼、還不知道什麼」，比急著給答案更值得信任。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-hide-ability",
+      "type": "anime",
+      "work": "藥師少女的獨語",
+      "workSlug": "kusuriya-no-hitorigoto",
+      "series": null,
+      "year": 2023,
+      "speaker": "貓貓",
+      "speakerRole": "character",
+      "adaptedQuote": "在不對的地方露出本事，只會被人拿去利用。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "藏鋒自保",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《藥師少女的獨語》貓貓在後宮刻意裝作不識字",
+      "scene": "被拐賣進後宮當下女的貓貓，只想低調做完年限回家，刻意隱藏自己識字、懂藥的本事，直到看不下去出手救人才被壬氏發現。",
+      "reflection": "能力要給對的人、用在對的事上。不是每個場合都值得證明自己；先看清楚環境，再決定要亮出多少。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "shirobako-i-can-support-yours",

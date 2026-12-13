@@ -39,3 +39,15 @@ jobs:
           else
             gh issue create --title "$TITLE" --body-file radar-report.md
           fi
+
+      # 候選都處理完（收錄或忽略）就把 issue 關掉，下次有新候選會再開一個
+      - name: 沒有候選時關閉雷達 issue
+        if: steps.scan.outputs.count == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="📡 新片雷達：還沒收錄的作品"
+          NUM=$(gh issue list --state open --search "$TITLE in:title" --json number --jq '.[0].number')
+          if [[ -n "$NUM" ]]; then
+            gh issue close "$NUM" --comment "候選都處理完了，先關掉。有新作品時會再開一個。"
+          fi

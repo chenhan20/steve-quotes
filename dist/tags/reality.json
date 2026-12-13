@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-13",
   "tag": "人性與現實",
   "slug": "reality",
-  "count": 122,
+  "count": 128,
   "quotes": [
     {
       "id": "aot-marley-perspective",
@@ -119,6 +119,94 @@
       "spoiler": "無",
       "featured": false,
       "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bleach-admiration-understanding",
+      "type": "anime",
+      "work": "死神 BLEACH",
+      "workSlug": "bleach",
+      "series": null,
+      "year": 2004,
+      "speaker": "藍染惣右介",
+      "speakerRole": "character",
+      "adaptedQuote": "崇拜，是離理解最遠的一種感情。",
+      "originalQuote": "憧れは理解から最も遠い感情だよ",
+      "originalLang": "ja",
+      "theme": "崇拜不等於理解",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity"
+      ],
+      "source": "《死神 BLEACH》藍染惣右介對雛森桃",
+      "scene": "一直把藍染當成理想上司崇拜的雛森，在真相揭開時被藍染冷冷點破：她從來沒有真正理解過他。",
+      "reflection": "把一個人捧得太高，就看不見他真實的樣子——對上司、對偶像、對伴侶都是。真正的理解需要願意看見對方的缺點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "death-note-god-of-new-world",
+      "type": "anime",
+      "work": "死亡筆記本",
+      "workSlug": "death-note",
+      "series": null,
+      "year": 2006,
+      "speaker": "夜神月",
+      "speakerRole": "character",
+      "adaptedQuote": "我要成為新世界的神。",
+      "originalQuote": "新世界の神となる",
+      "originalLang": "ja",
+      "theme": "以正義為名的傲慢",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《死亡筆記本》夜神月撿到筆記本之後",
+      "scene": "優等生夜神月撿到能殺人的死亡筆記本，決定親手清除罪犯，打造他眼中「只剩善良的人」的世界。",
+      "reflection": "最危險的念頭往往不是想做壞事，而是相信「只有我知道什麼是對的」。權力越大，越需要有人能對你說不。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "death-note-humans-interesting",
+      "type": "anime",
+      "work": "死亡筆記本",
+      "workSlug": "death-note",
+      "series": null,
+      "year": 2006,
+      "speaker": "琉克",
+      "speakerRole": "character",
+      "adaptedQuote": "人類，真有趣。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "旁觀者的冷眼",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《死亡筆記本》死神琉克的口頭禪",
+      "scene": "把筆記本丟到人間的死神琉克，從頭到尾只是在一旁啃蘋果、看人類為了它互相算計。",
+      "reflection": "偶爾用旁觀者的眼光看自己的爭執與焦慮，會發現很多執著其實挺荒謬的。退一步，常常就看得出哪些不值得。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-12-13"
     },
@@ -605,6 +693,96 @@
       "spoiler": "無",
       "featured": false,
       "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-no-guessing",
+      "type": "anime",
+      "work": "藥師少女的獨語",
+      "workSlug": "kusuriya-no-hitorigoto",
+      "series": null,
+      "year": 2023,
+      "speaker": "羅門",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有證據之前，不要用猜的下結論。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "憑證據說話",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《藥師少女的獨語》貓貓轉述養父的教誨",
+      "scene": "貓貓在後宮查案時一再壓住自己的推測，因為養父羅門教過她：沒有確證，就不該把猜測說出口。",
+      "reflection": "工作上最傷人的常常不是錯誤，而是說得太篤定的猜測。先講「我知道什麼、還不知道什麼」，比急著給答案更值得信任。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-poison-dose",
+      "type": "anime",
+      "work": "藥師少女的獨語",
+      "workSlug": "kusuriya-no-hitorigoto",
+      "series": null,
+      "year": 2023,
+      "speaker": "貓貓",
+      "speakerRole": "character",
+      "adaptedQuote": "藥和毒只差在份量。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "劑量決定一切",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《藥師少女的獨語》貓貓談藥理",
+      "scene": "以試毒為樂的藥師貓貓，看待藥材從來不分好壞，只問用了多少、用在誰身上。",
+      "reflection": "錢、工作、對孩子的要求都一樣：同一件事，適量是養分，過量就成了毒。與其爭論好不好，不如先問「多少才剛好」。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-hide-ability",
+      "type": "anime",
+      "work": "藥師少女的獨語",
+      "workSlug": "kusuriya-no-hitorigoto",
+      "series": null,
+      "year": 2023,
+      "speaker": "貓貓",
+      "speakerRole": "character",
+      "adaptedQuote": "在不對的地方露出本事，只會被人拿去利用。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "藏鋒自保",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《藥師少女的獨語》貓貓在後宮刻意裝作不識字",
+      "scene": "被拐賣進後宮當下女的貓貓，只想低調做完年限回家，刻意隱藏自己識字、懂藥的本事，直到看不下去出手救人才被壬氏發現。",
+      "reflection": "能力要給對的人、用在對的事上。不是每個場合都值得證明自己；先看清楚環境，再決定要亮出多少。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-12-13"
     },

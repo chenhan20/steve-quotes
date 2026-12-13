@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-13",
   "tag": "面對挫折",
   "slug": "resilience",
-  "count": 84,
+  "count": 85,
   "quotes": [
     {
       "id": "aot-reiner-carry-the-guilt",
@@ -61,6 +61,38 @@
       "source": "第 1 季",
       "scene": "沒有戰術也沒有勝算的時候，艾連只剩這句話推自己往前。",
       "reflection": "情況最糟的時候，通常不需要更好的分析，需要的是先動起來的那一下。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "black-clover-never-give-up",
+      "type": "anime",
+      "work": "黑色五葉草",
+      "workSlug": "black-clover",
+      "series": null,
+      "year": 2017,
+      "speaker": "亞斯塔",
+      "speakerRole": "character",
+      "adaptedQuote": "不放棄，就是我的魔法。",
+      "originalQuote": "諦めないのが俺の魔法だ！",
+      "originalLang": "ja",
+      "theme": "沒有天賦時的武器",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth",
+        "dream"
+      ],
+      "source": "《黑色五葉草》亞斯塔的信念",
+      "scene": "在人人都會魔法的世界裡，亞斯塔天生沒有一點魔力，卻立志成為魔法帝；被嘲笑、被打倒時，他一再用這句話撐住自己。",
+      "reflection": "起跑點比不上人的時候，能拿出來比的就只剩「撐得比較久」。堅持不是天賦的替代品，但它是唯一每個人都拿得到的東西。",
       "spoiler": "無",
       "featured": false,
       "verified": true,

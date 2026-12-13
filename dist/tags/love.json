@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-13",
   "tag": "愛與陪伴",
   "slug": "love",
-  "count": 62,
+  "count": 63,
   "quotes": [
     {
       "id": "aot-mikasa-devotion",
@@ -33,6 +33,36 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "bleach-heart-between",
+      "type": "anime",
+      "work": "死神 BLEACH",
+      "workSlug": "bleach",
+      "series": null,
+      "year": 2004,
+      "speaker": "志波海燕",
+      "speakerRole": "character",
+      "adaptedQuote": "心不在身體裡，而在人與人之間。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "心在連結裡",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "love"
+      ],
+      "source": "《死神 BLEACH》露琪亞回想志波海燕的教誨",
+      "scene": "露琪亞把當年副隊長志波海燕教她的道理轉述給一護：心是在和別人的牽繫裡才存在的。",
+      "reflection": "孤單的時候會覺得心空掉了，其實只是少了連結。照顧關係，就是在照顧自己的心。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "clannad-be-there",

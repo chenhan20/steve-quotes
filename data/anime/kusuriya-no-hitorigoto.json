@@ -1,0 +1,73 @@
+{
+  "work": {
+    "slug": "kusuriya-no-hitorigoto",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "藥師少女的獨語",
+    "aliases": [
+      "薬屋のひとりごと",
+      "The Apothecary Diaries",
+      "Kusuriya no Hitorigoto"
+    ],
+    "year": 2023
+  },
+  "quotes": [
+    {
+      "id": "kusuriya-no-guessing",
+      "speaker": "羅門",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有證據之前，不要用猜的下結論。",
+      "originalQuote": "",
+      "theme": "憑證據說話",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "source": "《藥師少女的獨語》貓貓轉述養父的教誨",
+      "scene": "貓貓在後宮查案時一再壓住自己的推測，因為養父羅門教過她：沒有確證，就不該把猜測說出口。",
+      "reflection": "工作上最傷人的常常不是錯誤，而是說得太篤定的猜測。先講「我知道什麼、還不知道什麼」，比急著給答案更值得信任。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-poison-dose",
+      "speaker": "貓貓",
+      "speakerRole": "character",
+      "adaptedQuote": "藥和毒只差在份量。",
+      "originalQuote": "",
+      "theme": "劑量決定一切",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "source": "《藥師少女的獨語》貓貓談藥理",
+      "scene": "以試毒為樂的藥師貓貓，看待藥材從來不分好壞，只問用了多少、用在誰身上。",
+      "reflection": "錢、工作、對孩子的要求都一樣：同一件事，適量是養分，過量就成了毒。與其爭論好不好，不如先問「多少才剛好」。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-hide-ability",
+      "speaker": "貓貓",
+      "speakerRole": "character",
+      "adaptedQuote": "在不對的地方露出本事，只會被人拿去利用。",
+      "originalQuote": "",
+      "theme": "藏鋒自保",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "source": "《藥師少女的獨語》貓貓在後宮刻意裝作不識字",
+      "scene": "被拐賣進後宮當下女的貓貓，只想低調做完年限回家，刻意隱藏自己識字、懂藥的本事，直到看不下去出手救人才被壬氏發現。",
+      "reflection": "能力要給對的人、用在對的事上。不是每個場合都值得證明自己；先看清楚環境，再決定要亮出多少。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    }
+  ]
+}

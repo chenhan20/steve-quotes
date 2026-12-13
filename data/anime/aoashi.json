@@ -1,0 +1,54 @@
+{
+  "work": {
+    "slug": "aoashi",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "青之蘆葦",
+    "aliases": [
+      "アオアシ",
+      "Aoashi"
+    ],
+    "year": 2022
+  },
+  "quotes": [
+    {
+      "id": "aoashi-not-your-position",
+      "speaker": "福田達也",
+      "speakerRole": "character",
+      "adaptedQuote": "你的才能，不一定在你以為的那個位置上。",
+      "originalQuote": "",
+      "theme": "重新找到位置",
+      "tags": [
+        "自我認同",
+        "職場與專業",
+        "重新開始"
+      ],
+      "source": "《青之蘆葦》福田達也把葦人改成邊後衛",
+      "scene": "一心想當前鋒、靠進球證明自己的青井葦人，被 Esperion 青年隊總教練福田達也改派到邊後衛；他一度覺得被否定，後來才看懂自己真正的武器是俯瞰全場的視野。",
+      "reflection": "被調到不想去的位置，不一定是被看輕，也可能是別人看見了你自己還沒發現的長處。先別急著抗拒，給新位置一點時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "aoashi-think-and-run",
+      "speaker": "福田達也",
+      "speakerRole": "character",
+      "adaptedQuote": "不先想清楚就拚命跑，只是在消耗自己。",
+      "originalQuote": "",
+      "theme": "用腦踢球",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "source": "《青之蘆葦》Esperion 青年隊的訓練主軸",
+      "scene": "只靠衝勁的葦人在青年隊處處碰壁，教練群一再要他先看、先想，再決定往哪裡跑。",
+      "reflection": "努力的方向比努力的量更重要。忙了一整天卻沒進展的時候，停下來想十分鐘，常常比再衝一小時有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    }
+  ]
+}

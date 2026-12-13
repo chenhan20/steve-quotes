@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-12-13",
   "stats": {
-    "total": 540,
-    "verified": 397,
-    "unverified": 143,
+    "total": 555,
+    "verified": 401,
+    "unverified": 154,
     "byType": {
-      "anime": 189,
+      "anime": 204,
       "movie": 216,
       "drama": 75,
       "person": 60
@@ -16,31 +16,31 @@
       "slug": "resilience",
       "name": "面對挫折",
       "description": "跌倒、失敗、低潮當下怎麼撐住",
-      "count": 84
+      "count": 85
     },
     {
       "slug": "restart",
       "name": "重新開始",
       "description": "重來一次、重生、翻篇",
-      "count": 29
+      "count": 31
     },
     {
       "slug": "courage",
       "name": "勇氣與恐懼",
       "description": "害怕但還是往前走",
-      "count": 63
+      "count": 65
     },
     {
       "slug": "growth",
       "name": "努力與成長",
       "description": "練習、累積、突破極限",
-      "count": 68
+      "count": 73
     },
     {
       "slug": "identity",
       "name": "自我認同",
       "description": "我是誰、為自己而活、接納自己",
-      "count": 111
+      "count": 113
     },
     {
       "slug": "family",
@@ -52,37 +52,37 @@
       "slug": "friendship",
       "name": "友情與信任",
       "description": "夥伴、team、信任與理解",
-      "count": 59
+      "count": 61
     },
     {
       "slug": "love",
       "name": "愛與陪伴",
       "description": "愛、陪伴、連結、同理",
-      "count": 62
+      "count": 63
     },
     {
       "slug": "work",
       "name": "職場與專業",
       "description": "工作、專業、競爭、經營",
-      "count": 85
+      "count": 89
     },
     {
       "slug": "leadership",
       "name": "領導與責任",
       "description": "帶人、扛責任、使命",
-      "count": 59
+      "count": 60
     },
     {
       "slug": "choice",
       "name": "選擇與代價",
       "description": "取捨、犧牲、後果",
-      "count": 99
+      "count": 101
     },
     {
       "slug": "dream",
       "name": "夢想與初心",
       "description": "信念、理想、不忘為什麼開始",
-      "count": 74
+      "count": 77
     },
     {
       "slug": "letting-go",
@@ -94,13 +94,13 @@
       "slug": "present",
       "name": "活在當下",
       "description": "時間、當下、平凡的幸福",
-      "count": 44
+      "count": 45
     },
     {
       "slug": "reality",
       "name": "人性與現實",
       "description": "看清現實、人性、真相",
-      "count": 122
+      "count": 128
     },
     {
       "slug": "hope",
@@ -301,6 +301,19 @@
       "count": 4
     },
     {
+      "slug": "black-clover",
+      "title": "黑色五葉草",
+      "type": "anime",
+      "aliases": [
+        "ブラッククローバー",
+        "Black Clover"
+      ],
+      "series": null,
+      "year": 2017,
+      "originalLang": "ja",
+      "count": 3
+    },
+    {
       "slug": "gintama",
       "title": "銀魂",
       "type": "anime",
@@ -310,6 +323,20 @@
       ],
       "series": null,
       "year": 2006,
+      "originalLang": "ja",
+      "count": 3
+    },
+    {
+      "slug": "kusuriya-no-hitorigoto",
+      "title": "藥師少女的獨語",
+      "type": "anime",
+      "aliases": [
+        "薬屋のひとりごと",
+        "The Apothecary Diaries",
+        "Kusuriya no Hitorigoto"
+      ],
+      "series": null,
+      "year": 2023,
       "originalLang": "ja",
       "count": 3
     },
@@ -340,6 +367,33 @@
       "count": 3
     },
     {
+      "slug": "aoashi",
+      "title": "青之蘆葦",
+      "type": "anime",
+      "aliases": [
+        "アオアシ",
+        "Aoashi"
+      ],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
+      "slug": "bleach",
+      "title": "死神 BLEACH",
+      "type": "anime",
+      "aliases": [
+        "BLEACH",
+        "ブリーチ",
+        "死神"
+      ],
+      "series": null,
+      "year": 2004,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
       "slug": "clannad",
       "title": "CLANNAD",
       "type": "anime",
@@ -349,6 +403,19 @@
       ],
       "series": null,
       "year": 2007,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
+      "slug": "death-note",
+      "title": "死亡筆記本",
+      "type": "anime",
+      "aliases": [
+        "DEATH NOTE",
+        "デスノート"
+      ],
+      "series": null,
+      "year": 2006,
       "originalLang": "ja",
       "count": 2
     },
@@ -391,6 +458,33 @@
       "year": 2016,
       "originalLang": "ja",
       "count": 2
+    },
+    {
+      "slug": "ao-no-hako",
+      "title": "青之箱",
+      "type": "anime",
+      "aliases": [
+        "アオのハコ",
+        "Blue Box",
+        "Ao no Hako"
+      ],
+      "series": null,
+      "year": 2024,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "chainsaw-man",
+      "title": "鏈鋸人",
+      "type": "anime",
+      "aliases": [
+        "チェンソーマン",
+        "Chainsaw Man"
+      ],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ja",
+      "count": 1
     },
     {
       "slug": "howls-moving-castle",
@@ -467,6 +561,19 @@
       ],
       "series": "新海誠",
       "year": 2022,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "tokyo-revengers",
+      "title": "東京卍復仇者",
+      "type": "anime",
+      "aliases": [
+        "東京リベンジャーズ",
+        "Tokyo Revengers"
+      ],
+      "series": null,
+      "year": 2021,
       "originalLang": "ja",
       "count": 1
     },

@@ -1,7 +1,99 @@
 {
   "updatedAt": "2026-12-13",
-  "count": 540,
+  "count": 555,
   "quotes": [
+    {
+      "id": "ao-no-hako-morning-practice",
+      "type": "anime",
+      "work": "青之箱",
+      "workSlug": "ao-no-hako",
+      "series": null,
+      "year": 2024,
+      "speaker": "猪股大喜",
+      "speakerRole": "character",
+      "adaptedQuote": "每天早上那一小時，比任何一次熱血的決心都可靠。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "日常的累積",
+      "tags": [
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "growth",
+        "dream"
+      ],
+      "source": "《青之箱》猪股大喜的晨練",
+      "scene": "羽球社的大喜每天一早到體育館練習，在那裡遇見同樣天天晨練的籃球社學姊千夏，也慢慢把「想追上她」變成自己的目標。",
+      "reflection": "決心很容易，難的是隔天早上還起得來。把目標拆成每天固定的一小段，比等待某一天突然爆發更實在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "aoashi-not-your-position",
+      "type": "anime",
+      "work": "青之蘆葦",
+      "workSlug": "aoashi",
+      "series": null,
+      "year": 2022,
+      "speaker": "福田達也",
+      "speakerRole": "character",
+      "adaptedQuote": "你的才能，不一定在你以為的那個位置上。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "重新找到位置",
+      "tags": [
+        "自我認同",
+        "職場與專業",
+        "重新開始"
+      ],
+      "tagSlugs": [
+        "identity",
+        "work",
+        "restart"
+      ],
+      "source": "《青之蘆葦》福田達也把葦人改成邊後衛",
+      "scene": "一心想當前鋒、靠進球證明自己的青井葦人，被 Esperion 青年隊總教練福田達也改派到邊後衛；他一度覺得被否定，後來才看懂自己真正的武器是俯瞰全場的視野。",
+      "reflection": "被調到不想去的位置，不一定是被看輕，也可能是別人看見了你自己還沒發現的長處。先別急著抗拒，給新位置一點時間。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "aoashi-think-and-run",
+      "type": "anime",
+      "work": "青之蘆葦",
+      "workSlug": "aoashi",
+      "series": null,
+      "year": 2022,
+      "speaker": "福田達也",
+      "speakerRole": "character",
+      "adaptedQuote": "不先想清楚就拚命跑，只是在消耗自己。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "用腦踢球",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work"
+      ],
+      "source": "《青之蘆葦》Esperion 青年隊的訓練主軸",
+      "scene": "只靠衝勁的葦人在青年隊處處碰壁，教練群一再要他先看、先想，再決定往哪裡跑。",
+      "reflection": "努力的方向比努力的量更重要。忙了一整天卻沒進展的時候，停下來想十分鐘，常常比再衝一小時有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
     {
       "id": "aot-eren-outside-walls",
       "type": "anime",
@@ -482,6 +574,190 @@
       "addedAt": "2026-12-13"
     },
     {
+      "id": "black-clover-never-give-up",
+      "type": "anime",
+      "work": "黑色五葉草",
+      "workSlug": "black-clover",
+      "series": null,
+      "year": 2017,
+      "speaker": "亞斯塔",
+      "speakerRole": "character",
+      "adaptedQuote": "不放棄，就是我的魔法。",
+      "originalQuote": "諦めないのが俺の魔法だ！",
+      "originalLang": "ja",
+      "theme": "沒有天賦時的武器",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth",
+        "dream"
+      ],
+      "source": "《黑色五葉草》亞斯塔的信念",
+      "scene": "在人人都會魔法的世界裡，亞斯塔天生沒有一點魔力，卻立志成為魔法帝；被嘲笑、被打倒時，他一再用這句話撐住自己。",
+      "reflection": "起跑點比不上人的時候，能拿出來比的就只剩「撐得比較久」。堅持不是天賦的替代品，但它是唯一每個人都拿得到的東西。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "black-clover-surpass-limits",
+      "type": "anime",
+      "work": "黑色五葉草",
+      "workSlug": "black-clover",
+      "series": null,
+      "year": 2017,
+      "speaker": "夜見介大",
+      "speakerRole": "character",
+      "adaptedQuote": "就在這裡、現在，超越你的極限。",
+      "originalQuote": "今ここで限界を超えろ",
+      "originalLang": "ja",
+      "theme": "極限在當下",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage",
+        "leadership"
+      ],
+      "source": "《黑色五葉草》黑色暴牛團長夜見介大的口頭禪",
+      "scene": "團長夜見介大每次在團員陷入絕境時，不給安慰也不給退路，只要求他們在當下跨過自己以為的極限。",
+      "reflection": "成長很少發生在準備好的時候，多半是在被逼到牆角的那一刻。帶人的時候，相信對方撐得過去，有時比替他擋下來更有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "black-clover-rival-promise",
+      "type": "anime",
+      "work": "黑色五葉草",
+      "workSlug": "black-clover",
+      "series": null,
+      "year": 2017,
+      "speaker": "亞斯塔",
+      "speakerRole": "character",
+      "adaptedQuote": "有一個認真想贏的對手，是最奢侈的運氣。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "對手是禮物",
+      "tags": [
+        "友情與信任",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "growth"
+      ],
+      "source": "《黑色五葉草》亞斯塔與尤諾的約定",
+      "scene": "一起在孤兒院長大的亞斯塔與天才尤諾，約好要比誰先當上魔法帝；兩人一路互相追趕，誰也不肯先停下。",
+      "reflection": "職場上讓人進步最快的，往往不是導師，而是一個跟你差不多、又不肯輸你的人。別把對手當敵人，他是你的配速員。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bleach-admiration-understanding",
+      "type": "anime",
+      "work": "死神 BLEACH",
+      "workSlug": "bleach",
+      "series": null,
+      "year": 2004,
+      "speaker": "藍染惣右介",
+      "speakerRole": "character",
+      "adaptedQuote": "崇拜，是離理解最遠的一種感情。",
+      "originalQuote": "憧れは理解から最も遠い感情だよ",
+      "originalLang": "ja",
+      "theme": "崇拜不等於理解",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "tagSlugs": [
+        "reality",
+        "identity"
+      ],
+      "source": "《死神 BLEACH》藍染惣右介對雛森桃",
+      "scene": "一直把藍染當成理想上司崇拜的雛森，在真相揭開時被藍染冷冷點破：她從來沒有真正理解過他。",
+      "reflection": "把一個人捧得太高，就看不見他真實的樣子——對上司、對偶像、對伴侶都是。真正的理解需要願意看見對方的缺點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bleach-heart-between",
+      "type": "anime",
+      "work": "死神 BLEACH",
+      "workSlug": "bleach",
+      "series": null,
+      "year": 2004,
+      "speaker": "志波海燕",
+      "speakerRole": "character",
+      "adaptedQuote": "心不在身體裡，而在人與人之間。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "心在連結裡",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "love"
+      ],
+      "source": "《死神 BLEACH》露琪亞回想志波海燕的教誨",
+      "scene": "露琪亞把當年副隊長志波海燕教她的道理轉述給一護：心是在和別人的牽繫裡才存在的。",
+      "reflection": "孤單的時候會覺得心空掉了，其實只是少了連結。照顧關係，就是在照顧自己的心。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "chainsaw-man-small-dream",
+      "type": "anime",
+      "work": "鏈鋸人",
+      "workSlug": "chainsaw-man",
+      "series": null,
+      "year": 2022,
+      "speaker": "電次",
+      "speakerRole": "character",
+      "adaptedQuote": "夢想小一點也沒關係，先能每天吃飽再說。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "從溫飽開始的夢",
+      "tags": [
+        "夢想與初心",
+        "活在當下"
+      ],
+      "tagSlugs": [
+        "dream",
+        "present"
+      ],
+      "source": "《鏈鋸人》電次的「普通生活」",
+      "scene": "背著父親債務、靠賣器官與獵惡魔過活的電次，最大的願望只是吃得到塗果醬的吐司、睡在溫暖的床上。",
+      "reflection": "談理想之前先顧好溫飽，不是沒志氣，是順序。把基本生活穩住，才有餘力去想更遠的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "clannad-family-town",
       "type": "anime",
       "work": "CLANNAD",
@@ -535,6 +811,64 @@
       "source": "第 1 季",
       "scene": "沒有血緣的一家人，用最簡單的方式接納了新成員。",
       "reflection": "家人不是靠條件成立的。承認彼此是一夥的，很多事就好談了。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "death-note-god-of-new-world",
+      "type": "anime",
+      "work": "死亡筆記本",
+      "workSlug": "death-note",
+      "series": null,
+      "year": 2006,
+      "speaker": "夜神月",
+      "speakerRole": "character",
+      "adaptedQuote": "我要成為新世界的神。",
+      "originalQuote": "新世界の神となる",
+      "originalLang": "ja",
+      "theme": "以正義為名的傲慢",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《死亡筆記本》夜神月撿到筆記本之後",
+      "scene": "優等生夜神月撿到能殺人的死亡筆記本，決定親手清除罪犯，打造他眼中「只剩善良的人」的世界。",
+      "reflection": "最危險的念頭往往不是想做壞事，而是相信「只有我知道什麼是對的」。權力越大，越需要有人能對你說不。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "death-note-humans-interesting",
+      "type": "anime",
+      "work": "死亡筆記本",
+      "workSlug": "death-note",
+      "series": null,
+      "year": 2006,
+      "speaker": "琉克",
+      "speakerRole": "character",
+      "adaptedQuote": "人類，真有趣。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "旁觀者的冷眼",
+      "tags": [
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "reality"
+      ],
+      "source": "《死亡筆記本》死神琉克的口頭禪",
+      "scene": "把筆記本丟到人間的死神琉克，從頭到尾只是在一旁啃蘋果、看人類為了它互相算計。",
+      "reflection": "偶爾用旁觀者的眼光看自己的爭執與焦慮，會發現很多執著其實挺荒謬的。退一步，常常就看得出哪些不值得。",
       "spoiler": "無",
       "featured": false,
       "verified": false,
@@ -2819,6 +3153,96 @@
       "spoiler": "無",
       "featured": false,
       "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-no-guessing",
+      "type": "anime",
+      "work": "藥師少女的獨語",
+      "workSlug": "kusuriya-no-hitorigoto",
+      "series": null,
+      "year": 2023,
+      "speaker": "羅門",
+      "speakerRole": "character",
+      "adaptedQuote": "沒有證據之前，不要用猜的下結論。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "憑證據說話",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《藥師少女的獨語》貓貓轉述養父的教誨",
+      "scene": "貓貓在後宮查案時一再壓住自己的推測，因為養父羅門教過她：沒有確證，就不該把猜測說出口。",
+      "reflection": "工作上最傷人的常常不是錯誤，而是說得太篤定的猜測。先講「我知道什麼、還不知道什麼」，比急著給答案更值得信任。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-poison-dose",
+      "type": "anime",
+      "work": "藥師少女的獨語",
+      "workSlug": "kusuriya-no-hitorigoto",
+      "series": null,
+      "year": 2023,
+      "speaker": "貓貓",
+      "speakerRole": "character",
+      "adaptedQuote": "藥和毒只差在份量。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "劑量決定一切",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《藥師少女的獨語》貓貓談藥理",
+      "scene": "以試毒為樂的藥師貓貓，看待藥材從來不分好壞，只問用了多少、用在誰身上。",
+      "reflection": "錢、工作、對孩子的要求都一樣：同一件事，適量是養分，過量就成了毒。與其爭論好不好，不如先問「多少才剛好」。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-hide-ability",
+      "type": "anime",
+      "work": "藥師少女的獨語",
+      "workSlug": "kusuriya-no-hitorigoto",
+      "series": null,
+      "year": 2023,
+      "speaker": "貓貓",
+      "speakerRole": "character",
+      "adaptedQuote": "在不對的地方露出本事，只會被人拿去利用。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "藏鋒自保",
+      "tags": [
+        "職場與專業",
+        "人性與現實"
+      ],
+      "tagSlugs": [
+        "work",
+        "reality"
+      ],
+      "source": "《藥師少女的獨語》貓貓在後宮刻意裝作不識字",
+      "scene": "被拐賣進後宮當下女的貓貓，只想低調做完年限回家，刻意隱藏自己識字、懂藥的本事，直到看不下去出手救人才被壬氏發現。",
+      "reflection": "能力要給對的人、用在對的事上。不是每個場合都值得證明自己；先看清楚環境，再決定要亮出多少。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
       "sourceUrls": [],
       "addedAt": "2026-12-13"
     },
@@ -5544,6 +5968,36 @@
         "https://slamdunk-movie.jp/"
       ],
       "addedAt": "2026-08-13"
+    },
+    {
+      "id": "tokyo-revengers-stop-running",
+      "type": "anime",
+      "work": "東京卍復仇者",
+      "workSlug": "tokyo-revengers",
+      "series": null,
+      "year": 2021,
+      "speaker": "花垣武道",
+      "speakerRole": "character",
+      "adaptedQuote": "人生最大的後悔，這次我不要再逃了。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "不再逃避",
+      "tags": [
+        "重新開始",
+        "勇氣與恐懼"
+      ],
+      "tagSlugs": [
+        "restart",
+        "courage"
+      ],
+      "source": "《東京卍復仇者》花垣武道第一次時間跳躍後",
+      "scene": "過著窩囊人生的武道得知國中女友橘日向身亡，意外跳回十二年前；他決定這一次不再低頭逃避，要改變未來救下她。",
+      "reflection": "很多遺憾不是做錯了什麼，而是那時候選擇了逃。人生沒有時間機器，但下一次機會出現時，可以選擇不再退。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "uchuu-real-failure-has-value",

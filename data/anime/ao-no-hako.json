@@ -1,0 +1,35 @@
+{
+  "work": {
+    "slug": "ao-no-hako",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "青之箱",
+    "aliases": [
+      "アオのハコ",
+      "Blue Box",
+      "Ao no Hako"
+    ],
+    "year": 2024
+  },
+  "quotes": [
+    {
+      "id": "ao-no-hako-morning-practice",
+      "speaker": "猪股大喜",
+      "speakerRole": "character",
+      "adaptedQuote": "每天早上那一小時，比任何一次熱血的決心都可靠。",
+      "originalQuote": "",
+      "theme": "日常的累積",
+      "tags": [
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "source": "《青之箱》猪股大喜的晨練",
+      "scene": "羽球社的大喜每天一早到體育館練習，在那裡遇見同樣天天晨練的籃球社學姊千夏，也慢慢把「想追上她」變成自己的目標。",
+      "reflection": "決心很容易，難的是隔天早上還起得來。把目標拆成每天固定的一小段，比等待某一天突然爆發更實在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    }
+  ]
+}

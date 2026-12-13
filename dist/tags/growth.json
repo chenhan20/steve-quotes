@@ -2,8 +2,68 @@
   "updatedAt": "2026-12-13",
   "tag": "努力與成長",
   "slug": "growth",
-  "count": 68,
+  "count": 73,
   "quotes": [
+    {
+      "id": "ao-no-hako-morning-practice",
+      "type": "anime",
+      "work": "青之箱",
+      "workSlug": "ao-no-hako",
+      "series": null,
+      "year": 2024,
+      "speaker": "猪股大喜",
+      "speakerRole": "character",
+      "adaptedQuote": "每天早上那一小時，比任何一次熱血的決心都可靠。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "日常的累積",
+      "tags": [
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "growth",
+        "dream"
+      ],
+      "source": "《青之箱》猪股大喜的晨練",
+      "scene": "羽球社的大喜每天一早到體育館練習，在那裡遇見同樣天天晨練的籃球社學姊千夏，也慢慢把「想追上她」變成自己的目標。",
+      "reflection": "決心很容易，難的是隔天早上還起得來。把目標拆成每天固定的一小段，比等待某一天突然爆發更實在。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "aoashi-think-and-run",
+      "type": "anime",
+      "work": "青之蘆葦",
+      "workSlug": "aoashi",
+      "series": null,
+      "year": 2022,
+      "speaker": "福田達也",
+      "speakerRole": "character",
+      "adaptedQuote": "不先想清楚就拚命跑，只是在消耗自己。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "用腦踢球",
+      "tags": [
+        "努力與成長",
+        "職場與專業"
+      ],
+      "tagSlugs": [
+        "growth",
+        "work"
+      ],
+      "source": "《青之蘆葦》Esperion 青年隊的訓練主軸",
+      "scene": "只靠衝勁的葦人在青年隊處處碰壁，教練群一再要他先看、先想，再決定往哪裡跑。",
+      "reflection": "努力的方向比努力的量更重要。忙了一整天卻沒進展的時候，停下來想十分鐘，常常比再衝一小時有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
     {
       "id": "aot-armin-curiosity",
       "type": "anime",
@@ -31,6 +91,100 @@
       "verified": true,
       "sourceUrls": [],
       "addedAt": "2026-07-23"
+    },
+    {
+      "id": "black-clover-never-give-up",
+      "type": "anime",
+      "work": "黑色五葉草",
+      "workSlug": "black-clover",
+      "series": null,
+      "year": 2017,
+      "speaker": "亞斯塔",
+      "speakerRole": "character",
+      "adaptedQuote": "不放棄，就是我的魔法。",
+      "originalQuote": "諦めないのが俺の魔法だ！",
+      "originalLang": "ja",
+      "theme": "沒有天賦時的武器",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "tagSlugs": [
+        "resilience",
+        "growth",
+        "dream"
+      ],
+      "source": "《黑色五葉草》亞斯塔的信念",
+      "scene": "在人人都會魔法的世界裡，亞斯塔天生沒有一點魔力，卻立志成為魔法帝；被嘲笑、被打倒時，他一再用這句話撐住自己。",
+      "reflection": "起跑點比不上人的時候，能拿出來比的就只剩「撐得比較久」。堅持不是天賦的替代品，但它是唯一每個人都拿得到的東西。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "black-clover-surpass-limits",
+      "type": "anime",
+      "work": "黑色五葉草",
+      "workSlug": "black-clover",
+      "series": null,
+      "year": 2017,
+      "speaker": "夜見介大",
+      "speakerRole": "character",
+      "adaptedQuote": "就在這裡、現在，超越你的極限。",
+      "originalQuote": "今ここで限界を超えろ",
+      "originalLang": "ja",
+      "theme": "極限在當下",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage",
+        "leadership"
+      ],
+      "source": "《黑色五葉草》黑色暴牛團長夜見介大的口頭禪",
+      "scene": "團長夜見介大每次在團員陷入絕境時，不給安慰也不給退路，只要求他們在當下跨過自己以為的極限。",
+      "reflection": "成長很少發生在準備好的時候，多半是在被逼到牆角的那一刻。帶人的時候，相信對方撐得過去，有時比替他擋下來更有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "black-clover-rival-promise",
+      "type": "anime",
+      "work": "黑色五葉草",
+      "workSlug": "black-clover",
+      "series": null,
+      "year": 2017,
+      "speaker": "亞斯塔",
+      "speakerRole": "character",
+      "adaptedQuote": "有一個認真想贏的對手，是最奢侈的運氣。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "對手是禮物",
+      "tags": [
+        "友情與信任",
+        "努力與成長"
+      ],
+      "tagSlugs": [
+        "friendship",
+        "growth"
+      ],
+      "source": "《黑色五葉草》亞斯塔與尤諾的約定",
+      "scene": "一起在孤兒院長大的亞斯塔與天才尤諾，約好要比誰先當上魔法帝；兩人一路互相追趕，誰也不肯先停下。",
+      "reflection": "職場上讓人進步最快的，往往不是導師，而是一個跟你差不多、又不肯輸你的人。別把對手當敵人，他是你的配速員。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
     },
     {
       "id": "frieren-searching-is-the-best-part",

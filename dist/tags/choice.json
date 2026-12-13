@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-13",
   "tag": "選擇與代價",
   "slug": "choice",
-  "count": 99,
+  "count": 101,
   "quotes": [
     {
       "id": "aot-levi-no-regret",
@@ -146,6 +146,36 @@
       "source": "第 1 季",
       "scene": "阿爾敏在最關鍵的時刻說出這段話——他自己也正在放棄某些東西。",
       "reflection": "什麼都不放棄，通常什麼也改不了。先想清楚哪一樣是可以放的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "death-note-god-of-new-world",
+      "type": "anime",
+      "work": "死亡筆記本",
+      "workSlug": "death-note",
+      "series": null,
+      "year": 2006,
+      "speaker": "夜神月",
+      "speakerRole": "character",
+      "adaptedQuote": "我要成為新世界的神。",
+      "originalQuote": "新世界の神となる",
+      "originalLang": "ja",
+      "theme": "以正義為名的傲慢",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《死亡筆記本》夜神月撿到筆記本之後",
+      "scene": "優等生夜神月撿到能殺人的死亡筆記本，決定親手清除罪犯，打造他眼中「只剩善良的人」的世界。",
+      "reflection": "最危險的念頭往往不是想做壞事，而是相信「只有我知道什麼是對的」。權力越大，越需要有人能對你說不。",
       "spoiler": "無",
       "featured": false,
       "verified": true,
@@ -473,6 +503,36 @@
       "source": "第 1 季",
       "scene": "沒有人能替他決定什麼叫做對，他只能自己扛著那個判斷走。",
       "reflection": "別人的財務建議只能參考。最後撐住結果的是你，標準也該是你的。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "kusuriya-poison-dose",
+      "type": "anime",
+      "work": "藥師少女的獨語",
+      "workSlug": "kusuriya-no-hitorigoto",
+      "series": null,
+      "year": 2023,
+      "speaker": "貓貓",
+      "speakerRole": "character",
+      "adaptedQuote": "藥和毒只差在份量。",
+      "originalQuote": "",
+      "originalLang": "ja",
+      "theme": "劑量決定一切",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "tagSlugs": [
+        "reality",
+        "choice"
+      ],
+      "source": "《藥師少女的獨語》貓貓談藥理",
+      "scene": "以試毒為樂的藥師貓貓，看待藥材從來不分好壞，只問用了多少、用在誰身上。",
+      "reflection": "錢、工作、對孩子的要求都一樣：同一件事，適量是養分，過量就成了毒。與其爭論好不好，不如先問「多少才剛好」。",
       "spoiler": "無",
       "featured": false,
       "verified": false,

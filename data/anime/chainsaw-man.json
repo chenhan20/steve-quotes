@@ -1,0 +1,34 @@
+{
+  "work": {
+    "slug": "chainsaw-man",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "鏈鋸人",
+    "aliases": [
+      "チェンソーマン",
+      "Chainsaw Man"
+    ],
+    "year": 2022
+  },
+  "quotes": [
+    {
+      "id": "chainsaw-man-small-dream",
+      "speaker": "電次",
+      "speakerRole": "character",
+      "adaptedQuote": "夢想小一點也沒關係，先能每天吃飽再說。",
+      "originalQuote": "",
+      "theme": "從溫飽開始的夢",
+      "tags": [
+        "夢想與初心",
+        "活在當下"
+      ],
+      "source": "《鏈鋸人》電次的「普通生活」",
+      "scene": "背著父親債務、靠賣器官與獵惡魔過活的電次，最大的願望只是吃得到塗果醬的吐司、睡在溫暖的床上。",
+      "reflection": "談理想之前先顧好溫飽，不是沒志氣，是順序。把基本生活穩住，才有餘力去想更遠的事。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    }
+  ]
+}

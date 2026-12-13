@@ -1,13 +1,40 @@
 {
   "updatedAt": "2026-12-13",
-  "count": 117,
+  "count": 125,
   "byType": {
-    "anime": 28,
+    "anime": 36,
     "movie": 54,
     "drama": 25,
     "person": 10
   },
   "works": [
+    {
+      "slug": "ao-no-hako",
+      "title": "青之箱",
+      "type": "anime",
+      "aliases": [
+        "アオのハコ",
+        "Blue Box",
+        "Ao no Hako"
+      ],
+      "series": null,
+      "year": 2024,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
+      "slug": "aoashi",
+      "title": "青之蘆葦",
+      "type": "anime",
+      "aliases": [
+        "アオアシ",
+        "Aoashi"
+      ],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ja",
+      "count": 2
+    },
     {
       "slug": "attack-on-titan",
       "title": "進擊的巨人",
@@ -23,6 +50,46 @@
       "count": 16
     },
     {
+      "slug": "black-clover",
+      "title": "黑色五葉草",
+      "type": "anime",
+      "aliases": [
+        "ブラッククローバー",
+        "Black Clover"
+      ],
+      "series": null,
+      "year": 2017,
+      "originalLang": "ja",
+      "count": 3
+    },
+    {
+      "slug": "bleach",
+      "title": "死神 BLEACH",
+      "type": "anime",
+      "aliases": [
+        "BLEACH",
+        "ブリーチ",
+        "死神"
+      ],
+      "series": null,
+      "year": 2004,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
+      "slug": "chainsaw-man",
+      "title": "鏈鋸人",
+      "type": "anime",
+      "aliases": [
+        "チェンソーマン",
+        "Chainsaw Man"
+      ],
+      "series": null,
+      "year": 2022,
+      "originalLang": "ja",
+      "count": 1
+    },
+    {
       "slug": "clannad",
       "title": "CLANNAD",
       "type": "anime",
@@ -32,6 +99,19 @@
       ],
       "series": null,
       "year": 2007,
+      "originalLang": "ja",
+      "count": 2
+    },
+    {
+      "slug": "death-note",
+      "title": "死亡筆記本",
+      "type": "anime",
+      "aliases": [
+        "DEATH NOTE",
+        "デスノート"
+      ],
+      "series": null,
+      "year": 2006,
       "originalLang": "ja",
       "count": 2
     },
@@ -168,6 +248,20 @@
       "year": 1989,
       "originalLang": "ja",
       "count": 1
+    },
+    {
+      "slug": "kusuriya-no-hitorigoto",
+      "title": "藥師少女的獨語",
+      "type": "anime",
+      "aliases": [
+        "薬屋のひとりごと",
+        "The Apothecary Diaries",
+        "Kusuriya no Hitorigoto"
+      ],
+      "series": null,
+      "year": 2023,
+      "originalLang": "ja",
+      "count": 3
     },
     {
       "slug": "march-comes-in-like-a-lion",
@@ -329,6 +423,19 @@
       "year": 2022,
       "originalLang": "ja",
       "count": 8
+    },
+    {
+      "slug": "tokyo-revengers",
+      "title": "東京卍復仇者",
+      "type": "anime",
+      "aliases": [
+        "東京リベンジャーズ",
+        "Tokyo Revengers"
+      ],
+      "series": null,
+      "year": 2021,
+      "originalLang": "ja",
+      "count": 1
     },
     {
       "slug": "uchuu-kyoudai",

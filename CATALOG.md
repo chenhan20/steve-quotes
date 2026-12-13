@@ -1,16 +1,16 @@
 # 收錄清單
 
-> 由 `node scripts/build.mjs` 自動產生，請勿手改。共 117 個作品、540 則語錄。
+> 由 `node scripts/build.mjs` 自動產生，請勿手改。共 125 個作品、555 則語錄。
 
 | 類型 | 作品數 | 語錄數 |
 | --- | ---: | ---: |
-| 動畫 | 28 | 189 |
+| 動畫 | 36 | 204 |
 | 電影 | 54 | 216 |
 | 影集 | 25 | 75 |
 | 真人 | 10 | 60 |
-| **合計** | **117** | **540** |
+| **合計** | **125** | **555** |
 
-## 動畫（28）
+## 動畫（36）
 
 | 作品 | 年份 | 系列 | 語錄 | 待查證 | 檔案 |
 | --- | ---: | --- | ---: | ---: | --- |
@@ -28,19 +28,27 @@
 | 排球少年!! | 2014 | — | 6 | 5 | [`haikyu.json`](data/anime/haikyu.json) |
 | 宇宙兄弟 | 2012 | — | 5 | 1 | [`uchuu-kyoudai.json`](data/anime/uchuu-kyoudai.json) |
 | 強風吹拂 | 2018 | — | 4 | — | [`kaze-ga-tsuyoku-fuiteiru.json`](data/anime/kaze-ga-tsuyoku-fuiteiru.json) |
+| 黑色五葉草 | 2017 | — | 3 | 1 | [`black-clover.json`](data/anime/black-clover.json) |
 | 銀魂 | 2006 | — | 3 | 3 | [`gintama.json`](data/anime/gintama.json) |
+| 藥師少女的獨語 | 2023 | — | 3 | 3 | [`kusuriya-no-hitorigoto.json`](data/anime/kusuriya-no-hitorigoto.json) |
 | 三月的獅子 | 2016 | — | 3 | — | [`march-comes-in-like-a-lion.json`](data/anime/march-comes-in-like-a-lion.json) |
 | 四月是你的謊言 | 2014 | — | 3 | 3 | [`your-lie-in-april.json`](data/anime/your-lie-in-april.json) |
+| 青之蘆葦 | 2022 | — | 2 | 2 | [`aoashi.json`](data/anime/aoashi.json) |
+| 死神 BLEACH | 2004 | — | 2 | 1 | [`bleach.json`](data/anime/bleach.json) |
 | CLANNAD | 2007 | — | 2 | 2 | [`clannad.json`](data/anime/clannad.json) |
+| 死亡筆記本 | 2006 | — | 2 | 1 | [`death-note.json`](data/anime/death-note.json) |
 | 蟲師 | 2005 | — | 2 | 2 | [`mushishi.json`](data/anime/mushishi.json) |
 | 神隱少女 | 2001 | 吉卜力工作室 | 2 | 1 | [`spirited-away.json`](data/anime/spirited-away.json) |
 | 你的名字。 | 2016 | 新海誠 | 2 | 1 | [`your-name.json`](data/anime/your-name.json) |
+| 青之箱 | 2024 | — | 1 | 1 | [`ao-no-hako.json`](data/anime/ao-no-hako.json) |
+| 鏈鋸人 | 2022 | — | 1 | 1 | [`chainsaw-man.json`](data/anime/chainsaw-man.json) |
 | 霍爾的移動城堡 | 2004 | 吉卜力工作室 | 1 | — | [`howls-moving-castle.json`](data/anime/howls-moving-castle.json) |
 | 魔女宅急便 | 1989 | 吉卜力工作室 | 1 | — | [`kikis-delivery-service.json`](data/anime/kikis-delivery-service.json) |
 | 龍貓 | 1988 | 吉卜力工作室 | 1 | — | [`my-neighbor-totoro.json`](data/anime/my-neighbor-totoro.json) |
 | 風之谷 | 1984 | 吉卜力工作室 | 1 | — | [`nausicaa.json`](data/anime/nausicaa.json) |
 | 魔法公主 | 1997 | 吉卜力工作室 | 1 | — | [`princess-mononoke.json`](data/anime/princess-mononoke.json) |
 | 鈴芽之旅 | 2022 | 新海誠 | 1 | — | [`suzume.json`](data/anime/suzume.json) |
+| 東京卍復仇者 | 2021 | — | 1 | 1 | [`tokyo-revengers.json`](data/anime/tokyo-revengers.json) |
 | 天氣之子 | 2019 | 新海誠 | 1 | — | [`weathering-with-you.json`](data/anime/weathering-with-you.json) |
 
 ## 電影（54）
@@ -151,19 +159,19 @@
 
 | 標籤 | 語錄數 |
 | --- | ---: |
-| 面對挫折 | 84 |
-| 重新開始 | 29 |
-| 勇氣與恐懼 | 63 |
-| 努力與成長 | 68 |
-| 自我認同 | 111 |
+| 面對挫折 | 85 |
+| 重新開始 | 31 |
+| 勇氣與恐懼 | 65 |
+| 努力與成長 | 73 |
+| 自我認同 | 113 |
 | 家人 | 42 |
-| 友情與信任 | 59 |
-| 愛與陪伴 | 62 |
-| 職場與專業 | 85 |
-| 領導與責任 | 59 |
-| 選擇與代價 | 99 |
-| 夢想與初心 | 74 |
+| 友情與信任 | 61 |
+| 愛與陪伴 | 63 |
+| 職場與專業 | 89 |
+| 領導與責任 | 60 |
+| 選擇與代價 | 101 |
+| 夢想與初心 | 77 |
 | 放下與告別 | 46 |
-| 活在當下 | 44 |
-| 人性與現實 | 122 |
+| 活在當下 | 45 |
+| 人性與現實 | 128 |
 | 希望 | 52 |

@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-13",
   "tag": "領導與責任",
   "slug": "leadership",
-  "count": 59,
+  "count": 60,
   "quotes": [
     {
       "id": "aot-mikasa-devotion",
@@ -118,6 +118,38 @@
       "source": "調查兵團",
       "scene": "調查兵團的口號，也是每一次出城前對自己的確認。",
       "reflection": "全力以赴不是喊出來的。先確認這件事值得，再談要投入多少。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "sourceUrls": [],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "black-clover-surpass-limits",
+      "type": "anime",
+      "work": "黑色五葉草",
+      "workSlug": "black-clover",
+      "series": null,
+      "year": 2017,
+      "speaker": "夜見介大",
+      "speakerRole": "character",
+      "adaptedQuote": "就在這裡、現在，超越你的極限。",
+      "originalQuote": "今ここで限界を超えろ",
+      "originalLang": "ja",
+      "theme": "極限在當下",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "tagSlugs": [
+        "growth",
+        "courage",
+        "leadership"
+      ],
+      "source": "《黑色五葉草》黑色暴牛團長夜見介大的口頭禪",
+      "scene": "團長夜見介大每次在團員陷入絕境時，不給安慰也不給退路，只要求他們在當下跨過自己以為的極限。",
+      "reflection": "成長很少發生在準備好的時候，多半是在被逼到牆角的那一刻。帶人的時候，相信對方撐得過去，有時比替他擋下來更有用。",
       "spoiler": "無",
       "featured": false,
       "verified": true,

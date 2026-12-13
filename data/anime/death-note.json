@@ -1,0 +1,52 @@
+{
+  "work": {
+    "slug": "death-note",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "死亡筆記本",
+    "aliases": [
+      "DEATH NOTE",
+      "デスノート"
+    ],
+    "year": 2006
+  },
+  "quotes": [
+    {
+      "id": "death-note-god-of-new-world",
+      "speaker": "夜神月",
+      "speakerRole": "character",
+      "adaptedQuote": "我要成為新世界的神。",
+      "originalQuote": "新世界の神となる",
+      "theme": "以正義為名的傲慢",
+      "tags": [
+        "人性與現實",
+        "選擇與代價"
+      ],
+      "source": "《死亡筆記本》夜神月撿到筆記本之後",
+      "scene": "優等生夜神月撿到能殺人的死亡筆記本，決定親手清除罪犯，打造他眼中「只剩善良的人」的世界。",
+      "reflection": "最危險的念頭往往不是想做壞事，而是相信「只有我知道什麼是對的」。權力越大，越需要有人能對你說不。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "death-note-humans-interesting",
+      "speaker": "琉克",
+      "speakerRole": "character",
+      "adaptedQuote": "人類，真有趣。",
+      "originalQuote": "",
+      "theme": "旁觀者的冷眼",
+      "tags": [
+        "人性與現實"
+      ],
+      "source": "《死亡筆記本》死神琉克的口頭禪",
+      "scene": "把筆記本丟到人間的死神琉克，從頭到尾只是在一旁啃蘋果、看人類為了它互相算計。",
+      "reflection": "偶爾用旁觀者的眼光看自己的爭執與焦慮，會發現很多執著其實挺荒謬的。退一步，常常就看得出哪些不值得。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    }
+  ]
+}

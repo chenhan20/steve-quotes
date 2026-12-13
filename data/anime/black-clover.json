@@ -1,0 +1,74 @@
+{
+  "work": {
+    "slug": "black-clover",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "黑色五葉草",
+    "aliases": [
+      "ブラッククローバー",
+      "Black Clover"
+    ],
+    "year": 2017
+  },
+  "quotes": [
+    {
+      "id": "black-clover-never-give-up",
+      "speaker": "亞斯塔",
+      "speakerRole": "character",
+      "adaptedQuote": "不放棄，就是我的魔法。",
+      "originalQuote": "諦めないのが俺の魔法だ！",
+      "theme": "沒有天賦時的武器",
+      "tags": [
+        "面對挫折",
+        "努力與成長",
+        "夢想與初心"
+      ],
+      "source": "《黑色五葉草》亞斯塔的信念",
+      "scene": "在人人都會魔法的世界裡，亞斯塔天生沒有一點魔力，卻立志成為魔法帝；被嘲笑、被打倒時，他一再用這句話撐住自己。",
+      "reflection": "起跑點比不上人的時候，能拿出來比的就只剩「撐得比較久」。堅持不是天賦的替代品，但它是唯一每個人都拿得到的東西。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "black-clover-surpass-limits",
+      "speaker": "夜見介大",
+      "speakerRole": "character",
+      "adaptedQuote": "就在這裡、現在，超越你的極限。",
+      "originalQuote": "今ここで限界を超えろ",
+      "theme": "極限在當下",
+      "tags": [
+        "努力與成長",
+        "勇氣與恐懼",
+        "領導與責任"
+      ],
+      "source": "《黑色五葉草》黑色暴牛團長夜見介大的口頭禪",
+      "scene": "團長夜見介大每次在團員陷入絕境時，不給安慰也不給退路，只要求他們在當下跨過自己以為的極限。",
+      "reflection": "成長很少發生在準備好的時候，多半是在被逼到牆角的那一刻。帶人的時候，相信對方撐得過去，有時比替他擋下來更有用。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "black-clover-rival-promise",
+      "speaker": "亞斯塔",
+      "speakerRole": "character",
+      "adaptedQuote": "有一個認真想贏的對手，是最奢侈的運氣。",
+      "originalQuote": "",
+      "theme": "對手是禮物",
+      "tags": [
+        "友情與信任",
+        "努力與成長"
+      ],
+      "source": "《黑色五葉草》亞斯塔與尤諾的約定",
+      "scene": "一起在孤兒院長大的亞斯塔與天才尤諾，約好要比誰先當上魔法帝；兩人一路互相追趕，誰也不肯先停下。",
+      "reflection": "職場上讓人進步最快的，往往不是導師，而是一個跟你差不多、又不肯輸你的人。別把對手當敵人，他是你的配速員。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    }
+  ]
+}

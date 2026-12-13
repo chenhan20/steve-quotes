@@ -1,0 +1,34 @@
+{
+  "work": {
+    "slug": "tokyo-revengers",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "東京卍復仇者",
+    "aliases": [
+      "東京リベンジャーズ",
+      "Tokyo Revengers"
+    ],
+    "year": 2021
+  },
+  "quotes": [
+    {
+      "id": "tokyo-revengers-stop-running",
+      "speaker": "花垣武道",
+      "speakerRole": "character",
+      "adaptedQuote": "人生最大的後悔，這次我不要再逃了。",
+      "originalQuote": "",
+      "theme": "不再逃避",
+      "tags": [
+        "重新開始",
+        "勇氣與恐懼"
+      ],
+      "source": "《東京卍復仇者》花垣武道第一次時間跳躍後",
+      "scene": "過著窩囊人生的武道得知國中女友橘日向身亡，意外跳回十二年前；他決定這一次不再低頭逃避，要改變未來救下她。",
+      "reflection": "很多遺憾不是做錯了什麼，而是那時候選擇了逃。人生沒有時間機器，但下一次機會出現時，可以選擇不再退。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    }
+  ]
+}

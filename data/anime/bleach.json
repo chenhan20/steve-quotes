@@ -1,0 +1,54 @@
+{
+  "work": {
+    "slug": "bleach",
+    "type": "anime",
+    "originalLang": "ja",
+    "title": "死神 BLEACH",
+    "aliases": [
+      "BLEACH",
+      "ブリーチ",
+      "死神"
+    ],
+    "year": 2004
+  },
+  "quotes": [
+    {
+      "id": "bleach-admiration-understanding",
+      "speaker": "藍染惣右介",
+      "speakerRole": "character",
+      "adaptedQuote": "崇拜，是離理解最遠的一種感情。",
+      "originalQuote": "憧れは理解から最も遠い感情だよ",
+      "theme": "崇拜不等於理解",
+      "tags": [
+        "人性與現實",
+        "自我認同"
+      ],
+      "source": "《死神 BLEACH》藍染惣右介對雛森桃",
+      "scene": "一直把藍染當成理想上司崇拜的雛森，在真相揭開時被藍染冷冷點破：她從來沒有真正理解過他。",
+      "reflection": "把一個人捧得太高，就看不見他真實的樣子——對上司、對偶像、對伴侶都是。真正的理解需要願意看見對方的缺點。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "bleach-heart-between",
+      "speaker": "志波海燕",
+      "speakerRole": "character",
+      "adaptedQuote": "心不在身體裡，而在人與人之間。",
+      "originalQuote": "",
+      "theme": "心在連結裡",
+      "tags": [
+        "友情與信任",
+        "愛與陪伴"
+      ],
+      "source": "《死神 BLEACH》露琪亞回想志波海燕的教誨",
+      "scene": "露琪亞把當年副隊長志波海燕教她的道理轉述給一護：心是在和別人的牽繫裡才存在的。",
+      "reflection": "孤單的時候會覺得心空掉了，其實只是少了連結。照顧關係，就是在照顧自己的心。",
+      "spoiler": "無",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-13"
+    }
+  ]
+}
